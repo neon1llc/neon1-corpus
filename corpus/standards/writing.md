@@ -10,7 +10,7 @@ edition: "1.1"
 order: 1
 consumers: [knowledge, ai]
 pdf: true
-origin: "Core 08 (writing), neon1's private writing guide, and the genre conventions below"
+origin: "neon1's internal handbook, brand and client trust (writing), and the genre conventions below"
 related: [standards-development, standards-documentation, standards-code-style]
 ---
 

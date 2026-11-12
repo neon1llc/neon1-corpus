@@ -9,7 +9,7 @@ created: 2026-11-01
 consumers: [knowledge, ai]
 pdf: true
 edition: "1.0"
-origin: "Documents/BUSINESS/neon1/Organization/Planning/2026-11-01/11-working-templates.md#2"
+origin: "neon1's internal working templates (decision review)"
 related: [standards-technology-decisions, templates-proposal]
 ---
 

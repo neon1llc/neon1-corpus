@@ -24,6 +24,7 @@ const PRIVATE = [
   [/AKIA[0-9A-Z]{16}/, "looks like an AWS access key"],
   [/\b\d{12}\b/, "looks like an AWS account ID"],
   [/[A-Za-z0-9._%+-]+@(?!neon1\.tech\b)[A-Za-z0-9.-]+\.[a-z]{2,}/, "email address outside neon1.tech"],
+  [/\b(Documents|BUSINESS|Organization|Planning|Research)\/|\bprivate (writing|development) guide\b/, "names a private folder or guide, describe the source in words"],
 ]
 
 
@@ -109,6 +110,9 @@ for (const doc of docs) {
     const text = line.replace(/\(tel:\+?\d+[^)]*\)/g, "")
     for (const [re, why] of PRIVATE) if (re.test(text)) err(`line ${i + 1}: ${why}`)
   })
+  // Front matter is published in every bundle too, so its text gets the same checks
+  for (const [key, value] of Object.entries(d ?? {}))
+    for (const item of [value].flat()) if (typeof item === "string") for (const [re, why] of PRIVATE) if (re.test(item)) err(`${key}: ${why}`)
 }
 
 // References between documents, checked once every id is known
