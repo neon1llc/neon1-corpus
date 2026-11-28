@@ -7,9 +7,9 @@ consumers: [site, chat, knowledge, ai]
 pdf: true
 origin: "neon1-site src/app/public/index.html#services"
 status: adopted
-updated: 2026-11-26
+updated: 2026-11-28
 created: 2025-09-07
-edition: "2.11"
+edition: "2.12"
 ---
 
 # Services
@@ -41,7 +41,7 @@ Pages: [custom software](../guides/use-case-custom-software.md), [workflow autom
 
 A proposal makes one recommendation, or sets out options when there's a real choice. See [pricing](pricing.md).
 
-The first 30-minute call comes before any of these. Write a project down in a [1NEON account](../guides/free-accounts.md) first, and its assessment is free too: my written read, with a likely approach and the first questions to settle. It's lighter than the paid assessment above.
+Each starts with a [first call](contact.md). You can also outline a project in a [1NEON account](../guides/free-accounts.md) and ask for its initial assessment: my written read, with a likely approach and the first questions to settle. It's lighter than the paid assessment above.
 
 ## Who keeps what
 

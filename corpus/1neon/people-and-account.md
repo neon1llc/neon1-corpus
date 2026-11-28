@@ -4,9 +4,9 @@ title: "1NEON guide: sign-in, confirming it's you, notifications, and texts"
 summary: "How people get into 1NEON, why admin actions ask to confirm it's you, the three second steps, notifications, texts, and what to do when something is lost."
 type: guide
 status: adopted
-updated: 2026-11-20
+updated: 2026-11-28
 created: 2026-11-10
-edition: "1.17"
+edition: "1.18"
 consumers: [portal, ai]
 audience: "People signed in to 1NEON, and Neo inside it"
 pdf: false
@@ -27,7 +27,7 @@ Each field is checked as it's filled in. The email's domain must take mail and c
 
 Either way, people sign in with an 8-digit code sent to their email (valid a few minutes, in the browser that asked), or with a passkey once added. There are no passwords. The first sign-in offers a one-minute welcome tour.
 
-A free account holds up to 3 projects, 50 items in a project, and 10 files (10 MB each, 50 MB in all), with no inviting, approvals, proposals, billing, or Neo until neon1 converts it to a client account. A client account takes any file up to 100 MB. How a free account works, including the assessment, the call, the outline tips, and its 30-day deletion with check-ins at 7 and 14 days and a final notice at 21, is in [free 1NEON accounts](../guides/free-accounts.md). **Keep it 30 more days** (once) and **Download a copy** are on Home's **Your account**.
+A free account holds up to 3 projects, 50 items in a project, and 10 files (10 MB each, 50 MB in all), with no inviting, approvals, proposals, billing, or Neo until neon1 converts it to a client account. A client account takes any file up to 100 MB. The assessment, the call, and deletion timing are in [How 1NEON accounts work](../guides/free-accounts.md). **Keep it 30 more days** (once) and **Download a copy** are on Home's **Your account**.
 
 An email address can't be changed on the profile. An admin invites the new address and deactivates the old one.
 

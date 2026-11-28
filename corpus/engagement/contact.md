@@ -7,9 +7,9 @@ consumers: [site, chat, knowledge, ai, portal]
 pdf: false
 origin: "neon1-site src/app/public/index.html#contact"
 status: adopted
-updated: 2026-11-24
+updated: 2026-11-28
 created: 2025-09-07
-edition: "1.15"
+edition: "1.16"
 ---
 
 # Contact
@@ -33,7 +33,7 @@ edition: "1.15"
 
 ## Availability and urgent issues
 
-I work in planned appointments on weekday evenings and weekends, with no 24/7 or emergency response. If something can't wait, such as a security incident in progress, an outage, or fraud on an account, contact a provider with emergency coverage, and your bank or the service involved, first. Ongoing care after a project, with any response times, is agreed in writing before it starts.
+I work by appointment on weekday evenings and weekends, not around the clock. If something can't wait, such as a security incident in progress, an outage, or fraud on an account, contact a provider with emergency coverage first, and your bank or the service involved. Response times for ongoing care are agreed in writing before it starts.
 
 ## Report a bug
 

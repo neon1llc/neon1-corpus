@@ -4,9 +4,9 @@ title: "Getting ready for a first call"
 summary: "What to bring to a 30-minute call with neon1."
 type: guide
 status: adopted
-updated: 2026-11-20
+updated: 2026-11-28
 created: 2025-09-10
-edition: "1.8"
+edition: "1.9"
 consumers: [knowledge, ai]
 pdf: true
 audience: "Anyone thinking about a project"
@@ -15,7 +15,7 @@ related: [company-process, forms-intake, company-contact]
 
 # Getting ready for a first call
 
-The first call takes about 30 minutes. We cover the main pain point, what a good result looks like, and whether I'm the right help. Options come afterward, in writing.
+We cover the main pain point, what a good result looks like, and whether I'm the right help. Options follow in writing.
 
 ## Bring one real example
 

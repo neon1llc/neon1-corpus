@@ -4,9 +4,9 @@ title: How I price my work
 summary: "How a neon1 project is priced: a first call, a written estimate for each piece of work, changes agreed before they are added, approval before work starts, and how paying works."
 type: page
 status: adopted
-updated: 2026-11-27
+updated: 2026-11-28
 created: 2026-11-13
-edition: "1.14"
+edition: "1.15"
 consumers: [knowledge, chat, ai]
 pdf: true
 featured: true
@@ -22,7 +22,7 @@ Every setup is different, so I price each piece of work on its own, in writing, 
 
 ## How a price is set
 
-1. **A first call.** We talk about what you need and what done looks like. It's free, and it doesn't commit you to anything.
+1. **A first call.** We talk about what you need and what done looks like.
 2. **A written estimate.** I send a proposal with the work, the hours behind each price, and the schedule. The price is an estimate: a range of hours at the proposal's rate, set after discovery. You pay for the hours I work, each listed in [1NEON](../products/1neon.md), and the total never passes the high end without your approval.
 3. **Phases for larger work.** A bigger build or move is split into phases. Each phase has its own scope, estimate, and handover, and you approve it before it starts.
 4. **Changes agreed first.** Nothing is added to the estimate until you've agreed to it. [More below](#when-the-price-can-change).
