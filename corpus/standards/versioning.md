@@ -4,9 +4,9 @@ title: Versioning and releases
 summary: "How neon1 numbers releases of code (vX.Y.Z) and editions of documents (X.Y), when each number goes up, and how tags, changelogs, and package files stay in agreement."
 type: standard
 status: adopted
-updated: 2026-11-20
+updated: 2026-11-29
 created: 2025-08-26
-edition: "1.9"
+edition: "1.10"
 audience: "Developers"
 order: 6
 consumers: [ai]
@@ -25,13 +25,13 @@ Software follows [Semantic Versioning 2.0.0](https://semver.org/): `MAJOR.MINOR.
 |---|---|---|
 | **Major** (X) | Something that worked stops working, or people must change how they use it | Removing a command, renaming a setting |
 | **Minor** (Y) | New capability is added and everything that worked still works | A new page, command, or option |
-| **Patch** (Z) | Something is corrected and nothing new is added | A bug fix, a wrong fact, a security fix |
+| **Patch** (Z) | Something is corrected or refined and nothing new is added | A bug fix, a wrong fact, a security fix, reworded copy, layout or styling polish |
 
 Numbers to the right of a bump reset to zero: `v1.4.2` then `v1.5.0`.
 
 ## Before v1.0.0
 
-Versions starting with `0` are initial development. A breaking change bumps the minor number, and a patch is fixes only. A minor number counts releases, not merges or days. Start at `v0.1.0` for the first usable release.
+Versions starting with `0` are initial development. A breaking change bumps the minor number, and a patch is fixes only. A minor number counts new capability, not releases, merges, or days: a release of polish, copy, and fixes is a patch however large it is. Start at `v0.1.0` for the first usable release.
 
 ## v1.0.0
 
