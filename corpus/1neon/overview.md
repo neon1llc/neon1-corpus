@@ -57,9 +57,8 @@ Signed-in pages live under `https://neon1.tech/1NEON/`. `{org}` is the organizat
 |---|---|
 | Sign-in | `/1NEON/` |
 | Home | `/1NEON/o/{org}/workspace` |
-| Board | `/1NEON/o/{org}/workflow` |
-| Projects (list and timeline), New project | `/1NEON/o/{org}/projects`, `/1NEON/o/{org}/projects/new` |
-| A project, Overview | `/1NEON/o/{org}/projects/{KEY}` |
+| Projects (list, board, and timeline), New project | `/1NEON/o/{org}/projects`, `/1NEON/o/{org}/projects?view=board`, `/1NEON/o/{org}/projects/new` |
+| A project, its Overview and other views | `/1NEON/o/{org}/projects/{KEY}`, `/overview`, `/page`, `/updates`, `/board`, `/timeline` |
 | A project's layer | `/1NEON/o/{org}/projects/{KEY}/needs`, `/execute`, `/observe`, or `/normalize` |
 | Options, files asked for, invoices, one item | `.../{KEY}/needs#options`, `.../needs#files`, `.../execute#billing`, `.../{layer}#item-{itemId}` |
 | Proposal, one invoice | `.../{KEY}/proposal`, `.../{KEY}/invoices/{invoiceId}` |
@@ -80,12 +79,11 @@ Older links that say `execution` or `next` still work.
 
 Tours point at named spots, which exist only on the page listed and only while on screen.
 
-- **Every page:** `nav-home`, `nav-board`, `nav-projects`, `nav-layers`, `nav-files`, `nav-me` (menu entries, with the menu open or Mini on), `menu`, `search`, `help`.
+- **Every page:** `nav-home`, `nav-projects`, `nav-layers`, `nav-files`, `nav-me` (menu entries, with the menu open or Mini on), `menu`, `search`, `help`.
 - **Organization pages:** `notifications` (the bell).
 - **Home:** `next-step-ask` (only when Next step shows), `needs-you`, `coming-up` (the calendar), `glance`, `get-to-know`, `get-started`, `activity`.
-- **Board, All clients:** `board-column`, `board-card`.
-- **Projects:** `new-project`, `project-list`.
-- **One project:** `next-step`, `readiness` (Overview, until a decision), `stage`, `layers`, and on Needs `proposal` (the proposal strip under Options).
+- **Projects:** `new-project`, `nav-board` (the Board switch), `project-list`, and in the Board view `board-column`, `board-card`. **All clients:** `board-column`, `board-card`.
+- **One project:** `lenses`, `next-step`, `readiness` (Overview, until a decision), `stage`, `layers` (the NEON view), and on Needs `proposal` (the proposal strip under Options).
 - **New project:** `wizard`. **One layer across projects:** `layer-list`.
 - **People:** `invite`, `people-list`. **Files:** `upload`.
 - **Insights:** `kpis`, `weekly`, `by-layer`. **Settings:** `stages`. **Profile:** `passkey`.
