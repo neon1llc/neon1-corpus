@@ -7,7 +7,7 @@ status: adopted
 updated: 2026-11-20
 created: 2025-08-05
 edition: "1.9"
-consumers: [knowledge, ai]
+consumers: [ai]
 pdf: true
 origin: "neon1's internal glossary, extended with the terms the standards use"
 related: [company-names, standards-reliability-and-recovery, standards-security-and-data]

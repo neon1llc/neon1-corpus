@@ -5,6 +5,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 ## Unreleased
 
 ### Changed
+- Mission and promise, The names, and the glossary leave the Knowledge Center and the site; they stay in the repository and for Neo. "The practice" shelf is described by what it holds.
 - Service agreement (edition 2.5) and services agreement template (edition 2.2): deposits, invoice disputes, pauses, client delays, ending, confidentiality, and publication choices.
 - Case studies give rounded results with how they were measured, and no client commentary, and the personal, community, and education accounts are rewritten. The publication permission form and Publishing client work are replaced.
 - Privacy policy: what deleting an account removes, and the keyed identifier kept 30 days for a confirmed mobile number.
