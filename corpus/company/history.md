@@ -22,7 +22,9 @@ From the first free projects in 2024 to today. Each line links to its record: th
 | When | What happened | Record |
 |---|---|---|
 | August | Soil moisture and pump monitoring across three crops for a farm in a dry season | Free work |
+| September | A school tutoring program moved online | Free work |
 | September | Began teaching hands-on physics and computing to students after school, through August 2025 | Teaching |
+| October | A family business moved off paper and spreadsheets | Free work |
 | November | A veteran's failing landline alert replaced with a wearable that alerts his family | Free work |
 | December | A small nonprofit's paper records moved to cloud storage | Free work |
 
@@ -32,12 +34,19 @@ From the first free projects in 2024 to today. Each line links to its record: th
 |---|---|---|
 | January | Began coordinating a local tech meetup | Community |
 | January | A single parent's bills put on a shared calendar with reminders and autopay, and accounts moved into a password manager | Free work |
+| January | A remittance system for a nonprofit serving migrant workers | Free work |
 | February | Cameras, a home network, and account security for my family | [Home technology and account security](../case-studies/cameras-to-grandmas-email.md) |
+| February | Remote monitoring for small medical and service providers | Free work |
 | March | A high school computer lab rebuilt: dead machines replaced or reimaged, cloud-managed Chromebooks, and a shared GitHub classroom | Free work |
+| March | Backup and recovery for a nonprofit | Free work |
 | April | A neighborhood grocery moved from handwritten ledgers and an old register to cloud point-of-sale and inventory with restock orders | Free work |
+| April | Video and file sharing for a counseling center | Free work |
 | May | A grade school's STEM classroom tools budgeted and set up, with free security sessions for teachers and parents | [Where neon1 started](../case-studies/where-neon1-started.md) |
+| May | A dashboard for a community health clinic | Free work |
 | June | A community center's old desktops replaced with cloud-managed devices | Free work |
+| June | Payroll and HR for a family company | Free work |
 | July | An independent contractor's weekly bookkeeping reconciliation cut from hours to minutes | Free work |
+| July | Self-service client portals for small businesses | Free work |
 | **July 24** | **neon1 LLC formed in New York** | [Articles of organization](registration.md), filing 250724003758 |
 | August 9 | Google Business Profile opened | Account record |
 | August 13 | neon1.tech registered | [Domain registry](https://rdap.org/domain/neon1.tech) |
