@@ -4,11 +4,11 @@ title: Capability statement
 summary: "neon1 on one page for a buyer, partner, or procurement office: what it does, how it differs, work it has delivered, and the company's details."
 type: page
 status: adopted
-updated: 2026-11-27
+updated: 2026-12-08
 created: 2025-08-05
 consumers: [chat, knowledge, ai]
 pdf: true
-edition: "3.1"
+edition: "3.2"
 audience: "Business buyers, partners, and procurement offices that ask for a capability statement before talking"
 related: [company-mission, company-registration, company-contact, services, company-charter]
 ---
@@ -19,7 +19,7 @@ neon1 is an independent engineering and technology consulting practice run by Pr
 
 ## What I do
 
-Six services: [custom software](../guides/use-case-custom-software.md), [workflow automation](../guides/use-case-workflows.md), [cloud and AI engineering](../guides/use-case-cloud.md), [modernization](../guides/use-case-modernization.md), [networks, devices, and connected systems](../guides/use-case-networks.md), and security [readiness](../guides/use-case-security-readiness.md) and [awareness](../guides/use-case-security-awareness.md). Audit opinions come from independent auditors.
+Four services: [custom software and automation](../guides/use-case-custom-software.md), [cloud and AI engineering](../guides/use-case-cloud.md), [networks and connected systems](../guides/use-case-networks.md), and security [readiness](../guides/use-case-security-readiness.md) and [awareness](../guides/use-case-security-awareness.md). Audit opinions come from independent auditors.
 
 ## How engagements work
 

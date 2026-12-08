@@ -1,19 +1,19 @@
 ---
 id: guides-use-case-networks
-title: "Networks, devices, and connected systems"
-summary: "Designing and integrating networks, devices, and connected environments: when it's worth doing, what I deliver, and how I work with installers and licensed trades."
+title: "Networks and connected systems"
+summary: "Designing and integrating networks and connected devices: when it's worth doing, what I deliver, and how I work with installers and licensed trades."
 type: guide
 status: adopted
-updated: 2026-11-24
+updated: 2026-12-08
 created: 2025-09-10
-edition: "1.4"
+edition: "1.5"
 consumers: [chat, knowledge, ai]
 pdf: true
 audience: "Businesses with sites, devices, or cameras to connect, and households that want their network built properly"
-related: [services, standards-security-and-data, standards-reliability-and-recovery, product-home-is-where-the-smart-is]
+related: [services, standards-security-and-data, standards-reliability-and-recovery, case-two-offices-off-local-servers, case-one-view-of-the-shop]
 ---
 
-# Networks, devices, and connected systems
+# Networks and connected systems
 
 ## When it's worth doing
 
