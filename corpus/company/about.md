@@ -7,14 +7,14 @@ consumers: [site, chat, knowledge, ai]
 pdf: false
 origin: "neon1-site src/app/public/index.html#why"
 status: adopted
-updated: 2026-11-27
+updated: 2026-12-08
 created: 2025-09-07
-edition: "2.12"
+edition: "2.13"
 ---
 
 # About neon1
 
-I'm [Pradeep Tathineni](https://www.linkedin.com/in/pradeep-tathineni/), and neon1 is my independent engineering and technology consulting practice, formed in New York in July 2025 ([the state record](registration.md)).
+I'm [Pradeep Tathineni](https://www.linkedin.com/in/pradeep-tathineni/), and neon1 is my independent engineering and technology consulting practice, formed in New York in July 2025 ([the state record](registration.md), and the [timeline](history.md) since).
 
 I've spent more than eight years as a cloud and DevOps engineer, mostly on AWS. I validated a data migration for a government science program, modernized applications and automated releases in financial services, hardened infrastructure for a national news organization, and built monitoring and reporting at a cybersecurity company. More recently, I evaluated autonomous coding agents for AI training and built AI operations tooling for output validation, model routing, and cost right-sizing on AWS.
 

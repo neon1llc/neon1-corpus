@@ -5,13 +5,15 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 ## Unreleased
 
 ### Changed
+- Four services, each backed by delivered work: Custom software and automation (one page; the workflow automation address forwards to it), Cloud and AI engineering (now with migrations and the five ways to modernize), Networks and connected systems, and Security. Services lists each with its related case studies, and the capability statement and FAQ match. The case-study shelf shows client work first and other work in its own group.
 - Mission and promise, The names, and the glossary leave the Knowledge Center and the site; they stay in the repository and for Neo. "The practice" shelf is described by what it holds.
 - Service agreement (edition 2.5) and services agreement template (edition 2.2): deposits, invoice disputes, pauses, client delays, ending, confidentiality, and publication choices.
 - Case studies give rounded results with how they were measured, and no client commentary, and the personal, community, and education accounts are rewritten. The publication permission form and Publishing client work are replaced.
 - Privacy policy: what deleting an account removes, and the keyed identifier kept 30 days for a confirmed mobile number.
 
 ### Added
-- Two services: custom software, and modernization (greenfield, migrate, retrofit, upgrade, and repair), each with its own page, and 1NEON help lists the Custom software (`APP`) and Modernization (`MOD`) templates. Services now lists six, with DevOps under cloud and AI engineering and security covering readiness and awareness.
+- Timeline: what neon1 has done since July 2025, each line dated from the state record, a case study, or release notes, linked from About.
+- 1NEON help lists the Custom software (`APP`) and Modernization (`MOD`) project templates.
 
 ### Changed
 - The accounting and dermatology case studies (editions 1.14 and 1.11) and the capability statement (edition 2.10) say plainly that I was the lead engineer, subcontracted to an AWS Select Partner that held the contract. Their results give rounded figures, with the staff-hours line worked out in the open.

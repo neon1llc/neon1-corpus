@@ -5,7 +5,7 @@ summary: "Patient intake ran through a shared inbox and a slow EHR, with staff c
 type: case-study
 status: adopted
 client: dermatology practice
-area: workflows
+area: software
 kind: partner
 role: "As neon1, as a subcontractor"
 when: "2026"
