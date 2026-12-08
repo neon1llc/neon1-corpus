@@ -58,10 +58,10 @@ New lines are added as things happen.
 | November 10 | 1NEON, the client portal, first released | [1NEON release notes](https://github.com/neon1llc/neon1-1NEON/blob/main/CHANGELOG.md), v0.1.0 |
 | November 10 | Neo, the site's assistant, first released | [Neo release notes](https://github.com/neon1llc/neon1-chat/blob/main/CHANGELOG.md), v0.1.0 |
 | November 10 | neon1's AWS infrastructure moved to code, in public | [Infrastructure release notes](https://github.com/neon1llc/neon1-aws-infrastructure/blob/main/CHANGELOG.md), v0.1.0 |
-| November 12 | First blog post | [Tax preparers are financial institutions](../blog/tax-preparers-are-financial-institutions.md) |
+| November 12 | First blog post | [Tax preparers are financial institutions](https://neon1.tech/blog/tax-preparers-are-financial-institutions/) |
 | November 12 | Card and bank payments on invoices | Account record |
 | November 13 | neon1.tech moved to AWS for DNS and renewal | [Domain registry](https://rdap.org/domain/neon1.tech) |
-| November 15 | Second blog post | [Why neon1](../blog/why-neon1.md) |
+| November 15 | Second blog post | [Why neon1](https://neon1.tech/blog/why-neon1/) |
 | November 19 | Decision: services, engagement types, and case-study kinds settled | [Corpus release notes](https://github.com/neon1llc/neon1-corpus/blob/main/CHANGELOG.md) |
 | November 25 | Releases: site v0.89.0, 1NEON v0.29.0, Neo v0.5.0, infrastructure v0.14.0, and corpus v0.54.1 | [Release notes](https://github.com/neon1llc) |
 | December 8 | Decision: the site leads with delivered work, and services follow the list first calls are booked with | [Site release notes](https://github.com/neon1llc/neon1-site/blob/main/CHANGELOG.md) |
