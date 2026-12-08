@@ -4,21 +4,20 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ## Unreleased
 
+### Added
+- Timeline: what neon1 has done since July 2025, each line dated from the state record, a case study, or release notes, linked from About.
+- 1NEON help lists the Custom software (`APP`) and Modernization (`MOD`) project templates, and says what a suspended account can do and how to ask for it back.
+
 ### Changed
 - Four services, each backed by delivered work: Custom software and automation (one page; the workflow automation address forwards to it), Cloud and AI engineering (now with migrations and the five ways to modernize), Networks and connected systems, and Security. Services lists each with its related case studies, and the capability statement and FAQ match. The case-study shelf shows client work first and other work in its own group.
 - Mission and promise, The names, and the glossary leave the Knowledge Center and the site; they stay in the repository and for Neo. "The practice" shelf is described by what it holds.
 - Service agreement (edition 2.5) and services agreement template (edition 2.2): deposits, invoice disputes, pauses, client delays, ending, confidentiality, and publication choices.
-- Case studies give rounded results with how they were measured, and no client commentary, and the personal, community, and education accounts are rewritten. The publication permission form and Publishing client work are replaced.
-- Privacy policy: what deleting an account removes, and the keyed identifier kept 30 days for a confirmed mobile number.
-
-### Added
-- Timeline: what neon1 has done since July 2025, each line dated from the state record, a case study, or release notes, linked from About.
-- 1NEON help lists the Custom software (`APP`) and Modernization (`MOD`) project templates.
-
-### Changed
-- The accounting and dermatology case studies (editions 1.14 and 1.11) and the capability statement (edition 2.10) say plainly that I was the lead engineer, subcontracted to an AWS Select Partner that held the contract. Their results give rounded figures, with the staff-hours line worked out in the open.
+- Case studies say I was the lead engineer, subcontracted to the firm that held the contract, and give rounded results with how they were measured, with no client commentary. The personal, community, and education accounts are rewritten. The publication permission form and Publishing client work are replaced.
+- Privacy policy: LinkedIn and website profile fields, what deleting an account removes, and the keyed identifier kept 30 days for a confirmed mobile number.
+- 1NEON guide: Home's cards and charts, a project's views with Updates, and the Board inside Projects. The project role reads Engineer, and the capability statement calls me a cloud and AI engineer.
 - How neon1 is built (edition 1.11), How neon1.tech works (edition 1.17), Architecture decisions (edition 1.1), and Technology decisions (edition 1.8) describe neon1's own running costs and limits without dollar amounts.
 - About and the capability statement add recent AI evaluation and operations work, and the capability statement lists the University of Texas AI and machine learning program.
+- Versioning and releases (edition 1.10): reworded copy and layout or styling polish are patches, and a minor release before v1.0.0 needs new capability, not just a new batch of work.
 
 ### Fixed
 - Booking links go to calendly.com/book-neon1/initial. The old link stopped working.

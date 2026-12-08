@@ -63,7 +63,7 @@ Signed-in pages live under `https://neon1.tech/1NEON/`. `{org}` is the organizat
 | Options, files asked for, invoices, one item | `.../{KEY}/needs#options`, `.../needs#files`, `.../execute#billing`, `.../{layer}#item-{itemId}` |
 | Proposal, one invoice | `.../{KEY}/proposal`, `.../{KEY}/invoices/{invoiceId}` |
 | The service agreement, to sign | `/1NEON/o/{org}/agreement` |
-| One layer across all projects | `/1NEON/o/{org}/layer/needs` (also `execute`, `observe`, `normalize`) |
+| Projects in one layer | `/1NEON/o/{org}/projects?layer=needs` (also `execute`, `observe`, `normalize`) |
 | People, Files, Settings | `/1NEON/o/{org}/people`, `/documents`, `/settings` |
 | Home's charts | `/1NEON/o/{org}/workspace#insights` |
 | Your profile | `/1NEON/me` (two-step verification at `/1NEON/me#security`) |
@@ -80,11 +80,11 @@ Older links that say `execution` or `next` still work.
 
 Tours point at named spots, which exist only on the page listed and only while on screen.
 
-- **Every page:** `nav-home`, `nav-projects`, `nav-layers`, `nav-files`, `nav-me` (menu entries, with the menu open or Mini on), `menu`, `search`, `help`.
+- **Every page:** `nav-home`, `nav-projects`, `nav-files`, `nav-me` (menu entries, with the menu open or Mini on), `menu`, `search`, `help`.
 - **Organization pages:** `notifications` (the bell).
 - **Home:** `next-step-ask` (only when Next step shows), `needs-you`, `coming-up` (the calendar), `glance`, `weekly` (Finished per week), `get-to-know`, `get-started`, `activity`.
 - **Projects:** `new-project`, `nav-board` (the Board switch), `project-list`, and in the Board view `board-column`, `board-card`. **All clients:** `board-column`, `board-card`.
 - **One project:** `lenses`, `next-step`, `readiness` (Overview, until a decision), `stage`, `layers` (the NEON view), and on Needs `proposal` (the proposal strip under Options).
-- **New project:** `wizard`. **One layer across projects:** `layer-list`.
+- **New project:** `wizard`.
 - **People:** `invite`, `people-list`. **Files:** `upload`.
 - **Settings:** `stages`. **Profile:** `passkey`.
