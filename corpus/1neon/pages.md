@@ -22,12 +22,12 @@ Access levels build up. **Viewers** read, comment, add requests, and approve whe
 
 `/1NEON/o/{org}/workspace`.
 
-Home is a grid of cards. **View** shows or hides each one, grouped as **To do**, **Movement**, **Visuals**, and **Shortcuts**, with each card's urgent, suggested, and to-know counts. Every organization offers the same cards; only setup and suggestion cards come and go. **Arrange** moves and resizes them, **Tidy up** repacks them, and the layout follows the person to any device.
+Home is a grid of cards. It starts with **Needs you**, **Coming up**, and **Project updates**, plus **Next step**, setup, and suggestions while they apply; the rest wait under View. **View** shows or hides each one, grouped as **To do**, **Movement**, **Visuals**, and **Shortcuts**, with each card's urgent, suggested, and to-know counts. Every organization offers the same cards; only setup and suggestion cards come and go. **Arrange** moves and resizes them, **Tidy up** repacks them, and the layout follows the person to any device.
 
 - **Visuals** holds the charts: **Projects at a glance**, **Projects by layer**, **Numbers**, **Finished per week** (eight weeks), and, once turned on in View, **Project health** and **Delivery** (open and overdue work, the on-time rate, days to a decision, measures at target). Hovering a number says how it's counted. The old Insights address, `/1NEON/o/{org}/insights`, opens Home at these charts.
 
 - **Needs you** lists what's waiting on you, most pressing first, each with its action: **See and pay** (an invoice due, overdue, or whose bank payment failed, but not one clearing), **Compare options**, **Review and accept**, **Upload file**, or **Open**. neon1 sees invoice drafts with **Check it**. Empty, it says "You're all caught up".
-- **Calendar** shows a month at a time: work due, milestones, targets, and the organization's events. Choose a day to see it. Editors add leave, closures, meetings, or care plan dates. Under it are **Past**, **Overdue**, **Upcoming**, and **Repeated**.
+- **Coming up** is the calendar. It shows a month at a time: work due, milestones, targets, and the organization's events. Choose a day to see it. Editors add leave, closures, meetings, or care plan dates. Under it are **Past**, **Overdue**, **Upcoming**, and **Repeated**.
 - **Get started** is a setup checklist that disappears once done: the tour, a first project (editors), inviting the team, and a second step for admin actions (admins).
 - **Your account**, in a free account only, shows the date it's deleted if nothing changes, with **Keep it 30 more days** (once) and **Download a copy**.
 - **Get to know 1NEON**, in the side column for everyone but neon1's own people, links to **A sample project**, **From sign-up to client** (**The guided walkthrough** for neon1's own clients), **Try the demo**, **FAQs**, and, in a free account, **How accounts work**. **Hide** puts it away, and the profile's Tutorial setting brings it back.
@@ -40,13 +40,13 @@ Home is a grid of cards. **View** shows or hides each one, grouped as **To do**,
 
 How the assessment and outline work is in [how 1NEON accounts work](../guides/free-accounts.md#what-to-write).
 
-## Board, projects, and layers
+## Projects, the board, and layers
 
 | Page | Address | What it shows |
 |---|---|---|
 | Projects | `/1NEON/o/{org}/projects` | A **List** (stage, health, target date, filtered by layer, sorted by stage, target date, or recent changes), a **Board** (every project as a card in its stage, with "Done when", the count, and any limit; the old `/workflow` address opens it), or a **Timeline** (each project from start to target, colored by layer). **New project** (editors and admins) |
-| New project | `/1NEON/o/{org}/projects/new` | A template, name, description, outcome, one real example, and optionally a target date, sensitive-data flags, and measures |
-| One layer | `/1NEON/o/{org}/layer/{needs\|execute\|observe\|normalize}` | One layer's items across every project. Open a project to change them |
+| New project | `/1NEON/o/{org}/projects/new` | One screen: a name, a sentence, and how to see the work. The kind of work, what done looks like, an example, a target date, sensitive-data flags, and measures are under **More about it** |
+| One layer | `/1NEON/o/{org}/projects?layer={needs\|execute\|observe\|normalize}` | Projects filtered to one layer. The old `/layer/{name}` addresses open it |
 | All clients | `/1NEON/all/workflow` | neon1 only. Every client's projects on one read-only board, **By organization** or **One board** |
 
 ## One project
