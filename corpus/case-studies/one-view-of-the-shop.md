@@ -5,7 +5,7 @@ summary: "A small business's systems each had their own screen, and none showed 
 type: case-study
 status: adopted
 client: small local business
-area: automation
+area: workflows
 kind: neon1
 role: "As neon1, my first business client"
 when: "2025"
