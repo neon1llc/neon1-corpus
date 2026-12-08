@@ -5,7 +5,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 ## Unreleased
 
 ### Added
-- Timeline: what neon1 has done since July 2025, each line dated from the state record, a case study, or release notes, linked from About.
+- History: everything neon1 has done since July 2025, dated and linked to its record (filings, accounts, client work, products, releases, and decisions), and kept up as things happen. About links to it.
 - 1NEON help lists the Custom software (`APP`) and Modernization (`MOD`) project templates, and says what a suspended account can do and how to ask for it back.
 
 ### Changed
