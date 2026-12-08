@@ -5,12 +5,10 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 ## Unreleased
 
 ### Added
-- History: everything neon1 has done, from the first free projects in August 2024 to today, each line dated and linked to its record (community work, filings, client work with its months, products, releases, and decisions). About links to it.
-- Free work for neighbors, schools, and small businesses: the case study of the free projects from 2024 to 2025.
+- History, and case studies updated.
 - 1NEON help lists the Custom software (`APP`) and Modernization (`MOD`) project templates, and says what a suspended account can do and how to ask for it back.
 
 ### Changed
-- Operations integration and monitoring (edition 2.2): two systems, point-of-sale and order tracking, joined into one view.
 - Services follow the list neon1 books calls with, seven in all: Custom software, Workflow automation, Cloud, DevOps, and AI, Modernization (greenfield, migrate, retrofit, upgrade, and repair, from most to least involved), Networks, connected devices, and IoT, Security readiness and awareness, and General tech support, which gets its own page. The capability statement and FAQ match, and the case-study shelf shows client work first and other work in its own group.
 - Mission and promise, The names, and the glossary leave the Knowledge Center and the site; they stay in the repository and for Neo. "The practice" shelf is described by what it holds.
 - Service agreement (edition 2.5) and services agreement template (edition 2.2): deposits, invoice disputes, pauses, client delays, ending, confidentiality, and publication choices.
