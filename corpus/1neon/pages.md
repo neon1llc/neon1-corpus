@@ -44,15 +44,14 @@ How the assessment and outline work is in [how 1NEON accounts work](../guides/fr
 
 | Page | Address | What it shows |
 |---|---|---|
-| Board | `/1NEON/o/{org}/workflow` | Every project as a card in its stage, with "Done when", the count, and any limit |
-| Projects | `/1NEON/o/{org}/projects` | A **List** (stage, health, target date, filtered by layer, sorted by stage, target date, or recent changes) or a **Timeline** (each project from start to target, colored by layer). **New project** (editors and admins) |
+| Projects | `/1NEON/o/{org}/projects` | A **List** (stage, health, target date, filtered by layer, sorted by stage, target date, or recent changes), a **Board** (every project as a card in its stage, with "Done when", the count, and any limit; the old `/workflow` address opens it), or a **Timeline** (each project from start to target, colored by layer). **New project** (editors and admins) |
 | New project | `/1NEON/o/{org}/projects/new` | A template, name, description, outcome, one real example, and optionally a target date, sensitive-data flags, and measures |
 | One layer | `/1NEON/o/{org}/layer/{needs\|execute\|observe\|normalize}` | One layer's items across every project. Open a project to change them |
 | All clients | `/1NEON/all/workflow` | neon1 only. Every client's projects on one read-only board, **By organization** or **One board** |
 
 ## One project
 
-`/1NEON/o/{org}/projects/{KEY}`, with tabs Overview, Needs, Execute, Observe, and Normalize (`/needs`, `/execute`, `/observe`, `/normalize`). The header shows the key, stage and time in it, name, health, and the onion, under **Next step**. Until a decision is made, the Overview shows **Ready for Execute** (see the projects guide). Files asked for show under Needs with **Upload**, and measures take dated readings.
+`/1NEON/o/{org}/projects/{KEY}`, seen through six views: **Overview** (summary, status, people, measures, files), **Page** (one shared page), **Updates** (messages, status updates, comments, and changes in one stream), **Board** (the project's work by status), **Timeline** (its work by date), and **NEON**, the four layers as tabs (`/needs`, `/execute`, `/observe`, `/normalize`), opening on the layer of the project's stage. A project opens on the view its person last used, else the one set when it was made, else Overview. The header shows the key, stage and time in it, name, health, and the onion, with **Next step** above every view. Until a decision is made, the Overview shows **Ready for Execute** (see the projects guide). Status updates, with the project's health, are posted in Updates. Files asked for show under Needs with **Upload**, and measures take dated readings.
 
 | Action | Who |
 |---|---|

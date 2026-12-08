@@ -38,7 +38,7 @@ An organization's workflow is a row of stages, each tied to one layer. The defau
 | Care | Normalize | Ongoing care, or closed |
 | Closed | Normalize | (the end) |
 
-The **Board** shows each project as a card (key, name, health, time in stage) in its stage's column. Editors and admins drag cards, or use **Move to** on a phone. In **Settings**, admins rename, reorder, limit, and hide stages and edit "Done when", confirming it's them to save. A hidden stage still shows while a project is in it.
+The **Board** view of Projects shows each project as a card (key, name, health, time in stage) in its stage's column. Editors and admins drag cards, or use **Move to** on a phone. In **Settings**, admins rename, reorder, limit, and hide stages and edit "Done when", confirming it's them to save. A hidden stage still shows while a project is in it.
 
 Two stages keep their roles under any name or position. **Decide** is the gate: moving past it without an approved option asks for a recorded reason. **Closed** ends a project, and **Reopen** (or dragging it back) moves it to the stage before. Moving backward never asks for a reason, and moving never changes health.
 
@@ -183,7 +183,7 @@ If nothing applies, it says "Nothing needs doing right now." In neon1's own orga
 
 ## Health
 
-Health is **Not assessed** (the start), **On track**, **At risk**, or **Off track**. Only people change it, on the Overview or by posting a status update ("How is it going?").
+Health is **Not assessed** (the start), **On track**, **At risk**, or **Off track**. Only people change it, on the Overview or by posting a status update in Updates, with a health picked.
 
 ## Starting a project
 
@@ -193,7 +193,7 @@ Templates start a project with fitting items: Blank (`PRJ`), Custom software (`A
 
 ## The Overview tab
 
-Overview shows any decision, the summary and outcome, measures with progress, a side column (health, stage and dates, the latest update, sensitive-data flags, people, **Archive this project**), and **How is it going?**. **People on this project** have roles: engineer, sponsor, decision maker, tech contact, stakeholder, and observer. Roles describe work and never grant access, except that a decision maker may approve.
+Overview shows any decision, the summary and outcome, measures with progress, a side column (health, stage and dates, the latest update with **Post an update**, which opens Updates, sensitive-data flags, people, **Archive this project**). **People on this project** have roles: engineer, sponsor, decision maker, tech contact, stakeholder, and observer. Roles describe work and never grant access, except that a decision maker may approve.
 
 ### Ready for Execute
 
