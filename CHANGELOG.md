@@ -9,6 +9,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 - 1NEON help lists the Custom software (`APP`) and Modernization (`MOD`) project templates, and says what a suspended account can do and how to ask for it back.
 
 ### Changed
+- 1NEON help says what a project's six views are, where Get to know 1NEON is switched, how a project starts, and where the sign-out icon sits.
 - Trin, 1NEON's project assistant, is described where people and Neo look: the 1NEON guide and FAQs (what it reads, how to ask, limits), the privacy policy (edition 4.1: what goes to its model, the 120-day search index), How I work with AI (edition 2.2), How neon1 is built, How neon1.tech works, and the glossary, which also names 1NEON and Neo.
 - Services follow the list neon1 books calls with, seven in all: Custom software, Workflow automation, Cloud, DevOps, and AI, Modernization (greenfield, migrate, retrofit, upgrade, and repair, from most to least involved), Networks, connected devices, and IoT, Security readiness and awareness, and General tech support, which gets its own page. The capability statement and FAQ match, and the case-study shelf shows client work first and other work in its own group.
 - Mission and promise, The names, and the glossary leave the Knowledge Center and the site; they stay in the repository and for Neo. "The practice" shelf is described by what it holds.
