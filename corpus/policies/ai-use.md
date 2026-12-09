@@ -4,9 +4,9 @@ title: How I work with AI
 summary: "How AI supports my research, review, and building, what stays with me, and how your information is kept out of it."
 type: policy
 status: adopted
-updated: 2026-11-24
+updated: 2026-12-08
 created: 2026-11-09
-edition: "2.1"
+edition: "2.2"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/knowledge/policies/ai-use/"
@@ -38,6 +38,10 @@ One loop runs through everything. I research and decide, then polish and build w
 ## Neo
 
 Neo, the chat on neon1.tech and in 1NEON, is an automated assistant and says so. It answers from neon1's public documents, can't take actions, and doesn't keep your messages. It's run against a fixed set of prospect questions before it changes, and its rules are public in [Neo's directives](../neo/chat.md). When it can't answer, it offers me by email or a call.
+
+## Trin
+
+Trin, the project assistant inside 1NEON, answers questions about your organization's own projects, items, and pages, with a link to where it found each answer. It's an automated assistant too: it suggests, can't change anything, and keeps neither your questions nor its answers. What it sends to its model, and for how long its search index lasts, is in the [privacy policy](privacy.md).
 
 ## AI in what I build for you
 

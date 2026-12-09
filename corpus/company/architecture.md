@@ -7,9 +7,9 @@ consumers: [knowledge, ai]
 pdf: false
 origin: "neon1-aws-infrastructure, neon1-site, neon1-1NEON, neon1-chat, and neon1-corpus"
 status: adopted
-updated: 2026-11-26
+updated: 2026-12-08
 created: 2026-11-11
-edition: "1.11"
+edition: "1.12"
 ---
 
 # How neon1 is built
@@ -284,6 +284,7 @@ flowchart LR
 | **Website** | No accounts, cookies, analytics, or trackers. Contact form messages are emailed to hello@neon1.tech, not stored. Form limits count senders by a one-way code of their address. | CloudFront handles IP addresses and browser details to deliver pages, and AWS may keep them briefly. Form counters expire a day after the first count. |
 | **Neo** | No question or answer text. A one-way fingerprint of each question to spot repeats, and visitor counts by one-way code. Logs hold timing, length, and errors. Bedrock logging is off. | Fingerprints ten minutes. Logs two weeks. |
 | **1NEON projects** | Accounts, projects, decisions, comments, and activity in DynamoDB, and files in the documents bucket, each organization kept separate. | Deleted when an organization asks. Database backups roll off after 35 days, earlier file copies after 90. |
+| **Trin** | No question or answer text. Embeddings of each organization's project text, kept in that organization's partition, to find what fits a question. Logs hold counts, timing, and cost. | Embeddings up to 120 days, and deleted with the organization. |
 | **1NEON records** | A copy of every signature, issued invoice, and payment under S3 Object Lock, kept for seven years as a business practice. | Write-protected for seven years. |
 | **1NEON system records** | The audit log of sign-ins and changes, and email and text delivery records. | Audit log up to three years, delivery records 30 days, API logs 90 days. |
 
