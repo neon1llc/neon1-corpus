@@ -8,9 +8,9 @@ pdf: false
 stage: "public, first release"
 origin: "neon1-site src/app/public/index.html#work"
 status: adopted
-updated: 2026-11-24
+updated: 2026-12-09
 created: 2026-11-12
-edition: "1.8"
+edition: "1.9"
 related: [product-soc-it-2-me, product-phish-out-of-water, product-ready-secure-go, services]
 ---
 
@@ -33,4 +33,4 @@ It explains rules in plain words and points to the official text. It covers fede
 
 ## Next step
 
-For help turning a walkthrough into training, policies, and records, see my [security awareness and readiness](../engagement/index.md) work, or [contact me](../engagement/contact.md).
+For help turning a walkthrough into training, policies, and records, see my [security readiness and awareness](../engagement/index.md) work, or [contact me](../engagement/contact.md).
