@@ -13,7 +13,7 @@ From [neon1](https://neon1.tech). *1 is glad to be of service.*
 | [`corpus/faq/`](corpus/faq) | Working with neon1, and help for the 1NEON portal |
 | [`corpus/case-studies/`](corpus/case-studies) | Past projects, each told as Needs, Execute, Observe, Normalize |
 | [`corpus/products/`](corpus/products) | 1NEON, AWS CLIP, DeployOps, Ready, Secure, Go |
-| [`corpus/standards/`](corpus/standards) | How I work: operating principles, discovery and delivery, security, AI quality, technology decisions, reliability, measurement, writing and client trust |
+| [`corpus/standards/`](corpus/standards) | How neon1 works: operating principles, discovery and delivery, security, AI quality, technology decisions, reliability, measurement, writing and client trust |
 | [`corpus/landscape/`](corpus/landscape) | Where else to get help, and when another provider would serve you better |
 | [`corpus/templates/`](corpus/templates) | Blank proposal, decision review, partner responsibilities, business associate agreement and its request questionnaire |
 | [`corpus/forms/`](corpus/forms) | Blank intake, discovery, change request, handover, service profile, tool decision, incident, metric and publication records |
