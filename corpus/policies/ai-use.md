@@ -27,13 +27,13 @@ None of this plays down my part. The ideas are mine, and so are the hours of bui
 
 ## Building
 
-AI does much of the writing and checking of code, and I direct it. I own the architecture, the structure, the standards, and the release decisions, and I choose how things are organized and when they're done. Automated tests and scans run on every change. Before a production release, I look at what changed on desktop and on a phone, try the paths clients rely on, log a checklist, and approve it. Nothing reaches production without my approval.
+AI does much of the writing and checking of code, under direction. The architecture, the structure, the standards, and the release decisions stay with a person. Automated tests and scans run on every change. Before a production release, the changes are checked on desktop and on a phone, the paths clients rely on are tried, and a checklist is logged. Nothing reaches production without my approval.
 
 The [AI quality and oversight](../standards/ai-quality.md) standard sets how AI is tested and where a person stays in charge. AI tools change quickly, so this page describes the practice, not the products.
 
 ## How it fits together
 
-One loop runs through everything. I research and decide, then polish and build with AI's help, and check the result. Automated tests run on every change, and each change goes to a private copy of the site and 1NEON first. I look it over there, approve the release, and it goes live. neon1's words are written once, in the same corpus that holds this page, and the site, Neo, and 1NEON read from it, so a fact changes in one place. It's public, so you can read what Neo and my AI tools work from. After release, budgets and caps watch spend and misuse, and a weekly refresh keeps Neo's documents current. When a model changes, Neo's test questions decide whether the new one replaces the old. [How neon1 is built](../company/architecture.md) shows the parts.
+One loop runs through everything: research and decide, polish and build with AI's help, then check the result. Automated tests run on every change, and each change goes to a private copy of the site and 1NEON first. It's reviewed there, the release is approved, and it goes live. neon1's words are written once, in the same corpus that holds this page, and the site, Neo, and 1NEON read from it, so a fact changes in one place. It's public, so you can read what Neo and the AI tools work from. After release, budgets and caps watch spend and misuse, and a weekly refresh keeps Neo's documents current. When a model changes, Neo's test questions decide whether the new one replaces the old. [How neon1 is built](../company/architecture.md) shows the parts.
 
 ## Neo
 
