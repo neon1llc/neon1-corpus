@@ -7,14 +7,14 @@ consumers: [site, chat, knowledge, ai]
 pdf: true
 origin: "neon1-site src/app/public/index.html#services"
 status: adopted
-updated: 2026-12-08
+updated: 2026-12-09
 created: 2025-09-07
 edition: "2.13"
 ---
 
 # Services
 
-neon1 is my independent engineering and technology consulting practice. I assess, design, build, integrate, and improve technology systems for businesses, technical teams, and individuals.
+neon1 is an independent engineering and technology consulting practice. It assesses, designs, builds, integrates, and improves technology systems for businesses, technical teams, and individuals.
 
 ## Seven services
 
@@ -34,15 +34,15 @@ Pages: [custom software](../guides/use-case-custom-software.md), [workflow autom
 
 | Engagement | What you get | Usually priced as |
 |---|---|---|
-| **Assessment** | A written review of one system, architecture, or risk area: findings, priorities, and costed next steps you can take on with me, with someone else, or yourself | An estimate |
+| **Assessment** | A written review of one system, architecture, or risk area: findings, priorities, and costed next steps you can take on with neon1, with someone else, or on your own | An estimate |
 | **Advisory** | A second opinion on a design, vendor, or build-or-buy decision | An estimate |
 | **Scoped project** | A defined result, built, tested against agreed acceptance criteria, and handed over | An estimate |
 | **Phased project** | Larger work split into phases. A phase is a self-contained piece of up to about six weeks, with its own scope, price, and handover, approved before it starts | Per phase |
-| **Ongoing care** | Updates, checks, and set response times within my working hours | A monthly [care plan](../templates/care-plan.md) |
+| **Ongoing care** | Updates, checks, and set response times within neon1's working hours | A monthly [care plan](../templates/care-plan.md) |
 
 A proposal makes one recommendation, or sets out options when there's a real choice. See [pricing](pricing.md).
 
-Each starts with a [first call](contact.md). You can also outline a project in a [1NEON account](../guides/free-accounts.md) and ask for its initial assessment: my written read, with a likely approach and the first questions to settle. It's lighter than the paid assessment above.
+Each starts with a [first call](contact.md). You can also outline a project in a [1NEON account](../guides/free-accounts.md) and ask for its initial assessment: a written read, with a likely approach and the first questions to settle. It's lighter than the paid assessment above.
 
 ## Who keeps what
 
@@ -56,7 +56,7 @@ Each starts with a [first call](contact.md). You can also outline a project in a
 | Security readiness and awareness | Your controls, evidence, and risk decisions |
 | General tech support | Your devices, accounts, passwords, and a note of what changed |
 
-Licensed trades, audit opinions, and penetration tests come from the right specialist, whom I bring in and whose role the proposal defines. Where and when I work is on the [contact page](contact.md).
+Licensed trades, audit opinions, and penetration tests come from the right specialist, whom neon1 brings in and whose role the proposal defines. Where and when neon1 works is on the [contact page](contact.md).
 
 ## Past work
 

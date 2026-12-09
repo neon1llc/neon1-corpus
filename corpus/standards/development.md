@@ -4,9 +4,9 @@ title: Development
 summary: "The main development standard for neon1: the principles in priority order, what each word means, how work moves from idea to release, and where the detailed rules live."
 type: standard
 status: adopted
-updated: 2026-11-20
+updated: 2026-12-09
 created: 2025-08-26
-edition: "1.5"
+edition: "1.6"
 audience: "Developers"
 order: 2
 consumers: [ai]
@@ -70,7 +70,7 @@ Before `v1.0.0`, a project is in initial development. `v1.0.0` is the first comp
 
 ## Your code is yours
 
-Client code lives in a repository the client owns, under the agreed license, and the handover covers building, testing, deploying, and rolling back without me. Reused open source keeps its license and notices.
+Client code lives in a repository the client owns, under the agreed license, and the handover covers building, testing, deploying, and rolling back without neon1's help. Reused open source keeps its license and notices.
 
 ## Sources
 

@@ -4,9 +4,9 @@ title: "Do you need a business associate agreement?"
 summary: "A plain guide for health practices on when a vendor needs a BAA, and what to check before signing one."
 type: guide
 status: adopted
-updated: 2026-11-20
+updated: 2026-12-09
 created: 2025-09-10
-edition: "1.5"
+edition: "1.6"
 consumers: [knowledge, ai]
 pdf: true
 audience: "Health practices and their vendors"
@@ -43,7 +43,7 @@ Examples: your practice management or health record system, a billing service, a
 
 ## Working with neon1
 
-Where I can, projects avoid patient information. When one needs it, we go through the [BAA request](../templates/baa-request.md) and sign the agreement before any access. See [my example agreement](../templates/business-associate-agreement.md) and a [filled-out request](../examples/baa-request.md) for a fictional practice.
+Where neon1 can, projects avoid patient information. When one needs it, we go through the [BAA request](../templates/baa-request.md) and sign the agreement before any access. See the [example agreement](../templates/business-associate-agreement.md) and a [filled-out request](../examples/baa-request.md) for a fictional practice.
 
 ## Sources
 

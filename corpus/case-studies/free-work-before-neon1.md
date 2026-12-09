@@ -11,7 +11,7 @@ role: "Free work, before neon1"
 when: "2024 to 2025"
 updated: 2026-12-09
 created: 2026-12-08
-edition: "1.0"
+edition: "1.1"
 consumers: [chat, knowledge, ai]
 pdf: true
 key: free-work
@@ -32,7 +32,7 @@ Before I formed neon1 LLC, people I knew had technology that was failing them: a
 
 ## The work
 
-| When | Who | What I did |
+| When | Who | The work |
 |---|---|---|
 | August 2024 | A farm, in a dry season | Soil moisture and pump monitoring across three crops |
 | September 2024 | A school tutoring program | Moved it online |
@@ -54,7 +54,7 @@ Before I formed neon1 LLC, people I knew had technology that was failing them: a
 
 ## The results
 
-Each setup runs without me, and the people who use it know how it works.
+Each setup runs on its own, and the people who use it know how it works.
 
 ## After handover
 

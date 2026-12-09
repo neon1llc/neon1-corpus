@@ -15,7 +15,7 @@ related: [product-1neon, faq-working-with-neon1, policy-terms, policy-privacy]
 
 # How 1NEON accounts work
 
-[1NEON](https://neon1.tech/1NEON/) is the portal my clients use. You can start in it before we talk: outline your project, then ask for an assessment of up to three projects, or book the first call. I read what you wrote first. No payment card is needed.
+[1NEON](https://neon1.tech/1NEON/) is the portal neon1's clients use. You can start in it before we talk: outline your project, then ask for an assessment of up to three projects, or book the first call. What you wrote is read first. No payment card is needed.
 
 [Create an account](https://neon1.tech/1NEON/?signup=1)
 
@@ -23,15 +23,15 @@ related: [product-1neon, faq-working-with-neon1, policy-terms, policy-privacy]
 
 1. **Sign up** with your email, your name, which describes you best, and your organization's name if you have one. A website or location is optional. A code emailed to you finishes it.
 2. **Outline a project.** **Next step** on Home and the project's **Overview** show six optional parts to write, with a tip for each missing one. [What to write](#what-to-write) shows what a good answer looks like.
-3. **Ask for an assessment** from **Next step**: choose one to three projects and add a required note of a sentence or two. I reply by email with a likely approach and the first questions to settle. It isn't a design, a proposal, or the paid [assessment](../engagement/index.md) with costed next steps. It goes to me 30 minutes after your last change, so you can edit or withdraw it until then.
-4. **We talk,** if you like. Message me in the chat (the round Neo button, then **neon1**), or book a call from **Next step**. [Contact](../engagement/contact.md) has other ways and when I'm available. Options come afterward, in writing.
+3. **Ask for an assessment** from **Next step**: choose one to three projects and add a required note of a sentence or two. neon1 replies by email with a likely approach and the first questions to settle. It isn't a design, a proposal, or the paid [assessment](../engagement/index.md) with costed next steps. It goes to neon1 30 minutes after your last change, so you can edit or withdraw it until then.
+4. **We talk,** if you like. Message neon1 in the chat (the round Neo button, then **neon1**), or book a call from **Next step**. [Contact](../engagement/contact.md) has other ways and when neon1 is available. Options come afterward, in writing.
 5. **If it fits,** we agree on the work and your account becomes a client account. Everything you wrote stays, and the outline becomes the plan.
 
-I work remotely across the US, and on site within 30 miles of Queens, NY. Outside the US, ask.
+neon1 works remotely across the US, and on site within 30 miles of Queens, NY. Outside the US, ask.
 
 ## What to write
 
-An outline is what you write down about a project before I assess it. Every part is optional, and a short answer is enough. A part counts when it holds real words, about a dozen characters or more, and an unanswered starter question doesn't count. A project is outlined with the first three parts and fully outlined with all six.
+An outline is what you write down about a project before it's assessed. Every part is optional, and a short answer is enough. A part counts when it holds real words, about a dozen characters or more, and an unanswered starter question doesn't count. A project is outlined with the first three parts and fully outlined with all six.
 
 | Part | Write | Where it goes once the work starts |
 | --- | --- | --- |
@@ -61,11 +61,11 @@ These are made up, for a building-supply yard.
 | Needs and notes in a project | 50 | No set limit |
 | Files | 10 files, 10 MB each, 50 MB total | Up to 100 MB each |
 | Inviting your team, proposals, approvals, and invoices | Once we work together | Yes |
-| Message me in the chat | Yes | Yes |
-| Who sees it | You and me | Your team and me |
+| Message neon1 in the chat | Yes | Yes |
+| Who sees it | You and neon1 | Your team and neon1 |
 
 ## How long it lasts
 
-Home shows the date your account is kept until. If nothing changes, you get reminders at 7 and 14 days, a final notice at 21, and at 30 days the account and what's in it are deleted. **Keep it 30 more days** on Home (once) if you need more time, and **Download a copy** any time. While an outline is unfinished and nothing is waiting for me, you also get outline tips by email about 3 and 7 days after your last change. Turn them off under Outline tips in your profile's Notifications.
+Home shows the date your account is kept until. If nothing changes, you get reminders at 7 and 14 days, a final notice at 21, and at 30 days the account and what's in it are deleted. **Keep it 30 more days** on Home (once) if you need more time, and **Download a copy** any time. While an outline is unfinished and nothing is waiting for neon1, you also get outline tips by email about 3 and 7 days after your last change. Turn them off under Outline tips in your profile's Notifications.
 
-Section 3 of the [terms of use](https://neon1.tech/1NEON/terms) covers these accounts, and the [privacy and data policy](https://neon1.tech/1NEON/privacy) covers what sign-up collects, including Cloudflare's invisible check that you're a person. I don't add you to a mailing list.
+Section 3 of the [terms of use](https://neon1.tech/1NEON/terms) covers these accounts, and the [privacy and data policy](https://neon1.tech/1NEON/privacy) covers what sign-up collects, including Cloudflare's invisible check that you're a person. neon1 doesn't add you to a mailing list.

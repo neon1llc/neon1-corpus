@@ -1,10 +1,10 @@
 ---
 id: guides-use-case-workflows
 title: "Workflow automation"
-summary: "Integrating business systems, automating processes, and building the software in between: when it's worth doing, what I deliver, and how I choose the right tool."
+summary: "Integrating business systems, automating processes, and building the software in between: when it's worth doing, what neon1 delivers, and how neon1 chooses the right tool."
 type: guide
 status: adopted
-updated: 2026-11-26
+updated: 2026-12-09
 created: 2025-09-10
 edition: "2.5"
 consumers: [chat, knowledge, ai]
@@ -24,7 +24,7 @@ related: [services, standards-discovery-and-delivery, standards-technology-decis
 - Documents arrive in volume and need structured extraction with human review.
 - A customer-facing or internal application is needed beside the existing stack.
 
-## What I do
+## What neon1 does
 
 - **Integration.** APIs, webhooks, and event-driven sync between CRM, ERP, point-of-sale, accounting, scheduling, and document systems, with identifiers mapped and a clear source of truth for each record.
 - **Exception handling.** Retries, idempotency, reconciliation reports, and a queue for anything that needs a person, so failures are visible rather than silent.
@@ -48,10 +48,10 @@ related: [services, standards-discovery-and-delivery, standards-technology-decis
 
 ## The lightest tool that works
 
-I start with what you already own, then choose the lightest tool that covers the need:
+neon1 starts with what you already own, then chooses the lightest tool that covers the need:
 
 - **Native integration or marketplace app.**
-- **Integration platform,** such as n8n, Zapier, or Make, which I recommend and can set up.
+- **Integration platform,** such as n8n, Zapier, or Make, which neon1 recommends and sets up.
 - **A documented manual step,** where volume is low and it costs less than software.
 - **Custom code** for the rest.
 

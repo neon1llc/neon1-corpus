@@ -4,9 +4,9 @@ title: Security disclosure
 summary: "How to report a security problem in neon1.tech, the 1NEON portal, or a neon1 repository, and what happens after you do."
 type: policy
 status: adopted
-updated: 2026-11-20
+updated: 2026-12-09
 created: 2026-11-08
-edition: "1.5"
+edition: "1.6"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/knowledge/policies/security/"
@@ -16,7 +16,7 @@ related: [standards-security-and-data, policy-privacy]
 
 # Security disclosure
 
-If you think you've found a security problem in neon1.tech, the 1NEON portal, Neo, or any [neon1llc repository](https://github.com/neon1llc), thank you. Please tell me privately so it can be fixed first.
+If you think you've found a security problem in neon1.tech, the 1NEON portal, Neo, or any [neon1llc repository](https://github.com/neon1llc), thank you. Please tell neon1 privately so it can be fixed first.
 
 ## How to report
 
@@ -28,7 +28,7 @@ Email [security@neon1.tech](mailto:security@neon1.tech) privately rather than op
 
 ## What happens next
 
-I'll acknowledge your report within a few days, keep you updated while I investigate and fix it, and credit you publicly if you want. There's no bug bounty.
+neon1 will acknowledge your report within a few days, keep you updated while it investigates and fixes it, and credit you publicly if you want. There's no bug bounty.
 
 ## Please don't
 
@@ -39,7 +39,7 @@ I'll acknowledge your report within a few days, keep you updated while I investi
 
 ## In return
 
-If you act in good faith and follow this policy, I won't pursue legal action over your research, and I'll work with you to fix the problem.
+If you act in good faith and follow this policy, neon1 won't pursue legal action over your research, and neon1 will work with you to fix the problem.
 
 ## Scope
 

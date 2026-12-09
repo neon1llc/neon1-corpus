@@ -1,12 +1,12 @@
 ---
 id: company-sources
-title: Where I learn from
+title: Where neon1 learns from
 summary: "The standards bodies, government guides, and practitioners whose published work shapes how neon1 works, grouped by topic, with what each one is for."
 type: page
 status: adopted
-updated: 2026-11-20
+updated: 2026-12-09
 created: 2025-08-12
-edition: "1.5"
+edition: "1.6"
 consumers: [knowledge, ai]
 pdf: true
 audience: "Anyone who wants to go past neon1's documents to where the practice comes from"
@@ -14,7 +14,7 @@ origin: "The Sources sections of every neon1-corpus document, gathered and check
 related: [standards-writing, standards-documentation, standards-operating-principles]
 ---
 
-# Where I learn from
+# Where neon1 learns from
 
 ## Writing and documentation
 
@@ -82,4 +82,4 @@ related: [standards-writing, standards-documentation, standards-operating-princi
 - **[Choose a License](https://choosealicense.com/)**, GitHub, and the **[SPDX license list](https://spdx.org/licenses/)**, Linux Foundation
 - **[CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0/)**, Creative Commons
 
-If a link doesn't open, tell me at [hello@neon1.tech](mailto:hello@neon1.tech).
+If a link doesn't open, tell neon1 at [hello@neon1.tech](mailto:hello@neon1.tech).

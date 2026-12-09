@@ -8,9 +8,9 @@ pdf: false
 published: "https://neon1.tech/1NEON/"
 origin: neon1-1NEON README.md
 status: adopted
-updated: 2026-11-20
+updated: 2026-12-09
 created: 2026-11-06
-edition: "1.9"
+edition: "1.10"
 ---
 
 # 1NEON
@@ -19,7 +19,7 @@ The neon1 client portal at [neon1.tech/1NEON](https://neon1.tech/1NEON/). Each p
 
 - **Available now,** with a client engagement. It isn't sold on its own.
 - **Who it helps:** the people at a client organization who follow a project, send files, and approve options, and the administrators who control access.
-- **For example,** I issue proposal 0039-r1 with two options. The decision maker compares them and approves 0039-r1-B by signing with a typed name. 1NEON keeps the signature, the time, and a copy of the option's terms as they saw them. The deposit invoice follows in the same project, payable by bank transfer or card.
+- **For example,** neon1 issues proposal 0039-r1 with two options. The decision maker compares them and approves 0039-r1-B by signing with a typed name. 1NEON keeps the signature, the time, and a copy of the option's terms as they saw them. The deposit invoice follows in the same project, payable by bank transfer or card.
 
 ## Current limits
 

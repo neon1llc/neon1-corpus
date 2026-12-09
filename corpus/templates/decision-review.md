@@ -4,11 +4,11 @@ title: Decision review
 summary: "A two-page written review of one technology decision: the situation, the options with their costs, a recommendation, and the next step."
 type: template
 status: adopted
-updated: 2026-11-15
+updated: 2026-12-09
 created: 2025-09-16
 consumers: [knowledge, ai]
 pdf: true
-edition: "1.1"
+edition: "1.2"
 origin: "neon1's planning notes, working templates"
 related: [standards-technology-decisions, templates-proposal]
 ---
@@ -42,7 +42,7 @@ ____
 
 **Why, and the tradeoff:** ____
 
-**The simplest option I rejected, and why:** ____
+**The simplest option rejected, and why:** ____
 
 **What would change this recommendation:** ____
 

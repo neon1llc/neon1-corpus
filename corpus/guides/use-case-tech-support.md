@@ -1,12 +1,12 @@
 ---
 id: guides-use-case-tech-support
 title: "General tech support"
-summary: "Help with the computers, phones, accounts, Wi-Fi, and smart-home devices a person, family, or small office runs on: what I help with and what you keep."
+summary: "Help with the computers, phones, accounts, Wi-Fi, and smart-home devices a person, family, or small office runs on: what neon1 helps with and what you keep."
 type: guide
 status: adopted
 updated: 2026-12-09
 created: 2026-12-08
-edition: "1.0"
+edition: "1.1"
 consumers: [chat, knowledge, ai]
 pdf: true
 audience: "People, families, and small offices with technology that needs setting up, fixing, or explaining"
@@ -23,7 +23,7 @@ related: [services, guides-password-manager-for-family, guides-backups-you-can-t
 - A family member or colleague needs patient help with their own devices.
 - You have a question and nobody nearby can answer it.
 
-## What I help with
+## What neon1 helps with
 
 - **Devices.** Computers, phones, tablets, printers, and smart-home devices: set up, updated, cleaned up, and moved to new hardware.
 - **Accounts.** Email, cloud storage, and app accounts, with recovery details, two-step sign-in, and a [password manager](password-manager-for-family.md).
@@ -33,7 +33,7 @@ related: [services, guides-password-manager-for-family, guides-backups-you-can-t
 
 ## How it works
 
-Remote by default, or on site within 30 miles of Queens, NY. When you can do it yourself, I show you how. Bigger needs, such as a new network or cameras, become a [networks project](use-case-networks.md).
+Remote by default, or on site within 30 miles of Queens, NY. When you can do it yourself, neon1 shows you how. Bigger needs, such as a new network or cameras, become a [networks project](use-case-networks.md).
 
 ## What you keep
 

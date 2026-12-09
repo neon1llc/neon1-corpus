@@ -1,10 +1,10 @@
 ---
 id: policy-ai-use
-title: How I work with AI
-summary: "How AI supports my research, review, and building, what stays with me, and how your information is kept out of it."
+title: How neon1 uses AI
+summary: "How AI supports research, review, and building, what stays with a person, and how your information is kept out of it."
 type: policy
 status: adopted
-updated: 2026-12-08
+updated: 2026-12-09
 created: 2026-11-09
 edition: "2.2"
 consumers: [site, chat, knowledge, ai]
@@ -13,7 +13,7 @@ published: "https://neon1.tech/knowledge/policies/ai-use/"
 related: [standards-ai-quality, standards-development, standards-security-and-data, neo-chat]
 ---
 
-# How I work with AI
+# How neon1 uses AI
 
 I write and publish under my own name, and I make the decisions: what neon1 says, how its systems are built, and what ships. AI is part of how I work. It helps me research, polish, review, and build faster.
 
@@ -29,7 +29,7 @@ None of this plays down my part. The ideas are mine, and so are the hours of bui
 
 AI does much of the writing and checking of code, and I direct it. I own the architecture, the structure, the standards, and the release decisions, and I choose how things are organized and when they're done. Automated tests and scans run on every change. Before a production release, I look at what changed on desktop and on a phone, try the paths clients rely on, log a checklist, and approve it. Nothing reaches production without my approval.
 
-The [AI quality and oversight](../standards/ai-quality.md) standard sets how AI is tested and where a person stays in charge. AI tools change quickly, so this page describes how I work, not which products I use.
+The [AI quality and oversight](../standards/ai-quality.md) standard sets how AI is tested and where a person stays in charge. AI tools change quickly, so this page describes the practice, not the products.
 
 ## How it fits together
 
@@ -37,22 +37,22 @@ One loop runs through everything. I research and decide, then polish and build w
 
 ## Neo
 
-Neo, the chat on neon1.tech and in 1NEON, is an automated assistant and says so. It answers from neon1's public documents, can't take actions, and doesn't keep your messages. It's run against a fixed set of prospect questions before it changes, and its rules are public in [Neo's directives](../neo/chat.md). When it can't answer, it offers me by email or a call.
+Neo, the chat on neon1.tech and in 1NEON, is an automated assistant and says so. It answers from neon1's public documents, can't take actions, and doesn't keep your messages. It's run against a fixed set of prospect questions before it changes, and its rules are public in [Neo's directives](../neo/chat.md). When it can't answer, it offers Pradeep by email or a call.
 
 ## Trin
 
 Trin, the project assistant inside 1NEON, answers questions about your organization's own projects, items, and pages, with a link to where it found each answer. It's an automated assistant too: it suggests, can't change anything, and keeps neither your questions nor its answers. What it sends to its model, and for how long its search index lasts, is in the [privacy policy](privacy.md).
 
-## AI in what I build for you
+## AI in what neon1 builds for you
 
-AI features inside a system I build for you are a separate matter. They're tested and released under the [AI quality and oversight](../standards/ai-quality.md) standard.
+AI features inside a system built for you are a separate matter. They're tested and released under the [AI quality and oversight](../standards/ai-quality.md) standard.
 
 ## Your information
 
 - Your confidential information, passwords, and payment details don't go into an AI service unless you've approved that service in writing.
 - Health information goes into an AI service only if you've approved it and the service is covered by a business associate agreement.
-- Many projects don't need your data in an AI tool at all, and I set them up that way when I can.
+- Many projects don't need your data in an AI tool at all, and they're set up that way where possible.
 
 ## Questions
 
-Ask me at [hello@neon1.tech](mailto:hello@neon1.tech) how AI was or wasn't used in your project.
+Ask at [hello@neon1.tech](mailto:hello@neon1.tech) how AI was or wasn't used in your project.

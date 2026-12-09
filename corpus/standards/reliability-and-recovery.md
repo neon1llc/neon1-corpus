@@ -4,11 +4,11 @@ title: Reliability and recovery
 summary: "How neon1 sets service targets, plans for failure, and tests that backups restore."
 type: standard
 status: adopted
-updated: 2026-11-23
+updated: 2026-12-09
 created: 2025-08-26
 consumers: [ai]
 pdf: true
-edition: "1.7"
+edition: "1.8"
 order: 13
 origin: "neon1's internal handbook, reliability and recovery"
 related: [forms-service-and-recovery-profile, forms-incident-and-restore, standards-measurement]
@@ -24,17 +24,17 @@ A service profile names the task that matters, operating hours, users, dependenc
 
 ## What a percentage costs
 
-In 30 days, 99% allows 7 hours 12 minutes of downtime, 99.5% allows 3 hours 36 minutes, 99.9% allows 43 minutes, and 99.99% allows 4 minutes. Someone unavailable until the weekend can't meet 99.9% for anything a human must fix, so I don't sell targets the coverage can't back.
+In 30 days, 99% allows 7 hours 12 minutes of downtime, 99.5% allows 3 hours 36 minutes, 99.9% allows 43 minutes, and 99.99% allows 4 minutes. Someone unavailable until the weekend can't meet 99.9% for anything a human must fix, so neon1 doesn't sell targets the coverage can't back.
 
 ## Setting a target together
 
-I ask what happens if the task fails for five minutes, an hour, a day, and a weekend, when the busy period is, and how long a manual process is acceptable. Then we price design and coverage against those answers. Targets start few, get a baseline period, and say what happens when missed.
+neon1 asks what happens if the task fails for five minutes, an hour, a day, and a weekend, when the busy period is, and how long a manual process is acceptable. Then we price design and coverage against those answers. Targets start few, get a baseline period, and say what happens when missed.
 
 ## Recoverable data is more than a schedule
 
 An hourly backup doesn't cap data loss at an hour. Jobs fail, copies come out incomplete, credentials get lost, and corruption is found late. If trouble starts at 10:15 and the last backup finished at 9:00 but only holds data up to 8:30, you've lost an hour and forty-five minutes, not an hour and fifteen. Recovery also needs uploaded files, configuration, and the decryption keys.
 
-Replication and file sync copy deletions and corruption too. I keep an independent copy that matches the threat, following the 3-2-1 idea (several copies, different places, one off site) plus an offline or locked copy and regular test restores, as [CISA recommends](https://www.cisa.gov/stopransomware/ransomware-guide).
+Replication and file sync copy deletions and corruption too. neon1 keeps an independent copy that matches the threat, following the 3-2-1 idea (several copies, different places, one off site) plus an offline or locked copy and regular test restores, as [CISA recommends](https://www.cisa.gov/stopransomware/ransomware-guide).
 
 ## Matching recovery to the stakes
 
@@ -43,7 +43,7 @@ Replication and file sync copy deletions and corruption too. I keep an independe
 | A brochure site with nothing unique stored | Can versioned source and a documented deploy rebuild it? | A good fit |
 | Ordinary intake with a workable manual fallback | Can you keep taking requests and catch up afterward? | A fit when ownership, backup, and support terms are explicit |
 | Essential daily data | How much loss and downtime before real harm? | Needs proven recovery and coverage beyond appointment-based help |
-| Continuous payments or critical operations | Who responds right away? | I refer you to a provider with the right operations team |
+| Continuous payments or critical operations | Who responds right away? | neon1 refers you to a provider with the right operations team |
 
 ## A real restore test
 
@@ -51,7 +51,7 @@ Replication and file sync copy deletions and corruption too. I keep an independe
 2. Start the clock at the agreed disruption point, get the backup and keys through the documented route, and restore data and configuration.
 3. Check counts, key records, permissions, and a few real tasks. A success message alone isn't enough.
 4. Measure the actual recovery point and the full elapsed time, and note every manual step.
-5. You confirm the restored result is usable. Then I clean up the test copy, update the instructions, and schedule the next test.
+5. You confirm the restored result is usable. Then neon1 cleans up the test copy, updates the instructions, and schedules the next test.
 
 Restores are tested before handover, after big changes, and at an agreed interval.
 

@@ -4,7 +4,7 @@ title: "Proposal, filled in"
 summary: "A complete neon1 proposal for a fictional analytics company's architecture review of its AWS account."
 type: example
 status: adopted
-updated: 2026-11-27
+updated: 2026-12-09
 created: 2025-09-16
 edition: "2.1"
 consumers: [knowledge, ai]
@@ -41,8 +41,8 @@ A written architecture review the team can act on: what the account looks like t
 - A diagram of the account as it runs, checked against what the team believes
 - Findings ranked by risk to the customer review and by cost to fix, each with the evidence behind it
 - A cost breakdown by service and team, with the three largest savings and what each would change
-- A costed fix order, split into pieces the team can take itself, with me, or with someone else
-- A decision record for each major choice the team asks me to weigh
+- A costed fix order, split into pieces the team can take itself, with neon1, or with someone else
+- A decision record for each major choice the team asks neon1 to weigh
 - A 60-minute walkthrough of the review with the engineers, and a short summary for the customer's review
 
 ## Not included
@@ -54,12 +54,12 @@ A written architecture review the team can act on: what the account looks like t
 
 ## What each of us will do
 
-| You will | I will |
+| You will | neon1 will |
 |---|---|
-| Decide through Maya, within two business days of a question | Say when I'm working and what I'll do, and answer in my working hours (Monday to Thursday 6pm to 9pm, Friday 6pm to 8pm, and weekends 8am to 8pm, Eastern time), usually within a day |
+| Decide through Maya, within two business days of a question | Say when work happens and what comes next, and answer in working hours (Monday to Thursday 6pm to 9pm, Friday 6pm to 8pm, and weekends 8am to 8pm, Eastern time), usually within a day |
 | Give read-only access to the account, through a role the team creates and removes | Use only that access, and never change anything |
 | Give an hour a week of a platform engineer's time for questions | Come with questions written down, and keep each session short |
-| Share the customer's review questions | Rank findings against them, and say what I couldn't check |
+| Share the customer's review questions | Rank findings against them, and say what couldn't be checked |
 | Pay tool vendors directly | Leave the review, the diagram, and the decision records in the company's repository |
 
 ## Schedule

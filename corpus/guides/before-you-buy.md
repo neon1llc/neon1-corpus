@@ -4,9 +4,9 @@ title: "Before you buy a new tool"
 summary: "Ten questions to ask before adding software to your business, so it fits, lasts, and lets you leave."
 type: guide
 status: adopted
-updated: 2026-11-20
+updated: 2026-12-09
 created: 2025-09-10
-edition: "1.2"
+edition: "1.3"
 consumers: [knowledge, ai]
 pdf: true
 featured: true
@@ -60,4 +60,4 @@ Measure one thing before you start, such as time, errors, or missed requests, an
 
 ## A simple decision
 
-If 1, 5, or 6 has a bad answer, wait. If they're fine and 2 and 3 are clear, try it on one small piece of work first. The [tool decision form](../forms/tool-decision.md) is the longer version I use.
+If 1, 5, or 6 has a bad answer, wait. If they're fine and 2 and 3 are clear, try it on one small piece of work first. The [tool decision form](../forms/tool-decision.md) is the longer version.

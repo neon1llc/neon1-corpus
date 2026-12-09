@@ -4,7 +4,7 @@ title: Design and accessibility
 summary: "How neon1 designs interfaces and documents for any device and for people using assistive technology."
 type: standard
 status: adopted
-updated: 2026-11-26
+updated: 2026-12-09
 created: 2025-08-26
 consumers: [ai]
 pdf: true
@@ -30,7 +30,7 @@ Every screen and document says what it is, what you can do here, and what happen
 
 ## Accessible by default
 
-I aim for the [Web Content Accessibility Guidelines (WCAG) 2.2](https://www.w3.org/TR/WCAG22/) at [level AA](https://www.w3.org/WAI/WCAG22/Understanding/conformance#levels). I design and check for:
+neon1 aims for the [Web Content Accessibility Guidelines (WCAG) 2.2](https://www.w3.org/TR/WCAG22/) at [level AA](https://www.w3.org/WAI/WCAG22/Understanding/conformance#levels). neon1 designs and checks for:
 
 - Semantic headings and landmarks, so screen readers can jump around.
 - Every control is reachable and usable with a keyboard, with a visible focus ring.
@@ -40,7 +40,7 @@ I aim for the [Web Content Accessibility Guidelines (WCAG) 2.2](https://www.w3.o
 - Motion that can be paused, and a calm version for people who set their device to reduce motion.
 - Pages that work when zoomed to 200% and on a 320-pixel-wide phone without sideways scrolling.
 
-An automated score is a starting point. I also check with a keyboard, a screen reader, and a phone.
+An automated score is a starting point. neon1 also checks with a keyboard, a screen reader, and a phone.
 
 ## Fast and light
 
@@ -63,7 +63,7 @@ In the source, a field is `**Label:** ____`; extra `____` lines under it make ro
 
 ## For your projects
 
-The same standard applies to what I build for you. If something in scope can't meet it, such as a vendor's checkout page, I say so and note it in the handover.
+The same standard applies to what neon1 builds for you. If something in scope can't meet it, such as a vendor's checkout page, neon1 says so and notes it in the handover.
 
 ## Sources
 

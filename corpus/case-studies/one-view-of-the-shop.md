@@ -9,7 +9,7 @@ area: workflows
 kind: neon1
 role: "As neon1, my first business client"
 when: "2025"
-updated: 2026-12-08
+updated: 2026-12-09
 created: 2025-09-22
 edition: "2.2"
 consumers: [site, chat, knowledge, ai]
@@ -21,7 +21,7 @@ stat: "· from the floor or from home"
 short_problem: "Point-of-sale and order tracking each lived on their own screen."
 short_work: "Tied them together on AWS, shown on wall tablets and a remote view."
 short_results: "The owner can act on problems from anywhere."
-short_after: "I manage it remotely, and computer vision is in progress."
+short_after: "Managed remotely, with computer vision in progress."
 ---
 
 # Operations integration and monitoring
@@ -34,7 +34,7 @@ The ask: see what's happening, from the floor or from home, without one more scr
 
 ## The work
 
-I kept each system as the record for what it does best and added only what joins them.
+Each system stays the record for what it does best, with only what joins them added.
 
 - The two systems moved into one cloud system, joined to small AWS services that tie their events together.
 - Wall tablets show the business's state, and the owner sees the same view remotely after signing in.
@@ -46,4 +46,4 @@ The owner can see and act on problems without being on site.
 
 ## After handover
 
-I manage the setup remotely, and the owner and staff use it day to day. Computer vision is in progress, and it gets tested before anyone relies on it.
+neon1 manages the setup remotely, and the owner and staff use it day to day. Computer vision is in progress, and it gets tested before anyone relies on it.

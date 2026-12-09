@@ -7,14 +7,14 @@ consumers: [site, chat, knowledge, ai, portal]
 pdf: true
 origin: "neon1-site src/app/public/index.html#process"
 status: adopted
-updated: 2026-11-20
+updated: 2026-12-09
 created: 2025-08-08
-edition: "1.5"
+edition: "1.6"
 ---
 
 # How a project runs
 
-1. **Listen.** The goal, the systems and people involved, the constraints, and who will own the result. It starts with a 30-minute call, and I read anything you've written in a 1NEON account first.
+1. **Listen.** The goal, the systems and people involved, the constraints, and who will own the result. It starts with a 30-minute call, and anything you've written in a 1NEON account is read first.
 2. **Propose.** A recommendation, or options when there's a real choice, each with scope, acceptance criteria, cost to build and run, and alternatives considered.
 3. **Decide.** You approve the scope and price. Sometimes the answer is a setting, an existing product, or leaving things as they are.
 4. **Build.** Reviewable changes, tested against the acceptance criteria, including failure and rollback. Scope changes need your approval.

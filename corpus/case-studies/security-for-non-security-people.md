@@ -9,7 +9,7 @@ area: security
 kind: community
 role: "Community education"
 when: "2025"
-updated: 2026-11-27
+updated: 2026-12-09
 created: 2025-09-22
 edition: "2.0"
 consumers: [site, chat, knowledge, ai]
@@ -35,7 +35,7 @@ People knew their accounts, homes, and businesses were exposed, but the advice t
 
 I've led practical online safety sessions for people with different levels of technical experience.
 
-The sessions cover account security, fraud, home and business networks, privacy, and connected devices. I focus on steps participants can understand and apply themselves.
+The sessions cover account security, fraud, home and business networks, privacy, and connected devices. The focus is steps participants can understand and apply themselves.
 
 ## The results
 
@@ -43,4 +43,4 @@ These are educational sessions, not certified training or a formal security asse
 
 ## After handover
 
-Controls and audit preparation are [security readiness](../guides/use-case-security-readiness.md) work. [Contact me](../engagement/contact.md) about a session for your group.
+Controls and audit preparation are [security readiness](../guides/use-case-security-readiness.md) work. [Contact neon1](../engagement/contact.md) about a session for your group.

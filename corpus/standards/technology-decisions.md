@@ -4,7 +4,7 @@ title: Technology decisions
 summary: "How neon1 chooses tools and architecture, counts the full cost, and checks licenses."
 type: standard
 status: adopted
-updated: 2026-11-26
+updated: 2026-12-09
 created: 2025-08-12
 consumers: [ai]
 pdf: true
@@ -18,13 +18,13 @@ related: [forms-tool-decision, standards-security-and-data, standards-reliabilit
 
 ## Start with what you already have
 
-First I list your subscriptions, devices, skills, data, and integrations, and check what's built in. A feature already in Microsoft 365 or Google Workspace is often cheaper and easier to support than a new free server.
+First neon1 lists your subscriptions, devices, skills, data, and integrations, and checks what's built in. A feature already in Microsoft 365 or Google Workspace is often cheaper and easier to support than a new free server.
 
-For a decision that matters, I compare improving the process, configuring an existing product, adopting a managed service, building a narrow piece, and "not yet." Each recommendation says what evidence would change it.
+For a decision that matters, neon1 compares improving the process, configuring an existing product, adopting a managed service, building a narrow piece, and "not yet." Each recommendation says what evidence would change it.
 
 ## Requirements first, preferences second
 
-A tool that fails the hard requirements, permissions, export, lawful use, and recovery, is out however good it looks. Then I compare ease of use, maintenance, total cost, fit, and evidence. A weighted score helps discussion but isn't a fact. The [tool and architecture decision form](../forms/tool-decision.md) keeps it short.
+A tool that fails the hard requirements, permissions, export, lawful use, and recovery, is out however good it looks. Then neon1 compares ease of use, maintenance, total cost, fit, and evidence. A weighted score helps discussion but isn't a fact. The [tool and architecture decision form](../forms/tool-decision.md) keeps it short.
 
 ## Count the whole cost
 
@@ -33,7 +33,7 @@ First-year cost includes setup, subscriptions, computing, storage, data transfer
 > [!example] Why the license price isn't the price
 > A free tool still needs a server and someone's time each month, and the time usually costs more than the server. A managed service charges fees, and still needs some admin time and has its own limits. Neither is automatically better.
 
-I follow the [FinOps Framework](https://www.finops.org/framework/) for cloud costs at a small scale: a budget, an owner, a regular look at the bill, and a cost per useful result.
+neon1 follows the [FinOps Framework](https://www.finops.org/framework/) for cloud costs at a small scale: a budget, an owner, a regular look at the bill, and a cost per useful result.
 
 ## Integrations that don't break quietly
 
@@ -49,7 +49,7 @@ Every service starts with a health check on the journey that matters, a clear fa
 
 ## Licenses and terms
 
-Open source, source available, open core, free tier, and free trial differ. Code, hosted terms, model weights, datasets, plugins, logos, and fonts can each have their own rules. I read the actual license at the adopted version, for how we'll use it: your own installation, distribution, embedding, or hosting for others. Some automation and AI platforms allow internal use but need commercial terms for hosting or white-labeling. Notices and attribution stay intact.
+Open source, source available, open core, free tier, and free trial differ. Code, hosted terms, model weights, datasets, plugins, logos, and fonts can each have their own rules. neon1 reads the actual license at the adopted version, for how we'll use it: your own installation, distribution, embedding, or hosting for others. Some automation and AI platforms allow internal use but need commercial terms for hosting or white-labeling. Notices and attribution stay intact.
 
 ## Qualifying a tool before you rely on it
 

@@ -4,7 +4,7 @@ title: "Getting ready for a first call"
 summary: "What to bring to a 30-minute call with neon1."
 type: guide
 status: adopted
-updated: 2026-11-28
+updated: 2026-12-09
 created: 2025-09-10
 edition: "1.9"
 consumers: [knowledge, ai]
@@ -15,7 +15,7 @@ related: [company-process, forms-intake, company-contact]
 
 # Getting ready for a first call
 
-We cover the main pain point, what a good result looks like, and whether I'm the right help. Options follow in writing.
+We cover the main pain point, what a good result looks like, and whether neon1 is the right help. Options follow in writing.
 
 ## Bring one real example
 
@@ -42,9 +42,9 @@ Don't send passwords, health details, or payment information. If the work involv
 ## What you'll leave with
 
 - A plain description of the problem
-- Whether I'm a good fit, and if not, who might be
-- The next step, if there is one. If the answer is a setting or something you already have, I'll say so
+- Whether neon1 is a good fit, and if not, who might be
+- The next step, if there is one. If the answer is a setting or something you already have, neon1 will say so
 
-If it makes sense, a short proposal follows. I fill in the [intake form](../forms/intake.md) from our conversation.
+If it makes sense, a short proposal follows. The [intake form](../forms/intake.md) is filled in from the conversation.
 
-[Book a call](https://calendly.com/book-neon1/initial) or see [contact](../engagement/contact.md) for other ways to reach me.
+[Book a call](https://calendly.com/book-neon1/initial) or see [contact](../engagement/contact.md) for other ways to reach neon1.

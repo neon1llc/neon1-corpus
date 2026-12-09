@@ -4,10 +4,10 @@ title: State registration
 summary: "neon1 LLC's public record with the New York Department of State: its ID, status, filings, registered agent, and assumed name, and how to check the live record yourself."
 type: page
 status: adopted
-updated: 2026-11-20
+updated: 2026-12-09
 created: 2026-11-11
 reviewed: 2026-11-11
-edition: "1.4"
+edition: "1.5"
 consumers: [knowledge, ai]
 pdf: true
 audience: "Clients, partners, and anyone confirming that neon1 LLC is a registered, active business"
@@ -55,7 +55,7 @@ Search the [New York Department of State's public inquiry](https://apps.dos.ny.g
 
 ## Official proof
 
-Search results aren't a certified document. When a bank, agency, or client needs proof, the Department of State issues a **certificate of status** (good standing), requested in writing for $25, and copies of filed documents, plain or certified. I can request either one for you. Ask through [contact](../engagement/contact.md) and say who needs it.
+Search results aren't a certified document. When a bank, agency, or client needs proof, the Department of State issues a **certificate of status** (good standing), requested in writing for $25, and copies of filed documents, plain or certified. neon1 can request either one for you. Ask through [contact](../engagement/contact.md) and say who needs it.
 
 ## Sources
 

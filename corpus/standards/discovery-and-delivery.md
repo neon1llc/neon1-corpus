@@ -4,11 +4,11 @@ title: Discovery and delivery
 summary: How a neon1 project moves from your problem to a result you can run, step by step.
 type: standard
 status: adopted
-updated: 2026-11-20
+updated: 2026-12-09
 created: 2025-08-12
 consumers: [ai]
 pdf: true
-edition: "1.6"
+edition: "1.7"
 order: 4
 origin: "neon1's internal handbook, discovery and delivery"
 related: [company-process, forms-discovery, templates-proposal, forms-release-and-handover]
@@ -20,15 +20,15 @@ Every project follows one path, scaled to size. The [process page](../engagement
 
 ## Understand one real task
 
-I ask for the last finished example, the next one coming, and a recent failure. With your permission I watch the work happen, often over a short screen share: who starts it, what comes in, where it waits, which steps need judgment, and what "done" means.
+neon1 asks for the last finished example, the next one coming, and a recent failure. With your permission neon1 watches the work happen, often over a short screen share: who starts it, what comes in, where it waits, which steps need judgment, and what "done" means.
 
 The result is a plain problem statement, such as "When a new request arrives, the receptionist copies it into two places and sometimes misses the requested date." "Build an AI agent" is a solution, not a problem statement.
 
-I don't copy private records into my notes because they were on screen. For personal clients I ask about comfort, accessibility, shared devices, and who will help later, and write steps out.
+neon1 doesn't copy private records into its notes because they were on screen. For personal clients neon1 asks about comfort, accessibility, shared devices, and who will help later, and writes steps out.
 
 ## Measure the starting point
 
-Before changing anything I time a few real examples, measuring effort, waiting, errors, and exceptions separately. Then we write one outcome, one measure of success, and one guardrail. For example: cut retyping time without increasing wrong customer records.
+Before changing anything neon1 times a few real examples, measuring effort, waiting, errors, and exceptions separately. Then we write one outcome, one measure of success, and one guardrail. For example: cut retyping time without increasing wrong customer records.
 
 Saved minutes aren't automatically money, and any dollar value on time has its assumption written beside it.
 
@@ -46,19 +46,19 @@ Anything new goes in a [change request](../forms/change-request.md) with its cos
 
 You see a basic working version early, on safe sample data, to check it matches your task. Configuration and code are versioned, test and live access kept apart, and every release records its rollback.
 
-Checks follow the promise: a valid request arrives once, missing fields are explained, one person can't see another's records, a duplicate doesn't create duplicate work, and an outage leaves a visible, recoverable state. I test the browsers, devices, and accessibility needs in scope, including a slow connection when realistic.
+Checks follow the promise: a valid request arrives once, missing fields are explained, one person can't see another's records, a duplicate doesn't create duplicate work, and an outage leaves a visible, recoverable state. neon1 tests the browsers, devices, and accessibility needs in scope, including a slow connection when realistic.
 
 ## Teach and hand over
 
-I show one ordinary task, you do it, then you fix a harmless mistake on purpose. Where you hesitate, the instructions improve.
+neon1 shows one ordinary task, you do it, then you fix a harmless mistake on purpose. Where you hesitate, the instructions improve.
 
-The handover covers the workflow, who owns each account, recurring costs, routine steps, common errors, backup and recovery, vendor contacts, support terms, how to export, and known limits. Passwords go in a password manager, never the handover document. We record acceptance against the agreed checks, and I remove access I no longer need. The [release and handover record](../forms/release-and-handover.md) is the checklist.
+The handover covers the workflow, who owns each account, recurring costs, routine steps, common errors, backup and recovery, vendor contacts, support terms, how to export, and known limits. Passwords go in a password manager, never the handover document. We record acceptance against the agreed checks, and neon1 removes access it no longer needs. The [release and handover record](../forms/release-and-handover.md) is the checklist.
 
 ## Check later that it helped
 
 At the agreed review date we check whether the workflow is used and fixed the original problem, counting any upkeep it added. New work comes from a real need, not to fill a care plan.
 
-Permission to do the work isn't permission to publish it. I ask separately before naming or quoting you or showing a screenshot.
+Permission to do the work isn't permission to publish it. neon1 asks separately before naming or quoting you or showing a screenshot.
 
 ## Sources
 

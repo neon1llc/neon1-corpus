@@ -9,7 +9,7 @@ area: community
 kind: founder
 role: "Before neon1"
 when: "2025"
-updated: 2026-11-27
+updated: 2026-12-09
 created: 2025-09-22
 edition: "2.0"
 consumers: [chat, knowledge, ai]
@@ -41,4 +41,4 @@ That experience helped shape neon1: technology should be understandable, useful,
 
 ## After handover
 
-This was part of my experience before forming the company, not a commercial neon1 engagement. Schools and community groups can [contact me](../engagement/contact.md).
+This was part of my experience before forming the company, not a commercial neon1 engagement. Schools and community groups can [contact neon1](../engagement/contact.md).

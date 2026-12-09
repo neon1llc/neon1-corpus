@@ -4,7 +4,7 @@ title: Glossary
 summary: "The names and technical terms used across neon1's documents, each in a sentence or two."
 type: page
 status: adopted
-updated: 2026-12-08
+updated: 2026-12-09
 created: 2025-08-05
 edition: "1.10"
 consumers: [ai]
@@ -33,7 +33,7 @@ related: [company-names, standards-reliability-and-recovery, standards-security-
 | **Scope** | What's included, what isn't, and how we'll know it's done |
 | **Change request** | A written, priced change to agreed scope, approved before work |
 | **Acceptance** | Your recorded decision that the work passed its agreed checks |
-| **Handover** | The point where you can run it without me, with instructions, ownership, and exports |
+| **Handover** | The point where you can run it yourself, with instructions, ownership, and exports |
 | **Care** | Optional scheduled attention to a named workflow, within an agreed allowance |
 
 ## Reliability

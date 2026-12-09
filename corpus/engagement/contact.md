@@ -28,12 +28,12 @@ edition: "1.16"
 - **When:** Monday to Thursday 6pm to 9pm, Friday 6pm to 8pm, and weekends 8am to 8pm, Eastern time.
 - **Size:** a week or two up to about six weeks for one piece of work. Larger efforts split into phases, each with its own scope, price, and handover, approved before it starts. A few clients at a time.
 - **First call:** free, 30 minutes, about your needs. Options come afterward, in writing. [What to bring](../guides/first-call.md).
-- **Before the call, if you like:** outline up to three projects in a [1NEON account](../guides/free-accounts.md) and ask for an assessment. I read them before we talk. Neither needs the other first.
+- **Before the call, if you like:** outline up to three projects in a [1NEON account](../guides/free-accounts.md) and ask for an assessment. They're read before the call. Neither needs the other first.
 - **After:** a short proposal. Nothing starts until you approve it.
 
 ## Availability and urgent issues
 
-I work by appointment on weekday evenings and weekends, not around the clock. If something can't wait, such as a security incident in progress, an outage, or fraud on an account, contact a provider with emergency coverage first, and your bank or the service involved. Response times for ongoing care are agreed in writing before it starts.
+neon1 works by appointment on weekday evenings and weekends, not around the clock. If something can't wait, such as a security incident in progress, an outage, or fraud on an account, contact a provider with emergency coverage first, and your bank or the service involved. Response times for ongoing care are agreed in writing before it starts.
 
 ## Report a bug
 

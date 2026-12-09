@@ -7,17 +7,17 @@ consumers: [site, chat, knowledge, ai]
 pdf: false
 origin: "neon1 practice"
 status: adopted
-updated: 2026-11-27
+updated: 2026-12-09
 created: 2025-08-19
 edition: "2.0"
 ---
 
 # Publishing client work
 
-I publish client work only with appropriate permission and evidence supporting what I say. Information about the industry, year, project, and results is included only when it does not identify the client without permission.
+neon1 publishes client work only with appropriate permission and evidence supporting each claim. Information about the industry, year, project, and results is included only when it does not identify the client without permission.
 
 Named references, quotations, and identifying material require separate approval. Results are described according to the evidence available, including any relevant limitations.
 
 Your choices are in the [service agreement](service-agreement.md#case-studies).
 
-Back to [About neon1](../company/about.md), or [contact me](contact.md).
+Back to [About neon1](../company/about.md), or [contact neon1](contact.md).

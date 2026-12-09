@@ -1,10 +1,10 @@
 ---
 id: guides-use-case-networks
 title: "Networks, connected devices, and IoT"
-summary: "Designing and integrating networks, devices, and connected environments: when it's worth doing, what I deliver, and how I work with installers and licensed trades."
+summary: "Designing and integrating networks, devices, and connected environments: when it's worth doing, what neon1 delivers, and how neon1 works with installers and licensed trades."
 type: guide
 status: adopted
-updated: 2026-12-08
+updated: 2026-12-09
 created: 2025-09-10
 edition: "1.5"
 consumers: [chat, knowledge, ai]
@@ -24,7 +24,7 @@ related: [services, standards-security-and-data, standards-reliability-and-recov
 - Equipment is about to be bought, and the choice should fit the design and its upkeep.
 - A household wants a properly designed network, a home lab, local storage and backup, private camera recording, or secure remote access.
 
-## What I do
+## What neon1 does
 
 - **Design.** Topology, VLAN and IP plans, wireless coverage and capacity, and a firewall policy that keeps device classes apart.
 - **Secure access.** Site-to-site and remote-access VPNs, named admin accounts, and no device exposed to the internet that doesn't need to be.
@@ -42,6 +42,6 @@ Access to the current equipment and accounts, the ISP details, and a decision on
 
 ## Who does what
 
-I design and configure the network. A qualified installer handles cabling and physical installation, and a licensed installer handles electrical or alarm-system work, arranged per project, with the design and configuration built around their side. For a help desk or on-call device management, a managed service provider pairs well with the design I hand over. On-site work is within 30 miles of Queens, NY.
+neon1 designs and configures the network. A qualified installer handles cabling and physical installation, and a licensed installer handles electrical or alarm-system work, arranged per project, with the design and configuration built around their side. For a help desk or on-call device management, a managed service provider pairs well with the design neon1 hands over. On-site work is within 30 miles of Queens, NY.
 
 [Book a call](../engagement/contact.md) with the sites, devices, and what has to stay running.

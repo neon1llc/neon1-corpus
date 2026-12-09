@@ -1,12 +1,12 @@
 ---
 id: landscape-open-source-shortlist
-title: Open-source tools on my shortlist
-summary: "The open-source projects I'd look at first for common small-business needs, what each is for, and what to check before relying on one."
+title: Open-source tools on neon1's shortlist
+summary: "The open-source projects to look at first for common small-business needs, what each is for, and what to check before relying on one."
 type: comparison
 status: adopted
-updated: 2026-11-20
+updated: 2026-12-09
 created: 2026-11-01
-edition: "1.4"
+edition: "1.5"
 reviewed: 2026-11-01
 consumers: [knowledge, ai]
 pdf: true
@@ -15,7 +15,7 @@ origin: "neon1's November 2026 research notes, GitHub tooling catalog (96 reposi
 related: [standards-technology-decisions, forms-tool-decision, guides-before-you-buy]
 ---
 
-# Open-source tools on my shortlist
+# Open-source tools on neon1's shortlist
 
 > [!warning] A shortlist, not a recommendation
 > Repositories, purpose, and licenses reviewed in November 2026. That's discovery, not a production test or security review. Open-source software still costs time to host, update, and back up. The [technology decisions](../standards/technology-decisions.md) standard explains how a tool earns its place.
@@ -26,7 +26,7 @@ related: [standards-technology-decisions, forms-tool-decision, guides-before-you
 - **Needs an owner:** can be excellent but needs real technical or domain ownership.
 - **In use here:** neon1's own public repositories use it today.
 
-I left off projects that cost more to run than they save at small-business scale, or had an unresolved concern at review.
+Left off: projects that cost more to run than they save at small-business scale, or had an unresolved concern at review.
 
 ## Automation
 
@@ -118,7 +118,7 @@ I left off projects that cost more to run than they save at small-business scale
 4. Count the hours to run it, not only the price.
 5. Write down who owns it and how you'd leave.
 
-The [tool decision form](../forms/tool-decision.md) is the record I keep for each one.
+The [tool decision form](../forms/tool-decision.md) is the record kept for each one.
 
 ## Sources
 

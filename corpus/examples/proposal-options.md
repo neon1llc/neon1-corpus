@@ -4,7 +4,7 @@ title: "Proposal with options, filled in"
 summary: "A complete neon1 proposal with three options for a fictional retailer whose stock counts disagree, from discovery to the agreement."
 type: example
 status: adopted
-updated: 2026-11-27
+updated: 2026-12-09
 created: 2026-11-11
 edition: "4.1"
 consumers: [knowledge, ai]
@@ -92,7 +92,7 @@ Match every item across the POS, the web store, and the warehouse once. Each mor
 
 **neon1's time:** 26 to 34 hours **Timeline:** 4 weeks, the last two beside Monday's count **Paid directly by you:** a small monthly AWS bill, in an account in Harborline's name.
 
-**Why I recommend it:** it shows how much of the drift is process and how much is sync before anything writes into a POS that limits writes. Option B can follow, and nothing in A is redone.
+**Why neon1 recommends it:** it shows how much of the drift is process and how much is sync before anything writes into a POS that limits writes. Option B can follow, and nothing in A is redone.
 
 ### B. Two-way sync with queued writes
 
@@ -167,7 +167,7 @@ Estimated task by task, for one experienced person. The range allows for what ca
 
 ## Price and payment
 
-Each option's price is an estimate: the hours above at my hourly rate. You pay for the hours I work, each one listed in 1NEON with its date and what it was for, and the total never passes the high end of the range unless you approve a change first. If the work takes fewer hours, you pay for fewer.
+Each option's price is an estimate: the hours above at neon1's hourly rate. You pay for the hours worked, each one listed in 1NEON with its date and what it was for, and the total never passes the high end of the range unless you approve a change first. If the work takes fewer hours, you pay for fewer.
 
 | Item | A | B | C |
 |---|---|---|---|
@@ -184,15 +184,15 @@ Each option's price is an estimate: the hours above at my hourly rate. You pay f
 
 ## What each of us will do
 
-| You will | I will |
+| You will | neon1 will |
 |---|---|
-| Decide, as operations director, and answer questions within two business days | Say when I'm working and what I'll do, and answer in my working hours (Monday to Thursday 6pm to 9pm, Friday 6pm to 8pm, and weekends 8am to 8pm, Eastern time), usually within a day |
+| Decide, as operations director, and answer questions within two business days | Say when work happens and what comes next, and answer in working hours (Monday to Thursday 6pm to 9pm, Friday 6pm to 8pm, and weekends 8am to 8pm, Eastern time), usually within a day |
 | Give read-only access to the POS back offices, the web store, and the warehouse portal | Use only that access, and remove it at handover |
 | Send a week of stock exports from each system, item names only, for the dry run | Keep them in this project only, and use them only for this work |
 | Have Tomas and the store leads join a 30-minute walkthrough | Test against the measures above, show you the result, and train you all |
 | Open the AWS account in Harborline's name and pay it directly | Leave a runbook and every login in Harborline's name, and fix defects found in the first 30 days at no charge |
 
-If something outside either of our control holds the work up, such as a vendor or a late file, I'll pause the timeline, tell you the same day, and give you a new date.
+If something outside either of our control holds the work up, such as a vendor or a late file, neon1 will pause the timeline, tell you the same day, and give you a new date.
 
 ## Acceptance
 
@@ -218,7 +218,7 @@ The work is accepted when these checks pass in front of you and you record your 
 
 ## How it turned out
 
-The first dry run flagged 118 items, and 61 weren't real. I had assumed the warehouse's file showed stock on hand, but it counts only stock available to sell, so anything allocated to an order or still being received looked missing. Reading the warehouse's second daily file was outside what Priya approved, so I sent revised terms, 0039-r2-A: 10 more hours, a range of 34 to 44, and nothing else changed. She approved them.
+The first dry run flagged 118 items, and 61 weren't real. The plan assumed the warehouse's file showed stock on hand, but it counts only stock available to sell, so anything allocated to an order or still being received looked missing. Reading the warehouse's second daily file was outside what Priya approved, so neon1 sent revised terms, 0039-r2-A: 10 more hours, a range of 34 to 44, and nothing else changed. She approved them.
 
 With the second file, the same week flagged 57 items, 53 with a reason and 4 for Tomas to check, which meets the target. Two weeks beside the Monday count agreed on every flagged item. The work took 39.5 hours, inside the revised range, and the final invoice listed each one. Option B stays on hold until the POS's write limit changes.
 

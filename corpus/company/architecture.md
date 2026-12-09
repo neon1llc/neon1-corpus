@@ -7,7 +7,7 @@ consumers: [knowledge, ai]
 pdf: false
 origin: "neon1-aws-infrastructure, neon1-site, neon1-1NEON, neon1-chat, and neon1-corpus"
 status: adopted
-updated: 2026-12-08
+updated: 2026-12-09
 created: 2026-11-11
 edition: "1.12"
 ---
@@ -292,7 +292,7 @@ The [privacy and data policy](../policies/privacy.md) is the full statement and 
 
 ## How a change ships
 
-A change starts on its own branch, where checks run on every push. Website and 1NEON changes can be seen on dev. I review each batch, and it goes to production once it passes. It merges to main and the pipeline runs every check again, deploys, confirms the live version, and tags the release. GitHub Actions signs in to AWS with short-lived OpenID Connect credentials, and each role trusts only its own repository, so no repository holds AWS keys.
+A change starts on its own branch, where checks run on every push. Website and 1NEON changes can be seen on dev. neon1 reviews each batch, and it goes to production once it passes. It merges to main and the pipeline runs every check again, deploys, confirms the live version, and tags the release. GitHub Actions signs in to AWS with short-lived OpenID Connect credentials, and each role trusts only its own repository, so no repository holds AWS keys.
 
 ```mermaid
 %% alt: Flowchart of how any change ships. A change is pushed to a work branch, and checks run on every push. The website and 1NEON can show the branch on dev.neon1.tech. If it isn't ready yet, the work continues on the branch. Once I've reviewed the batch, the branch merges to main. Main runs every check again: secret scans, tests, browser and walkthrough checks, and Terraform checks. If any fail, nothing deploys. If they pass, the pipeline gets a short-lived AWS role through OpenID Connect, deploys, and confirms the live version. Once it's confirmed, the release is tagged vX.Y.Z from the changelog. After that, main is merged back into dev.

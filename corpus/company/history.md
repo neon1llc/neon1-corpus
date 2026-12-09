@@ -6,7 +6,7 @@ type: page
 status: adopted
 updated: 2026-12-09
 created: 2025-09-07
-edition: "1.1"
+edition: "1.2"
 consumers: [knowledge, chat, ai]
 pdf: false
 audience: "Clients, partners, and anyone checking how long neon1 has been working and on what"
@@ -59,7 +59,7 @@ The records are the [state registration](registration.md), case studies, release
 | **July 24, 2025** | **neon1 LLC formed in New York** | [Articles of organization](registration.md), filing 250724003758 |
 | August 2024 to July 2025 | Free projects for family, schools, nonprofits, and small businesses | Free work |
 | May, 2025 | A grade school's STEM classroom tools budgeted and set up, with free security sessions for teachers and parents | [Where neon1 started](../case-studies/where-neon1-started.md) |
-| February, 2025 | Cameras, a home network, and account security for my family | [Home technology and account security](../case-studies/cameras-to-grandmas-email.md) |
+| February, 2025 | Cameras, a home network, and account security for family | [Home technology and account security](../case-studies/cameras-to-grandmas-email.md) |
 | January, 2025 | Began coordinating a local tech meetup | Community |
 | 2025 | AWS Certified Cloud Practitioner | Certificate |
 
