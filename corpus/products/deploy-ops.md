@@ -8,9 +8,9 @@ pdf: false
 stage: "local developer preview, not production-supported"
 origin: "neon1-site src/app/public/index.html#work"
 status: adopted
-updated: 2026-11-24
+updated: 2026-12-09
 created: 2026-11-03
-edition: "1.11"
+edition: "1.12"
 ---
 
 # DeployOps
@@ -44,4 +44,4 @@ Commands and settings may change before a stable release.
 
 ## Next step
 
-For production deploy pipelines now, I do that as [cloud and AI engineering](../engagement/index.md) work with the tools you already use. [Contact me](../engagement/contact.md).
+For production deploy pipelines now, I do that as [cloud, DevOps, and AI](../engagement/index.md) work with the tools you already use. [Contact me](../engagement/contact.md).
