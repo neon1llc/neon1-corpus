@@ -7,7 +7,7 @@ consumers: [site, chat, knowledge, ai, portal]
 pdf: true
 origin: "neon1-site src/app/public/index.html#faq"
 status: adopted
-updated: 2026-12-08
+updated: 2026-12-09
 created: 2026-11-07
 edition: "1.32"
 home:
@@ -22,7 +22,7 @@ home:
 
 ## Do you come on site?
 
-Yes, within about 30 miles of Queens, NY. Otherwise I work remotely across the US, or on your network through a connection I remove when the job's done. Outside the US, ask.
+Yes, within 30 miles of Queens, NY. Otherwise I work remotely across the US, or on your network through a connection I remove when the job's done. Outside the US, ask.
 
 ## When do you work?
 

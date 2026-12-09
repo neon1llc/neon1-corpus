@@ -4,7 +4,7 @@ title: "How 1NEON accounts work"
 summary: "Start before we talk: make a 1NEON account, outline up to three projects, then ask for an assessment. The 30-minute call is the other way in."
 type: guide
 status: adopted
-updated: 2026-11-29
+updated: 2026-12-09
 created: 2026-11-15
 edition: "1.15"
 consumers: [knowledge, ai, portal]
@@ -27,7 +27,7 @@ related: [product-1neon, faq-working-with-neon1, policy-terms, policy-privacy]
 4. **We talk,** if you like. Message me in the chat (the round Neo button, then **neon1**), or book a call from **Next step**. [Contact](../engagement/contact.md) has other ways and when I'm available. Options come afterward, in writing.
 5. **If it fits,** we agree on the work and your account becomes a client account. Everything you wrote stays, and the outline becomes the plan.
 
-I work remotely across the US, and on site within about 30 miles of Queens, NY. Outside the US, ask.
+I work remotely across the US, and on site within 30 miles of Queens, NY. Outside the US, ask.
 
 ## What to write
 

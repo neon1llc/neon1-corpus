@@ -4,7 +4,7 @@ title: Capability statement
 summary: "neon1 on one page for a buyer, partner, or procurement office: what it does, how it differs, work it has delivered, and the company's details."
 type: page
 status: adopted
-updated: 2026-12-08
+updated: 2026-12-09
 created: 2025-08-05
 consumers: [chat, knowledge, ai]
 pdf: true
@@ -48,7 +48,7 @@ Seven services: [custom software](../guides/use-case-custom-software.md), [workf
 | **Formed** | July 24, 2025, in New York |
 | **New York DOS ID** | 7668765, active ([state registration](../company/registration.md)) |
 | **Business address** | 418 Broadway, Ste R, Albany, NY 12207 |
-| **Service area** | Remote across the US, or on site within about 30 miles of Queens, NY. Outside the US, ask |
+| **Service area** | Remote across the US, or on site within 30 miles of Queens, NY. Outside the US, ask |
 | **Owner** | Pradeep Tathineni |
 | **Credentials** | AWS Certified Cloud Practitioner (2025), and a postgraduate program in AI and machine learning, University of Texas at Austin (2026) |
 | **Email** | hello@neon1.tech |

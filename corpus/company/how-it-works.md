@@ -4,7 +4,7 @@ title: How neon1.tech works
 summary: "A plain walk through every part of neon1.tech: the page and its sections, the rain, the white rabbit, the Knowledge Center, the blog, the contact form, Neo, the 1NEON portal and its demo, sample, and guided walkthroughs, and how a change goes live."
 type: page
 status: adopted
-updated: 2026-12-08
+updated: 2026-12-09
 created: 2026-11-11
 edition: "1.18"
 consumers: [ai]
@@ -28,20 +28,19 @@ The code is public in neon1's [GitHub repositories](https://github.com/neon1llc)
 
 ## The home page
 
-One long page of views, each about one screen:
+One long page of sections:
 
-1. **Landing.** The default Sentinel look is a plain page: what I do, the four services, "Discuss a project" and "See the work," and email and booking links. The optional Matrix look is the neon1 wordmark over the rain, with "1 is glad to be of service." A switch on the landing and in the footer changes the look.
-2. **Services.** Four kinds of help, starting with a 1NEON account or a first call.
-3. **Process.** The five steps: listen, propose, decide, build, and hand over.
-4. **Client work.** Case study cards with my role, the problem, the work, and the results.
-5. **Code and resources.** neon1's public repositories and tools, each with its status, version, and license. Only the MIT, Apache-2.0, and CC BY-SA ones are open source. The rest are source-available under FSL-1.1, with text under CC BY-ND.
-6. **About.** Who I am and how I work, with a link to [About neon1](about.md).
-7. **Questions.** Common questions, with a link to the full set.
-8. **Contact.** Where and when I work, a booking link, email, phone, and the contact form.
+1. **Landing.** The default Sentinel look is a plain page: what I do, "Discuss a project," email, booking, and portal links, two measured results, and the open tools. The optional Matrix look is the neon1 wordmark over the rain, with "1 is glad to be of service." A switch on the landing and in the footer changes the look.
+2. **Work.** Client case study cards with my role, the problem, the work, and the results, and links to the smaller work.
+3. **Built.** 1NEON beside a project screen from a made-up client, then neon1's public tools, guides, and repositories, each with its version and license. Only the MIT, Apache-2.0, and CC BY-SA ones are open source. The rest are source-available under FSL-1.1, with text under CC BY-ND.
+4. **Services.** Seven services, each with when it's worth calling and its details, starting with a 1NEON account or a first call.
+5. **About.** Who I am, with links to [About neon1](about.md) and the [history](history.md).
+6. **Contact.** Where and when I work, a booking link, email, phone, the contact form, and links to how a project runs and to common questions.
 
-The footer links to the Knowledge Center, the blog, GitHub, the state registration, the policies, and the site's version number.
+The footer links to the Knowledge Center, the blog, GitHub, What's new, and the policies.
 
-With motion on, the page moves one view at a time. With reduced motion on, or if the animation library doesn't load, it scrolls like any page. A link like `#case-home` opens that case study.
+An index beside the page marks the section in view. A link like `#case-accounting` opens that case study.
+
 ### The menu and the trip to 1NEON
 
 Links to 1NEON fade through black rain so the two feel like one place.
@@ -92,7 +91,7 @@ Neo is the button at the bottom right of neon1.tech and 1NEON's public pages. Wh
 
 - **Limits.** Six questions a minute and 15 an hour per visitor, and 60 a day for the whole site, after which Neo says to try again tomorrow. Going over earns a cooldown that grows with each strike in a day: 2 minutes, 10, an hour, then a day. Repeating a question three times in ten minutes, or pushing Neo off topic, also counts. Visitors are counted by a salted hash of their network address, and entries expire by themselves.
 - **Privacy.** The conversation lives only in the open page, and the function never logs it. Amazon says Bedrock doesn't train on it, and that some models may keep it for abuse detection.
-- **Staying current.** Every Monday, Neo's repository rebuilds its copy of the corpus and opens a pull request if anything changed. Neo can trail a release by up to a week.
+- **Staying current.** Every Monday, Neo's repository rebuilds its copy of the corpus and, if anything changed, offers the update for my review. Neo can trail a release by up to a week.
 - **Inside 1NEON.** Signed-in people get a separate Neo that knows the portal's guide and their own data, through the same permission checks as the page. It acts only after "Yes, do it."
 - **Trin.** Inside an organization, a second tab holds Trin, the project assistant. It searches that organization's projects, items, and pages, mixing word matches with embeddings kept per organization for up to 120 days, and sends the best ten pieces with the question to the same model. Answers cite where each fact came from. Each person gets 40 questions a day, and a monthly cap bounds the cost.
 
