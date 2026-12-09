@@ -1,7 +1,7 @@
 ---
 id: templates-services-agreement
 title: Services agreement
-summary: "The short agreement a client and neon1 sign once, before any paid work: how proposals become agreed work, payment and disputes, review and acceptance, delays, changes, ownership, confidentiality, limits, and ending."
+summary: "The short agreement a client and neon1 sign once, before any paid work: how work is agreed, paid for, accepted, owned, and ended."
 type: template
 status: adopted
 updated: 2026-11-27
