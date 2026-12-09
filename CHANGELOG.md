@@ -9,6 +9,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 - 1NEON help lists the Custom software (`APP`) and Modernization (`MOD`) project templates, and says what a suspended account can do and how to ask for it back.
 
 ### Changed
+- You have 20 seconds to comply (edition 1.9) and Ready, Secure, Go (edition 1.13) name the security service as the Services page does.
 - Six long summaries are shorter, so search results show them whole: Services, the service agreement and its template, the proposal with options, Architecture, and the cloud guide.
 - 1NEON help says what a project's six views are, where Get to know 1NEON is switched, how a project starts, and where the sign-out icon sits.
 - Trin, 1NEON's project assistant, is described where people and Neo look: the 1NEON guide and FAQs (what it reads, how to ask, limits), the privacy policy (edition 4.1: what goes to its model, the 120-day search index), How I work with AI (edition 2.2), How neon1 is built, How neon1.tech works, and the glossary, which also names 1NEON and Neo.
