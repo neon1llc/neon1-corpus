@@ -32,17 +32,7 @@ Pages: [custom software](../guides/use-case-custom-software.md), [workflow autom
 
 ## Ways to engage
 
-| Engagement | What you get | Usually priced as |
-|---|---|---|
-| **Assessment** | A written review of one system, architecture, or risk area: findings, priorities, and costed next steps you can take on with neon1, with someone else, or on your own | An estimate |
-| **Advisory** | A second opinion on a design, vendor, or build-or-buy decision | An estimate |
-| **Scoped project** | A defined result, built, tested against agreed acceptance criteria, and handed over | An estimate |
-| **Phased project** | Larger work split into phases. A phase is a self-contained piece of up to about six weeks, with its own scope, price, and handover, approved before it starts | Per phase |
-| **Ongoing care** | Updates, checks, and set response times within neon1's working hours | A monthly [care plan](../templates/care-plan.md) |
-
-A proposal makes one recommendation, or sets out options when there's a real choice. See [pricing](pricing.md).
-
-Each starts with a [first call](contact.md). You can also outline a project in a [1NEON account](../guides/free-accounts.md) and ask for its initial assessment: a written read, with a likely approach and the first questions to settle. It's lighter than the paid assessment above.
+An assessment, advisory work, a scoped project, a phased project, or ongoing care. [Ways to engage](ways-to-engage.md) says what each one is, when to choose it, and where to start from wherever you are. Each starts with a [first call](contact.md) and is [priced](pricing.md) in writing before it begins.
 
 ## Who keeps what
 

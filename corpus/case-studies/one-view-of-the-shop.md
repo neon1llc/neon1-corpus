@@ -22,6 +22,11 @@ short_problem: "Point-of-sale and order tracking each lived on their own screen.
 short_work: "Tied them together on AWS, shown on wall tablets and a remote view."
 short_results: "The owner can act on problems from anywhere."
 short_after: "Managed remotely, with computer vision in progress."
+engagement: "Scoped project, then ongoing care"
+highlights:
+  - "Point-of-sale and order tracking joined"
+  - "Wall tablets and a remote view"
+  - "Keeps working if one system stops"
 ---
 
 # Operations integration and monitoring

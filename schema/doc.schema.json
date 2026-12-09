@@ -210,6 +210,17 @@
     "short_after": {
       "type": "string",
       "description": "Case study: one line on what happens after handover, for cards and the at-a-glance table."
+    },
+    "engagement": {
+      "type": "string",
+      "description": "Case study: the way of engaging it ran as, named as on the Ways to engage page, such as Scoped project."
+    },
+    "highlights": {
+      "type": "array",
+      "items": { "type": "string" },
+      "minItems": 2,
+      "maxItems": 4,
+      "description": "Case study: two to four plain facts from the story, a few words each, shown as a strip above it."
     }
   },
   "additionalProperties": false,
