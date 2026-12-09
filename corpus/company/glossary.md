@@ -4,9 +4,9 @@ title: Glossary
 summary: "The names and technical terms used across neon1's documents, each in a sentence or two."
 type: page
 status: adopted
-updated: 2026-11-20
+updated: 2026-12-08
 created: 2025-08-05
-edition: "1.9"
+edition: "1.10"
 consumers: [ai]
 pdf: true
 origin: "neon1's internal glossary, extended with the terms the standards use"
@@ -21,6 +21,9 @@ related: [company-names, standards-reliability-and-recovery, standards-security-
 |---|---|
 | **neon1** | The name neon1 LLC does business under. See [the names](names.md) |
 | **N1 Supply LLC** | A separate company for product experiments, with the same owner |
+| **1NEON** | neon1's client portal at neon1.tech/1NEON, where projects, decisions, files, and invoices live |
+| **Neo** | The automated assistant on neon1.tech and 1NEON, answering from neon1's public documents |
+| **Trin** | The project assistant inside 1NEON, answering from one organization's own projects, items, and pages |
 
 ## Working together
 
