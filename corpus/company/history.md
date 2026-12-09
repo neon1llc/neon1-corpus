@@ -15,7 +15,7 @@ related: [company-about, company-registration, company-capabilities]
 
 # History
 
-From the first free projects in 2024 to today, with links to the public records: the [state registration](registration.md), case studies, release notes on [GitHub](https://github.com/neon1llc), and the domain registry. Client and personal names stay private.
+The records are the [state registration](registration.md), case studies, release notes on [GitHub](https://github.com/neon1llc), and the domain registry. Client and personal names stay private.
 
 ## 2024
 
