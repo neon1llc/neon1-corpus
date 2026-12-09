@@ -1,7 +1,7 @@
 ---
 id: services
 title: Services
-summary: "Custom software, workflow automation, cloud, DevOps, and AI, modernization, networks, connected devices, and IoT, security readiness and awareness, and general tech support, from a focused assessment to a complete implementation."
+summary: "Seven services, from custom software and automation to networks, security, and tech support, each from a focused assessment to a complete implementation."
 type: page
 consumers: [site, chat, knowledge, ai]
 pdf: true

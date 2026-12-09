@@ -1,7 +1,7 @@
 ---
 id: guides-use-case-cloud
 title: "Cloud, DevOps, and AI"
-summary: "Cloud architecture, infrastructure as code, delivery, migrations, and AI applications: when an independent engineer is worth bringing in, what I deliver, and how ownership stays with your team."
+summary: "Cloud architecture, infrastructure as code, delivery, migrations, and AI applications: when it's worth doing, what I deliver, and what your team keeps."
 type: guide
 status: adopted
 updated: 2026-12-08

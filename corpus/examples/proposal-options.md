@@ -1,7 +1,7 @@
 ---
 id: examples-proposal-options
 title: "Proposal with options, filled in"
-summary: "A complete neon1 proposal with three options for a fictional retailer whose stock counts disagree: discovery, goals, what's in and out, the hours behind each price, when the client pays, what each side will do, and the agreement."
+summary: "A complete neon1 proposal with three options for a fictional retailer whose stock counts disagree, from discovery to the agreement."
 type: example
 status: adopted
 updated: 2026-11-27

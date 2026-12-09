@@ -1,7 +1,7 @@
 ---
 id: company-architecture
 title: How neon1 is built
-summary: "Diagrams of the website, the Knowledge Center, the 1NEON portal, Neo, and the infrastructure: how each runs in production and on the private dev copy, what data each keeps and why, and how a change reaches them."
+summary: "Diagrams of the website, Knowledge Center, 1NEON, Neo, and the infrastructure: how each runs, what data it keeps, and how a change reaches it."
 type: page
 consumers: [knowledge, ai]
 pdf: false

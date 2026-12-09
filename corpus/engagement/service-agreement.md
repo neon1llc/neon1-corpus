@@ -1,7 +1,7 @@
 ---
 id: policy-service-agreement
 title: Service agreement
-summary: "neon1's service agreement, as a client organization signs it once in 1NEON: how work is agreed, purchases, paying and disputes, review and acceptance, delays, defects, ownership, confidentiality, case studies, records, limits, ending, and law."
+summary: "neon1's service agreement, signed once in 1NEON: how work is agreed, paid for, reviewed, and accepted, who owns it, and how the agreement ends."
 short:
   - "One agreement covers every project, and each option you approve sets its scope, price, and timeline."
   - "A deposit is due before work begins; other invoices in 15 days. Paying never depends on, or counts as, accepting the work."
