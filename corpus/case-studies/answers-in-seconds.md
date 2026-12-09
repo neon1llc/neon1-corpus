@@ -9,9 +9,9 @@ area: "cloud & AI"
 kind: partner
 role: "As neon1, as a subcontractor"
 when: "2026"
-updated: 2026-11-27
+updated: 2026-12-09
 created: 2026-11-06
-edition: "2.1"
+edition: "2.2"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 key: accounting
@@ -22,6 +22,12 @@ short_problem: "Staff spent minutes searching Microsoft 365, or asked a senior c
 short_work: "An AWS Bedrock assistant that answers from approved documents each person may see."
 short_results: "Timed lookups before and after, and scored 80 test questions."
 short_after: "Next, an MCP server so agents search with the same permissions."
+engagement: "Scoped project"
+highlights:
+  - "Microsoft 365 stays the source"
+  - "Answers cite their document"
+  - "Scored on 80 test questions"
+  - "Deployed with Terraform and GitHub Actions"
 origin: "neon1-site src/app/public/index.html#case-accounting"
 ---
 

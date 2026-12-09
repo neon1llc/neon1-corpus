@@ -9,9 +9,9 @@ area: workflows
 kind: partner
 role: "As neon1, as a subcontractor"
 when: "2026"
-updated: 2026-11-27
+updated: 2026-12-09
 created: 2026-11-06
-edition: "2.1"
+edition: "2.2"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 key: dermatology
@@ -22,6 +22,12 @@ short_problem: "Intake ran through a shared inbox, with staff chasing documents 
 short_work: "An AWS portal where patients upload once and staff see what's complete."
 short_results: "Compared four weeks before and after."
 short_after: "The partner maintains it."
+engagement: "Scoped project"
+highlights:
+  - "Two locations"
+  - "Serverless on AWS, in Terraform"
+  - "The health record system unchanged"
+  - "Measured four weeks before and after"
 origin: "neon1-site src/app/public/index.html#case-dermatology"
 ---
 
