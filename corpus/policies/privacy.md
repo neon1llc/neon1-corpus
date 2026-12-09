@@ -16,7 +16,7 @@ related: [policy-cookies, policy-ai-use, policy-terms, policy-service-agreement,
 
 # Privacy and data policy
 
-This edition adds the chat with neon1 in 1NEON, says how anonymized case studies fit the no-marketing rule, states which records are kept for seven years, and says what deleting an account removes and keeps.
+This edition adds Trin, the project assistant in 1NEON, and the chat with neon1, says how anonymized case studies fit the no-marketing rule, states which records are kept for seven years, and says what deleting an account removes and keeps.
 
 neon1 LLC ("neon1", "I", "me") runs the website neon1.tech, Neo (the assistant on the website), and the 1NEON client portal at neon1.tech/1NEON, and does technology work for clients. This policy covers all of them. The [cookie and browser storage notice](https://neon1.tech/1NEON/cookies) is part of it. [How neon1 is built](https://neon1.tech/knowledge/company/architecture/) describes the systems.
 
