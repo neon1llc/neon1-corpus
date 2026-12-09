@@ -9,9 +9,9 @@ area: migration
 kind: neon1
 role: "As neon1"
 when: "2025"
-updated: 2026-11-27
+updated: 2026-12-09
 created: 2025-09-22
-edition: "2.0"
+edition: "2.1"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 key: migration
@@ -22,6 +22,12 @@ short_problem: "The app, database, and files lived on two local servers both off
 short_work: "Moved them to AWS with their technical lead, linked over a VPN."
 short_results: "Both offices moved without an application rewrite."
 short_after: "Their technical lead runs it."
+engagement: "Scoped project"
+highlights:
+  - "Two offices, two servers"
+  - "Site-to-site VPN"
+  - "Sized from measured use"
+  - "A way back until sign-off"
 origin: "neon1-site src/app/public/index.html#case-migration"
 ---
 

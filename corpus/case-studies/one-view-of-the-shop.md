@@ -9,9 +9,9 @@ area: workflows
 kind: neon1
 role: "As neon1, my first business client"
 when: "2025"
-updated: 2026-12-08
+updated: 2026-12-09
 created: 2025-09-22
-edition: "2.2"
+edition: "2.3"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 key: business
@@ -22,6 +22,11 @@ short_problem: "Point-of-sale and order tracking each lived on their own screen.
 short_work: "Tied them together on AWS, shown on wall tablets and a remote view."
 short_results: "The owner can act on problems from anywhere."
 short_after: "I manage it remotely, and computer vision is in progress."
+engagement: "Scoped project, then ongoing care"
+highlights:
+  - "Point-of-sale and order tracking joined"
+  - "Wall tablets and a remote view"
+  - "Keeps working if one system stops"
 ---
 
 # Operations integration and monitoring

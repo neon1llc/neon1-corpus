@@ -73,9 +73,10 @@ function lead(d) {
   return [
     `*${d.client} · ${d.area}*`,
     "",
-    caseLine(d),
+    d.engagement ? `${caseLine(d)} · ${d.engagement}` : caseLine(d),
     "",
     `**${d.stat_key}** ${d.stat}`,
+    ...(d.highlights?.length ? ["", d.highlights.join(" · ")] : []),
     "",
     "| | In short |",
     "|---|---|",

@@ -9,7 +9,7 @@ From [neon1](https://neon1.tech). *1 is glad to be of service.*
 | Folder | What it holds |
 |---|---|
 | [`corpus/company/`](corpus/company) | Who neon1 is, the names, how it's built (diagrams), the state record |
-| [`corpus/engagement/`](corpus/engagement) | Working with neon1: the services, pricing, how a project runs, contact, the agreement |
+| [`corpus/engagement/`](corpus/engagement) | Working with neon1: the services, ways to engage, pricing, how a project runs, contact, the agreement |
 | [`corpus/faq/`](corpus/faq) | Working with neon1, and help for the 1NEON portal |
 | [`corpus/case-studies/`](corpus/case-studies) | Past projects, each told as Needs, Execute, Observe, Normalize |
 | [`corpus/products/`](corpus/products) | 1NEON, AWS CLIP, DeployOps, Ready, Secure, Go |

@@ -6,6 +6,8 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Added
 - History, and case studies updated.
+- Ways to engage: the five ways to work with neon1, when to choose each, and where to start from wherever you are. Services (edition bumped) now points to it.
+- The four client case studies name how each engagement ran and carry two to four highlight facts.
 - 1NEON help lists the Custom software (`APP`) and Modernization (`MOD`) project templates, and says what a suspended account can do and how to ask for it back.
 
 ### Changed
