@@ -15,19 +15,15 @@ related: [standards-ai-quality, standards-development, standards-security-and-da
 
 # How neon1 uses AI
 
-I write and publish under my own name, and I make the decisions: what neon1 says, how its systems are built, and what ships. AI is part of how I work. It helps me research, polish, review, and build faster.
+AI is part of how neon1 works: research, polish, review, and building. Pradeep Tathineni makes the decisions: what neon1 says, how its systems are built, and what ships.
 
-## Where the work comes from
+## Writing and research
 
-Everything neon1 publishes, code and writing, builds on years of my own work: what I've learned and checked, the curricula I wrote, the guides and documentation I built, and constant study. AI now helps me revise, polish, and supplement it before and while I share it.
-
-AI is my main tool for broad research, current and historical, and I check facts, figures, and sources against the original before I use them. It also reviews my content and polishes it to keep a clean, consistent voice and a short length. That last part matters to me. I tend to overwrite, whether it's a blog post a few people read or a comment no one will, and I care enough that it shows. AI helps me say it in fewer words, so I don't waste your time.
-
-None of this plays down my part. The ideas are mine, and so are the hours of building, trying, and refining, and the work of getting something ready to share. I use AI the way I think it should be used: carefully, with limits and a person in charge, to get more out of what I already know. I say so plainly because I respect the work, the people who read it, and the places it appears.
+neon1's published code and writing start from Pradeep's own work and notes. AI helps research, revise, and shorten it. Facts, figures, and sources are checked against the original before use.
 
 ## Building
 
-AI does much of the writing and checking of code, under direction. The architecture, the structure, the standards, and the release decisions stay with a person. Automated tests and scans run on every change. Before a production release, the changes are checked on desktop and on a phone, the paths clients rely on are tried, and a checklist is logged. Nothing reaches production without my approval.
+AI does much of the writing and checking of code, under direction. The architecture, the structure, the standards, and the release decisions stay with a person. Automated tests and scans run on every change. Before a production release, the changes are checked on desktop and on a phone, the paths clients rely on are tried, and a checklist is logged. Nothing reaches production without Pradeep's approval.
 
 The [AI quality and oversight](../standards/ai-quality.md) standard sets how AI is tested and where a person stays in charge. AI tools change quickly, so this page describes the practice, not the products.
 

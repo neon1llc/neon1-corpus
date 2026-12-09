@@ -37,12 +37,12 @@ neon1 uses cloud and AI software, infrastructure, and connected devices where th
 
 Moving everything to the cloud, or to an AI model, is never the default answer.
 
-## Values, as behavior
+## How neon1 decides
 
 - **Understand first.** neon1 learns the goal, the systems, and the constraints before proposing anything.
 - **Simplicity.** neon1 picks the option with the smallest ongoing burden that still meets the need.
-- **Quality.** The result works, can be recovered when it breaks, and you can run it.
-- **Transparency.** Scope, price, evidence, and limits are clear before work starts.
+- **Recoverable.** The result works, can be recovered when it breaks, and you can run it.
+- **In writing.** Scope, price, evidence, and limits are set before work starts.
 - **Your independence.** You own your accounts and billing. You get the docs, the exports, and a clean way out.
 - **Reuse before building.** Existing tools and open-source software come first. neon1 builds only the part nothing else covers.
 
@@ -56,7 +56,7 @@ Some work is best done with a specialist alongside. [When someone else fits bett
 
 ## Community help
 
-Paid work is paid. Separately, neon1 sets aside a little time each month for community help, at its discretion. It's a habit, not a claim to be a nonprofit.
+Separately from paid work, neon1 sets aside a little time each month for community help, at its discretion.
 
 ## Products
 

@@ -18,7 +18,7 @@ related: [company-charter, standards-discovery-and-delivery]
 
 ## Begin with the work
 
-The person who does the task shows neon1 the last real example, and neon1 notes how often it happens, what goes wrong, and the workaround. A request for "AI" sometimes needs a clearer form or a shared folder, and that's a fine answer.
+The person who does the task shows neon1 the last real example, and neon1 notes how often it happens, what goes wrong, and the workaround. A request for "AI" sometimes needs a clearer form or a shared folder.
 
 ## Leave ownership with you
 

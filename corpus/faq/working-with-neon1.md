@@ -42,7 +42,7 @@ What you approve in a [proposal](../examples/proposal.md) is what we both agree 
 
 ## Do you use AI?
 
-Yes. It speeds up research, writing polish, review, and building, under direction. Pradeep makes the decisions, approves every release, and answers for the result. [How neon1 uses AI](../policies/ai-use.md) has the detail.
+Yes. It speeds up research, writing polish, review, and building, under direction. Pradeep makes the decisions and approves every release. [How neon1 uses AI](../policies/ai-use.md) has the detail.
 
 ## What if something urgent comes up?
 
@@ -62,6 +62,6 @@ Yes, informational awareness sessions for groups, from parents and teachers to e
 
 ## What if a project needs a specialist?
 
-When a project needs a licensed installer, an independent auditor, or a penetration tester, neon1 brings in a vetted one and writes their role into the proposal.
+When a project needs a licensed installer, an independent auditor, or a penetration tester, the proposal names one and their role.
 
 neon1 covers custom software, workflow automation, cloud, DevOps, and AI, modernization, networks, connected devices, and IoT, security readiness and awareness, and general tech support. neon1 gets you ready for a review, and the reviewer makes the call. neon1 works with your lawyer, accountant, or auditor on the technical side, and takes on personal or health data once the right agreements and insurance are in place. What neon1 publishes is general information, and a professional decides what applies to you.

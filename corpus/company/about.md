@@ -22,6 +22,6 @@ Through neon1 I've [migrated a two-site business to AWS](../case-studies/two-off
 
 I was consulting independently before I formed the LLC to give the practice a name. neon1 began with [work with a local school community](../case-studies/where-neon1-started.md) and free help for people I already knew.
 
-What I publish builds on years of my own work, and AI now helps me research, polish, and review it. I make the decisions and approve every release. [How neon1 uses AI](../policies/ai-use.md) has the detail.
+AI helps me research, polish, and review what I publish. I make the decisions and approve every release. [How neon1 uses AI](../policies/ai-use.md) has the detail.
 
-neon1 takes a few clients at a time. When a project needs a specialty, the proposal brings in a vetted specialist and defines their role. See [hours and coverage](../faq/working-with-neon1.md), then [contact neon1](../engagement/contact.md).
+neon1 takes a few clients at a time. When a project needs a specialty, the proposal names a specialist and their role. See [hours and coverage](../faq/working-with-neon1.md), then [contact neon1](../engagement/contact.md).

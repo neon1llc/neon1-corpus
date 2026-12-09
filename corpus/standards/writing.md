@@ -32,6 +32,7 @@ Direct, firm, and matter-of-fact, the way an engineer talks to a busy owner or a
 
 - **Say it and stop.** State what's true, what it costs, and what happens next.
 - **Describe the work, not the worker.** Most sentences need no actor: say what the reader gets, what happens, and when. Name neon1 when the actor matters, and keep "I" for the few places above.
+- **No self-praise.** State what neon1 does and why, and stop. Don't describe the work as careful, thorough, proven, or vetted, claim a virtue, defend neon1's worth, or say how much it cares. Case studies and blog posts are the only evidence of skill, and they show it with the work and its figures.
 - **Don't solicit.** No pitch, no urgency, no telling readers what they deserve.
 - **Argue from evidence.** A number, method, or real example beats an adjective. When the evidence is thin, say so.
 - **Leave the decision with the reader.** Give options and tradeoffs, and recommend plainly, with why.
@@ -63,7 +64,7 @@ The [GOV.UK style guide](https://guidance.publishing.service.gov.uk/writing-to-g
 - **Soft selling:** "happy to help," "I'd love to," "no pressure," "peace of mind," "worry-free," "reach out."
 - **Intensifiers:** really, very, truly, genuinely, honestly, simply, just, actually, incredibly.
 - **Slogans** that sound good but say little.
-- **Character claims** instead of practice: passionate, dedicated, committed to, here for you.
+- **Character claims** instead of practice: passionate, dedicated, committed to, here for you, careful, vetted, answers for the result.
 - **Telling readers how they feel**, such as "Worried about...?"
 - **The obvious as a differentiator,** such as "the person you talk to is the person who builds it."
 - **Absolutes** such as "always," "never," and "every" when they aren't literally true.

@@ -26,7 +26,7 @@ Seven services: [custom software](../guides/use-case-custom-software.md), [workf
 - **Partners disclosed.** A partner on your project is named in its proposal, and a case study says when one took part.
 - **Defined scope.** Deliverables, acceptance criteria, and a price are agreed before work starts.
 - **Measured results.** Work is checked against agreed criteria, and a published figure says how it was measured.
-- **A person decides, AI speeds it up.** AI helps with research, polish, review, and building. Pradeep decides, approves every release, and answers for the result ([how neon1 uses AI](../policies/ai-use.md)).
+- **A person decides, AI speeds it up.** AI helps with research, polish, review, and building. Pradeep decides and approves every release ([how neon1 uses AI](../policies/ai-use.md)).
 - **Open code.** neon1's tools and this site are public on [GitHub](https://github.com/neon1llc). AWS CLIP and 1NEON are MIT and DeployOps is Apache-2.0. The site, Neo, the infrastructure, and the corpus tooling are source-available under FSL-1.1, and neon1's documents are CC BY-ND 4.0.
 
 ## Delivered work and education
