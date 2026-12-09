@@ -9,7 +9,7 @@ origin: "neon1-site src/app/public/index.html#why"
 status: adopted
 updated: 2026-12-09
 created: 2025-09-07
-edition: "2.14"
+edition: "2.15"
 ---
 
 # About neon1

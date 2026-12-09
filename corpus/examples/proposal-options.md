@@ -6,7 +6,7 @@ type: example
 status: adopted
 updated: 2026-12-09
 created: 2026-11-11
-edition: "4.1"
+edition: "4.2"
 consumers: [knowledge, ai]
 pdf: true
 featured: true

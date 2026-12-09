@@ -8,7 +8,7 @@ pdf: false
 status: adopted
 updated: 2026-12-09
 created: 2026-11-08
-edition: "3.12"
+edition: "3.13"
 ---
 
 # Neo, the chat on neon1.tech

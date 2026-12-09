@@ -8,7 +8,7 @@ updated: 2026-12-09
 created: 2025-08-12
 consumers: [ai]
 pdf: true
-edition: "1.8"
+edition: "1.9"
 order: 12
 origin: "neon1's internal handbook, technology decisions"
 related: [forms-tool-decision, standards-security-and-data, standards-reliability-and-recovery]

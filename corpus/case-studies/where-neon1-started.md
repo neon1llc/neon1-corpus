@@ -11,7 +11,7 @@ role: "Before neon1"
 when: "2025"
 updated: 2026-12-09
 created: 2025-09-22
-edition: "2.0"
+edition: "2.1"
 consumers: [chat, knowledge, ai]
 pdf: true
 key: community

@@ -6,7 +6,7 @@ type: page
 status: adopted
 updated: 2026-12-09
 created: 2025-08-05
-edition: "1.10"
+edition: "1.11"
 consumers: [ai]
 pdf: true
 origin: "neon1's internal glossary, extended with the terms the standards use"

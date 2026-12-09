@@ -8,7 +8,7 @@ updated: 2026-12-09
 created: 2025-07-28
 consumers: [ai]
 pdf: true
-edition: "2.6"
+edition: "2.7"
 origin: "neon1's internal handbook, charter (public parts)"
 related: [company-mission, standards-operating-principles, company-about, company-names, services]
 ---

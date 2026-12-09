@@ -6,7 +6,7 @@ type: example
 status: adopted
 updated: 2026-12-09
 created: 2025-09-16
-edition: "2.1"
+edition: "2.2"
 consumers: [knowledge, ai]
 pdf: true
 example_of: templates-proposal

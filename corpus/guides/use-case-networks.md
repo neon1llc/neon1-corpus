@@ -6,7 +6,7 @@ type: guide
 status: adopted
 updated: 2026-12-09
 created: 2025-09-10
-edition: "1.5"
+edition: "1.6"
 consumers: [chat, knowledge, ai]
 pdf: true
 audience: "Businesses with sites, devices, or cameras to connect, and households that want their network built properly"

@@ -11,7 +11,7 @@ role: "As neon1, my first business client"
 when: "2025"
 updated: 2026-12-09
 created: 2025-09-22
-edition: "2.2"
+edition: "2.3"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 key: business

@@ -6,7 +6,7 @@ type: guide
 status: adopted
 updated: 2026-12-09
 created: 2025-09-10
-edition: "1.9"
+edition: "1.10"
 consumers: [knowledge, ai]
 pdf: true
 audience: "Anyone thinking about a project"

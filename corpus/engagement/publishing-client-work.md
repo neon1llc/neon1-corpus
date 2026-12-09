@@ -9,7 +9,7 @@ origin: "neon1 practice"
 status: adopted
 updated: 2026-12-09
 created: 2025-08-19
-edition: "2.0"
+edition: "2.1"
 ---
 
 # Publishing client work

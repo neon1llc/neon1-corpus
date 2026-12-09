@@ -6,7 +6,7 @@ type: page
 status: adopted
 updated: 2026-12-09
 created: 2026-11-13
-edition: "1.15"
+edition: "1.16"
 consumers: [knowledge, chat, ai]
 pdf: true
 featured: true

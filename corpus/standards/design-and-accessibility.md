@@ -8,7 +8,7 @@ updated: 2026-12-09
 created: 2025-08-26
 consumers: [ai]
 pdf: true
-edition: "2.3"
+edition: "2.4"
 order: 11
 origin: "neon1's internal handbook, brand and client trust (website behavior), extended"
 related: [standards-development, policy-accessibility]

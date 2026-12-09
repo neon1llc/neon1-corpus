@@ -6,7 +6,7 @@ type: guide
 status: adopted
 updated: 2026-12-09
 created: 2025-09-10
-edition: "2.5"
+edition: "2.6"
 consumers: [chat, knowledge, ai]
 pdf: true
 audience: "Businesses and organizations whose systems need to work together, and the people who run them"

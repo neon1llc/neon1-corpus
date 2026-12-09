@@ -9,7 +9,7 @@ origin: "neon1-site src/app/public/index.html#contact"
 status: adopted
 updated: 2026-12-09
 created: 2025-09-07
-edition: "1.16"
+edition: "1.17"
 ---
 
 # Contact

@@ -8,7 +8,7 @@ updated: 2026-12-09
 created: 2025-08-05
 consumers: [chat, knowledge, ai]
 pdf: true
-edition: "3.2"
+edition: "3.3"
 audience: "Business buyers, partners, and procurement offices that ask for a capability statement before talking"
 related: [company-mission, company-registration, company-contact, services, company-charter]
 ---

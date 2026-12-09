@@ -6,7 +6,7 @@ type: policy
 status: adopted
 updated: 2026-12-09
 created: 2026-11-09
-edition: "2.2"
+edition: "2.3"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/knowledge/policies/ai-use/"

@@ -9,7 +9,7 @@ origin: "neon1-chat, neon1-aws-infrastructure, neon1-1NEON, neon1-corpus, git hi
 status: adopted
 updated: 2026-12-09
 created: 2026-11-24
-edition: "1.1"
+edition: "1.2"
 related: [company-architecture, standards-technology-decisions]
 ---
 

@@ -9,7 +9,7 @@ created: 2025-09-16
 consumers: [knowledge, ai]
 pdf: true
 featured: true
-edition: "2.2"
+edition: "2.3"
 related: [policy-service-agreement, templates-proposal, examples-proposal-options, examples-proposal, forms-change-request, templates-care-plan, templates-business-associate-agreement]
 ---
 

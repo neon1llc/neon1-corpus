@@ -6,7 +6,7 @@ type: guide
 status: adopted
 updated: 2026-12-09
 created: 2026-11-15
-edition: "1.15"
+edition: "1.16"
 consumers: [knowledge, ai, portal]
 pdf: false
 audience: "Anyone with a project in mind who'd rather write it down first"

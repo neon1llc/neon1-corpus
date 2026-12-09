@@ -10,7 +10,7 @@ type: policy
 status: adopted
 updated: 2026-12-09
 created: 2026-11-12
-edition: "2.5"
+edition: "2.6"
 consumers: [site, chat, knowledge, ai, portal]
 pdf: true
 published: "https://neon1.tech/1NEON/agreement"
@@ -20,7 +20,7 @@ origin: neon1-1NEON packages/domain/src/agreement.ts
 
 # Service agreement
 
-Edition 2.5
+Edition 2.6
 
 This agreement is between neon1 LLC, doing business as neon1 ("neon1"), 418 Broadway, Ste R, Albany, NY 12207, and the organization named where it is signed in 1NEON ("you"), at the legal name and mailing address recorded with the signature. It covers every project neon1 does for you while it is in effect.
 

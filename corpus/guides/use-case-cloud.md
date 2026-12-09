@@ -6,7 +6,7 @@ type: guide
 status: adopted
 updated: 2026-12-09
 created: 2025-09-10
-edition: "2.4"
+edition: "2.5"
 consumers: [chat, knowledge, ai]
 pdf: true
 audience: "Engineering leads, technical founders, and businesses running software in the cloud"

@@ -9,7 +9,7 @@ origin: "neon1-site src/app/public/index.html#faq"
 status: adopted
 updated: 2026-12-09
 created: 2026-11-07
-edition: "1.32"
+edition: "1.33"
 home:
   - "Can I start without a call?"
   - "How do you treat our data and accounts?"
