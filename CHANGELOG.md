@@ -27,6 +27,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 - Versioning and releases (edition 1.10): reworded copy and layout or styling polish are patches, and a minor release before v1.0.0 needs new capability, not just a new batch of work.
 
 ### Fixed
+- A diagram that scrolls sideways can be reached and scrolled from the keyboard.
 - Booking links go to calendly.com/book-neon1/initial. The old link stopped working.
 
 ## v0.54.1 - 2026-11-25
