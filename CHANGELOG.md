@@ -18,6 +18,10 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 - 1NEON guide: Home's cards and charts, a project's views with Updates, and the Board inside Projects. The project role reads Engineer, and the capability statement calls me a cloud and AI engineer.
 - How neon1 is built (edition 1.11), How neon1.tech works (edition 1.17), Architecture decisions (edition 1.1), and Technology decisions (edition 1.8) describe neon1's own running costs and limits without dollar amounts.
 - About and the capability statement add recent AI evaluation and operations work, and the capability statement lists the University of Texas AI and machine learning program.
+- How neon1.tech works describes the current home page, and Neo's directives and the charter name the seven services.
+- Why I started neon1 lists the current services.
+- Security awareness follows the other service pages' layout, under that name.
+- On-site work reads "within 30 miles of Queens, NY" on every page that says it.
 - Versioning and releases (edition 1.10): reworded copy and layout or styling polish are patches, and a minor release before v1.0.0 needs new capability, not just a new batch of work.
 
 ### Fixed

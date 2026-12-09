@@ -4,11 +4,11 @@ title: Charter
 summary: What neon1 is for, who it works with, the values it works by, and what it leaves to others.
 type: page
 status: adopted
-updated: 2026-11-24
+updated: 2026-12-09
 created: 2025-07-28
 consumers: [ai]
 pdf: true
-edition: "2.5"
+edition: "2.6"
 origin: "neon1's internal handbook, charter (public parts)"
 related: [company-mission, standards-operating-principles, company-about, company-names, services]
 ---
@@ -48,7 +48,7 @@ Moving everything to the cloud, or to an AI model, is never the default answer.
 
 ## Who I work with
 
-Businesses, technical teams, and individuals with a defined goal, described by their situation rather than their size. [Customers](../standards/customers.md) has the detail, and [services](../engagement/index.md) lists the four kinds of work. Larger organizations get one focused piece of work, inside their own security, procurement, and change processes.
+Businesses, technical teams, and individuals with a defined goal, described by their situation rather than their size. [Customers](../standards/customers.md) has the detail, and [services](../engagement/index.md) lists the seven services. Larger organizations get one focused piece of work, inside their own security, procurement, and change processes.
 
 ## Who I bring in
 

@@ -1,28 +1,29 @@
 ---
 id: guides-use-case-security-awareness
-title: "Security awareness sessions"
+title: "Security awareness"
 summary: "How an informational security awareness session for a team or group runs, and what people leave able to do."
 type: guide
 status: adopted
-updated: 2026-11-20
+updated: 2026-12-09
 created: 2025-09-10
-edition: "2.2"
+edition: "2.3"
 consumers: [knowledge, ai]
 pdf: true
 audience: "Teams, organizations, and families"
 related: [services, guides-use-case-security-readiness, guides-password-manager-for-family, standards-security-and-data]
 ---
 
-> [!note] A typical pattern, not a client story
-> For real projects, see the [case studies](https://neon1.tech/knowledge/#case-studies).
+# Security awareness
 
-# Security awareness sessions
+## When it's worth doing
 
-## The situation
+- A fake invoice, text, or support call nearly worked.
+- A busy season is coming, or a wider security project is under way.
+- A team, school, or family wants habits they can use the same day.
 
-A group wants practical security habits: after a near-miss with a fake invoice or support call, before a busy season, or alongside a wider security project. The sessions are informational and hands-on, not certified training.
+The sessions are informational and hands-on, not certified training.
 
-## How it usually goes
+## How a session runs
 
 1. **A short conversation first** about who's in the room, which devices and accounts matter most, and anything that has already happened.
 2. **One session, about an hour,** built around real examples: phishing emails and texts, fake support calls, payment fraud, password reuse, and data brokers.

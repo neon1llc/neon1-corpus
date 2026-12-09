@@ -4,7 +4,7 @@ title: "General tech support"
 summary: "Help with the computers, phones, accounts, Wi-Fi, and smart-home devices a person, family, or small office runs on: what I help with and what you keep."
 type: guide
 status: adopted
-updated: 2026-12-08
+updated: 2026-12-09
 created: 2026-12-08
 edition: "1.0"
 consumers: [chat, knowledge, ai]
@@ -33,7 +33,7 @@ related: [services, guides-password-manager-for-family, guides-backups-you-can-t
 
 ## How it works
 
-Remote by default, or on site within about 30 miles of Queens, NY. When you can do it yourself, I show you how. Bigger needs, such as a new network or cameras, become a [networks project](use-case-networks.md).
+Remote by default, or on site within 30 miles of Queens, NY. When you can do it yourself, I show you how. Bigger needs, such as a new network or cameras, become a [networks project](use-case-networks.md).
 
 ## What you keep
 

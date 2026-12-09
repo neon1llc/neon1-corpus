@@ -7,7 +7,7 @@ consumers: [site, chat, knowledge, ai, portal]
 pdf: false
 origin: "neon1-site src/app/public/index.html#contact"
 status: adopted
-updated: 2026-11-28
+updated: 2026-12-09
 created: 2025-09-07
 edition: "1.16"
 ---
@@ -24,7 +24,7 @@ edition: "1.16"
 
 ## What to expect
 
-- **Where:** remote across the US, or on site within about 30 miles of Queens, NY. Outside the US, ask.
+- **Where:** remote across the US, or on site within 30 miles of Queens, NY. Outside the US, ask.
 - **When:** Monday to Thursday 6pm to 9pm, Friday 6pm to 8pm, and weekends 8am to 8pm, Eastern time.
 - **Size:** a week or two up to about six weeks for one piece of work. Larger efforts split into phases, each with its own scope, price, and handover, approved before it starts. A few clients at a time.
 - **First call:** free, 30 minutes, about your needs. Options come afterward, in writing. [What to bring](../guides/first-call.md).

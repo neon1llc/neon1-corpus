@@ -9,9 +9,9 @@ short:
 type: post
 topic: whats-and-whys
 status: adopted
-updated: 2026-11-24
+updated: 2026-12-09
 created: 2026-11-15
-edition: "1.9"
+edition: "1.10"
 consumers: [blog, ai]
 pdf: false
 audience: "Anyone deciding whether neon1 is worth a conversation"
@@ -24,11 +24,11 @@ The hard part of most technology work is rarely one system. It's the place where
 
 I'm Pradeep. For more than eight years I've built and run cloud systems as an engineer, and the work I've learned the most from sat across those boundaries: integrations, migrations, AI that has to be measured, and networks that carry real equipment. neon1 is how I take that work on directly, for businesses, technical teams, and individuals.
 
-I take on [four kinds of work](../engagement/index.md): workflow automation, cloud and AI engineering, networks, devices, and connected systems, and security readiness. I work remotely across the US, and on site within about 30 miles of Queens. Outside the US, ask.
+My [services](../engagement/index.md) run from custom software, workflow automation, and cloud and AI engineering to modernization, networks and connected devices, security readiness, and general tech support. I work remotely across the US, and on site within 30 miles of Queens. Outside the US, ask.
 
 Every project runs through [five steps](../engagement/process.md): listen, propose, decide, build, and hand over. I learn how the work gets done today, including what your own team already knows better than I do, before I suggest anything. Then you get one recommendation, or options when there's a real choice, and you decide. Sometimes the right option is a setting, a cleanup, or leaving something alone. When we're done, you have the documentation and the accounts, and everything stays yours.
 
-This blog will carry about one post a week: answers to questions clients ask, like [what a federal security rule means for a tax office](tax-preparers-are-financial-institutions.md), why I run neon1 the way I do, and what building neon1 in the open has taught me.
+This blog carries answers to questions clients ask, like [what a federal security rule means for a tax office](tax-preparers-are-financial-institutions.md), why I run neon1 the way I do, and what building neon1 in the open has taught me.
 
 ## Starting is now free
 
@@ -40,4 +40,4 @@ The account holds up to 3 projects. Inviting your team, approvals, and billing o
 
 - [How 1NEON accounts work](../guides/free-accounts.md), neon1: what a free 1NEON account holds and how it becomes a client account.
 - [How a project runs](../engagement/process.md), neon1: the five steps.
-- [Services](../engagement/index.md), neon1: the four kinds of work and their usual costs.
+- [Services](../engagement/index.md), neon1: the seven services and the ways to engage.
