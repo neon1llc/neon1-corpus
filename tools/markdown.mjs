@@ -50,7 +50,7 @@ function diagram(source) {
   const w = svg.match(/<svg[^>]* width="(\d+)"/)?.[1]
   const h = svg.match(/<svg[^>]* height="(\d+)"/)?.[1]
   const size = w && h ? ` width="${w}" height="${h}"` : ""
-  return `<figure class="diagram"><div class="diagram-scroll"><img src="${DIAGRAM_BASE}${key}.svg"${size} alt="${attr(diagramAlt(source))}" loading="lazy" decoding="async"></div>` +
+  return `<figure class="diagram"><div class="diagram-scroll" tabindex="0" role="group" aria-label="Diagram"><img src="${DIAGRAM_BASE}${key}.svg"${size} alt="${attr(diagramAlt(source))}" loading="lazy" decoding="async"></div>` +
     `<p class="diagram-open"><a href="${DIAGRAM_BASE}${key}.svg">Open full size</a></p></figure>`
 }
 
