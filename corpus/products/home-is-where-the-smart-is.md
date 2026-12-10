@@ -23,7 +23,7 @@ related: [guides-password-manager-for-family, guides-backups-you-can-trust, prod
 - **What's in it:** twelve chapters: a map of the household's tech, a family password manager, backups, the router and Wi-Fi, devices and updates, kids' devices, helping aging parents, the smart home, credit freezes and bank alerts, buying and retiring devices, emergencies and digital legacy, and what to do when something goes wrong.
 - **Fill-in sheets:** a household tech sheet, a device inventory, an emergency card, and an account recovery sheet. None of them holds passwords.
 - **Checkups:** a yearly checkup, a new device checklist, and a checklist for visiting parents.
-- **Licenses:** written material under CC BY-SA 4.0, code under MIT, and the names reserved.
+- **Licenses:** code under MIT, written material under CC BY-SA 4.0, and the names reserved.
 
 ## Current limits
 

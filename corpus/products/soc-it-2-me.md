@@ -23,7 +23,7 @@ related: [product-phish-out-of-water, product-ready-secure-go, services]
 - **Who it's for:** founders, operators, and the person who just became "the security owner" at a software or services company, plus trainers who want material to teach from.
 - **What's in it:** eight modules, each with an exercise on your own company. A map of 44 starter controls with owners, frequency, and evidence, tied to the SOC 2 Trust Services Criteria and ISO/IEC 27001:2022. Evidence checklists by area, templates for risk, access, vendor, and incident work, a 90-day plan, and a workshop guide.
 - **Next to Ready, Secure, Go:** [Ready, Secure, Go](ready-secure-go.md) explains what SOC 2 is. This course is the hands-on part: the work, the forms, and the evidence.
-- **Licenses:** written material under CC BY-SA 4.0, code under MIT, and the names reserved.
+- **Licenses:** code under MIT, written material under CC BY-SA 4.0, and the names reserved.
 
 ## Current limits
 
