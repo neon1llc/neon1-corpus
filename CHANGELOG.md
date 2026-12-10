@@ -11,6 +11,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 - 1NEON help lists the Custom software (`APP`) and Modernization (`MOD`) project templates, and says what a suspended account can do and how to ask for it back.
 
 ### Changed
+- The 1NEON overview, people and account, and projects guides, and the family password manager guide, set parallel facts and ordered steps as lists.
 - History is now titled Saga, and About, How this site works, and the free-work case study link it by that name. About has a stronger summary and says a better-suited third party is named and can be sourced and vetted.
 - History (edition 1.1) gives the year with every date and states the free projects of 2024 and 2025 in one line.
 - About (edition 2.14) ends its origin paragraph at the facts. Why I started neon1 (edition 1.11) and DeployOps (edition 1.12) name the services as the Services page does.
