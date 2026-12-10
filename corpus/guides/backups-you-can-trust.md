@@ -32,9 +32,10 @@ Next to each, note how much recent work you could lose (an hour, a day, a week) 
 
 ## The 3-2-1 idea
 
-- **3 copies** of anything important: the original plus two backups.
-- **2 different kinds of storage**, such as a cloud service and an external drive.
-- **1 copy away from the building**, so a fire or theft doesn't take everything.
+> [!figures]
+> - **3** copies of anything important: the original plus two backups
+> - **2** kinds of storage, such as a cloud service and an external drive
+> - **1** copy away from the building, so a fire or theft doesn't take everything
 
 Keep at least one copy ransomware can't reach: an unplugged drive, or a cloud backup whose version history can't be quickly deleted.
 

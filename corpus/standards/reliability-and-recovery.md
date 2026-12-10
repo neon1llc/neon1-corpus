@@ -24,7 +24,13 @@ A service profile names the task that matters, operating hours, users, dependenc
 
 ## What a percentage costs
 
-In 30 days, 99% allows 7 hours 12 minutes of downtime, 99.5% allows 3 hours 36 minutes, 99.9% allows 43 minutes, and 99.99% allows 4 minutes. Someone unavailable until the weekend can't meet 99.9% for anything a human must fix, so I don't sell targets the coverage can't back.
+> [!bars] Downtime a target allows in 30 days
+> - **7 h 12 min** 99%
+> - **3 h 36 min** 99.5%
+> - **43 min** 99.9%
+> - **4 min** 99.99%
+
+Someone unavailable until the weekend can't meet 99.9% for anything a human must fix, so I don't sell targets the coverage can't back.
 
 ## Setting a target together
 

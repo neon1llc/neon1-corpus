@@ -66,6 +66,18 @@ These are made up, for a building-supply yard.
 
 ## How long it lasts
 
+```mermaid
+%% alt: Timeline of a free account that nobody changes. A reminder at 7 days, another at 14, a final notice at 21, and deletion at 30 days, unless you keep it 30 more days from Home.
+flowchart LR
+  r["7 and 14 days<br/>reminders"]:::step --> f["21 days<br/>final notice"]:::warn --> d["30 days<br/>deleted"]:::gone
+  f -.->|"Keep it 30 more days"| k["Kept 30<br/>more days"]:::keep
+
+  classDef step fill:#e8f5ea,stroke:#246f38,color:#123d1b
+  classDef warn fill:#fff1e3,stroke:#e07b14,color:#4a2700
+  classDef gone fill:#ffffff,stroke:#16201a,stroke-width:1.5px,color:#16201a
+  classDef keep fill:#ffffff,stroke:#246f38,stroke-dasharray:4 3,color:#123d1b
+```
+
 Home shows the date your account is kept until. If nothing changes, you get reminders at 7 and 14 days, a final notice at 21, and at 30 days the account and what's in it are deleted. **Keep it 30 more days** on Home (once) if you need more time, and **Download a copy** any time. While an outline is unfinished and nothing is waiting for me, you also get outline tips by email about 3 and 7 days after your last change. Turn them off under Outline tips in your profile's Notifications.
 
 Section 3 of the [terms of use](https://neon1.tech/1NEON/terms) covers these accounts, and the [privacy and data policy](https://neon1.tech/1NEON/privacy) covers what sign-up collects, including Cloudflare's invisible check that you're a person. I don't add you to a mailing list.
