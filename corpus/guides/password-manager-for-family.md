@@ -8,9 +8,9 @@ short:
   - "Move email, banking, and the phone carrier first, and the rest over the following weeks. [Recovery by product](#recovery-by-product)."
 type: guide
 status: adopted
-updated: 2026-11-20
+updated: 2026-12-09
 created: 2025-09-10
-edition: "1.8"
+edition: "1.9"
 consumers: [knowledge, ai]
 pdf: true
 audience: "Families and households"
@@ -42,7 +42,13 @@ Choose a well-known manager with family sharing and apps for all your devices, i
 
 Start with email, banking, and the phone carrier, the accounts that can reset everything else. For each, sign in with the old password, let the manager generate and save a new one, and turn on two-step sign-in. Do the rest over the following weeks as each account comes up.
 
-For older relatives, start with one device, show it, let them do it, and leave a one-page printed guide: open the manager, find a password, fill it in. Set up a trusted contact or family recovery feature if your product has one.
+For older relatives:
+
+1. Start with one device.
+2. Show them how to use the manager, then let them do it.
+3. Leave a one-page printed guide: open the manager, find a password, fill it in.
+
+Set up a trusted contact or family recovery feature if your product has one.
 
 ## Recovery by product
 
