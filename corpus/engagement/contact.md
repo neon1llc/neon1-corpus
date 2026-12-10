@@ -12,7 +12,7 @@ created: 2025-09-07
 edition: "1.16"
 landing_fit:
   - "availability: Weekday evenings (6pm to 9pm, Friday to 8pm) \\ Weekends (8am to 8pm) \\ Eastern time \\ By appointment"
-  - "where: Remote across the US \\ On site within 30 miles of Queens, NY \\ Outside the US (ask)"
+  - "where: Remote across the US \\ On site by arrangement \\ Outside the US (ask)"
   - "size: [A week or two up to six weeks](/knowledge/engagement/services/) \\ A few clients at a time"
   - "first call: Free, 30 minutes \\ Your needs and whether I fit"
   - "then: A written proposal you approve before work starts \\ [Ways to engage](/knowledge/engagement/ways-to-engage/) \\ [How a project runs](/knowledge/engagement/process/) \\ [Questions](/knowledge/faq/working-with-neon1/)"
@@ -30,7 +30,7 @@ landing_fit:
 
 ## What to expect
 
-- **Where:** remote across the US, or on site within 30 miles of Queens, NY. Outside the US, ask.
+- **Where:** remote across the US, or on site by arrangement. Outside the US, ask.
 - **When:** Monday to Thursday 6pm to 9pm, Friday 6pm to 8pm, and weekends 8am to 8pm, Eastern time.
 - **Size:** a week or two up to about six weeks for one piece of work. Larger efforts split into phases, each with its own scope, price, and handover, approved before it starts. A few clients at a time.
 - **First call:** free, 30 minutes, about your needs. Options come afterward, in writing. [What to bring](../guides/first-call.md).

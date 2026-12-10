@@ -22,7 +22,7 @@ home:
 
 ## Do you come on site?
 
-Yes, within 30 miles of Queens, NY. Otherwise I work remotely across the US, or on your network through a connection I remove when the job's done. Outside the US, ask.
+Yes, by arrangement. Otherwise I work remotely across the US, or on your network through a connection I remove when the job's done. Outside the US, ask.
 
 ## When do you work?
 

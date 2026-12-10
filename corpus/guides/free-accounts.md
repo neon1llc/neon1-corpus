@@ -27,7 +27,7 @@ related: [product-1neon, faq-working-with-neon1, policy-terms, policy-privacy]
 4. **We talk,** if you like. Message me in the chat (the round Neo button, then **neon1**), or book a call from **Next step**. [Contact](../engagement/contact.md) has other ways and when I'm available. Options come afterward, in writing.
 5. **If it fits,** we agree on the work and your account becomes a client account. Everything you wrote stays, and the outline becomes the plan.
 
-I work remotely across the US, and on site within 30 miles of Queens, NY. Outside the US, ask.
+I work remotely across the US, and on site by arrangement. Outside the US, ask.
 
 ## What to write
 

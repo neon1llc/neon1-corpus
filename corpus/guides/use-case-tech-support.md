@@ -21,7 +21,7 @@ card_when:
   - "A family member or colleague needs patient help with their own devices."
 card_facts:
   - "You get: The fix or the setup, recovery details and backups checked, and a short note of what changed. When you can do it yourself, I show you how."
-  - "Where: Remote by default, or on site within 30 miles of Queens, NY. Bigger needs, such as a new network or cameras, become a networks project."
+  - "Where: Remote by default, or on site by arrangement. Bigger needs, such as a new network or cameras, become a networks project."
 card_related: "[Home technology and account security](/knowledge/case-studies/cameras-to-grandmas-email/) and the [household tech handbook](/#products)."
 card_cta: "Ask for help"
 ---
@@ -46,7 +46,7 @@ card_cta: "Ask for help"
 
 ## How it works
 
-Remote by default, or on site within 30 miles of Queens, NY. When you can do it yourself, I show you how. Bigger needs, such as a new network or cameras, become a [networks project](use-case-networks.md).
+Remote by default, or on site by arrangement. When you can do it yourself, I show you how. Bigger needs, such as a new network or cameras, become a [networks project](use-case-networks.md).
 
 ## What you keep
 

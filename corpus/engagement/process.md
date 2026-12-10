@@ -1,7 +1,7 @@
 ---
 id: company-process
 title: How a project runs
-summary: "Listen, propose, decide, build, and hand over."
+summary: "How a neon1 project runs, step by step: listen, propose, decide, build, and hand over."
 type: page
 consumers: [site, chat, knowledge, ai, portal]
 pdf: true

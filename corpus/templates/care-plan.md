@@ -1,7 +1,7 @@
 ---
 id: templates-care-plan
 title: Care plan
-summary: "The monthly agreement for ongoing care after a project: what's looked after, what's included each month, how fast I respond, what it costs, and how it ends."
+summary: "The monthly agreement for care after a project: what's looked after, what each month includes, how fast I respond, what it costs, and how it ends."
 type: template
 status: adopted
 updated: 2026-11-15

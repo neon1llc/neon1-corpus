@@ -1,7 +1,7 @@
 ---
 id: guides-use-case-networks
 title: "Networks, connected devices, and IoT"
-summary: "Designing and integrating networks, devices, and connected environments: when it's worth doing, what I deliver, and how I work with installers and licensed trades."
+summary: "Designing and integrating networks, devices, and connected spaces: when it's worth doing, what I deliver, and how I work with installers and trades."
 type: guide
 status: adopted
 updated: 2026-12-09
