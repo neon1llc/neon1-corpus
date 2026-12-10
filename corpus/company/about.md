@@ -1,7 +1,7 @@
 ---
 id: company-about
 title: About neon1
-summary: "Who does the work, the experience behind it, and how the practice is set up."
+summary: "neon1 is Pradeep's independent engineering and technology consulting practice: the experience behind it, the work so far, and how to start."
 type: page
 consumers: [site, chat, knowledge, ai]
 pdf: false
@@ -9,12 +9,12 @@ origin: "neon1-site src/app/public/index.html#why"
 status: adopted
 updated: 2026-12-09
 created: 2025-09-07
-edition: "2.14"
+edition: "2.15"
 ---
 
 # About neon1
 
-I'm [Pradeep Tathineni](https://www.linkedin.com/in/pradeep-tathineni/), and neon1 is my independent engineering and technology consulting practice, formed in New York in July 2025 ([the state record](registration.md), and its [history](history.md) since).
+I'm [Pradeep Tathineni](https://www.linkedin.com/in/pradeep-tathineni/), and neon1 is my independent engineering and technology consulting practice, formed in New York in July 2025 ([the state record](registration.md), and its [saga](history.md) since).
 
 I've spent more than eight years as a cloud and DevOps engineer, mostly on AWS. I validated a data migration for a government science program, modernized applications and automated releases in financial services, hardened infrastructure for a national news organization, and built monitoring and reporting at a cybersecurity company. More recently, I evaluated autonomous coding agents for AI training and built AI operations tooling for output validation, model routing, and cost right-sizing on AWS.
 
@@ -24,4 +24,4 @@ I was consulting independently before I formed the LLC to give the practice a na
 
 What I publish builds on years of my own work, and AI now helps me research, polish, and review it. I make the decisions and approve every release. [How I work with AI](../policies/ai-use.md) has the detail.
 
-I take a few clients at a time. When a project needs a specialty, the proposal brings in a vetted specialist and defines their role. See [when I work and what I cover](../faq/working-with-neon1.md), then [contact me](../engagement/contact.md).
+I take a few clients at a time. When work calls for a better-suited third party, such as a contractor or specialist, I say so and can help source and vet the best options. See [when I work and what I cover](../faq/working-with-neon1.md), then [contact me](../engagement/contact.md).

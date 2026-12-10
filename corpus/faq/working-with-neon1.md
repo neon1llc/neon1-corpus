@@ -9,7 +9,7 @@ origin: "neon1-site src/app/public/index.html#faq"
 status: adopted
 updated: 2026-12-09
 created: 2026-11-07
-edition: "1.32"
+edition: "1.33"
 home:
   - "Can I start without a call?"
   - "How do you treat our data and accounts?"
@@ -62,6 +62,6 @@ Yes, informational awareness sessions for groups, from parents and teachers to e
 
 ## What if a project needs a specialist?
 
-When a project needs a licensed installer, an independent auditor, or a penetration tester, I bring in a vetted one and write their role into the proposal.
+When work calls for a better-suited third party, such as a licensed installer, an independent auditor, or a penetration tester, I say so and help source and vet the best options. Their role goes into the proposal.
 
 I cover custom software, workflow automation, cloud, DevOps, and AI, modernization, networks, connected devices, and IoT, security readiness and awareness, and general tech support. I get you ready for a review, and the reviewer makes the call. I work with your lawyer, accountant, or auditor on the technical side, and I take on personal or health data once the right agreements and insurance are in place. What I publish is general information, and a professional decides what applies to you.
