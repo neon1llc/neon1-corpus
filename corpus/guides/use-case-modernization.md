@@ -4,13 +4,26 @@ title: "Modernization"
 summary: "Greenfield, migrate, retrofit, upgrade, or repair: from a full redesign to a targeted fix, one approach or several."
 type: guide
 status: adopted
-updated: 2026-12-08
+updated: 2026-12-09
 created: 2026-11-26
 edition: "1.1"
-consumers: [chat, knowledge, ai]
+consumers: [site, chat, knowledge, ai]
 pdf: true
 audience: "Businesses and organizations running systems that are aging, fragile, costly, or hard to change"
 related: [services, guides-use-case-cloud, guides-use-case-custom-software, guides-use-case-networks, examples-proposal]
+card_order: 4
+card_key: modernization
+card_line: "From most to least involved: greenfield, migrate, retrofit, upgrade, or repair."
+card_when:
+  - "A server, application, or device is near the end of its support."
+  - "Running costs keep rising while the system does the same job."
+  - "One person knows how it works, and it isn't written down."
+  - "Something that used to work has stopped working properly."
+card_facts:
+  - "Five approaches: Greenfield: redesign as a new system. Migrate: move workloads to a new home. Retrofit: add new components. Upgrade: improve what's there. Repair: restore what's failing. One, or several together."
+  - "You get: An assessment of the current system, a plan where every step is checked and reversible, the work in your accounts, and updated documentation with before and after measures."
+card_related: "The [two-site server migration](/#case-migration)."
+card_cta: "Discuss a modernization project"
 ---
 
 # Modernization

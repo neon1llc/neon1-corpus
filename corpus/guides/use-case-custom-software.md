@@ -4,13 +4,26 @@ title: "Custom software"
 summary: "Web applications, portals, internal tools, APIs, and services built for a need off-the-shelf software doesn't meet: when it's worth building, what I deliver, and what you keep."
 type: guide
 status: adopted
-updated: 2026-11-26
+updated: 2026-12-09
 created: 2026-11-26
 edition: "1.0"
-consumers: [chat, knowledge, ai]
+consumers: [site, chat, knowledge, ai]
 pdf: true
 audience: "Businesses, teams, and individuals who need software that doesn't exist yet, or that has outgrown what they bought"
 related: [services, guides-use-case-workflows, guides-use-case-cloud, standards-technology-decisions, examples-proposal]
+card_order: 1
+card_key: software
+card_line: "Build the application, portal, tool, or API your work needs when no product fits."
+card_when:
+  - "No product does what the work needs, or the closest one needs constant workarounds."
+  - "Customers or staff need a portal, form, or dashboard tied to your data."
+  - "A spreadsheet or script runs something important and has outgrown its owner."
+  - "Another system needs an API that doesn't exist yet."
+card_facts:
+  - "You get: A short requirements and design record, the working application in your accounts with its code in your repository, tests against agreed criteria, and release, monitoring, and recovery steps."
+  - "Build only what's needed: A product, a configuration change, or an automation first, when it covers the need. When building is right, common and well-supported tools, so you or another developer can maintain it. You own the code, the accounts, and the data."
+card_related: "[Patient intake portal](/#case-dermatology) and [permission-aware document assistant](/#case-accounting)."
+card_cta: "Discuss a software project"
 ---
 
 # Custom software

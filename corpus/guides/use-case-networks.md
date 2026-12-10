@@ -4,13 +4,26 @@ title: "Networks, connected devices, and IoT"
 summary: "Designing and integrating networks, devices, and connected environments: when it's worth doing, what I deliver, and how I work with installers and licensed trades."
 type: guide
 status: adopted
-updated: 2026-12-08
+updated: 2026-12-09
 created: 2025-09-10
 edition: "1.5"
-consumers: [chat, knowledge, ai]
+consumers: [site, chat, knowledge, ai]
 pdf: true
 audience: "Businesses with sites, devices, or cameras to connect, and households that want their network built properly"
 related: [services, standards-security-and-data, standards-reliability-and-recovery, product-home-is-where-the-smart-is]
+card_order: 5
+card_key: networks
+card_line: "Design and integrate networks, devices, and connected environments, weighing reliability, security, and visibility."
+card_when:
+  - "A flat network carries point-of-sale, cameras, guests, staff, and smart devices and should be segmented."
+  - "A second location or remote staff need consistent design and secure access."
+  - "Sensors, IoT devices, cameras, or building systems need hardware and software integrated and monitored."
+  - "A home network or lab needs a higher standard, with local storage and private recording."
+card_facts:
+  - "You get: A network diagram, an asset inventory, the configuration with ownership and admin access recorded, access boundaries, recovery steps, and a maintenance schedule."
+  - "Who does what: I design and configure. A qualified installer handles cabling and physical installation, and a licensed installer handles electrical or alarm work, arranged per project around my design. A managed service provider pairs well for a help desk or on-call device management."
+card_related: "The separate device network in [operations integration and monitoring](/#case-business), and the site-to-site VPN in the [two-site server migration](/#case-migration)."
+card_cta: "Discuss a network project"
 ---
 
 # Networks, connected devices, and IoT

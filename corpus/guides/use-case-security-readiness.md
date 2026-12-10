@@ -4,13 +4,27 @@ title: "Security readiness"
 summary: "Assessing technical risk, strengthening controls, and preparing systems for a security review or audit: what I deliver, and how I work with auditors and specialists."
 type: guide
 status: adopted
-updated: 2026-11-23
+updated: 2026-12-09
 created: 2025-09-10
 edition: "1.4"
-consumers: [chat, knowledge, ai]
+consumers: [site, chat, knowledge, ai]
 pdf: true
 audience: "Organizations facing a security review, a customer requirement, or a risk they want closed"
 related: [services, standards-security-and-data, standards-reliability-and-recovery, product-ready-secure-go, product-soc-it-2-me, guides-do-you-need-a-baa]
+card_order: 6
+card_key: security
+card_title: "Security readiness and awareness"
+card_line: "Assess risks, strengthen controls, prepare for reviews and audits, and teach people of any age or audience to spot threats."
+card_when:
+  - "A customer or insurer sent a security questionnaire, and the answers need to be true."
+  - "A SOC 2, HIPAA, or PCI DSS review is coming, and controls or evidence aren't ready."
+  - "Access has grown loose, with shared accounts, missing MFA, unreviewed admin rights, or slow offboarding."
+  - "Backups exist, but a restore has never been tested."
+card_facts:
+  - "You get: Prioritized findings, a remediation plan, the changes made and verified, and evidence of the checks performed."
+  - "Around the review: I get you ready, and an independent auditor gives the opinion. A compliance platform such as Vanta, Drata, or Secureframe can carry ongoing evidence collection, and I help set one up. For a penetration test I bring in a specialist and turn the findings into fixes. I work with your lawyer on legal questions. Work with health information starts once a business associate agreement is signed. I also run practical security awareness sessions for groups."
+card_related: "[Security awareness sessions](/knowledge/case-studies/security-for-non-security-people/) and the [security guides](/#products)."
+card_cta: "Discuss a security review"
 ---
 
 # Security readiness
