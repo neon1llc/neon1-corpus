@@ -108,8 +108,9 @@ A project has one proposal, issued in numbered revisions:
 
 1. While neon1 shapes the options, the client can read the **draft** but not approve it.
 2. **Issue the proposal** to freeze and number a copy. The first 1NEON issued is 0039, so its first revision is **0039-r1**. Each option gets the revision plus a letter, such as **0039-r1-B**.
-3. Issue a later change of option, estimate, or scope as the next revision, 0039-r2.
-4. Earlier revisions stay readable, marked "Replaced by a later revision".
+3. A later change of option, estimate, or scope is issued as the next revision, 0039-r2.
+
+Earlier revisions stay readable, marked "Replaced by a later revision".
 
 **Read the proposal**, under the options (`/1NEON/o/{org}/projects/{KEY}/proposal`), shows discovery, goals, constraints and assumptions, every shared option with what's in and out, a cost table, and what each side will do. **Print or save as PDF** puts its ID and page number on every page. **Download Word** saves `neon1-{org}-proposal-0039-r1.docx`, and a marked-up copy uploaded to Files prompts "Is this a revision of Proposal 0039-r1?"
 
