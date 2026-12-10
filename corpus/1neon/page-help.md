@@ -36,7 +36,7 @@ Your starting point: what needs you, and what changed lately.
 - **Next step** `next-step-ask`: Outline a project, then ask for an assessment of up to three. Add a note, then send. You can edit or withdraw it until it goes.
 - **Needs you** `needs-you`: Things waiting on you: approvals, tasks, and files to send. Open one to act on it.
 - **Calendar** `coming-up`: Work due, milestones, targets, and your events. Choose a day to see or add. Past, Overdue, Upcoming, and Repeated open below.
-- **Projects at a glance** `glance`: Each project's stage, health, progress, late work, and what's next.
+- **Projects at a glance** `glance`: Each project's lane, health, progress, late work, and what's next.
 - **Finished per week** `weekly`: Items finished each week for the last eight weeks.
 - **Get to know 1NEON** `get-to-know`: A way to message me, a sample project, a walkthrough, the demo, and the FAQs. Hide it when you're done.
 - **Get started** `get-started`: A short setup checklist. It goes away when done.
@@ -53,19 +53,19 @@ Your starting point: what needs you, and what changed lately.
 
 Page: `projects`
 
-Every project, as a list, a board by stage, or a timeline.
+Every project, as a list, a board, or a timeline.
 
 - Switch between List, Board, and Timeline.
-- Search, filter by phase, or sort the list.
+- Search, filter by phase, or sort the list. Worst first puts off track, at risk, and late projects on top.
 - On the Board, editors and admins hold a card or use its Move to menu. Moving past Decide without an approved option asks for a reason.
 - Editors and admins start a New project, and archive or restore one from its row menu.
 
 ### Tour
 
 - **New project** `new-project`: A name and how you like to see the work.
-- **Your projects** `project-list`: Each row shows the stage, health, and target date.
-- **Stages** `board-column`: Columns run left to right, from the first call to care after handover.
-- **Projects** `board-card`: Hold a card to move it to another stage, or open it to see the work.
+- **Your projects** `project-list`: Each row shows the lane, health, and target date. A late target is red.
+- **Lanes** `board-column`: Columns run left to right, from the first call to care after handover.
+- **Projects** `board-card`: Hold a card to move it to another lane, or open it to see the work.
 
 ## Project
 
@@ -73,12 +73,12 @@ Page: `project`
 
 One project, seen the way you work. Overview says what it is and where it stands.
 
-- The NEON path under the name shows the phase and stage it's in. Tap a phase to open its work.
+- The NEON path under the name shows the phase and lane it's in. Tap a phase to open its work.
 - Pick how to look at it: Overview, Page to write together, Updates to talk it through, Board to move cards, or Timeline to plan by dates. Everyone sees the same work, and your pick is remembered.
 - Updates is the conversation: write to everyone on the project. Each person gets it by email and can reply to that email.
 - Start with Next step.
 - Once an option is approved, Kickoff lists what's still to settle. Each line opens the place to settle it.
-- Each NEON layer has its own help. Tap an item's title for its status, owner, due date, details, and comments.
+- Each NEON phase has its own help. Tap an item's title for its status, owner, due date, details, and comments.
 - Until a decision, Ready for Execute shows what's left to outline. Everything in it is optional.
 - Editors and admins post a status update under Updates, with the project's health.
 - A client admin names the decision maker under People.
@@ -96,7 +96,7 @@ One project, seen the way you work. Overview says what it is and where it stands
 - Pick how to look at it: Overview, Page, Updates, Board, or Timeline. Everyone sees the same work.
 - Updates is the conversation: write to everyone on the project. Each person gets it by email and can reply to that email.
 - Start with Next step.
-- Each NEON layer has its own help. Tap an item's title for its status, owner, due date, details, and comments.
+- Each NEON phase has its own help. Tap an item's title for its status, owner, due date, details, and comments.
 - Ready for Execute shows what's left to outline. Everything in it is optional.
 - Post a status update under Updates, with the project's health.
 
@@ -222,7 +222,7 @@ Page: `files`
 
 Every file shared in this organization.
 
-- Choose where to file before you upload: the organization, a project, or one of its layers.
+- Choose where to file before you upload: the organization, a project, or one of its phases.
 - Up to 100 MB each.
 - To write instead, open Pages with the pen at the top. A page can be saved here as a copy.
 - Move refiles a file. Whoever uploaded it, or an admin, can delete it.
@@ -234,7 +234,7 @@ Every file shared in this organization.
 
 ### On a free account
 
-- Choose where to file before you upload: the organization, a project, or one of its layers.
+- Choose where to file before you upload: the organization, a project, or one of its phases.
 - 10 files, 10 MB each and 50 MB in all.
 - Whoever uploaded a file, or an admin, can delete it.
 
@@ -247,9 +247,9 @@ Your organization: its details, agreement, data, workflows, and blueprints.
 - See your organization's details. Admins can change where it's based, its website, and its LinkedIn company page.
 - Read the service agreement and see your case study and client list choices.
 - Admins download a copy of everything under Your data.
-- Open Core, Established, or Full to see its lanes. Duplicate one to make a workflow of your own, then add, rename, reorder, limit, or hide its lanes.
+- Open Workflows and blueprints. Core, Established, and Full each say when to pick them and list their lanes. Duplicate one to make a workflow of your own, then add, rename, reorder, limit, or hide its lanes.
 - Choose the default workflow, and a different one for any project type.
-- Under Blueprints, pick a type in a workflow to see what each lane asks. Duplicate a blueprint to change its starters, add people with their roles, and set a target date in days after the start, then link it to a workflow of your own.
+- Under Blueprints, open a project type to see what each lane asks in the workflow shown. Duplicate a blueprint to change its starters, add people with their roles, and set a target date in days after the start, then link it to a workflow of your own.
 
 ### Tour
 
@@ -292,9 +292,10 @@ Chat, email, call or text, send a message, or book a call.
 
 Page: `all`
 
-Every client's projects on one read-only board.
+Every client's projects in one read-only view.
 
-- Switch between List and Board.
+- Switch between List and Board. The list puts off track, at risk, and late projects first under each client.
+- On the Board, choose Phases or neon1's Lanes. A card notes the client's own lane where its name differs.
 - Open a client or a project to make changes. Archived projects are left out.
 
 ### Tour
