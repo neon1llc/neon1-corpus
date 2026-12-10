@@ -1,7 +1,7 @@
 ---
 id: guides-first-call
 title: "Getting ready for a first call"
-summary: "What to bring to a 30-minute call with neon1."
+summary: "What to bring to a 30-minute first call with neon1, and what you leave the call with."
 type: guide
 status: adopted
 updated: 2026-11-28

@@ -1,7 +1,7 @@
 ---
 id: templates-proposal
 title: Proposal
-summary: "The proposal neon1 sends after discovery: your problem, the result, the options with what's in and out and honest hours, what each of us will do, price, and acceptance."
+summary: "The proposal neon1 sends after discovery: your problem, the result, options with what's in and out and honest hours, who does what, price, and acceptance."
 type: template
 status: adopted
 updated: 2026-11-27

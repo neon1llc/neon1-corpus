@@ -1963,7 +1963,7 @@
     {
       "repo": ".github",
       "path": "profile/README.md",
-      "sentence": "Remote across the US, or on site within about 30 miles of Queens, NY.",
+      "sentence": "Remote across the US, or on site by arrangement.",
       "corpusFile": "company-capabilities.md",
       "reason": "Existing public organization profile copy; generate the repeated company facts from the corpus or add explicit checks, as listed in REPORT.md."
     },

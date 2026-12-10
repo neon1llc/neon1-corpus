@@ -1,7 +1,7 @@
 ---
 id: guides-use-case-workflows
 title: "Workflow automation"
-summary: "Integrating business systems, automating processes, and building the software in between: when it's worth doing, what I deliver, and how I choose the right tool."
+summary: "Integrating business systems, automating processes, and building the software in between: when it's worth it, what I deliver, how I pick the tool."
 type: guide
 status: adopted
 updated: 2026-12-09

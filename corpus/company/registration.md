@@ -1,7 +1,7 @@
 ---
 id: company-registration
 title: State registration
-summary: "neon1 LLC's public record with the New York Department of State: its ID, status, filings, registered agent, and assumed name, and how to check the live record yourself."
+summary: "neon1 LLC's public record with the New York Department of State: ID, status, filings, registered agent, assumed name, and how to check it yourself."
 type: page
 status: adopted
 updated: 2026-11-20

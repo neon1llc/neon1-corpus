@@ -23,7 +23,7 @@ export const FACTS = [
       /\b(website|location|city|link)\b[^.]{0,40}\b(is|are) required\b/i],
   },
   {
-    name: "Service area: remote across the US, on site within about 30 miles of Queens, NY; outside the US, ask",
+    name: "Service area: remote across the US, on site by arrangement; outside the US, ask",
     stale: [/\bremote (work )?from anywhere\b/i, /\banyone in the US when\b/i],
     values: [[/within about (\d+) miles/gi, ["30"]]],
     required: [["engagement/contact.md", "Outside the US, ask"], ["engagement/capabilities.md", "Outside the US, ask"], ["guides/free-accounts.md", "Outside the US, ask"]],

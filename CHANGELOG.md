@@ -36,10 +36,12 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 - How neon1.tech works describes the current home page, and Neo's directives and the charter name the seven services.
 - Why I started neon1 lists the current services.
 - Security awareness follows the other service pages' layout, under that name.
-- On-site work reads "within 30 miles of Queens, NY" on every page that says it.
+- On-site work reads the same on every page that says it.
 - Versioning and releases (edition 1.10): reworded copy and layout or styling polish are patches, and a minor release before v1.0.0 needs new capability, not just a new batch of work.
 
 ### Fixed
+- On-site work reads "on site by arrangement" everywhere, and no page names a place beyond the public registered address. The early school case no longer names the school.
+- Search descriptions run 50 to 160 characters, and the tax preparers post has a shorter title.
 - A diagram that scrolls sideways can be reached and scrolled from the keyboard.
 - Booking links go to calendly.com/book-neon1/initial. The old link stopped working.
 
@@ -300,7 +302,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 - Free accounts: one name is fine, a website is never visited (only its form is checked), a US town not on the places list is kept as typed, and places outside the US are welcome. Home shows the date an account is kept until, with one 30-day extension and a download. Updated in the privacy and data policy (edition 3.5), the free-accounts guide (edition 1.3), and the 1NEON guide (people and account, edition 1.10; pages, edition 1.8).
 - Blog, "Why neon1" (edition 1.2): where your business is based and a link to it are optional at sign-up, as the form and the free-accounts guide say.
 - Phishing awareness session kit (edition 1.4): the four pressures are what most scams use, not every scam.
-- Service area, the same everywhere: remote across the US, on site within about 30 miles of Queens, NY, and outside the US, ask. In contact (edition 1.5), capabilities (edition 1.5), the free-accounts guide (edition 1.3), and the blog.
+- Service area, the same everywhere: remote across the US, on site by arrangement, and outside the US, ask. In contact (edition 1.5), capabilities (edition 1.5), the free-accounts guide (edition 1.3), and the blog.
 - Publishing client work (edition 1.1): a client agrees to each detail a study shows, and can allow a broad sector without being named. Anonymous studies still leave out the industry.
 - Privacy and data policy, and cookies and browser storage: the "Last updated" line matches the November 16 edition.
 - Cookies and browser storage (edition 1.8): adds `neon1.theme`, the dark or light look chosen on 1NEON's sign-in and public pages.
@@ -378,7 +380,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 - Privacy and data policy (edition 3.0, renamed from Privacy policy): one policy for everything about your data. It adds the contact form (emailed to neon1, not stored), online payments through Stripe (card and bank details go to Stripe only; Stripe is in the providers table), malware scanning of uploads, what a signature records, server log periods (portal 90 days, Neo 14 days), a retention table, the private test environment (generated data only, never client data), downloading and deleting your data, work on a client's own systems, regulated data, and what happens if something goes wrong. The signed-in Neo is described as turned off today. No retention period changes.
 - Cookie and browser storage notice (edition 1.4): part of the privacy and data policy, and says sign-in with Google is turned off today, so its cookie isn't set.
 - Case studies are labeled as one of four kinds, so one can't be mistaken for another: founder experience (my own work outside a neon1 contract), neon1 engagements, partner engagements, and independent demonstrations. A new required `kind` field holds it, `tools/lint.mjs` checks it, and every bundle writes it before the role and year, as in "Partner engagement: As neon1, subcontracted by the partner, 2026". The accounting and dermatology cases are partner engagements, where the partner held the contract and brought me in as a subcontractor; the small local business, the automotive move, and the security sessions are neon1 engagements; the family cameras and the grade school are founder experience; and the fictional bakery proposal is an independent demonstration.
-- Roles and years: every case now has a confirmed role and year. The family cameras and the grade school were both 2025, before neon1. The grade school case names the school, P.S. 33 Edward M. Funk in Queens, and says I was working there after school as a counselor, teacher's aide, and tech assistant, and did the STEM setup on my own time. A role or year that isn't confirmed would read "not yet confirmed" instead of disappearing.
+- Roles and years: every case now has a confirmed role and year. The family cameras and the grade school were both 2025, before neon1. The grade school case names the school, the school, and says I was working there after school as a counselor, teacher's aide, and tech assistant, and did the STEM setup on my own time. A role or year that isn't confirmed would read "not yet confirmed" instead of disappearing.
 - Results say how they were measured: times after launch come from the start and end each system records, as metrics only with no content, and figures from before launch that nothing recorded are staff estimates from a short survey. The capability statement (edition 1.2) labels each delivered project with its kind, adds the small local business, and says any partner on a project is named in the proposal and on the case study.
 - How neon1 is built (edition 1.4) shows each part in production and on dev side by side, what data each part keeps, why, and for how long, and how a change ships in every repository, the site, 1NEON, Neo, the infrastructure, the corpus, the tools, and the education guides: the checks on every push, where a branch can be seen, what main does, and about how long each release takes. It adds the four release levels, describes dev's 1NEON as running on generated test data only, never a copy of production, and corrects sign-in to an emailed code or a passkey, with an authenticator app as an optional second step and no Google sign-in. New diagrams draw production beside dev, where data lives, and how any change ships. The data table includes the contact form's counters, which expire a day after their first count.
 - How neon1.tech works (edition 1.6): how a change goes live starts on a branch and on dev, waits for review before release, gives typical release times, and says Neo's weekly refresh opens a pull request.
@@ -665,7 +667,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 ## v0.24.3 - 2026-11-11
 
 ### Changed
-- Contact (edition 1.2) and Working with neon1 (edition 1.3) say where the on-site radius is measured from: within about 30 miles of Queens, NY.
+- Contact (edition 1.2) and Working with neon1 (edition 1.3) say the same on-site service area.
 
 ## v0.24.2 - 2026-11-10
 

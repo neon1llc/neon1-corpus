@@ -1,7 +1,7 @@
 ---
 id: company-pricing
 title: How I price my work
-summary: "How a neon1 project is priced: a first call, a written estimate for each piece of work, changes agreed before they are added, approval before work starts, and how paying works."
+summary: "How a neon1 project is priced: a first call, a written estimate for each piece of work, changes agreed first, approval before work starts, and payment."
 type: page
 status: adopted
 updated: 2026-11-28

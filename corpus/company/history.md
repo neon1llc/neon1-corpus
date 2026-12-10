@@ -1,7 +1,7 @@
 ---
 id: company-history
 title: Saga
-summary: "What neon1 has done, from the first free projects in 2024 to today, with links to the public records: community work, filings, client work, products, releases, and decisions."
+summary: "What neon1 has done since the first free projects in 2024, with links to the public records: filings, client work, products, releases, and decisions."
 type: page
 status: adopted
 updated: 2026-12-10

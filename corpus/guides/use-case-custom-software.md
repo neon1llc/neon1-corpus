@@ -1,7 +1,7 @@
 ---
 id: guides-use-case-custom-software
 title: "Custom software"
-summary: "Web applications, portals, internal tools, APIs, and services built for a need off-the-shelf software doesn't meet: when it's worth building, what I deliver, and what you keep."
+summary: "Web apps, portals, internal tools, APIs, and services for needs off-the-shelf software doesn't meet: when to build, what I deliver, what you keep."
 type: guide
 status: adopted
 updated: 2026-12-09

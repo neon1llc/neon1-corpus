@@ -1,6 +1,6 @@
 ---
 id: blog-tax-preparers-are-financial-institutions
-title: "Tax preparers are financial institutions, as far as the FTC is concerned"
+title: "Tax preparers are financial institutions to the FTC"
 summary: "What the FTC Safeguards Rule asks of a small tax or accounting office, and what to get done before tax season."
 short:
   - "If you prepare taxes, even alone at a kitchen table, the FTC counts you as a financial institution that needs a written security plan."
@@ -18,7 +18,7 @@ audience: "Owners of small tax, bookkeeping, and accounting offices"
 related: [product-you-have-20-seconds-to-comply, product-phish-out-of-water, guides-backups-you-can-trust]
 ---
 
-# Tax preparers are financial institutions, as far as the FTC is concerned
+# Tax preparers are financial institutions to the FTC
 
 A couple, invented for this example, has had their taxes done at the same small office for years. In February they e-file as always, and a day later it bounces. Someone already filed under their Social Security number, with their names, their income, and a refund sent to an account they've never seen. In its [2025 report to Congress](https://www.irs.gov/newsroom/national-taxpayer-advocate-delivers-annual-report-to-congress-finds-taxpayer-service-was-strong-in-2025-but-foresees-challenges-for-taxpayers-who-encounter-problems-in-2026), the National Taxpayer Advocate found identity theft victims waiting nearly two years for the IRS to resolve cases like this.
 
@@ -70,7 +70,7 @@ It takes a few evenings. In your office, I'd go in this order:
 
 ## Going further
 
-[Compliance basics for small businesses](../products/you-have-20-seconds-to-comply.md) and the [Phishing awareness session kit](../products/phish-out-of-water.md) are on GitHub, and you can use them without talking to me. I do this work for small offices around Queens: MFA, encryption and backups, the plan from Publication 5708, and the staff session. The first [30-minute call](https://calendly.com/book-neon1/initial) is free.
+[Compliance basics for small businesses](../products/you-have-20-seconds-to-comply.md) and the [Phishing awareness session kit](../products/phish-out-of-water.md) are on GitHub, and you can use them without talking to me. I do this work for small offices: MFA, encryption and backups, the plan from Publication 5708, and the staff session. The first [30-minute call](https://calendly.com/book-neon1/initial) is free.
 
 ## Sources
 

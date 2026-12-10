@@ -1,7 +1,7 @@
 ---
 id: case-where-neon1-started
 title: Where neon1 started
-summary: "Work with a school community in Queens, before neon1 was formed."
+summary: "Work with a school community, before neon1 was formed."
 type: case-study
 status: adopted
 client: local school community
@@ -32,7 +32,7 @@ origin: "neon1-site src/app/public/index.html#case-community"
 
 ## The problem
 
-Before forming neon1 LLC, I worked with a local school community in Queens, helping teachers and students make better use of technology.
+Before forming neon1 LLC, I worked with a local school community, helping teachers and students make better use of technology.
 
 ## The work
 
