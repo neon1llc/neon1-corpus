@@ -90,7 +90,7 @@ One project, seen the way you work. Overview says what it is and where it stands
 
 - **Ways to look at it** `lenses`: Overview, Page, Updates, Board, Timeline, or NEON. Same work, your choice.
 - **Next step** `next-step`: What has to happen now, and who it's waiting on.
-- **Ready for Execute** `readiness`: 0 to 100% before work starts: six outline parts, the assessment, options, and a decision.
+- **Ready for Execute** `readiness`: 0 to 100% before work starts: six outline sections, the assessment, options, and a decision.
 - **The NEON path** `layers`: Needs: what's wanted. Execute: the work. Observe: the results. Normalize: making it the normal way you work. The filled phase is where the project is.
 
 ### On a free account
