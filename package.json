@@ -1,0 +1,5 @@
+{
+  "scripts": {
+    "drift": "node tools/drift.mjs"
+  }
+}
