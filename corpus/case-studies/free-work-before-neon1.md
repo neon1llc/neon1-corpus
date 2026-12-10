@@ -10,7 +10,7 @@ kind: founder
 role: "Free work, before neon1"
 when: "2024 to 2025"
 updated: 2026-12-09
-created: 2026-12-08
+created: 2025-10-01
 edition: "1.1"
 consumers: [site, chat, knowledge, ai]
 pdf: true

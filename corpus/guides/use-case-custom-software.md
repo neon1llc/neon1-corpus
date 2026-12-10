@@ -5,7 +5,7 @@ summary: "Web applications, portals, internal tools, APIs, and services built fo
 type: guide
 status: adopted
 updated: 2026-12-09
-created: 2026-11-26
+created: 2025-09-10
 edition: "1.0"
 consumers: [site, chat, knowledge, ai]
 pdf: true
