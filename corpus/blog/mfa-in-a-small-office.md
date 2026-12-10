@@ -16,7 +16,7 @@ related: [blog-tax-preparers-are-financial-institutions, guides-backups-you-can-
 
 # Turning on multi-factor authentication in a small office
 
-24,768. That's how many business email compromise complaints the FBI received last year, according to its [2025 Internet Crime Report](https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf). Reported losses came to $3,046,598,558.
+24,768. That's how many business email compromise complaints the FBI received in 2025, according to its [2025 Internet Crime Report](https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf). Reported losses came to $3,046,598,558.
 
 Divided out, that's about 68 complaints a day, every day, averaging roughly $123,000 each. And those are only the ones that were reported.
 
