@@ -221,7 +221,15 @@
       "minItems": 2,
       "maxItems": 4,
       "description": "Case study: two to four plain facts from the story, a few words each, shown as a strip above it."
-    }
+    },
+    "card_order": { "type": "integer", "description": "Service page: where its card sits among the landing's service cards, from 1." },
+    "card_key": { "type": "string", "pattern": "^[a-z][a-z-]*$", "description": "Service page: the card's short name, used in its address (#service-<key>)." },
+    "card_title": { "type": "string", "description": "Service page: the card's title, where it differs from the page's." },
+    "card_line": { "type": "string", "description": "Service page: the one line under the card's title." },
+    "card_when": { "type": "array", "items": { "type": "string" }, "minItems": 2, "maxItems": 5, "description": "Service page: when the service fits, one short sentence each." },
+    "card_facts": { "type": "array", "items": { "type": "string", "pattern": "^[^:]+: ." }, "minItems": 1, "maxItems": 4, "description": "Service page: the card's detail rows, each as Label: text." },
+    "card_related": { "type": "string", "description": "Service page: the related work sentence, with Markdown links to site addresses." },
+    "card_cta": { "type": "string", "description": "Service page: the words on the card's contact link." }
   },
   "additionalProperties": false,
   "x-types": {

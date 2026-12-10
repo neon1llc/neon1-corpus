@@ -4,13 +4,27 @@ title: "Cloud, DevOps, and AI"
 summary: "Cloud architecture, infrastructure as code, delivery, migrations, and AI applications: when it's worth doing, what I deliver, and what your team keeps."
 type: guide
 status: adopted
-updated: 2026-12-08
+updated: 2026-12-09
 created: 2025-09-10
 edition: "2.4"
-consumers: [chat, knowledge, ai]
+consumers: [site, chat, knowledge, ai]
 pdf: true
 audience: "Engineering leads, technical founders, and businesses running software in the cloud"
 related: [services, standards-technology-decisions, standards-reliability-and-recovery, standards-development, standards-ai-quality]
+card_order: 3
+card_key: cloud
+card_line: "Design, build, and improve cloud infrastructure, delivery, and AI applications, weighing reliability, security, and cost."
+card_when:
+  - "A launch or migration needs an independent review and a rollback plan."
+  - "An architecture or cost decision is coming, such as a renewal, a new region, or a platform choice."
+  - "Hand-built infrastructure should move to infrastructure as code."
+  - "An AI feature must answer from your data, respect who may see what, cite sources, and be evaluated first."
+card_facts:
+  - "You get: Written findings and options, reviewed changes in your repositories, test and evaluation results, rollback and recovery procedures, and a handover to the engineers who run it."
+  - "How it fits your team: I work in your repositories and change process, and we agree up front how the team reviews the work. The team keeps ownership and on-call."
+  - "Right-sized choices: A managed platform or existing AI product, when it meets the need at lower cost. A hire or staffing partner, when the team needs sustained capacity. Larger migrations run in phases you approve one at a time. AI work includes evaluation, access control, and a named human owner before it ships."
+card_related: "[Permission-aware document assistant](/#case-accounting) and [two-site server migration](/#case-migration)."
+card_cta: "Discuss a cloud or AI project"
 ---
 
 # Cloud, DevOps, and AI

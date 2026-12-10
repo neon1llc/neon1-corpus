@@ -4,13 +4,26 @@ title: "Workflow automation"
 summary: "Integrating business systems, automating processes, and building the software in between: when it's worth doing, what I deliver, and how I choose the right tool."
 type: guide
 status: adopted
-updated: 2026-11-26
+updated: 2026-12-09
 created: 2025-09-10
 edition: "2.5"
-consumers: [chat, knowledge, ai]
+consumers: [site, chat, knowledge, ai]
 pdf: true
 audience: "Businesses and organizations whose systems need to work together, and the people who run them"
 related: [services, standards-discovery-and-delivery, standards-technology-decisions, examples-proposal]
+card_order: 2
+card_key: workflow
+card_line: "Connect your systems, automate what crosses them, and build what's missing."
+card_when:
+  - "Inventory, orders, customers, or invoices disagree across systems and get reconciled by hand."
+  - "A vendor sync or script broke quietly and nobody owns it."
+  - "Reporting needs data your systems don't export cleanly."
+  - "Documents arrive in volume and need extraction with human review."
+card_facts:
+  - "You get: An integration map, data ownership rules, a working implementation in your accounts, tests including failure cases, monitoring, and a runbook for each integration."
+  - "The lightest tool that works: A native integration or a platform such as n8n, Zapier, or Make, when it covers the need, and I set it up. A documented manual step, when volume is low. Custom code for the rest. Your systems of record stay in place, and your accounts and data stay yours."
+card_related: "[Patient intake portal](/#case-dermatology) and [operations integration and monitoring](/#case-business)."
+card_cta: "Discuss a workflow project"
 ---
 
 # Workflow automation

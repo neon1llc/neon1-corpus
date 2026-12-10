@@ -7,10 +7,23 @@ status: adopted
 updated: 2026-12-09
 created: 2026-12-08
 edition: "1.0"
-consumers: [chat, knowledge, ai]
+consumers: [site, chat, knowledge, ai]
 pdf: true
 audience: "People, families, and small offices with technology that needs setting up, fixing, or explaining"
 related: [services, guides-password-manager-for-family, guides-backups-you-can-trust, guides-use-case-networks, case-cameras-to-grandmas-email]
+card_order: 7
+card_key: support
+card_line: "Set up, fix, and explain the computers, phones, accounts, Wi-Fi, and smart-home devices you run on."
+card_when:
+  - "Something stopped working, and searching hasn't fixed it."
+  - "A new computer, phone, or device needs setting up, or its data moved."
+  - "An account or password is locked, lost, or shared in a way that worries you."
+  - "A family member or colleague needs patient help with their own devices."
+card_facts:
+  - "You get: The fix or the setup, recovery details and backups checked, and a short note of what changed. When you can do it yourself, I show you how."
+  - "Where: Remote by default, or on site within 30 miles of Queens, NY. Bigger needs, such as a new network or cameras, become a networks project."
+card_related: "[Home technology and account security](/knowledge/case-studies/cameras-to-grandmas-email/) and the [household tech handbook](/#products)."
+card_cta: "Ask for help"
 ---
 
 # General tech support
