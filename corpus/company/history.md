@@ -1,7 +1,7 @@
 ---
 id: company-history
 title: Saga
-summary: "What neon1 has done, from the first free projects in 2024 to today, with links to the public records: community work, filings, client work, products, releases, and decisions."
+summary: "What neon1 has done since the first free projects in 2024, with links to the public records: filings, client work, products, releases, and decisions."
 type: page
 status: adopted
 updated: 2026-12-10
@@ -70,7 +70,7 @@ flowchart TB
 | August 9, 2025 | Google Business Profile opened | Account record |
 | **July 24, 2025** | **neon1 LLC formed in New York** | [Articles of organization](registration.md), filing 250724003758 |
 | August 2024 to July 2025 | Free projects for family, schools, nonprofits, and small businesses | Free work |
-| May 2025 | A grade school's STEM classroom tools budgeted and set up, with free security sessions for teachers and parents | [Where neon1 started](../case-studies/where-neon1-started.md) |
+| May 2025 | A grade school's STEM classroom tools budgeted and set up, with security sessions for teachers and parents | [Where neon1 started](../case-studies/where-neon1-started.md) |
 | February 2025 | Cameras, a home network, and account security for the founder's family | [Home technology and account security](../case-studies/cameras-to-grandmas-email.md) |
 | January 2025 | Began coordinating a local tech meetup | Community |
 
