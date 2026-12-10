@@ -4,7 +4,7 @@ title: 1NEON help
 summary: Short answers about using the 1NEON client portal.
 type: faq
 status: adopted
-updated: 2026-12-09
+updated: 2026-12-10
 created: 2026-11-07
 edition: "2.22"
 consumers: [site, chat, knowledge, ai, portal]
@@ -63,8 +63,8 @@ The four phases of every project. **Needs** is what you want and the options, **
 ### What is the NEON path?
 The row of four phases at the top of every project: Needs, Execute, Observe, Normalize. The lit one is where the project stands, with its lane and how long it has been there. Tap a phase to open its work.
 
-### What are Overview, Page, Updates, Board, and Timeline?
-Five ways to see one project. Overview says what it is and where it stands. Page is a shared page to write on. Updates is the conversation, emailed to everyone on the project. Board moves its items as cards, and Timeline plans them by date. Everyone sees the same work, and your pick is remembered.
+### What are Overview, Page, Updates, Board, Timeline, and NEON?
+Six ways to see one project. Overview says what it is and where it stands. Page is a shared page to write on. Updates is the conversation, emailed to everyone on the project. Board moves its items as cards, Timeline plans them by date, and NEON opens each phase's work. Everyone sees the same work, and your pick is remembered.
 
 ### Can notes in a page become tasks?
 Yes. In a project's **Page**, select the words or put the cursor on the line, then press **Make a to-do**. The task shows on the Board and Timeline, its chip in the page shows its current status, and the task links back to the page.
@@ -73,7 +73,7 @@ Yes. In a project's **Page**, select the words or put the cursor on the line, th
 Type **#** in a project's **Page** and pick one of the project's items. The link shows the item's status and opens it. **Add call notes** starts a call's notes with today's date and lines for who was there, what was decided, and the actions.
 
 ### What can search find?
-Projects, work items such as tasks and risks by title or details, people, and files in your organization, and any page of 1NEON. Press **Ctrl K** or **⌘K** and type two letters or more.
+Projects, work items such as tasks and risks by title or details, people, and files in your organization, and any page of 1NEON. Choose search in the top bar, or press **Ctrl K** or **⌘K**, and type two letters or more.
 
 ### What is a risk?
 Something that could stop the agreed result. Add one under **Execute** with how likely it is, how bad it would be, and what's being done about it. Its date is the next review, and it stays open until it's dealt with.
@@ -124,7 +124,7 @@ No. Each section shows an example and one-tap suggestions, and a short answer is
 The bell glows. Tap it to see what changed and who changed it. Important changes also email you, and you choose which under **Notifications** in your profile. [Watch it](https://neon1.tech/1NEON/live?play=listen).
 
 ### How do I comment or change an item?
-Tap its title to open its status, owner, due date, details, and comments, which your whole organization sees. [Watch it](https://neon1.tech/1NEON/live?play=build).
+Tap its title to open its status, owner, due date, details, and comments, which your whole organization sees. Status, owner, and due date save as you change them. Title and details save with **Save**. [Watch it](https://neon1.tech/1NEON/live?play=build).
 
 ### How do I check something off?
 Tick the box beside it. A choice between options counts once one is approved, and a measure at its target. Status updates, decisions, and uploaded files don't count, but a **File needed** does, ticked when you send it. [Watch it](https://neon1.tech/1NEON/live?play=handover).
@@ -132,20 +132,20 @@ Tick the box beside it. A choice between options counts once one is approved, an
 ### How do I delete something?
 Use the trash button or **Delete** in its panel, and confirm. Approved options and decisions can't be deleted, since they record what was agreed. Files can be deleted by their uploader and admins.
 
-### What does the onion next to a project mean?
-Progress. Needs is the center ring and Normalize the outside, each filling as work gets done.
-
 ### What does the board show?
-Every project as a card in its lane. Hold a card to move it, or use its **Move to** menu. Move a closed project back the same way, or choose **Reopen**. [Watch it](https://neon1.tech/1NEON/live?play=build).
+Every project as a card, under its phase with **Phases** or in its lane with **Lanes**. In Lanes, hold a card to move it, or use its **Move to** menu. Move a closed project back the same way, or choose **Reopen** on it. [Watch it](https://neon1.tech/1NEON/live?play=build).
 
 ### What does the timeline show?
-Under **Projects**, **Timeline** draws each project from start to target date, colored by phase. The dashed line is today, the diamond the target, and red stripes time past the target. [Watch it](https://neon1.tech/1NEON/live?play=care).
+Under **Projects**, **Timeline** draws each project from start to target date. The dashed line is today, the diamond the target, and red stripes time past the target. [Watch it](https://neon1.tech/1NEON/live?play=care).
 
 ### How do I start a project?
 Choose **New project**, name it, and pick how you like to see the work. Add the rest now or later. [Watch it](https://neon1.tech/1NEON/live?play=start).
 
 ### Is there a simpler way for a small job?
 Yes. For a fix of a few hours, I start a **Quick fix** with no proposal. I send one quote: an estimate capped at the most hours quoted, or a fixed price when the job is small and well defined. Nothing is paid up front. **Next step** says **Approve the quote**, and you sign once. When it's fixed, you accept that one step with your signature, and I send one invoice. Your organization still signs the service agreement once before its first approval.
+
+### What is a Workbench?
+A way to run a project as one shared page for notes, to-dos, and files, instead of on NEON's phases. It stays open until someone chooses **Mark done** under **Next step**. Editors switch either way on the project's **Overview** with **Run as a Workbench** or **Run on NEON's phases**, and the decision maker can choose it when approving an option. Every item, file, and record stays.
 
 ### What is the calendar on Home?
 Due dates, milestones, project targets, and your organization's events, a month at a time. Choose a day to see them. Editors add leave, closures, meetings, or care plan dates, one-off or repeating. [Watch it](https://neon1.tech/1NEON/live?play=calendar).
@@ -177,7 +177,7 @@ Add it as a request. If it changes the agreed scope, it waits for the next revis
 The project's named decision maker, or, if none, an admin of your organization. Only an admin can name or change the decision maker, under **People** on the overview. Each change is recorded. neon1 can't be named, except in its own organization. [Watch it](https://neon1.tech/1NEON/live?play=decide).
 
 ### Can I change my mind after approving an option?
-Yes, until you accept the handover. The decision maker uses **Choose this instead** on another option, says why, and signs again. Nothing is billed twice: what was invoiced for the earlier option counts toward the new one, hours already worked count toward its hours, and any overpayment comes back as a credit at handover. The earlier decision stays on record, marked replaced, with your reason on the new one. To return to a replaced option, I confirm it in the next revision with today's prices. If no option fits the change, ask me for a new one. [Watch it](https://neon1.tech/1NEON/live?play=decide).
+Yes, until you accept the handover. The decision maker uses **Choose this instead** on another option, says why, and signs again. Nothing is billed twice: what was invoiced for the earlier option counts toward the new one, hours already worked count toward its hours, and any overpayment comes back as a credit at handover. The earlier decision stays on record under the one in force on **Needs**, marked replaced, with your reason on the new one. To return to a replaced option, I confirm it in the next revision with today's prices. If no option fits the change, ask me for a new one. [Watch it](https://neon1.tech/1NEON/live?play=decide).
 
 ### What does approving an option commit us to?
 That your organization agreed to the option as shown: its scope, cost, timeline, and conditions. Both sides can rely on it, alongside your signed agreement with neon1, which governs the paid work.
