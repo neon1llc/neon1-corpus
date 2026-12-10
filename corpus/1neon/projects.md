@@ -4,9 +4,9 @@ title: "1NEON guide: projects, stages, layers, and items"
 summary: "How a project moves through stages and the four layers, every kind of item and its states, Next step, health, the proposal and its revisions, signed approvals, fixed prices and estimates, hours, purchases, handover acceptance, invoices, and payments."
 type: guide
 status: adopted
-updated: 2026-11-27
+updated: 2026-12-09
 created: 2026-11-10
-edition: "2.17"
+edition: "2.18"
 consumers: [portal, ai]
 audience: "People signed in to 1NEON, and Neo inside it"
 pdf: false
@@ -18,7 +18,17 @@ origin: "neon1-1NEON packages/domain (model, defaults, access, proposal, billing
 
 ## A project
 
-A project is one piece of work for one organization. It has a key (such as `FLOW-1`), a name, a summary, an outcome ("what will be true when it's done"), a target date, a stage, a health, the people on it, sensitive-data flags (PII, PHI, or payment data), and items in four layers. Every change records who and when. Every edit carries the version last seen, so two people can't silently overwrite each other. The later save is shown what changed and asked to choose.
+A project is one piece of work for one organization. It has:
+
+- A key (such as `FLOW-1`).
+- A name and summary.
+- An outcome ("what will be true when it's done").
+- A target date, stage, and health.
+- The people on it.
+- Sensitive-data flags (PII, PHI, or payment data).
+- Items in four layers.
+
+Every change records who and when. Every edit carries the version last seen, so two people can't silently overwrite each other. The later save is shown what changed and asked to choose.
 
 An admin can **archive** a project (kept, read only, off the main lists, and **Restore from archive** brings it back) or move it to **Trash** by typing its key. A trashed project leaves every view but is kept, and erased only if the client asks.
 
@@ -78,11 +88,28 @@ Who may do what:
 
 ## Options and the proposal
 
-Options are compared on the Needs tab (`#options`), each with its cost (one-time and recurring apart, with a first-year total), timeline, three scores, and any Recommended mark. An option can also carry neon1's hours, vendor costs, expected purchases, and the result the client can check.
+Options are compared on the Needs tab (`#options`). Each shows:
+
+- Its cost, with one-time and recurring amounts apart and a first-year total.
+- Its timeline.
+- Three scores.
+- Any Recommended mark.
+
+An option can also carry:
+
+- neon1's hours.
+- Vendor costs.
+- Expected purchases.
+- The result the client can check.
 
 An option's price is usually an **estimate**: a range of hours at an hourly rate that discovery sets. The client pays for hours worked, each listed under Hours, never past the high end without an approved change, and fewer hours cost less. Unforeseen work or purchases are agreed before they're added. A small, well-defined job may carry a **fixed** price instead: the whole price for the work described, changed only by an approved change. **How this adds up** lists the work line by line with hours, the expected total, and **When you pay**: the deposit at approval and the rest at handover.
 
-A project has one proposal, issued in numbered revisions. While neon1 shapes the options it's a **draft** the client can read but not approve. **Issue the proposal** freezes and numbers a copy. The first 1NEON issued is 0039, so its first revision is **0039-r1**, and each option gets the revision plus a letter, such as **0039-r1-B**. A later change of option, estimate, or scope is issued as the next revision, 0039-r2. Earlier ones stay readable, marked "Replaced by a later revision".
+A project has one proposal, issued in numbered revisions:
+
+1. While neon1 shapes the options, the client can read the **draft** but not approve it.
+2. **Issue the proposal** to freeze and number a copy. The first 1NEON issued is 0039, so its first revision is **0039-r1**. Each option gets the revision plus a letter, such as **0039-r1-B**.
+3. Issue a later change of option, estimate, or scope as the next revision, 0039-r2.
+4. Earlier revisions stay readable, marked "Replaced by a later revision".
 
 **Read the proposal**, under the options (`/1NEON/o/{org}/projects/{KEY}/proposal`), shows discovery, goals, constraints and assumptions, every shared option with what's in and out, a cost table, and what each side will do. **Print or save as PDF** puts its ID and page number on every page. **Download Word** saves `neon1-{org}-proposal-0039-r1.docx`, and a marked-up copy uploaded to Files prompts "Is this a revision of Proposal 0039-r1?"
 
@@ -183,13 +210,47 @@ If nothing applies, it says "Nothing needs doing right now." In neon1's own orga
 
 ## Health
 
-Health is **Not assessed** (the start), **On track**, **At risk**, or **Off track**. Only people change it, on the Overview or by posting a status update in Updates, with a health picked.
+Health has four states:
+
+- **Not assessed** (the start).
+- **On track**.
+- **At risk**.
+- **Off track**.
+
+Only people change it, on the Overview or by posting a status update in Updates, with a health picked.
 
 ## Starting a project
 
-**New project** (editors and admins) asks for a template, a name, what it is, what will be true when it's done, one real example of today's work, a target date, any sensitive data, and optional measures with baseline and target.
+**New project** (editors and admins) asks for:
 
-Templates start a project with fitting items: Blank (`PRJ`), Custom software (`APP`), Cloud migration (`MIG`), Modernization (`MOD`), Workflow automation (`FLOW`), Networks, devices, and connected systems (`NET`), AI assistant (`AI`), Security readiness (`SEC`), and Personal or home tech (`HOME`). Each starts with discovery questions, the systems involved, one requirement, one or two measures, and a check. Every template except Blank and Personal or home tech also starts with a handover checklist: accounts in the client's name, admin access transferred, docs delivered and walked through, users trained, older tools retired or merged, and neon1's access reduced or removed.
+- A template.
+- A name and what it is.
+- What will be true when it's done.
+- One real example of today's work.
+- A target date.
+- Any sensitive data.
+- Optional measures with baseline and target.
+
+Templates start a project with fitting items:
+
+- Blank (`PRJ`).
+- Custom software (`APP`).
+- Cloud migration (`MIG`).
+- Modernization (`MOD`).
+- Workflow automation (`FLOW`).
+- Networks, devices, and connected systems (`NET`).
+- AI assistant (`AI`).
+- Security readiness (`SEC`).
+- Personal or home tech (`HOME`).
+
+Each starts with discovery questions, the systems involved, one requirement, one or two measures, and a check. Every template except Blank and Personal or home tech also starts with a handover checklist:
+
+- Accounts in the client's name.
+- Admin access transferred.
+- Docs delivered and walked through.
+- Users trained.
+- Older tools retired or merged.
+- neon1's access reduced or removed.
 
 ## The Overview tab
 

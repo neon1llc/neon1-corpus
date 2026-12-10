@@ -4,9 +4,9 @@ title: "1NEON guide: overview, names, and addresses"
 summary: "What 1NEON is, how its frame works, every kind of ID and name it shows, and the address of every page."
 type: guide
 status: adopted
-updated: 2026-12-08
+updated: 2026-12-09
 created: 2026-11-10
-edition: "1.12"
+edition: "1.13"
 consumers: [portal, ai]
 audience: "People signed in to 1NEON, and Neo inside it"
 pdf: false
@@ -16,7 +16,12 @@ origin: "neon1-1NEON apps/web/src (routes, Shell, Help, Palette) and packages/do
 
 # 1NEON guide: overview, names, and addresses
 
-1NEON is neon1's client portal at neon1.tech/1NEON, where each client organization runs its projects with neon1. Every project moves through four layers, N E O N: **Needs** (what's wanted, and the options), **Execute** (the work), **Observe** (results checked against the goals), and **Normalize** (handover, training, and care).
+1NEON is neon1's client portal at neon1.tech/1NEON, where each client organization runs its projects with neon1. Every project moves through four layers, N E O N:
+
+- **Needs:** what's wanted, and the options.
+- **Execute:** the work.
+- **Observe:** results checked against the goals.
+- **Normalize:** handover, training, and care.
 
 ## Who's who
 

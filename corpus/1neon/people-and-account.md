@@ -4,9 +4,9 @@ title: "1NEON guide: sign-in, confirming it's you, notifications, and texts"
 summary: "How people get into 1NEON, why admin actions ask to confirm it's you, the three second steps, notifications, texts, and what to do when something is lost."
 type: guide
 status: adopted
-updated: 2026-11-28
+updated: 2026-12-09
 created: 2026-11-10
-edition: "1.18"
+edition: "1.19"
 consumers: [portal, ai]
 audience: "People signed in to 1NEON, and Neo inside it"
 pdf: false
@@ -27,13 +27,28 @@ Each field is checked as it's filled in. The email's domain must take mail and c
 
 Either way, people sign in with an 8-digit code sent to their email (valid a few minutes, in the browser that asked), or with a passkey once added. There are no passwords. The first sign-in offers a one-minute welcome tour.
 
-A free account holds up to 3 projects, 50 items in a project, and 10 files (10 MB each, 50 MB in all), with no inviting, approvals, proposals, billing, or Neo until neon1 converts it to a client account. A client account takes any file up to 100 MB. The assessment, the call, and deletion timing are in [How 1NEON accounts work](../guides/free-accounts.md). **Keep it 30 more days** (once) and **Download a copy** are on Home's **Your account**.
+A free account holds:
+
+- Up to 3 projects.
+- 50 items in a project.
+- 10 files, 10 MB each, 50 MB in all.
+
+It has no inviting, approvals, proposals, billing, or Neo until neon1 converts it to a client account. A client account takes any file up to 100 MB. The assessment, the call, and deletion timing are in [How 1NEON accounts work](../guides/free-accounts.md). **Keep it 30 more days** (once) and **Download a copy** are on Home's **Your account**.
 
 An email address can't be changed on the profile. An admin invites the new address and deactivates the old one.
 
 ## Confirming it's you
 
-Admin actions need a recent second-step confirmation, so a stolen email account isn't enough: inviting people, changing access or deactivating someone, changing settings (stages), naming a decision maker, deleting a project, and deleting someone else's comment or file. 1NEON asks "Confirm it's you" and offers the person's second steps. Once confirmed, it doesn't ask again for 12 hours in that sign-in.
+Admin actions need a recent second-step confirmation, so a stolen email account isn't enough. They include:
+
+- Inviting people.
+- Changing access or deactivating someone.
+- Changing settings (stages).
+- Naming a decision maker.
+- Deleting a project.
+- Deleting someone else's comment or file.
+
+1NEON asks "Confirm it's you" and offers the person's second steps. Once confirmed, it doesn't ask again for 12 hours in that sign-in.
 
 The second steps are added on the profile under **Two-step verification** (`/1NEON/me#security`):
 
@@ -41,7 +56,13 @@ The second steps are added on the profile under **Two-step verification** (`/1NE
 - **Authenticator app:** **Set up**, scan the code with Google Authenticator, Microsoft Authenticator, 1Password, Authy, or similar, and type its 6-digit code.
 - **Text-message codes,** once a mobile number is verified for texts.
 
-A second one is a backup. If one is lost, confirm with another, remove the lost one, and add a new one. If all are lost, email hello@neon1.tech from the account's address. There's no self-service reset, and email alone isn't enough, since a stolen mailbox is what the second step guards against. neon1 confirms who it is by calling a number already on record (never one from the email), plus another admin's written OK if the organization has one. Then the lost methods are removed and dated, and the person is emailed to add a new one. Email codes still sign you in meanwhile. Only admin actions wait.
+A second one is a backup. If one is lost:
+
+1. Confirm with another.
+2. Remove the lost one.
+3. Add a new one.
+
+If all are lost, email hello@neon1.tech from the account's address. There's no self-service reset, and email alone isn't enough, since a stolen mailbox is what the second step guards against. neon1 confirms who it is by calling a number already on record (never one from the email), plus another admin's written OK if the organization has one. Then the lost methods are removed and dated, and the person is emailed to add a new one. Email codes still sign you in meanwhile. Only admin actions wait.
 
 ## Notifications and texts
 
@@ -52,7 +73,13 @@ The bell glows when something new happens. Each person chooses per group on the 
 | Files, People and access, Decisions and options, Agreements, invoices, and payments, Workflow and stages | Uploads and removals, invites and access changes, options proposed or approved, agreements, invoices, and payments, projects created or moved or trashed | Yes |
 | Comments, Updates and items, Sign-ins | Comments, status updates and other items, someone signing in | No |
 
-To turn on texts, add a mobile number on the profile, agree to texts, save, and type the 6-digit code 1NEON texts you. Texts say only that something new is waiting, with a link, and never name the organization, projects, or files. Reply STOP to turn them off, and agree again to turn them back on. Changing the number turns texts and text codes off until the new one is confirmed.
+To turn on texts:
+
+1. Add a mobile number on the profile.
+2. Agree to texts and save.
+3. Type the 6-digit code 1NEON texts you.
+
+Texts say only that something new is waiting, with a link, and never name the organization, projects, or files. Reply STOP to turn them off, and agree again to turn them back on. Changing the number turns texts and text codes off until the new one is confirmed.
 
 ## Your data and urgent problems
 
