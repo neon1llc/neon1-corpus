@@ -50,7 +50,7 @@ test("tables: number columns sit right, and Before and After gain paired bars wh
   const cmp = render("| Measure | Before | After |\n|---|---|---|\n| Lookup | ~5 min | ~14 s |\n| Mood | grim | fine |")
   assert.match(cmp, /^<table class="compare">/)
   assert.match(cmp, /width="100" height="5" rx="1"\/><rect class="pair-after" x="0" y="8" width="4.7"/)
-  assert.match(cmp, /<td>grim<\/td><td>fine<\/td><td class="bars"><\/td>/)
+  assert.match(cmp, /<td>grim<\/td><td class="after">fine<\/td><td class="bars"><\/td>/)
   assert.doesNotMatch(render("| A | Before | After |\n|---|---|---|\n| x | red | blue |"), /compare|<svg/)
   assert.doesNotMatch(render("| A | B |\n|:-:|--:|\n| x | 1 |"), /style=/)
 })

@@ -188,7 +188,9 @@ function table(lines, start) {
   const after = head.findIndex((h) => /^after$/i.test(h.trim()))
   const bars = before >= 0 && after >= 0 ? body.map((r) => pair(r[before] ?? "", r[after] ?? "")) : []
   const compare = bars.some(Boolean)
-  const cell = (tag, text, n) => `<${tag}${align[n] ? ` class="${align[n]}"` : ""}>${inline(text)}</${tag}>`
+  // The After column carries the result, so it's marked to read first
+  const classes = (n) => [align[n], compare && n === after ? "after" : ""].filter(Boolean).join(" ")
+  const cell = (tag, text, n) => `<${tag}${classes(n) ? ` class="${classes(n)}"` : ""}>${inline(text)}</${tag}>`
   const rows = body.map((r, k) => `<tr>${r.map((c, n) => cell("td", c, n)).join("")}${compare ? `<td class="bars">${bars[k]}</td>` : ""}</tr>`)
   const extra = compare ? '<th class="bars" aria-label="Before and after, drawn to scale"></th>' : ""
   return `<table${compare ? ' class="compare"' : ""}><thead><tr>${head.map((c, n) => cell("th", c, n)).join("")}${extra}</tr></thead><tbody>${rows.join("")}</tbody></table>`
