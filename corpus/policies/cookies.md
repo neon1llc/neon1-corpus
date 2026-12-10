@@ -4,9 +4,9 @@ title: Cookie and browser storage notice
 summary: "The only cookies and browser storage neon1.tech and 1NEON use, and why."
 type: policy
 status: adopted
-updated: 2026-11-25
+updated: 2026-12-10
 created: 2026-11-06
-edition: "1.11"
+edition: "1.12"
 consumers: [site, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/1NEON/cookies"
@@ -28,6 +28,7 @@ The website sets no cookies. Your browser keeps preferences on your device only.
 | `neon1.rain` (local storage) | The rain settings you pick: grid or free, the characters, and pause | Until you clear it |
 | `n1.entries` (session storage) | How far down you had scrolled on each page in this tab's history, so Back, Forward, and reload land where you were | Until the tab closes |
 | `neon1.theme.shared` (local storage) | That you picked a look in this browser, so neon1.tech and 1NEON both follow it | Until you clear it |
+| `neon1.fill.` and a document's id (local storage) | What you write in a Knowledge Center form or template, so it's there when you come back. It never leaves this browser | Until you press **Clear** on that page, or clear it |
 | `neon1.reload:` and a page's path (session storage) | That a page whose styles failed to load was already reloaded once, so it can't loop | Until the page loads cleanly or the tab closes |
 
 ## The 1NEON portal
