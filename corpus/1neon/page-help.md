@@ -29,7 +29,7 @@ Your starting point: what needs you, and what changed lately.
 - On the calendar, choose a day to see it. Editors add leave, closures, meetings, and care plan dates.
 - View holds the other cards: To do, Movement, Visuals, and Shortcuts. A count on View means a hidden card holds something.
 - Badges count what a card holds: red is urgent, amber suggested, green to know.
-- Arrange, under View: hold a card to move it, drag its edge to resize, or open its gear. A preset size ends where the card's content ends; a size you drag is kept, and the content rearranges to fit it. Tidy up repacks everything.
+- Arrange, under View: hold a card to move it, drag its edge to resize, or open its gear. A preset size ends where the card's content ends. A size you drag is kept, and the content rearranges to fit it. Tidy up repacks everything.
 
 ### Tour
 
@@ -47,7 +47,7 @@ Your starting point: what needs you, and what changed lately.
 - Outline up to three projects, then ask for an assessment under Next step.
 - On the calendar, choose a day to see it or add to it.
 - Your account shows how long it's kept, with Keep it 30 more days and Download a copy.
-- View shows or hides any card; Arrange moves and resizes them; Tidy up repacks them.
+- View shows or hides any card. Arrange moves and resizes them, and Tidy up repacks them.
 
 ## Projects
 
@@ -95,7 +95,7 @@ One project, seen the way you work. Overview says what it is and where it stands
 
 ### On a free account
 
-- The NEON path shows the phase it's in; tap a phase to open its work.
+- The NEON path shows the phase it's in. Tap a phase to open its work.
 - Pick how to look at it: Overview, Page, Updates, Board, Timeline, or NEON. Everyone sees the same work.
 - Updates is the conversation: write to everyone on the project. Each person gets it by email and can reply to that email.
 - Start with Next step.
@@ -118,7 +118,7 @@ What's wanted, the options, and the decision.
 ### Tour
 
 - **Next step** `next-step`: What has to happen now, and who it's waiting on.
-- **The NEON path** `layers`: Needs, Execute, Observe, and Normalize. The filled phase is where the project is; tap any to open its work.
+- **The NEON path** `layers`: Needs, Execute, Observe, and Normalize. The filled phase is where the project is. Tap any to open its work.
 
 ### On a free account
 
@@ -138,12 +138,13 @@ The work: tasks, purchases, hours, and invoices.
 - neon1 logs hours. On an estimate, they're shown against its range.
 - Open an invoice to read, print, or pay it, or to dispute part of it.
 - A change that moves the agreed time or cost waits for the decision maker's initials.
+- A risk is what could stop the agreed result, with an owner and a next review date.
 - Delivery and review shows the handover, your review date, the defect period, and anything neon1 is waiting on.
 
 ### Tour
 
 - **Next step** `next-step`: What has to happen now, and who it's waiting on.
-- **The NEON path** `layers`: Needs, Execute, Observe, and Normalize. The filled phase is where the project is; tap any to open its work.
+- **The NEON path** `layers`: Needs, Execute, Observe, and Normalize. The filled phase is where the project is. Tap any to open its work.
 
 ### On a free account
 
@@ -163,7 +164,7 @@ Whether it worked: measures, checks, and incidents.
 ### Tour
 
 - **Next step** `next-step`: What has to happen now, and who it's waiting on.
-- **The NEON path** `layers`: Needs, Execute, Observe, and Normalize. The filled phase is where the project is; tap any to open its work.
+- **The NEON path** `layers`: Needs, Execute, Observe, and Normalize. The filled phase is where the project is. Tap any to open its work.
 
 ## Normalize
 
@@ -180,7 +181,7 @@ Handover, training, and care.
 ### Tour
 
 - **Next step** `next-step`: What has to happen now, and who it's waiting on.
-- **The NEON path** `layers`: Needs, Execute, Observe, and Normalize. The filled phase is where the project is; tap any to open its work.
+- **The NEON path** `layers`: Needs, Execute, Observe, and Normalize. The filled phase is where the project is. Tap any to open its work.
 
 ### On a free account
 
@@ -346,5 +347,5 @@ Page: `prospects`
 Free accounts and clients you made potentials, with recommission requests and every suspension above them.
 
 - Promote makes one a client. You can also suspend, keep, or delete an account, and pause sign-up.
-- Recommission lifts a suspension; Set aside closes a request without lifting it.
+- Recommission lifts a suspension. Set aside closes a request without lifting it.
 - The chat inbox here lists potentials only.
