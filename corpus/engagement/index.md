@@ -1,6 +1,6 @@
 ---
 id: services
-title: Services
+title: "Services at a glance"
 summary: "Seven services, from custom software and automation to networks, security, and tech support, each from a focused assessment to a complete implementation."
 type: page
 consumers: [site, chat, knowledge, ai]
@@ -12,7 +12,7 @@ created: 2025-09-07
 edition: "2.15"
 ---
 
-# Services
+# Services at a glance
 
 neon1 is my independent engineering and technology consulting practice. I assess, design, build, integrate, and improve technology systems for businesses, technical teams, and individuals.
 

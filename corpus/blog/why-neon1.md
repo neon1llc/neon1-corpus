@@ -40,4 +40,4 @@ The account holds up to 3 projects. Inviting your team, approvals, and billing o
 
 - [How 1NEON accounts work](../guides/free-accounts.md), neon1: what a free 1NEON account holds and how it becomes a client account.
 - [How a project runs](../engagement/process.md), neon1: the five steps.
-- [Services](../engagement/index.md), neon1: the seven services and the ways to engage.
+- [Services at a glance](../engagement/index.md), neon1: the seven services and the ways to engage.
