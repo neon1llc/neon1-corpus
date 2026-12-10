@@ -28,7 +28,7 @@ Technical help has always had this problem in a quieter form. You're asked to tr
 
 ## So I publish the work instead
 
-Almost everything about how neon1 runs is public. The standards I hold myself to, the proposal and agreement templates, the intake and handover forms, the privacy policy, and the case studies all live in one open repository, [neon1-corpus](https://github.com/neon1llc/neon1-corpus), and appear in the [Knowledge Center](https://neon1.tech/knowledge/). So does the code for this website, the 1NEON client portal, and the infrastructure under both.
+Almost everything about how neon1 runs is public. The standards I hold myself to, the proposal and agreement templates, the intake and handover forms, the privacy policy, and the case studies all live in one public repository, [neon1-corpus](https://github.com/neon1llc/neon1-corpus), and appear in the [Knowledge Center](https://neon1.tech/knowledge/). So does the code for this website, the 1NEON client portal, and the infrastructure under both.
 
 That does a few things a rating can't:
 
