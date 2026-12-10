@@ -25,7 +25,7 @@ related: [product-soc-it-2-me, product-phish-out-of-water, product-ready-secure-
 - **Tabletop exercises:** a facilitator guide and six 60 to 90 minute exercises, one per playbook, with staged injects, questions, and what good answers sound like.
 - **Templates:** a one-page response plan, a contact sheet, an incident log, a notification worksheet, an after-action report, and a tabletop record.
 - **Notification rules:** example deadlines from named U.S. federal and New York rules, including the FTC Safeguards Rule, HIPAA, Regulation S-P, 23 NYCRR 500, and New York's 30-day breach notice, each linked to the rule's text.
-- **Licenses:** written material under CC BY-SA 4.0, code under MIT, and the names reserved.
+- **Licenses:** code under MIT, written material under CC BY-SA 4.0, and the names reserved.
 
 ## Current limits
 

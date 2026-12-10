@@ -25,7 +25,7 @@ related: [product-soc-it-2-me, product-phish-out-of-water, product-ready-secure-
 - **What it covers:** healthcare (HIPAA), life sciences (GxP and Part 11), payments (PCI DSS), financial services (the FTC Safeguards Rule), education (FERPA and COPPA), privacy (state privacy laws and New York's SHIELD Act), security (the NIST Cybersecurity Framework, CIS Controls, and SOC 2), accessibility (ADA and WCAG), marketing (CAN-SPAM and TCPA), and AI use (the NIST AI RMF and NYC Local Law 144).
 - **Training kit:** a facilitator guide for self-study, a 30-minute session, or a workshop, an acknowledgment form, and a training log. Each walkthrough ends with quiz questions.
 - **SOC 2:** the walkthrough here explains the report in brief. [SOC 2 readiness, step by step](soc-it-2-me.md) is the full course.
-- **Licenses:** written material under CC BY-SA 4.0, code under MIT, and the names reserved.
+- **Licenses:** code under MIT, written material under CC BY-SA 4.0, and the names reserved.
 
 ## Current limits
 

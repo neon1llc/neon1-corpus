@@ -22,7 +22,7 @@ related: [guides-use-case-security-awareness, product-home-is-where-the-smart-is
 
 - **What people leave able to do:** spot the four pressures most scams use (hurry, fear, secrecy, and an odd way to pay), hang up and call back on a number they found themselves, show that two-step sign-in is on for their email, and say who they'd tell.
 - **What's in it:** a slide deck in Markdown, a facilitator script, a run sheet, spot-the-scam cards, role-plays, a two-step sign-in lab, a family code word activity, the one-page takeaway, a who-to-call card, a before-and-after quiz, a field guide to eleven common scams, and notes for families and seniors, workplace teams, and students.
-- **Licenses:** written material under CC BY-SA 4.0, code under MIT, and the names reserved.
+- **Licenses:** code under MIT, written material under CC BY-SA 4.0, and the names reserved.
 
 ## Current limits
 
