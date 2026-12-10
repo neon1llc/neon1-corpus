@@ -11,6 +11,12 @@ status: adopted
 updated: 2026-12-09
 created: 2026-11-03
 edition: "1.12"
+row_group: tools
+row_order: 2
+row_repo: deploy-ops
+row_name: "DeployOps"
+row_license: "Apache-2.0"
+row_line: "A local developer preview of deploys with checks, approvals, and rollback."
 ---
 
 # DeployOps

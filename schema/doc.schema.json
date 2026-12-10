@@ -229,7 +229,16 @@
     "card_when": { "type": "array", "items": { "type": "string" }, "minItems": 2, "maxItems": 5, "description": "Service page: when the service fits, one short sentence each." },
     "card_facts": { "type": "array", "items": { "type": "string", "pattern": "^[^:]+: ." }, "minItems": 1, "maxItems": 4, "description": "Service page: the card's detail rows, each as Label: text." },
     "card_related": { "type": "string", "description": "Service page: the related work sentence, with Markdown links to site addresses." },
-    "card_cta": { "type": "string", "description": "Service page: the words on the card's contact link." }
+    "card_cta": { "type": "string", "description": "Service page: the words on the card's contact link." },
+    "row_group": { "type": "string", "enum": ["tools", "guides", "site"], "description": "Product page: which group of the landing's products list its row sits in." },
+    "row_order": { "type": "integer", "description": "Product page: the row's place in its group, from 1." },
+    "row_repo": { "type": "string", "description": "Product page: the repository's name under github.com/neon1llc." },
+    "row_name": { "type": "string", "description": "Product page: the name the row shows." },
+    "row_license": { "type": "string", "description": "Product page: the license as the row states it, code first." },
+    "row_line": { "type": "string", "description": "Product page: the row's one line." },
+    "repo_rows": { "type": "array", "items": { "type": "string" }, "description": "Rows for repositories with no product page, each as group | order | repository | name | license | line." },
+    "landing_about": { "type": "array", "items": { "type": "string" }, "description": "About: the landing's about paragraphs, with Markdown links." },
+    "landing_fit": { "type": "array", "items": { "type": "string", "pattern": "^[^:]+: ." }, "description": "Contact: the landing's facts list, each as label: parts, the parts divided by a backslash." }
   },
   "additionalProperties": false,
   "x-types": {

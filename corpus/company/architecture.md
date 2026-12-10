@@ -3,13 +3,19 @@ id: company-architecture
 title: How neon1 is built
 summary: "Diagrams of the website, Knowledge Center, 1NEON, Neo, and the infrastructure: how each runs, what data it keeps, and how a change reaches it."
 type: page
-consumers: [knowledge, ai]
+consumers: [site, knowledge, ai]
 pdf: false
 origin: "neon1-aws-infrastructure, neon1-site, neon1-1NEON, neon1-chat, and neon1-corpus"
 status: adopted
-updated: 2026-12-08
+updated: 2026-12-09
 created: 2026-11-11
 edition: "1.12"
+repo_rows:
+  - "tools | 3 | refmark | refmark | MIT | Flags changed sources your documents cite, for review."
+  - "site | 1 | neon1-aws-infrastructure | neon1-aws-infrastructure | FSL-1.1 code, CC BY-ND 4.0 text | Terraform for neon1.tech on AWS."
+  - "site | 2 | neon1-site | neon1-site | FSL-1.1 code, CC BY-ND 4.0 text | The neon1.tech website, its Knowledge Center, and its blog."
+  - "site | 3 | neon1-corpus | neon1-corpus | FSL-1.1 code, CC BY-ND 4.0 text | neon1's public writing, in Markdown, shared by the site, 1NEON, and Neo."
+  - "site | 4 | neon1-chat | neon1-chat | FSL-1.1 code, CC BY-ND 4.0 text | Neo, the site's assistant, answering from neon1's public pages."
 ---
 
 # How neon1 is built

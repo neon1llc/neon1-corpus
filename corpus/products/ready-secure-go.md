@@ -11,6 +11,12 @@ status: adopted
 updated: 2026-12-09
 created: 2026-11-06
 edition: "1.13"
+row_group: guides
+row_order: 1
+row_repo: ready-secure-go
+row_name: "Ready, Secure, Go"
+row_license: "MIT code, CC BY-SA 4.0 text"
+row_line: "Security steps for each kind of space, from a home network to an office preparing for SOC 2."
 ---
 
 # Ready, Secure, Go

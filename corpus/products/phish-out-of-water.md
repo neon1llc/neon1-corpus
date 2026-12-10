@@ -3,15 +3,21 @@ id: product-phish-out-of-water
 title: "Phishing awareness session kit"
 summary: "A security awareness session kit: slides, hands-on exercises, and a one-page takeaway."
 type: page
-consumers: [ai]
+consumers: [site, ai]
 pdf: false
 stage: "public, first release"
 origin: "neon1-site src/app/public/index.html#work"
 status: adopted
-updated: 2026-11-24
+updated: 2026-12-09
 created: 2026-11-12
 edition: "1.8"
 related: [guides-use-case-security-awareness, product-home-is-where-the-smart-is, product-ready-secure-go]
+row_group: guides
+row_order: 5
+row_repo: phishing-awareness-kit
+row_name: "Phishing awareness session kit"
+row_license: "MIT code, CC BY-SA 4.0 text"
+row_line: "Slides, exercises, and a one-page takeaway for an hour on scams and safer accounts."
 ---
 
 # Phishing awareness session kit

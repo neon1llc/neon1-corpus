@@ -10,6 +10,12 @@ status: adopted
 updated: 2026-12-09
 created: 2025-09-07
 edition: "1.16"
+landing_fit:
+  - "availability: Weekday evenings (6pm to 9pm, Friday to 8pm) \\ Weekends (8am to 8pm) \\ Eastern time \\ By appointment"
+  - "where: Remote across the US \\ On site within 30 miles of Queens, NY \\ Outside the US (ask)"
+  - "size: [A week or two up to six weeks](/knowledge/engagement/services/) \\ A few clients at a time"
+  - "first call: Free, 30 minutes \\ Your needs and whether I fit"
+  - "then: A written proposal you approve before work starts \\ [Ways to engage](/knowledge/engagement/ways-to-engage/) \\ [How a project runs](/knowledge/engagement/process/) \\ [Questions](/knowledge/faq/working-with-neon1/)"
 ---
 
 # Contact

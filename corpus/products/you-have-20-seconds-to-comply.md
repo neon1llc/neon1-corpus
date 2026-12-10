@@ -3,7 +3,7 @@ id: product-you-have-20-seconds-to-comply
 title: "Compliance basics for small businesses"
 summary: "Plain-language compliance guides and training for small businesses, from HIPAA and GxP to PCI DSS, privacy, and accessibility."
 type: page
-consumers: [ai]
+consumers: [site, ai]
 pdf: false
 stage: "public, first release"
 origin: "neon1-site src/app/public/index.html#work"
@@ -12,6 +12,12 @@ updated: 2026-12-09
 created: 2026-11-12
 edition: "1.9"
 related: [product-soc-it-2-me, product-phish-out-of-water, product-ready-secure-go, services]
+row_group: guides
+row_order: 4
+row_repo: compliance-basics
+row_name: "Compliance basics"
+row_license: "MIT code, CC BY-SA 4.0 text"
+row_line: "Short explanations of HIPAA, PCI DSS, privacy, accessibility, and more."
 ---
 
 # Compliance basics for small businesses

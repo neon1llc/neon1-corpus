@@ -3,15 +3,21 @@ id: product-there-are-no-incidents
 title: "Incident response for small teams"
 summary: "Incident response training for small businesses: a runbook, playbooks, tabletop exercises, and templates."
 type: page
-consumers: [ai]
+consumers: [site, ai]
 pdf: false
 stage: "public, first release"
 origin: "neon1-site src/app/public/index.html#work"
 status: adopted
-updated: 2026-11-24
+updated: 2026-12-09
 created: 2026-11-12
 edition: "1.8"
 related: [product-soc-it-2-me, product-phish-out-of-water, product-ready-secure-go]
+row_group: guides
+row_order: 3
+row_repo: incident-response-for-small-teams
+row_name: "Incident response for small teams"
+row_license: "MIT code, CC BY-SA 4.0 text"
+row_line: "A runbook, playbooks, tabletop exercises, and templates."
 ---
 
 # Incident response for small teams

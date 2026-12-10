@@ -8,9 +8,15 @@ pdf: false
 stage: "public, early release"
 origin: "neon1-site src/app/public/index.html#work; aws-clip README.md at v0.2.1"
 status: adopted
-updated: 2026-11-23
+updated: 2026-12-09
 created: 2026-09-13
 edition: "1.9"
+row_group: tools
+row_order: 1
+row_repo: aws-clip
+row_name: "AWS CLIP"
+row_license: "MIT"
+row_line: "AWS CLI Plus: account checks and approval prompts around the AWS CLI. A safety prompt, not access control."
 ---
 
 # AWS CLIP

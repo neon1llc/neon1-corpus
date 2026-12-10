@@ -3,15 +3,21 @@ id: product-soc-it-2-me
 title: "SOC 2 readiness, step by step"
 summary: "Hands-on SOC 2 readiness training for small and growing companies."
 type: page
-consumers: [ai]
+consumers: [site, ai]
 pdf: false
 stage: "public, first release"
 origin: "neon1-site src/app/public/index.html#work"
 status: adopted
-updated: 2026-11-24
+updated: 2026-12-09
 created: 2026-11-12
 edition: "1.8"
 related: [product-phish-out-of-water, product-ready-secure-go, services]
+row_group: guides
+row_order: 2
+row_repo: soc-2-readiness
+row_name: "SOC 2 readiness, step by step"
+row_license: "MIT code, CC BY-SA 4.0 text"
+row_line: "A control map, evidence checklists, and what to fix before an audit."
 ---
 
 # SOC 2 readiness, step by step
