@@ -55,7 +55,7 @@ Change the key, and the next request comes from the new release, with every file
 
 The idea is old. Martin Fowler wrote it up years ago as [blue-green deployment](https://martinfowler.com/bliki/BlueGreenDeployment.html): build the whole new version where nobody is looking, then switch to it in one step you can undo in one step.
 
-It also holds at the far end of the scale. On February 20 this year, a cleanup task at Cloudflare [withdrew about 1,100 customers' network prefixes](https://blog.cloudflare.com/cloudflare-outage-february-20-2026/), and some stayed unreachable for hours. Cloudflare's write-up says changes to that system reached its whole network immediately, and that they'll now roll out in stages with health checks, the same way its software does. My site serves a handful of pages, but the shape of the bug is the same: a change people can see while it's half done.
+It also holds at the far end of the scale. On February 20, 2026, a cleanup task at Cloudflare [withdrew about 1,100 customers' network prefixes](https://blog.cloudflare.com/cloudflare-outage-february-20-2026/), and some stayed unreachable for hours. Cloudflare's write-up says changes to that system reached its whole network immediately, and that they'll now roll out in stages with health checks, the same way its software does. My site serves a handful of pages, but the shape of the bug is the same: a change people can see while it's half done.
 
 The deploy script is in [neon1-site](https://github.com/neon1llc/neon1-site), and the router and key value store are in [neon1-aws-infrastructure](https://github.com/neon1llc/neon1-aws-infrastructure). [How neon1 is built](../company/architecture.md) draws the whole path from a browser to the live release.
 
