@@ -26,8 +26,8 @@ export const SHELF_GROUP = {
 
 export const SHELVES = {
   company: ["The practice", "Who does the work, how the systems are built, and the state record."],
-  engagement: ["Engagement", "Working with neon1: what I offer, what it costs, how a project runs, how to get in touch, and the agreement."],
-  standards: ["How I work", "How each engagement is run, from the first conversation to handover."],
+  engagement: ["Engagement", "Working with neon1: services, pricing, how a project runs, how to get in touch, and the agreement."],
+  standards: ["Standards", "The standards neon1's work is held to."],
   guides: ["Guides", "How-tos and typical engagements, for owners, teams, and families."],
   faq: ["Questions", "Common questions about working with neon1 and using 1NEON."],
   "case-studies": ["Case studies", "Client work first, then other work. Each is labeled by kind and says whose work it was."],
