@@ -11,6 +11,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 - 1NEON help lists the Custom software (`APP`) and Modernization (`MOD`) project templates, and says what a suspended account can do and how to ask for it back.
 
 ### Changed
+- The landing's service cards, products rows, about paragraphs and contact facts are fields on their own pages (`card_`, `row_`, `repo_rows`, `landing_about`, `landing_fit`), so the site writes them from here.
 - The 1NEON product page states its MIT license, and the guides list code before written material like the other products.
 - The 1NEON overview, people and account, and projects guides, and the family password manager guide, set parallel facts and ordered steps as lists.
 - History is now titled Saga, and About, How this site works, and the free-work case study link it by that name. About has a stronger summary and says a better-suited third party is named and can be sourced and vetted.
