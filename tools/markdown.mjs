@@ -2,7 +2,10 @@
 //
 // Supported: headings, paragraphs, bullet and numbered lists (nested by indent), task lists (- [ ] and - [x]),
 // tables, block quotes, callouts (> [!note] Title), fenced code, rules, and inline code, links, bold, italics and
-// fill-in blanks (four or more underscores). Raw HTML in a document is escaped, never passed through.
+// fill-in blanks (four or more underscores). Four document blocks come from plain Markdown that still reads well
+// on GitHub (corpus/standards/documentation.md lists them): steps (a numbered list whose every item opens in bold), key figures
+// (> [!figures] over "- **value** label" items), number columns (right-aligned), and before-and-after tables
+// (a Before and an After column gain a row of paired bars when both values are comparable). Raw HTML in a document is escaped, never passed through.
 // A ```mermaid fence becomes its diagram, drawn ahead of time by tools/diagrams.mjs into diagrams/<key>.svg,
 // as an image with its alt text; without a drawing it stays a code block. Exports
 // copy the drawings their documents use into <bundle>/diagrams/.
@@ -134,9 +137,72 @@ function list(lines, i) {
     if (!lines[i]?.trim() && listItem(lines[i + 1] ?? "")?.[1].length === indent) i++
   }
   const tag = ordered ? "ol" : "ul"
-  return [`<${tag}>${items.join("")}</${tag}>`, i]
+  // A numbered list whose every item opens with a bold lead is a run of steps: each lead is the step's name
+  const steps = ordered && items.length > 1 && items.every((li) => /^<li><strong>/.test(li))
+  return [`<${tag}${steps ? ' class="steps"' : ""}>${items.join("")}</${tag}>`, i]
 }
 
+
+
+// --- Document blocks ---
+
+// A figure's value as a number in one family (time in seconds, a share in percent, money, or a count), so two
+// values compare only when they measure the same thing. "~5 min", "under 80%", "90%+", "$1,200", "~18".
+// Anything else (a word, a range, a date) gives null and the row keeps its words alone
+const TIME = { s: 1, sec: 1, secs: 1, second: 1, seconds: 1, min: 60, mins: 60, minute: 60, minutes: 60, h: 3600, hr: 3600, hrs: 3600, hour: 3600, hours: 3600, day: 86400, days: 86400, week: 604800, weeks: 604800 }
+export function quantity(text) {
+  const t = String(text).replace(/<[^>]+>/g, "").replace(/&[a-z]+;/g, "").trim().toLowerCase()
+    .replace(/^(?:~|about|around|under|over|below|above|nearly|almost|up to|less than|more than|<|>|≈)\s*/, "").replace(/\+$/, "")
+  const m = t.match(/^(\$)?(\d[\d,]*(?:\.\d+)?)\s*(%|[a-z]+)?$/)
+  if (!m) return null
+  const n = Number(m[2].replace(/,/g, ""))
+  if (m[1]) return m[3] ? null : { family: "money", n }
+  if (m[3] === "%") return { family: "share", n }
+  if (m[3]) return TIME[m[3]] ? { family: "time", n: n * TIME[m[3]] } : null
+  return { family: "count", n }
+}
+
+// A cell that reads as a number, alone or with its unit, sits right so the digits line up (GOV.UK's tables)
+const numeric = (text) => quantity(text) !== null || /^[-+]?[$€£]?\d[\d,.]*\s*[–-]\s*[$€£]?\d[\d,.]*\s*%?$/.test(text.trim())
+
+// Two values as paired bars on one scale: before muted above, after in the accent below. Shares use the whole
+// 0 to 100 scale; other values the larger of the two. Drawn with SVG attributes only, so no inline style is needed
+function pair(before, after) {
+  const a = quantity(before), b = quantity(after)
+  if (!a || !b || a.family !== b.family || (a.n === 0 && b.n === 0)) return ""
+  const top = a.family === "share" ? Math.max(100, a.n, b.n) : Math.max(a.n, b.n)
+  const w = (n) => Math.max(1.5, Math.round((n / top) * 1000) / 10)
+  return `<svg class="pair" viewBox="0 0 100 14" preserveAspectRatio="none" aria-hidden="true" focusable="false">` +
+    `<rect class="pair-before" x="0" y="1" width="${w(a.n)}" height="5" rx="1"/><rect class="pair-after" x="0" y="8" width="${w(b.n)}" height="5" rx="1"/></svg>`
+}
+
+// A table. Columns whose body cells are all numbers sit right (or as the separator row says). A table with a
+// Before and an After column is a comparison: it gains a last column of paired bars, one pair per row
+function table(lines, start) {
+  const head = cells(lines[start])
+  const said = cells(lines[start + 1]).map((c) => (c.startsWith(":") && c.endsWith(":") ? "center" : c.endsWith(":") ? "num" : ""))
+  const body = []
+  for (let i = start + 2; i < lines.length && /^\s*\|/.test(lines[i]); i++) body.push(cells(lines[i]))
+  const align = head.map((_, n) => said[n] || (body.length && body.every((r) => (r[n] ?? "").trim() && numeric(r[n])) ? "num" : ""))
+  const before = head.findIndex((h) => /^before$/i.test(h.trim()))
+  const after = head.findIndex((h) => /^after$/i.test(h.trim()))
+  const bars = before >= 0 && after >= 0 ? body.map((r) => pair(r[before] ?? "", r[after] ?? "")) : []
+  const compare = bars.some(Boolean)
+  const cell = (tag, text, n) => `<${tag}${align[n] ? ` class="${align[n]}"` : ""}>${inline(text)}</${tag}>`
+  const rows = body.map((r, k) => `<tr>${r.map((c, n) => cell("td", c, n)).join("")}${compare ? `<td class="bars">${bars[k]}</td>` : ""}</tr>`)
+  const extra = compare ? '<th class="bars" aria-label="Before and after, drawn to scale"></th>' : ""
+  return `<table${compare ? ' class="compare"' : ""}><thead><tr>${head.map((c, n) => cell("th", c, n)).join("")}${extra}</tr></thead><tbody>${rows.join("")}</tbody></table>`
+}
+
+// "> [!figures] Optional title" over "- **value** label" items: a row of key figures, each a value over its label.
+// Any other line makes it an ordinary callout's list, so nothing is lost
+function figures(inner, title) {
+  const items = inner.map((l) => l.trim()).filter(Boolean)
+  const parsed = items.map((l) => l.match(/^[-*+] +\*\*(.+?)\*\* +(.+)$/))
+  if (!parsed.length || parsed.some((m) => !m)) return null
+  const head = title ? `<p class="figures-title">${inline(title)}</p>` : ""
+  return `<div class="figures">${head}<dl>${parsed.map((m) => `<div><dt>${inline(m[2])}</dt><dd>${inline(m[1])}</dd></div>`).join("")}</dl></div>`
+}
 
 // The whole document. Headings get ids from their text
 export function render(markdown) {
@@ -165,20 +231,20 @@ export function render(markdown) {
     } else if (isQuote(line)) {
       const inner = []
       for (; i < lines.length && lines[i].trim() && (isQuote(lines[i]) || !startsBlock(lines, i)); i++) inner.push(lines[i].replace(/^ {0,3}> ?/, ""))
-      // "> [!kind] Title" is a callout box: note, tip, warning or example
-      const callout = inner[0].match(/^\[!(note|tip|warning|example)\] *(.*)$/i)
-      if (callout) {
-        const kind = callout[1].toLowerCase()
-        const title = callout[2] || kind[0].toUpperCase() + kind.slice(1)
+      // "> [!kind] Title" is a callout box: note, tip, important, warning, caution or example (GitHub's alert words,
+      // with caution drawn as a warning). "> [!figures]" over "- **value** label" items is a row of key figures
+      const callout = inner[0].match(/^\[!(note|tip|important|warning|caution|example|figures)\] *(.*)$/i)
+      const figs = callout?.[1].toLowerCase() === "figures" ? figures(inner.slice(1), callout[2]) : null
+      if (figs) out.push(figs)
+      else if (callout) {
+        const said = callout[1].toLowerCase()
+        const kind = said === "caution" ? "warning" : said === "figures" ? "note" : said
+        const title = callout[2] || said[0].toUpperCase() + said.slice(1)
         out.push(`<aside class="callout ${kind}"><p class="callout-title">${inline(title)}</p>${render(inner.slice(1).join("\n"))}</aside>`)
       } else out.push(`<blockquote>${render(inner.join("\n"))}</blockquote>`)
     } else if (isTableStart(lines, i)) {
-      const head = cells(line)
-      const align = cells(lines[i + 1]).map((c) => (c.startsWith(":") && c.endsWith(":") ? "center" : c.endsWith(":") ? "right" : ""))
-      const cell = (tag, text, n) => `<${tag}${align[n] ? ` style="text-align:${align[n]}"` : ""}>${inline(text)}</${tag}>`
-      const rows = []
-      for (i += 2; i < lines.length && /^\s*\|/.test(lines[i]); i++) rows.push(`<tr>${cells(lines[i]).map((c, n) => cell("td", c, n)).join("")}</tr>`)
-      out.push(`<table><thead><tr>${head.map((c, n) => cell("th", c, n)).join("")}</tr></thead><tbody>${rows.join("")}</tbody></table>`)
+      out.push(table(lines, i))
+      for (i += 2; i < lines.length && /^\s*\|/.test(lines[i]); i++);
     } else if (listItem(line)) {
       const [html, next] = list(lines, i)
       out.push(html)

@@ -4,9 +4,9 @@ title: Documentation
 summary: "The documents every neon1 project keeps and how they stay true, and how the documents in this Knowledge Center are built, dated, shared, and credited."
 type: standard
 status: adopted
-updated: 2026-11-20
+updated: 2026-12-10
 created: 2025-08-05
-edition: "1.7"
+edition: "1.8"
 audience: "Developers"
 order: 9
 consumers: [ai]
@@ -58,6 +58,19 @@ Prerequisites first, then commands in order, each with what you should see and w
 ## Documents in this Knowledge Center
 
 Everything is written once in [neon1-corpus](https://github.com/neon1llc/neon1-corpus) as Markdown, and read from there by the website, the Knowledge Center, and the blog. Each document carries a title, a one-sentence summary, its type (page, standard, guide, case study, FAQ, policy, template, form, or example), an edition (`X.Y`, raised as described in [versioning](versioning.md)), the date it was published and last changed in substance, and who it's for when that isn't everyone. Dates are never moved, and a typo fix changes neither the date nor the edition.
+
+Documents are plain Markdown that reads well on GitHub. A few patterns are drawn as blocks on the site and in PDFs:
+
+| Write | Drawn as |
+|---|---|
+| A numbered list whose every item opens in bold | Steps, each bold lead as the step's name |
+| `> [!figures]` over items written `- **value** label` | A row of key figures |
+| A table column of numbers | Right-aligned, so digits line up |
+| A table with a Before and an After column | Paired bars beside each row whose two values measure the same thing |
+| `> [!note]`, `[!tip]`, `[!important]`, `[!warning]`, `[!caution]`, `[!example]` | A callout box, as on GitHub |
+| A `mermaid` code fence with a `%% alt:` line | A drawn diagram with its description |
+
+Use a block only when the content already has that shape: a table for facts compared across rows, a list for parallel items, steps for an order that matters, and key figures for two to four numbers the reader should remember.
 
 ## Sources
 
