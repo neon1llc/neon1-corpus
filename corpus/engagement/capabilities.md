@@ -50,7 +50,7 @@ Seven services: [custom software](../guides/use-case-custom-software.md), [workf
 | **Business address** | 418 Broadway, Ste R, Albany, NY 12207 |
 | **Service area** | Remote across the US, or on site within 30 miles of Queens, NY. Outside the US, ask |
 | **Owner** | Pradeep Tathineni |
-| **Credentials** | AWS Certified Cloud Practitioner (2025), and a postgraduate program in AI and machine learning, University of Texas at Austin (2026) |
+| **Credentials** | AWS Certified Cloud Practitioner (renewed November 2025), and a postgraduate program in AI and machine learning, University of Texas at Austin (completed October 2026) |
 | **Email** | hello@neon1.tech |
 | **Phone** | [(424) 32-neon1](tel:+14243263661), that's (424) 326-3661 |
 | **Website** | [neon1.tech](https://neon1.tech) |
