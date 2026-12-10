@@ -58,7 +58,7 @@ Every option has the same security baseline, and a smaller option does less, not
 
 ## Do you run security training?
 
-Yes, informational awareness sessions for groups, from parents and teachers to engineers and executives. They're not certified training. For controls, evidence, and audit preparation, see [security readiness](../guides/use-case-security-readiness.md).
+Yes, informational awareness sessions for groups, from parents and teachers to engineers and executives. They're not certified training. For controls, evidence, and audit preparation, see [security readiness](../services/use-case-security-readiness.md).
 
 ## What if a project needs a specialist?
 

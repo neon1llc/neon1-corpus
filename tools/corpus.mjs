@@ -11,7 +11,7 @@ export const corpusDir = join(root, "corpus")
 
 // Export order, so bundles read like the site: who, what, how, proof, products, then the paperwork and fine print.
 // Each folder is also a shelf in the Knowledge Center, with the label and one-line description below
-export const SECTIONS = ["company", "engagement", "standards", "guides", "faq", "case-studies", "products", "landscape", "templates", "forms", "examples", "policies", "neo", "1neon", "blog"]
+export const SECTIONS = ["company", "engagement", "services", "standards", "guides", "faq", "case-studies", "products", "landscape", "templates", "forms", "examples", "policies", "neo", "1neon", "blog"]
 
 // Shelves fall into two groups in the Knowledge Center: resources a reader can use, and what neon1 is
 export const GROUPS = {
@@ -21,14 +21,15 @@ export const GROUPS = {
 
 export const SHELF_GROUP = {
   guides: "resources", landscape: "resources", templates: "resources", forms: "resources", examples: "resources",
-  company: "about", engagement: "about", standards: "about", faq: "about", "case-studies": "about", products: "about", policies: "about", neo: "about", "1neon": "about", blog: "about",
+  company: "about", engagement: "about", services: "about", standards: "about", faq: "about", "case-studies": "about", products: "about", policies: "about", neo: "about", "1neon": "about", blog: "about",
 }
 
 export const SHELVES = {
   company: ["The practice", "Who does the work, how the systems are built, and the state record."],
   engagement: ["Engagement", "Working with neon1: what I offer, what it costs, how a project runs, how to get in touch, and the agreement."],
   standards: ["How I work", "How each engagement is run, from the first conversation to handover."],
-  guides: ["Guides", "How-tos and typical engagements, for owners, teams, and families."],
+  services: ["Services", "Each service neon1 offers: when it helps, what you get, and what you keep."],
+  guides: ["Guides", "How-tos for owners, teams, and families."],
   faq: ["Questions", "Common questions about working with neon1 and using 1NEON."],
   "case-studies": ["Case studies", "Client work first, then other work. Each is labeled by kind and says whose work it was."],
   products: ["Products", "The client portal, two open-source tools, and a security guide."],

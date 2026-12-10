@@ -39,9 +39,9 @@ card_cta: "Ask for help"
 ## What I help with
 
 - **Devices.** Computers, phones, tablets, printers, and smart-home devices: set up, updated, cleaned up, and moved to new hardware.
-- **Accounts.** Email, cloud storage, and app accounts, with recovery details, two-step sign-in, and a [password manager](password-manager-for-family.md).
+- **Accounts.** Email, cloud storage, and app accounts, with recovery details, two-step sign-in, and a [password manager](../guides/password-manager-for-family.md).
 - **Home and small-office Wi-Fi.** Coverage, the router's settings, guest access, and what's connected.
-- **Backups.** A copy of what matters, and a test that it [restores](backups-you-can-trust.md).
+- **Backups.** A copy of what matters, and a test that it [restores](../guides/backups-you-can-trust.md).
 - **Explaining.** What happened, what changed, and how to handle it next time, in plain words.
 
 ## How it works

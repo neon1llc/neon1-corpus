@@ -39,4 +39,4 @@ To change controls as well as habits, pair a session with [security readiness](u
 - Recover an account, or know who to call
 - Report something suspicious without feeling foolish
 
-See also [a password manager for your family](password-manager-for-family.md).
+See also [a password manager for your family](../guides/password-manager-for-family.md).
