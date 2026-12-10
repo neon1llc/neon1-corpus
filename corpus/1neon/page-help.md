@@ -57,7 +57,7 @@ Every project, as a list, a board, or a timeline.
 
 - Switch between List, Board, and Timeline.
 - Search, filter by phase or health, or sort the list. The filter stays in the address, so you can share it. Worst first puts off track, at risk, and late projects on top.
-- On the Board, editors and admins hold a card or use its Move to menu. Moving past Decide without an approved option asks for a reason.
+- On the Board, choose Phases or Lanes. In Lanes, editors and admins hold a card or use its Move to menu. Moving past Decide without an approved option asks for a reason.
 - Editors and admins start a New project, and archive or restore one from its row menu.
 
 ### Tour
@@ -74,20 +74,21 @@ Page: `project`
 One project, seen the way you work. Overview says what it is and where it stands.
 
 - The NEON path under the name shows the phase and lane it's in. Tap a phase to open its work.
-- Pick how to look at it: Overview, Page to write together, Updates to talk it through, Board to move cards, or Timeline to plan by dates. Everyone sees the same work, and your pick is remembered.
+- Pick how to look at it: Overview, Page to write together, Updates to talk it through, Board to move cards, Timeline to plan by dates, or NEON for each phase's work. Everyone sees the same work, and your pick is remembered.
 - Updates is the conversation: write to everyone on the project. Each person gets it by email and can reply to that email.
-- Start with Next step.
+- Start with Next step, on Overview and in NEON.
 - Once an option is approved, Kickoff lists what's still to settle. Each line opens the place to settle it.
 - Each NEON phase has its own help. Tap an item's title for its status, owner, due date, details, and comments. A blocked item says what it waits on.
 - On Page, select words or put the cursor on a line and press Make a to-do. It becomes a task on the project and shows in the page with its status.
 - Add call notes starts a call's notes. Type # to name one of the project's items.
 - Until a decision, Ready for Execute shows what's left to outline. Everything in it is optional.
+- A Workbench runs the project as one shared page of notes, to-dos, and files until someone presses Mark done. Editors and admins switch with Run as a Workbench on Overview.
 - Editors and admins post a status update under Updates, with the project's health.
 - A client admin names the decision maker under People.
 
 ### Tour
 
-- **Ways to look at it** `lenses`: Overview, Page, Updates, Board, or Timeline. Same work, your choice.
+- **Ways to look at it** `lenses`: Overview, Page, Updates, Board, Timeline, or NEON. Same work, your choice.
 - **Next step** `next-step`: What has to happen now, and who it's waiting on.
 - **Ready for Execute** `readiness`: 0 to 100% before work starts: six outline parts, the assessment, options, and a decision.
 - **The NEON path** `layers`: Needs: what's wanted. Execute: the work. Observe: the results. Normalize: making it the normal way you work. The filled phase is where the project is.
@@ -95,7 +96,7 @@ One project, seen the way you work. Overview says what it is and where it stands
 ### On a free account
 
 - The NEON path shows the phase it's in; tap a phase to open its work.
-- Pick how to look at it: Overview, Page, Updates, Board, or Timeline. Everyone sees the same work.
+- Pick how to look at it: Overview, Page, Updates, Board, Timeline, or NEON. Everyone sees the same work.
 - Updates is the conversation: write to everyone on the project. Each person gets it by email and can reply to that email.
 - Start with Next step.
 - Each NEON phase has its own help. Tap an item's title for its status, owner, due date, details, and comments.
@@ -111,6 +112,7 @@ What's wanted, the options, and the decision.
 - Anyone here can add a request and comment.
 - Send a file neon1 asked for with Upload beside it.
 - Compare options, then Read the proposal for the full terms. A quick fix has one quote instead.
+- The decision in force comes first. Earlier ones fold below it.
 - To approve, type your name as your signature. That's for the decision maker, or a client admin if none is named, once your organization signs the service agreement.
 
 ### Tour
@@ -123,7 +125,7 @@ What's wanted, the options, and the decision.
 What's wanted.
 
 - Add requests and the details behind them. Tap an item's title to comment.
-- Options and approvals start once we're working together.
+- Options and approvals open once you're a client.
 
 ## Execute
 
@@ -216,7 +218,7 @@ Who's in this organization, and what each person can do.
 
 ### On a free account
 
-- Inviting people starts once we're working together.
+- Inviting people opens once you're a client.
 
 ## Files
 
@@ -263,7 +265,7 @@ Your organization: its details, data, and workflows.
 
 - Admins can change where it's based, its website, and its LinkedIn company page.
 - Admins download a copy of everything under Your data.
-- Workflows open up once we're working together.
+- Workflows open once you're a client.
 
 ## Your profile
 
