@@ -12,9 +12,12 @@ when: "2024 to 2025"
 updated: 2026-12-09
 created: 2026-12-08
 edition: "1.1"
-consumers: [chat, knowledge, ai]
+consumers: [site, chat, knowledge, ai]
 pdf: true
 key: free-work
+other_order: 4
+other_when: "August 2024 to July 2025"
+other_line: "Monitoring, cloud records, a computer lab rebuild, point-of-sale, and bookkeeping for neighbors, schools, nonprofits, and small businesses."
 order: 8
 stat_key: "free work"
 stat: "· 2024 to 2025"

@@ -1,7 +1,7 @@
 ---
 id: case-where-neon1-started
 title: Where neon1 started
-summary: "My work with a school community in Queens before I formed neon1."
+summary: "Work with a school community in Queens, before neon1 was formed."
 type: case-study
 status: adopted
 client: local school community
@@ -12,9 +12,12 @@ when: "2025"
 updated: 2026-11-27
 created: 2025-09-22
 edition: "2.0"
-consumers: [chat, knowledge, ai]
+consumers: [site, chat, knowledge, ai]
 pdf: true
 key: community
+other_order: 2
+other_when: "May 2025"
+other_line: "A grade school's STEM classroom tools budgeted and set up, with security sessions for teachers and parents."
 order: 7
 stat_key: "before neon1"
 stat: "· where it began"

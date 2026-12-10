@@ -1,7 +1,7 @@
 ---
 id: case-cameras-to-grandmas-email
 title: Home technology and account security
-summary: "A personal project: home technology and account security for my family."
+summary: "A personal project: home technology and account security for the founder's family."
 type: case-study
 status: adopted
 client: "family & friends"
@@ -12,9 +12,12 @@ when: "2025"
 updated: 2026-11-27
 created: 2025-09-22
 edition: "2.0"
-consumers: [chat, knowledge, ai]
+consumers: [site, chat, knowledge, ai]
 pdf: true
 key: home
+other_order: 3
+other_when: "February 2025"
+other_line: "Cameras, a home network, a password manager, and stronger sign-in for a family."
 order: 6
 stat_key: "personal project"
 stat: "· before neon1"

@@ -15,6 +15,9 @@ edition: "2.0"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 key: security
+other_order: 1
+other_when: "September 2025 onward"
+other_line: "Sessions on home networks, cameras, scams, and data brokers for schools, families, and teams."
 order: 5
 stat_key: "practical steps"
 stat: "· for any level"
