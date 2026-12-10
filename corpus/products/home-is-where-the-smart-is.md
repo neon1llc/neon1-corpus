@@ -3,15 +3,21 @@ id: product-home-is-where-the-smart-is
 title: "Household tech handbook"
 summary: "A household tech handbook for the person who looks after a family's devices and accounts."
 type: page
-consumers: [ai]
+consumers: [site, ai]
 pdf: false
 stage: "public, first release"
 origin: "neon1-site src/app/public/index.html#work"
 status: adopted
-updated: 2026-11-24
+updated: 2026-12-09
 created: 2026-11-12
 edition: "1.8"
 related: [guides-password-manager-for-family, guides-backups-you-can-trust, product-phish-out-of-water]
+row_group: guides
+row_order: 6
+row_repo: household-tech-handbook
+row_name: "Household tech handbook"
+row_license: "MIT code, CC BY-SA 4.0 text"
+row_line: "Passwords, backups, the router, kids' devices, and helping aging parents."
 ---
 
 # Household tech handbook

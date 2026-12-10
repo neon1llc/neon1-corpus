@@ -10,6 +10,10 @@ status: adopted
 updated: 2026-12-09
 created: 2025-09-07
 edition: "2.15"
+landing_about:
+  - "I'm [Pradeep](https://www.linkedin.com/in/pradeep-tathineni/), and [neon1](/knowledge/company/about/) is my independent consulting practice."
+  - "Before neon1, I spent more than eight years as a cloud and DevOps engineer, mostly on AWS. I validated a data migration for a government science program, modernized applications and automated releases in financial services, hardened infrastructure for a national news organization, and built monitoring and reporting at a cybersecurity company."
+  - "I do the work myself. When work calls for a better-suited third party, such as a contractor or specialist, I say so and can help source and vet the best options."
 ---
 
 # About neon1

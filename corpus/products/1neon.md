@@ -11,6 +11,12 @@ status: adopted
 updated: 2026-12-09
 created: 2026-11-06
 edition: "1.10"
+row_group: site
+row_order: 5
+row_repo: neon1-1NEON
+row_name: "neon1-1NEON"
+row_license: "MIT"
+row_line: "1NEON, the client portal."
 ---
 
 # 1NEON
