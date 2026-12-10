@@ -1,9 +1,9 @@
-// tools/markdown.test.mjs - Checks the renderer's safety rules: raw HTML is escaped, and a link can only use
-// a safe address scheme. Run with: node --test tools/markdown.test.mjs
+// tools/markdown.test.mjs - Checks the renderer: its safety rules (raw HTML is escaped, links use safe schemes) and the
+// document blocks (steps, key figures, number columns, before-and-after bars). Run with: node --test tools/markdown.test.mjs
 
 import { test } from "node:test"
 import assert from "node:assert/strict"
-import { inline, render, safeHref } from "./markdown.mjs"
+import { inline, render, safeHref, quantity } from "./markdown.mjs"
 
 // --- Address schemes ---
 
@@ -28,4 +28,42 @@ test("a refused link keeps its text and loses the anchor", () => {
 test("raw HTML is escaped, never passed through", () => {
   const html = render("<script>alert(1)</script>\n\n<img src=x onerror=alert(1)>")
   assert.doesNotMatch(html, /<script|<img/)
+})
+
+
+test("steps: a numbered list whose every item opens in bold", () => {
+  assert.match(render("1. **Call.** Talk.\n2. **Estimate.** Write."), /^<ol class="steps">/)
+  assert.match(render("1. **Call.** Talk.\n2. Then write."), /^<ol>/)
+  assert.match(render("- **Call.** Talk.\n- **Write.** Now."), /^<ul>/)
+})
+
+test("key figures: values over labels, or an ordinary callout when an item doesn't fit", () => {
+  const html = render("> [!figures] Results\n> - **~14 s** median lookup\n> - **90%+** right passage")
+  assert.match(html, /<div class="figures"><p class="figures-title">Results<\/p><dl><div><dt>median lookup<\/dt><dd>~14 s<\/dd><\/div>/)
+  assert.match(render("> [!figures]\n> - just words"), /<aside class="callout note">/)
+})
+
+test("tables: number columns sit right, and Before and After gain paired bars when comparable", () => {
+  const nums = render("| Item | Hours |\n|---|---|\n| A | 4 |\n| B | 6–8 |")
+  assert.match(nums, /<th class="num">Hours<\/th>/)
+  assert.match(nums, /<td>A<\/td><td class="num">4<\/td>/)
+  const cmp = render("| Measure | Before | After |\n|---|---|---|\n| Lookup | ~5 min | ~14 s |\n| Mood | grim | fine |")
+  assert.match(cmp, /^<table class="compare">/)
+  assert.match(cmp, /width="100" height="5" rx="1"\/><rect class="pair-after" x="0" y="8" width="4.7"/)
+  assert.match(cmp, /<td>grim<\/td><td>fine<\/td><td class="bars"><\/td>/)
+  assert.doesNotMatch(render("| A | Before | After |\n|---|---|---|\n| x | red | blue |"), /compare|<svg/)
+  assert.doesNotMatch(render("| A | B |\n|:-:|--:|\n| x | 1 |"), /style=/)
+})
+
+test("quantity: one family per value, words and ranges refused", () => {
+  assert.deepEqual(quantity("~5 min"), { family: "time", n: 300 })
+  assert.deepEqual(quantity("90%+"), { family: "share", n: 90 })
+  assert.deepEqual(quantity("$1,200"), { family: "money", n: 1200 })
+  assert.equal(quantity("6–8 hours"), null)
+  assert.equal(quantity("weekly"), null)
+})
+
+test("callouts: GitHub's alert words, caution drawn as a warning", () => {
+  assert.match(render("> [!important]\n> Read."), /<aside class="callout important"><p class="callout-title">Important<\/p>/)
+  assert.match(render("> [!caution]\n> Careful."), /<aside class="callout warning"><p class="callout-title">Caution<\/p>/)
 })

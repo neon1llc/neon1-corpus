@@ -5,6 +5,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 ## Unreleased
 
 ### Added
+- Document blocks from plain Markdown: steps (a numbered list whose items open in bold), key figures (`> [!figures]`), right-aligned number columns, paired bars beside Before and After tables, and GitHub's `important` and `caution` callouts. Documentation (edition 1.8) lists them.
 - History, and case studies updated.
 - Ways to engage: the five ways to work with neon1, when to choose each, and where to start from wherever you are. Services (edition bumped) now points to it.
 - The four client case studies name how each engagement ran and carry two to four highlight facts.
