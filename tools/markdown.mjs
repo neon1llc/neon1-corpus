@@ -4,7 +4,7 @@
 // tables, block quotes, callouts (> [!note] Title), fenced code, rules, and inline code, links, bold, italics and
 // fill-in blanks (four or more underscores). Four document blocks come from plain Markdown that still reads well
 // on GitHub (corpus/standards/documentation.md lists them): steps (a numbered list whose every item opens in bold), key figures
-// (> [!figures] over "- **value** label" items), number columns (right-aligned), and before-and-after tables
+// (> [!figures] over "- **value** label" items), a bar list (> [!bars], the same items drawn to one scale), number columns (right-aligned), and before-and-after tables
 // (a Before and an After column gain a row of paired bars when both values are comparable). Raw HTML in a document is escaped, never passed through.
 // A ```mermaid fence becomes its diagram, drawn ahead of time by tools/diagrams.mjs into diagrams/<key>.svg,
 // as an image with its alt text; without a drawing it stays a code block. Exports
@@ -153,6 +153,10 @@ const TIME = { s: 1, sec: 1, secs: 1, second: 1, seconds: 1, min: 60, mins: 60, 
 export function quantity(text) {
   const t = String(text).replace(/<[^>]+>/g, "").replace(/&[a-z]+;/g, "").trim().toLowerCase()
     .replace(/^(?:~|about|around|under|over|below|above|nearly|almost|up to|less than|more than|<|>|≈)\s*/, "").replace(/\+$/, "")
+  // A compound time such as "7 h 12 min" is one quantity, in seconds
+  const parts = [...t.matchAll(/(\d+(?:\.\d+)?)\s*([a-z]+)/g)]
+  if (parts.length > 1 && parts.map((p) => p[0]).join(" ").replace(/\s+/g, "") === t.replace(/\s+/g, "") && parts.every((p) => TIME[p[2]]))
+    return { family: "time", n: parts.reduce((sum, p) => sum + Number(p[1]) * TIME[p[2]], 0) }
   const m = t.match(/^(\$)?(\d[\d,]*(?:\.\d+)?)\s*(%|[a-z]+)?$/)
   if (!m) return null
   const n = Number(m[2].replace(/,/g, ""))
@@ -206,6 +210,23 @@ function figures(inner, title) {
   return `<div class="figures">${head}<dl>${parsed.map((m) => `<div><dt>${inline(m[2])}</dt><dd>${inline(m[1])}</dd></div>`).join("")}</dl></div>`
 }
 
+// "> [!bars] Optional title" over "- **value** label" items: one bar a row, every bar on one scale, for a few
+// values of one kind side by side (Tufte's word-sized graphics). Shares run 0 to 100; other values to the largest.
+// Values that don't measure the same thing leave an ordinary callout's list
+function barList(inner, title) {
+  const items = inner.map((l) => l.trim()).filter(Boolean)
+  const parsed = items.map((l) => l.match(/^[-*+] +\*\*(.+?)\*\* +(.+)$/))
+  if (parsed.length < 2 || parsed.some((m) => !m)) return null
+  const q = parsed.map((m) => quantity(m[1]))
+  if (q.some((x) => !x || x.family !== q[0].family)) return null
+  const top = q[0].family === "share" ? Math.max(100, ...q.map((x) => x.n)) : Math.max(...q.map((x) => x.n))
+  if (!top) return null
+  const w = (n) => Math.max(1.5, Math.round((n / top) * 1000) / 10)
+  const bar = (n) => `<svg class="bar" viewBox="0 0 100 6" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect x="0" y="0" width="${w(n)}" height="6" rx="1"/></svg>`
+  const head = title ? `<p class="figures-title">${inline(title)}</p>` : ""
+  return `<div class="barlist">${head}<dl>${parsed.map((m, k) => `<div><dt>${inline(m[2])}</dt><dd>${inline(m[1])}</dd><dd class="bar-cell">${bar(q[k].n)}</dd></div>`).join("")}</dl></div>`
+}
+
 // The whole document. Headings get ids from their text
 export function render(markdown) {
   const lines = markdown.replace(/\r\n?/g, "\n").replace(/\t/g, "    ").split("\n")
@@ -234,13 +255,15 @@ export function render(markdown) {
       const inner = []
       for (; i < lines.length && lines[i].trim() && (isQuote(lines[i]) || !startsBlock(lines, i)); i++) inner.push(lines[i].replace(/^ {0,3}> ?/, ""))
       // "> [!kind] Title" is a callout box: note, tip, important, warning, caution or example (GitHub's alert words,
-      // with caution drawn as a warning). "> [!figures]" over "- **value** label" items is a row of key figures
-      const callout = inner[0].match(/^\[!(note|tip|important|warning|caution|example|figures)\] *(.*)$/i)
-      const figs = callout?.[1].toLowerCase() === "figures" ? figures(inner.slice(1), callout[2]) : null
+      // with caution drawn as a warning). "> [!figures]" over "- **value** label" items is a row of key figures, and
+      // "> [!bars]" the same items as bars on one scale
+      const callout = inner[0].match(/^\[!(note|tip|important|warning|caution|example|figures|bars)\] *(.*)$/i)
+      const shape = callout?.[1].toLowerCase()
+      const figs = shape === "figures" ? figures(inner.slice(1), callout[2]) : shape === "bars" ? barList(inner.slice(1), callout[2]) : null
       if (figs) out.push(figs)
       else if (callout) {
         const said = callout[1].toLowerCase()
-        const kind = said === "caution" ? "warning" : said === "figures" ? "note" : said
+        const kind = said === "caution" ? "warning" : said === "figures" || said === "bars" ? "note" : said
         const title = callout[2] || said[0].toUpperCase() + said.slice(1)
         out.push(`<aside class="callout ${kind}"><p class="callout-title">${inline(title)}</p>${render(inner.slice(1).join("\n"))}</aside>`)
       } else out.push(`<blockquote>${render(inner.join("\n"))}</blockquote>`)

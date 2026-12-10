@@ -65,12 +65,13 @@ Documents are plain Markdown that reads well on GitHub. A few patterns are drawn
 |---|---|
 | A numbered list whose every item opens in bold | Steps, each bold lead as the step's name |
 | `> [!figures]` over items written `- **value** label` | A row of key figures |
+| `> [!bars]` over the same items, all one kind of value | A bar for each, on one scale |
 | A table column of numbers | Right-aligned, so digits line up |
 | A table with a Before and an After column | Paired bars beside each row whose two values measure the same thing |
 | `> [!note]`, `[!tip]`, `[!important]`, `[!warning]`, `[!caution]`, `[!example]` | A callout box, as on GitHub |
 | A `mermaid` code fence with a `%% alt:` line | A drawn diagram with its description |
 
-Use a block only when the content already has that shape: a table for facts compared across rows, a list for parallel items, steps for an order that matters, and key figures for two to four numbers the reader should remember.
+Use a block only when the content already has that shape: a table for facts compared across rows, a list for parallel items, steps for an order that matters, key figures for two to four numbers the reader should remember, bars for a few values whose sizes matter more than their digits, and a diagram for a flow, a timeline, or how parts connect.
 
 ## Sources
 

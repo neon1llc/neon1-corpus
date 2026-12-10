@@ -61,6 +61,15 @@ test("quantity: one family per value, words and ranges refused", () => {
   assert.deepEqual(quantity("$1,200"), { family: "money", n: 1200 })
   assert.equal(quantity("6–8 hours"), null)
   assert.equal(quantity("weekly"), null)
+  assert.deepEqual(quantity("7 h 12 min"), { family: "time", n: 25920 })
+})
+
+test("bar lists: one scale for values of one kind, or an ordinary callout when they differ", () => {
+  const html = render("> [!bars] Downtime\n> - **7 h 12 min** 99%\n> - **43 min** 99.9%")
+  assert.match(html, /^<div class="barlist"><p class="figures-title">Downtime<\/p><dl><div><dt>99%<\/dt><dd>7 h 12 min<\/dd>/)
+  assert.match(html, /width="100"/)
+  assert.match(html, /width="10"/)
+  assert.match(render("> [!bars]\n> - **3 min** a\n> - **40%** b"), /^<aside class="callout note">/)
 })
 
 test("callouts: GitHub's alert words, caution drawn as a warning", () => {
