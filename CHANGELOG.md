@@ -9,6 +9,8 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 - 1NEON help lists the Custom software (`APP`) and Modernization (`MOD`) project templates, and says what a suspended account can do and how to ask for it back.
 
 ### Changed
+- "Phase" means one thing: Needs, Execute, Observe, or Normalize. The pieces a larger project is split into are now "parts" in Engagement (edition 2.14, "Multi-part project"), pricing (1.16), contact (1.17), the cloud guide (2.5), Working with neon1 (1.33), and Neo's rules (3.13).
+- 1NEON help covers Waiting on and Owner in the project lists.
 - You have 20 seconds to comply (edition 1.9) and Ready, Secure, Go (edition 1.13) name the security service as the Services page does.
 - Six long summaries are shorter, so search results show them whole: Services, the service agreement and its template, the proposal with options, Architecture, and the cloud guide.
 - 1NEON help says what a project's six views are, where Get to know 1NEON is switched, how a project starts, and where the sign-out icon sits.

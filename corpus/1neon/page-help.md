@@ -63,7 +63,7 @@ Every project, as a list, a board, or a timeline.
 ### Tour
 
 - **New project** `new-project`: A name and how you like to see the work.
-- **Your projects** `project-list`: Each row shows the lane, health, and target date. A late target is red.
+- **Your projects** `project-list`: Each row shows the lane, health, who it's waiting on, its owner, and its target date. A late target is red.
 - **Lanes** `board-column`: Columns run left to right, from the first call to care after handover.
 - **Projects** `board-card`: Hold a card to move it to another lane, or open it to see the work.
 
@@ -294,7 +294,7 @@ Page: `all`
 
 Every client's projects in one read-only view.
 
-- Switch between List and Board. The list puts off track, at risk, and late projects first under each client.
+- Switch between List and Board. The list puts off track, at risk, and late projects first under each client, and says whether each waits on neon1 or the client.
 - On the Board, choose Phases or neon1's Lanes. A card notes the client's own lane where its name differs.
 - Open a client or a project to make changes. Archived projects are left out.
 
