@@ -6,7 +6,7 @@ type: page
 status: adopted
 updated: 2026-12-09
 created: 2026-11-11
-edition: "1.18"
+edition: "1.19"
 consumers: [ai]
 pdf: true
 audience: "Anyone curious how the site is put together, from clients to engineers"
@@ -34,7 +34,7 @@ One long page of sections:
 2. **Work.** Client case study cards with my role, the problem, the work, and the results, and links to the smaller work.
 3. **Built.** 1NEON beside a project screen from a made-up client, then neon1's public tools, guides, and repositories, each with its version and license. Only the MIT, Apache-2.0, and CC BY-SA ones are open source. The rest are source-available under FSL-1.1, with text under CC BY-ND.
 4. **Services.** Seven services, each with when it's worth calling and its details, starting with a 1NEON account or a first call.
-5. **About.** Who I am, with links to [About neon1](about.md) and the [history](history.md).
+5. **About.** Who I am, with links to [About neon1](about.md) and the [saga](history.md).
 6. **Contact.** Where and when I work, a booking link, email, phone, the contact form, and links to how a project runs and to common questions.
 
 The footer links to the Knowledge Center, the blog, GitHub, What's new, and the policies.

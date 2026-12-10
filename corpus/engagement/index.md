@@ -9,7 +9,7 @@ origin: "neon1-site src/app/public/index.html#services"
 status: adopted
 updated: 2026-12-09
 created: 2025-09-07
-edition: "2.14"
+edition: "2.15"
 ---
 
 # Services
@@ -46,7 +46,7 @@ An assessment, advisory work, a scoped project, a phased project, or ongoing car
 | Security readiness and awareness | Your controls, evidence, and risk decisions |
 | General tech support | Your devices, accounts, passwords, and a note of what changed |
 
-Licensed trades, audit opinions, and penetration tests come from the right specialist, whom I bring in and whose role the proposal defines. Where and when I work is on the [contact page](contact.md).
+When work calls for a better-suited third party, such as a licensed trade, an auditor, or a penetration tester, I say so, help source and vet the best options, and the proposal defines their role. Where and when I work is on the [contact page](contact.md).
 
 ## Past work
 
