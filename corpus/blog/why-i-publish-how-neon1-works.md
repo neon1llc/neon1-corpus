@@ -16,7 +16,7 @@ related: [company-charter, company-sources, standards-operating-principles]
 
 # Why I publish how neon1 works
 
-Last May, the Federal Trade Commission and the State of Illinois [sued a company](https://www.ftc.gov/news-events/news/press-releases/2026/05/ftc-illinois-take-action-stop-deceptive-conduct-company-created-thousands-business-listings-fake) they say created thousands of online listings for home-repair businesses that didn't exist. According to the complaint, the listings had invented addresses and local phone numbers, and fabricated five-star reviews to bury the real one-star ones. Calls went to representatives overseas who promised technicians, and in many cases nobody came.
+In May 2026, the Federal Trade Commission and the State of Illinois [sued a company](https://www.ftc.gov/news-events/news/press-releases/2026/05/ftc-illinois-take-action-stop-deceptive-conduct-company-created-thousands-business-listings-fake) they say created thousands of online listings for home-repair businesses that didn't exist. According to the complaint, the listings had invented addresses and local phone numbers, and fabricated five-star reviews to bury the real one-star ones. Calls went to representatives overseas who promised technicians, and in many cases nobody came.
 
 The case relies in part on the FTC's newer [rule against fake reviews](https://www.ftc.gov/business-guidance/blog/2025/12/warning-letter-or-ten-businesses-comply-ftcs-consumer-review-rule), the same rule behind a round of warning letters in December 2025 to companies using fake reviews or paying for five-star ones. Violations can cost up to $53,088 each.
 
