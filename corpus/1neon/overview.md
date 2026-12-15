@@ -4,9 +4,9 @@ title: "1NEON guide: overview, names, and addresses"
 summary: "What 1NEON is, how its frame works, every kind of ID and name it shows, and the address of every page."
 type: guide
 status: adopted
-updated: 2026-12-09
+updated: 2026-12-15
 created: 2026-11-10
-edition: "1.13"
+edition: "1.14"
 consumers: [portal, ai]
 audience: "People signed in to 1NEON, and Neo inside it"
 pdf: false
@@ -64,7 +64,7 @@ Signed-in pages live under `https://neon1.tech/1NEON/`. `{org}` is the organizat
 | Sign-in | `/1NEON/` |
 | Home | `/1NEON/o/{org}/workspace` |
 | Projects (list, board, and timeline), New project | `/1NEON/o/{org}/projects`, `/1NEON/o/{org}/projects?view=board`, `/1NEON/o/{org}/projects/new` |
-| A project, its Overview and other views | `/1NEON/o/{org}/projects/{KEY}`, `/overview`, `/page`, `/updates`, `/board`, `/timeline` |
+| A project, its Overview and other views | `/1NEON/o/{org}/projects/{KEY}`, `/overview`, `/page`, `/updates`, `/work`, `/plan` |
 | A project's layer | `/1NEON/o/{org}/projects/{KEY}/needs`, `/execute`, `/observe`, or `/normalize` |
 | Options, files asked for, invoices, one item | `.../{KEY}/needs#options`, `.../needs#files`, `.../execute#billing`, `.../{layer}#item-{itemId}` |
 | Proposal, one invoice | `.../{KEY}/proposal`, `.../{KEY}/invoices/{invoiceId}` |

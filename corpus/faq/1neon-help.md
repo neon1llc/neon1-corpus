@@ -4,9 +4,9 @@ title: 1NEON help
 summary: Short answers about using the 1NEON client portal.
 type: faq
 status: adopted
-updated: 2026-12-09
+updated: 2026-12-15
 created: 2026-11-07
-edition: "2.22"
+edition: "2.23"
 consumers: [site, chat, knowledge, ai, portal]
 pdf: false
 published: "https://neon1.tech/1NEON/"
@@ -60,8 +60,8 @@ On Home, open **View** and switch it under Shortcuts. Your profile also brings i
 ### What are Needs, Execute, Observe, and Normalize?
 The four layers of every project. **Needs** is what you want and the options, **Execute** the work, **Observe** the results against the goals, and **Normalize** the handover, training, and care. [Watch it](https://neon1.tech/1NEON/live).
 
-### What are Overview, Page, Updates, Board, Timeline, and NEON?
-Six ways to see one project. Overview says what it is and where it stands. Page is a shared page to write on. Updates is the conversation, emailed to everyone on the project. Board moves its items as cards, Timeline plans them by date, and NEON shows the four layers. Everyone sees the same work, and your pick is remembered.
+### What are Overview, Page, Updates, Work, Plan, and NEON?
+Six ways to see one project. Overview says what it is and where it stands. Page is a shared page to write on. Updates is the conversation, emailed to everyone on the project. Work lists its items, or moves them as cards or by date, Plan groups them into deliverables and parts, and NEON shows the four layers. Everyone sees the same work, and your pick is remembered.
 
 ### What should I do first on a project?
 Read **Next step** at the top. It says what has to happen now and who it's waiting on. On a new project, **Ready for Execute** says what to write next. [Watch it](https://neon1.tech/1NEON/live?play=propose).
