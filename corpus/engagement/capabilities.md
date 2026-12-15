@@ -19,7 +19,7 @@ neon1 is an independent engineering and technology consulting practice run by Pr
 
 ## What I do
 
-Seven services: [custom software](../guides/use-case-custom-software.md), [workflow automation](../guides/use-case-workflows.md), [cloud, DevOps, and AI](../guides/use-case-cloud.md), [modernization](../guides/use-case-modernization.md), [networks, connected devices, and IoT](../guides/use-case-networks.md), security [readiness](../guides/use-case-security-readiness.md) and [awareness](../guides/use-case-security-awareness.md) for any age or audience, and [general tech support](../guides/use-case-tech-support.md). Audit opinions come from independent auditors.
+Seven services: [custom software](../guides/use-case-custom-software.md), [workflow automation](../guides/use-case-workflows.md), [cloud, DevOps, and AI](../guides/use-case-cloud.md), [modernization](../guides/use-case-modernization.md), [networks, connected devices, and IoT](../guides/use-case-networks.md), security [readiness](../guides/use-case-security-readiness.md) and [awareness](../guides/use-case-security-readiness.md#security-awareness) for any age or audience, and [general tech support](../guides/use-case-tech-support.md). Audit opinions come from independent auditors.
 
 ## How engagements work
 
