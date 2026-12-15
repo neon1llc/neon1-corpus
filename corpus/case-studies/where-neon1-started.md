@@ -17,6 +17,7 @@ pdf: true
 key: community
 other_order: 2
 other_when: "May 2025"
+other_link: "/knowledge/company/history/#where-neon1-started"
 other_line: "A grade school's STEM classroom tools budgeted and set up, with security sessions for teachers and parents."
 order: 7
 stat_key: "before neon1"

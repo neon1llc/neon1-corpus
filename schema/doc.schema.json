@@ -233,6 +233,7 @@
     "other_order": { "type": "integer", "description": "Case study outside client work: its row's place in the landing's other work list, from 1." },
     "other_when": { "type": "string", "description": "Case study outside client work: the dated span its row shows, such as May 2025 or August 2024 to July 2025." },
     "other_line": { "type": "string", "description": "Case study outside client work: the row's one line, what was done and for whom." },
+    "other_link": { "type": "string", "description": "Case study outside client work: the site address its row opens, when the study has no Knowledge Center page of its own, such as /knowledge/company/history/#where-neon1-started." },
     "row_group": { "type": "string", "enum": ["tools", "guides", "site"], "description": "Product page: which group of the landing's products list its row sits in." },
     "row_order": { "type": "integer", "description": "Product page: the row's place in its group, from 1." },
     "row_repo": { "type": "string", "description": "Product page: the repository's name under github.com/neon1llc." },
