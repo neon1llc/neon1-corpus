@@ -7,9 +7,9 @@ consumers: [site, chat, knowledge, ai, portal]
 pdf: true
 origin: "neon1-site src/app/public/index.html#faq"
 status: adopted
-updated: 2026-12-09
+updated: 2026-12-15
 created: 2026-11-07
-edition: "1.33"
+edition: "1.34"
 home:
   - "Can I start without a call?"
   - "How do you treat our data and accounts?"
@@ -65,3 +65,13 @@ Yes, informational awareness sessions for groups, from parents and teachers to e
 When work calls for a better-suited third party, such as a licensed installer, an independent auditor, or a penetration tester, I say so and help source and vet the best options. Their role goes into the proposal.
 
 I cover custom software, workflow automation, cloud, DevOps, and AI, modernization, networks, connected devices, and IoT, security readiness and awareness, and general tech support. I get you ready for a review, and the reviewer makes the call. I work with your lawyer, accountant, or auditor on the technical side, and I take on personal or health data once the right agreements and insurance are in place. What I publish is general information, and a professional decides what applies to you.
+
+## Publishing client work
+
+I publish client work only with appropriate permission and evidence supporting what I say. Information about the industry, year, project, and results is included only when it does not identify the client without permission.
+
+Named references, quotations, and identifying material require separate approval. Results are described according to the evidence available, including any relevant limitations.
+
+Your choices are in the [service agreement](../engagement/service-agreement.md#case-studies).
+
+Back to [About neon1](../company/about.md), or [contact me](../engagement/contact.md).
