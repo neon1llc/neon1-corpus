@@ -11,13 +11,13 @@ pdf: true
 featured: true
 edition: "2.1"
 origin: "neon1's November 2026 planning notes, working templates, and past proposals (structure only)"
-related: [examples-proposal-options, examples-proposal, templates-services-agreement, forms-change-request, forms-discovery, templates-decision-review]
+related: [examples-proposal-options, examples-proposal, policy-service-agreement, forms-change-request, forms-discovery, templates-decision-review]
 ---
 
 # Proposal
 
 > [!note] How to use this template
-> Fill every blank. An empty blank is an open question to settle before signing. This proposal works under the [services agreement](services-agreement.md) and doesn't replace it. For one way to do the work, fill in "Included" and "Not included." For two or three, fill in "Options" instead, one block each. Hours are estimated task by task for one experienced person, with no padding.
+> Fill every blank. An empty blank is an open question to settle before signing. This proposal works under the [services agreement](../engagement/service-agreement.md#the-blank-agreement-template) and doesn't replace it. For one way to do the work, fill in "Included" and "Not included." For two or three, fill in "Options" instead, one block each. Hours are estimated task by task for one experienced person, with no padding.
 
 **neon1 proposal for:** ____
 
@@ -132,7 +132,7 @@ After handover, you review the work against these checks within 10 business days
 
 ## Terms
 
-**Governing agreement:** [services agreement](services-agreement.md) signed ____ (edition ____)
+**Governing agreement:** [services agreement](../engagement/service-agreement.md#the-blank-agreement-template) signed ____ (edition ____)
 
 **Other agreements needed:**
 

@@ -11,7 +11,7 @@ consumers: [knowledge, ai]
 pdf: true
 example_of: templates-proposal
 fictional: true
-related: [templates-proposal, examples-proposal-options, templates-services-agreement]
+related: [templates-proposal, examples-proposal-options, policy-service-agreement]
 ---
 
 # Proposal, filled in
@@ -102,7 +102,7 @@ A written architecture review the team can act on: what the account looks like t
 
 ## Terms
 
-**Governing agreement:** the [services agreement](../templates/services-agreement.md) signed March 2
+**Governing agreement:** the [services agreement](../engagement/service-agreement.md#the-blank-agreement-template) signed March 2
 
 **Other agreements needed:**
 
