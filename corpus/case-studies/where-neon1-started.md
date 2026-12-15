@@ -12,7 +12,7 @@ when: "2025"
 updated: 2026-11-27
 created: 2025-09-22
 edition: "2.0"
-consumers: [site, chat, knowledge, ai]
+consumers: [site, chat, ai]
 pdf: true
 key: community
 other_order: 2

@@ -4,9 +4,9 @@ title: Saga
 summary: "What neon1 has done since the first free projects in 2024, with links to the public records: filings, client work, products, releases, and decisions."
 type: page
 status: adopted
-updated: 2026-12-10
+updated: 2026-12-15
 created: 2025-09-07
-edition: "1.3"
+edition: "1.4"
 consumers: [knowledge, chat, ai]
 pdf: false
 audience: "Clients, partners, and anyone checking how long neon1 has been working and on what"
@@ -70,7 +70,7 @@ flowchart TB
 | August 9, 2025 | Google Business Profile opened | Account record |
 | **July 24, 2025** | **neon1 LLC formed in New York** | [Articles of organization](registration.md), filing 250724003758 |
 | August 2024 to July 2025 | Free projects for family, schools, nonprofits, and small businesses | Free work |
-| May 2025 | A grade school's STEM classroom tools budgeted and set up, with security sessions for teachers and parents | [Where neon1 started](../case-studies/where-neon1-started.md) |
+| May 2025 | A grade school's STEM classroom tools budgeted and set up, with security sessions for teachers and parents | [Where neon1 started](#where-neon1-started) |
 | February 2025 | Cameras, a home network, and account security for the founder's family | [Home technology and account security](../case-studies/cameras-to-grandmas-email.md) |
 | January 2025 | Began coordinating a local tech meetup | Community |
 
@@ -83,3 +83,21 @@ flowchart TB
 ## By the numbers
 
 As of December 8, 2026: 208 site releases, 77 corpus releases, 55 of 1NEON, 19 of Neo, and 19 of the infrastructure, all public on [GitHub](https://github.com/neon1llc).
+
+## Where neon1 started
+
+### The problem
+
+Before forming neon1 LLC, I worked with a local school community, helping teachers and students make better use of technology.
+
+### The work
+
+Alongside my work at the school, I helped plan and set up educational technology and shared practical online safety guidance with teachers and families.
+
+### The results
+
+That experience helped shape neon1: technology should be understandable, useful, and accessible to the people who depend on it.
+
+### After handover
+
+This was part of my experience before forming the company, not a commercial neon1 engagement. Schools and community groups can [contact me](../engagement/contact.md).
