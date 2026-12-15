@@ -6,7 +6,7 @@ type: form
 status: adopted
 updated: 2026-11-09
 created: 2025-09-04
-consumers: [knowledge, ai]
+consumers: [ai]
 pdf: true
 edition: "1.0"
 origin: "neon1's internal handbook, metric and OKR record form"

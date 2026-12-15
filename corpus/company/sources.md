@@ -7,7 +7,7 @@ status: adopted
 updated: 2026-11-20
 created: 2025-08-12
 edition: "1.5"
-consumers: [knowledge, ai]
+consumers: [ai]
 pdf: true
 audience: "Anyone who wants to go past neon1's documents to where the practice comes from"
 origin: "The Sources sections of every neon1-corpus document, gathered and checked"
