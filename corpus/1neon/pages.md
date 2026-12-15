@@ -4,9 +4,9 @@ title: "1NEON guide: every page, what it shows, and who can do what"
 summary: "Each signed-in 1NEON page: what it's for, what's on it, its states, and the actions on it with the access each one needs."
 type: guide
 status: adopted
-updated: 2026-11-24
+updated: 2026-12-15
 created: 2026-11-10
-edition: "1.22"
+edition: "1.23"
 consumers: [portal, ai]
 audience: "People signed in to 1NEON, and Neo inside it"
 pdf: false
@@ -51,7 +51,7 @@ How the assessment and outline work is in [how 1NEON accounts work](../guides/fr
 
 ## One project
 
-`/1NEON/o/{org}/projects/{KEY}`, seen through six views: **Overview** (summary, status, people, measures, files), **Page** (one shared page), **Updates** (messages, status updates, comments, and changes in one stream), **Board** (the project's work by status), **Timeline** (its work by date), and **NEON**, the four layers as tabs (`/needs`, `/execute`, `/observe`, `/normalize`), opening on the layer of the project's stage. A project opens on the view its person last used, else the one set when it was made, else Overview. The header shows the key, stage and time in it, name, health, and the onion, with **Next step** above every view. Until a decision is made, the Overview shows **Ready for Execute** (see the projects guide). Status updates, with the project's health, are posted in Updates. Files asked for show under Needs with **Upload**, and measures take dated readings.
+`/1NEON/o/{org}/projects/{KEY}`, seen through six views: **Overview** (summary, status, people, measures, files), **Page** (one shared page), **Updates** (messages, status updates, comments, and changes in one stream), **Work** (the project's work as a list, board, spreadsheet, calendar, or timeline; the old `/board` and `/timeline` open it), **Plan** (deliverables and parts, with progress), and **NEON**, the four layers as tabs (`/needs`, `/execute`, `/observe`, `/normalize`), opening on the layer of the project's stage. A project opens on the view its person last used, else the one set when it was made, else Overview. The header shows the key, stage and time in it, name, health, and the onion, with **Next step** above every view. Until a decision is made, the Overview shows **Ready for Execute** (see the projects guide). Status updates, with the project's health, are posted in Updates. Files asked for show under Needs with **Upload**, and measures take dated readings.
 
 | Action | Who |
 |---|---|
