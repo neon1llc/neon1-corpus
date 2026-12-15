@@ -43,7 +43,7 @@ A README holds a short version of each and links out when one grows.
 
 ## Decision records
 
-Write one when a choice is costly to reverse, such as a database, framework, hosting model, or license. One page: the context, the decision, the options rejected and why, and what would reopen it. Number them, never delete one, and record a changed decision as a new one. The [tool and architecture decision form](../forms/tool-decision.md) is a template.
+Write one when a choice is costly to reverse, such as a database, framework, hosting model, or license. One page: the context, the decision, the options rejected and why, and what would reopen it. Number them, never delete one, and record a changed decision as a new one. The [tool and architecture decision form](../templates/decision-review.md#tool-and-architecture-decision) is a template.
 
 ## Runbooks
 
