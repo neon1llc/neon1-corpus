@@ -11,14 +11,14 @@ pdf: true
 edition: "1.5"
 order: 17
 origin: "neon1's internal handbook, operating principles (service and partnership boundaries)"
-related: [templates-partner-responsibilities, standards-operating-principles]
+related: [policy-service-agreement, standards-operating-principles]
 ---
 
 # Partners
 
 ## Before any shared work
 
-I fill in a [partner responsibilities](../templates/partner-responsibilities.md) sheet and share it with the client.
+I fill in a [partner responsibilities](../engagement/service-agreement.md#partner-responsibilities) sheet and share it with the client.
 
 ## Fees and incentives
 

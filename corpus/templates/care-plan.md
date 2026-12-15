@@ -9,7 +9,7 @@ created: 2025-09-16
 consumers: [knowledge, ai]
 pdf: true
 edition: "1.2"
-related: [templates-services-agreement, templates-proposal, forms-service-and-recovery-profile, forms-incident-and-restore, standards-reliability-and-recovery]
+related: [policy-service-agreement, templates-proposal, forms-service-and-recovery-profile, forms-incident-and-restore, standards-reliability-and-recovery]
 ---
 
 # Care plan
@@ -17,7 +17,7 @@ related: [templates-services-agreement, templates-proposal, forms-service-and-re
 > [!warning] An example, not legal advice
 > This shows the terms ongoing care runs under. Your own counsel should review it before you sign, and the signed copy is the one that counts.
 
-Care is optional. After handover, you can run the project yourself with its documentation, or I can keep looking after it for a monthly fee. This plan works under our [services agreement](services-agreement.md), which wins where the two disagree.
+Care is optional. After handover, you can run the project yourself with its documentation, or I can keep looking after it for a monthly fee. This plan works under our [services agreement](../engagement/service-agreement.md#the-blank-agreement-template), which wins where the two disagree.
 
 **Client:** ____ **Plan starts:** ____
 

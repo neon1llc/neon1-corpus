@@ -13,7 +13,7 @@ featured: true
 example_of: templates-proposal
 fictional: true
 kind: fictional
-related: [templates-proposal, templates-services-agreement, examples-proposal, forms-change-request]
+related: [templates-proposal, policy-service-agreement, examples-proposal, forms-change-request]
 ---
 
 # Proposal with options, filled in
