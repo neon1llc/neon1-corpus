@@ -15,6 +15,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 - 1NEON help lists the Custom software (`APP`) and Modernization (`MOD`) project templates, and says what a suspended account can do and how to ask for it back.
 
 ### Changed
+- Knowledge Center cuts, approved December 15, 2026. Merged under a sibling: the origin story into Saga, publishing client work into the working-with-neon1 questions, the first-call guide into Contact, the tool and architecture decision form into Decision review, and security awareness into Security readiness and awareness (the page's new title). The services agreement template and the partner responsibilities sheet became sections of the Service agreement, whose own text, id and edition are unchanged. Where neon1 started stays for the home page, outside the Knowledge Center. Sources, the open-source shortlist and the metric record leave the Knowledge Center and stay for Neo.
 - The landing's service cards, products rows, about paragraphs and contact facts are fields on their own pages (`card_`, `row_`, `repo_rows`, `landing_about`, `landing_fit`), so the site writes them from here.
 - The 1NEON product page states its MIT license, and the guides list code before written material like the other products.
 - The 1NEON overview, people and account, and projects guides, and the family password manager guide, set parallel facts and ordered steps as lists.

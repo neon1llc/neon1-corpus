@@ -2,6 +2,12 @@
 
 Every substantive change to the legal pages, newest first, so a lawyer can review it. The terms of use and privacy policy mirror `apps/web/src/legal/` in the 1NEON repo, and the service agreement mirrors `packages/domain/src/agreement.ts`, so a change here is made there too.
 
+## Service agreement page, December 15, 2026: structure only, no wording changed
+
+- **engagement/service-agreement.md** now also holds the blank services agreement (templates/services-agreement.md, edition 2.2) as the section "The blank agreement (template)" and the partner responsibilities sheet (templates/partner-responsibilities.md, edition 1.2) as the section "Partner responsibilities". The agreement's own text, id, edition (2.5), headings and anchors are untouched, and 1NEON keeps signing the text in `packages/domain/src/agreement.ts`.
+- The template and the sheet moved word for word. Only their heading levels (one lower) and the paths of their links (so each link still opens the same page) changed. Identical paragraphs in the agreement and the template were kept in both, so the blank agreement reads whole. The side-by-side comparison of the three is in the planning folder (agreement-diff.md); it found no term that conflicts.
+- Still open for a lawyer, as before: the two texts differ in wording in places (for example, payment methods are listed only in the signed agreement, and amendments are by a new edition signed in 1NEON in one and by a writing signed by both in the other).
+
 ## Legal review of November 27, 2026, carried out
 
 - **Service agreement 2.5 and services agreement template 2.2**, using the review's replacement wording for the deposit, invoice disputes, suspension, client delays, ending, confidentiality (one clause in both), case studies, and name use, plus the itemized-record sentence. One added word: invoices other than the deposit are due in 15 days ("Each other invoice"), so the deposit's "due before the work begins" doesn't conflict. 1NEON keeps 2.4's exact text for its signers and asks for a 2.5 signature before a new approval.
