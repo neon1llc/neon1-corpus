@@ -87,6 +87,11 @@ for (const doc of docs) {
     if (rule.pattern && typeof d[key] === "string" && !new RegExp(rule.pattern).test(d[key]) && !["id", "updated"].includes(key)) err(`${key} "${d[key]}" doesn't match ${rule.pattern}`)
   }
 
+  // Reading notes name a section of their own document, or "top"
+  if (Array.isArray(d.section_notes)) {
+    const heads = new Set(doc.body.split("\n").filter((l) => /^## /.test(l)).map((l) => l.slice(3).trim()))
+    for (const n of d.section_notes) { const h = String(n).split(" | ")[0]; if (h !== "top" && !heads.has(h)) err(`section_notes names "${h}", which isn't an H2`) }
+  }
   // The short version: one to three sentences, 60 words at most, and any #anchor must name one of its own sections
   if (d.short !== undefined && Array.isArray(d.short)) {
     if (!d.short.length || d.short.length > 3) err("short holds one to three sentences")

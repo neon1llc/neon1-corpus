@@ -36,6 +36,11 @@
       "maxItems": 3,
       "description": "The short version: one to three sentences, 60 words at most in all, on what the reader should do or know. Shown in a box between a page's facts and its text, and at the top of the Markdown export. Inline links are allowed, including to the document's own sections (#heading-key). Written as a block list, one \"  - item\" line per sentence."
     },
+    "section_notes": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Reading notes for the Markdown export, one \"Heading | note\" item each, written under that H2 (or at the top of the text when the heading is \"top\"). They tell a reader that takes the text, such as Neo, what a section is: the signed agreement or a blank form. The page shows none of them."
+    },
     "home": {
       "type": "array",
       "items": {
