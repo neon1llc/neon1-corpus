@@ -15,6 +15,10 @@ consumers: [site, chat, knowledge, ai, portal]
 pdf: true
 featured: true
 published: "https://neon1.tech/1NEON/agreement"
+section_notes:
+  - "top | The text below up to the heading The blank agreement (template) is the service agreement, edition 2.5, that a client signs in 1NEON. Quote it as the signed agreement."
+  - "The blank agreement (template) | This section is the blank services agreement, a form for a client and neon1 to sign on paper or electronically outside 1NEON. It is not the agreement signed in 1NEON, and its fill-in blanks and numbered clauses are not that agreement's wording. Answer questions about what a client signed in 1NEON from the text above, and say when an answer comes from this blank form."
+  - "Partner responsibilities | This section is a fill-in sheet for work shared with another firm. It is not part of the agreement a client signs in 1NEON."
 related: [templates-proposal, policy-terms, 1neon-guide-projects, standards-operating-principles]
 origin: neon1-1NEON packages/domain/src/agreement.ts
 ---

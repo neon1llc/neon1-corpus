@@ -104,7 +104,19 @@ const shortOf = (d) => (d.short?.length ? `**The short version**\n\n${d.short.ma
 
 // Each exported file starts with its title, summary, and short version so it reads on its own
 function render(doc) {
-  return `# ${doc.data.title}\n\n${doc.data.summary}\n\n${shortOf(doc.data)}${lead(doc.data)}${bodyOf(doc)}\n`
+  return `# ${doc.data.title}\n\n${doc.data.summary}\n\n${shortOf(doc.data)}${lead(doc.data)}${withNotes(doc)}\n`
+}
+
+// section_notes: "Heading | note" lines written into the Markdown under that H2, or first when the heading is "top"
+function withNotes(doc) {
+  let body = bodyOf(doc)
+  for (const item of doc.data.section_notes ?? []) {
+    const [heading, ...rest] = item.split(" | ")
+    const note = `*Reading note: ${rest.join(" | ")}*`
+    if (heading === "top") body = `${note}\n\n${body}`
+    else body = body.replace(new RegExp(`^(## ${heading.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")})\\n`, "m"), `$1\n\n${note}\n`)
+  }
+  return body
 }
 
 // The same document as data: front matter, the short version and body as HTML, and the body split at its H2 headings
