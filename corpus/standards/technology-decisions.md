@@ -11,7 +11,7 @@ pdf: true
 edition: "1.8"
 order: 12
 origin: "neon1's internal handbook, technology decisions"
-related: [forms-tool-decision, standards-security-and-data, standards-reliability-and-recovery]
+related: [templates-decision-review, standards-security-and-data, standards-reliability-and-recovery]
 ---
 
 # Technology decisions
@@ -24,7 +24,7 @@ For a decision that matters, I compare improving the process, configuring an exi
 
 ## Requirements first, preferences second
 
-A tool that fails the hard requirements, permissions, export, lawful use, and recovery, is out however good it looks. Then I compare ease of use, maintenance, total cost, fit, and evidence. A weighted score helps discussion but isn't a fact. The [tool and architecture decision form](../forms/tool-decision.md) keeps it short.
+A tool that fails the hard requirements, permissions, export, lawful use, and recovery, is out however good it looks. Then I compare ease of use, maintenance, total cost, fit, and evidence. A weighted score helps discussion but isn't a fact. The [tool and architecture decision form](../templates/decision-review.md#tool-and-architecture-decision) keeps it short.
 
 ## Count the whole cost
 

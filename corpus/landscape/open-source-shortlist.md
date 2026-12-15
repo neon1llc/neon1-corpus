@@ -8,11 +8,11 @@ updated: 2026-11-20
 created: 2026-11-01
 edition: "1.4"
 reviewed: 2026-11-01
-consumers: [knowledge, ai]
+consumers: [ai]
 pdf: true
 featured: true
 origin: "neon1's November 2026 research notes, GitHub tooling catalog (96 repositories, public facts only)"
-related: [standards-technology-decisions, forms-tool-decision, guides-before-you-buy]
+related: [standards-technology-decisions, templates-decision-review, guides-before-you-buy]
 ---
 
 # Open-source tools on my shortlist
@@ -118,7 +118,7 @@ I left off projects that cost more to run than they save at small-business scale
 4. Count the hours to run it, not only the price.
 5. Write down who owns it and how you'd leave.
 
-The [tool decision form](../forms/tool-decision.md) is the record I keep for each one.
+The [tool decision form](../templates/decision-review.md#tool-and-architecture-decision) is the record I keep for each one.
 
 ## Sources
 

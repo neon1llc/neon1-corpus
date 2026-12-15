@@ -4,13 +4,13 @@ title: Decision review
 summary: "A two-page written review of one technology decision: the situation, the options with their costs, a recommendation, and the next step."
 type: template
 status: adopted
-updated: 2026-11-15
+updated: 2026-12-15
 created: 2025-09-16
 consumers: [knowledge, ai]
 pdf: true
-edition: "1.1"
+edition: "1.2"
 origin: "neon1's planning notes, working templates"
-related: [standards-technology-decisions, templates-proposal]
+related: [standards-technology-decisions, templates-proposal, guides-before-you-buy]
 ---
 
 # Decision review
@@ -63,3 +63,52 @@ ____
 **What happens when it fails:** ____
 
 **What stays manual:** ____
+
+## Tool and architecture decision
+
+Short for ordinary choices, longer when data, dependence, or risk call for it.
+
+**Decision:** ____ **Date:** ____ **Owner:** ____
+
+**Problem it solves:** ____
+
+### Hard requirements
+
+A candidate that fails any of these is out.
+
+- [ ] Permissions and access fit the data
+- [ ] Data can be exported in a usable form
+- [ ] Use is allowed by the license and terms
+- [ ] It can be backed up and restored
+- [ ] Other: ____
+
+### Candidates
+
+| | Option A | Option B | Option C |
+|---|---|---|---|
+| Name and version | ____ | ____ | ____ |
+| License and terms for this use | ____ | ____ | ____ |
+| First-year cost, all in | ____ | ____ | ____ |
+| Upkeep effort | ____ | ____ | ____ |
+| Ease of use | ____ | ____ | ____ |
+| Evidence quality | ____ | ____ | ____ |
+| How you'd leave | ____ | ____ | ____ |
+
+### Trial
+
+**Task tested, data used, and environment:** ____
+
+**Results, including a failure, an export, and a restore:** ____
+
+**Gaps still open:** ____
+
+### Choice
+
+- [ ] Adopt for this scope
+- [ ] Keep testing
+- [ ] Defer
+- [ ] Reject
+
+**Why, and what would change the decision:** ____
+
+**Update policy, review date, and exit plan:** ____
