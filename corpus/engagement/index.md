@@ -7,9 +7,9 @@ consumers: [site, chat, knowledge, ai]
 pdf: true
 origin: "neon1-site src/app/public/index.html#services"
 status: adopted
-updated: 2026-12-09
+updated: 2026-12-15
 created: 2025-09-07
-edition: "2.15"
+edition: "2.16"
 ---
 
 # Services
@@ -32,7 +32,7 @@ Pages: [custom software](../guides/use-case-custom-software.md), [workflow autom
 
 ## Ways to engage
 
-An assessment, advisory work, a scoped project, a phased project, or ongoing care. [Ways to engage](ways-to-engage.md) says what each one is, when to choose it, and where to start from wherever you are. Each starts with a [first call](contact.md) and is [priced](pricing.md) in writing before it begins.
+An assessment, advisory work, a scoped project, a multi-part project, or ongoing care. [Ways to engage](ways-to-engage.md) says what each one is, when to choose it, and where to start from wherever you are. Each starts with a [first call](contact.md) and is [priced](pricing.md) in writing before it begins.
 
 ## Who keeps what
 
