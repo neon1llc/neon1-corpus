@@ -21,7 +21,7 @@ The records are the [state registration](registration.md), case studies, release
 
 | When | What happened | Record |
 |---|---|---|
-| December 8, 2026 | Decision: the site leads with delivered work, and services follow the list first calls are booked with | [Site release notes](https://github.com/neon1llc/neon1-site/blob/main/CHANGELOG.md) |
+| December 8, 2026 | Decision: the site leads with delivered work, and lists the same services as the booking page | [Site release notes](https://github.com/neon1llc/neon1-site/blob/main/CHANGELOG.md) |
 | November 25, 2026 | Releases: site v0.89.0, 1NEON v0.29.0, Neo v0.5.0, infrastructure v0.14.0, and corpus v0.54.1 | [Release notes](https://github.com/neon1llc) |
 | November 19, 2026 | Decision: services, engagement types, and case-study kinds settled | [Corpus release notes](https://github.com/neon1llc/neon1-corpus/blob/main/CHANGELOG.md) |
 | November 15, 2026 | Second blog post | [Why neon1](https://neon1.tech/blog/why-neon1/) |
