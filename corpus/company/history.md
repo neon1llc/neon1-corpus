@@ -4,7 +4,7 @@ title: Saga
 summary: "What neon1 has done since the first free projects in 2024, with links to the public records: filings, client work, products, releases, and decisions."
 type: page
 status: adopted
-updated: 2026-12-15
+updated: 2026-12-16
 created: 2025-09-07
 edition: "1.4"
 consumers: [knowledge, chat, ai]
@@ -16,17 +16,6 @@ related: [company-about, company-registration, company-capabilities]
 # Saga
 
 The records are the [state registration](registration.md), case studies, release notes on [GitHub](https://github.com/neon1llc), and the domain registry. Client and personal names stay private.
-
-```mermaid
-%% alt: neon1 from August 2024 to today. Free work and teaching from August 2024 to July 2025. neon1 LLC formed July 24, 2025. First clients and the first site, August to November 2025. Two subcontracted AI and cloud engagements, September to October 2026. Since November 2026, the client portal, Neo, the public corpus, and infrastructure as code, released in public.
-flowchart TB
-  a["Aug 2024 to Jul 2025 · free work and teaching"]:::before --> b["Jul 24, 2025 · neon1 LLC formed"]:::mark --> c["Aug to Nov 2025 · first clients, first site"]:::step --> d["Sep to Oct 2026 · two partner engagements"]:::step --> e["Nov 2026 to today · portal, Neo, corpus, public releases"]:::now
-
-  classDef before fill:#ffffff,stroke:#246f38,stroke-dasharray:4 3,color:#123d1b
-  classDef mark fill:#ffffff,stroke:#16201a,stroke-width:1.5px,color:#16201a
-  classDef step fill:#e8f5ea,stroke:#246f38,color:#123d1b
-  classDef now fill:#e8f5ea,stroke:#246f38,stroke-width:2px,color:#123d1b
-```
 
 ## 2026
 
