@@ -6,7 +6,7 @@ type: guide
 status: adopted
 updated: 2026-12-15
 created: 2026-11-10
-edition: "1.1"
+edition: "1.2"
 consumers: [portal]
 audience: "People signed in to 1NEON"
 pdf: false
@@ -62,7 +62,7 @@ Every project, as a list, a board, or a timeline.
 
 ### Tour
 
-- **New project** `new-project`: A name and how you like to see the work.
+- **New project** `new-project`: What kind of project, and a name.
 - **Your projects** `project-list`: Each row shows the lane, health, who it's waiting on, its owner, and its target date. A late target is red.
 - **Lanes** `board-column`: Columns run left to right, from the first call to care after handover.
 - **Projects** `board-card`: Hold a card to move it to another lane, or open it to see the work.
@@ -74,8 +74,10 @@ Page: `project`
 One project, seen the way you work. Overview says what it is and where it stands.
 
 - The NEON path under the name shows the phase and lane it's in. Tap a phase to open its work.
-- Pick how to look at it: Overview, Page to write together, Updates to talk it through, Board to move cards, Timeline to plan by dates, or NEON for each phase's work. Everyone sees the same work, and your pick is remembered.
+- Pick how to look at it: Overview, Page to write together, Updates to talk it through, Work for the list, board, and timeline, Plan for deliverables and parts, or NEON for each phase's work. Everyone sees the same work, and your pick is remembered.
 - Updates is the conversation: write to everyone on the project. Each person gets it by email and can reply to that email.
+- Work lists the project's items. Switch to Board or Timeline, filter with Add filter, and group or order under Display. The address keeps your view, so a link opens it. Deliverable and Part filters have a None choice for work with neither. neon1 saves views as tabs, and can share one with everyone on the project; a shared view shows for you as a tab to open, marked with the people icon, but only neon1 changes it. Ask for something with Request something. Open an item for its labels, relations, and sub-items. neon1 decides requests under Triage.
+- Plan shows what's being delivered and when. A deliverable has a due date and how much of its work is done; a part is a stretch of days with its own progress. Tap an item to open it. Parts never share days: dates that overlap another part are refused, naming that part and its dates. neon1 sets them up.
 - Start with Next step, on Overview and in NEON.
 - Once an option is approved, Kickoff lists what's still to settle. Each line opens the place to settle it.
 - Each NEON phase has its own help. Tap an item's title for its status, owner, due date, details, and comments. A blocked item says what it waits on.
@@ -88,7 +90,7 @@ One project, seen the way you work. Overview says what it is and where it stands
 
 ### Tour
 
-- **Ways to look at it** `lenses`: Overview, Page, Updates, Board, Timeline, or NEON. Same work, your choice.
+- **Ways to look at it** `lenses`: Overview, Page, Updates, Work, Plan, or NEON. Same work, your choice.
 - **Next step** `next-step`: What has to happen now, and who it's waiting on.
 - **Ready for Execute** `readiness`: 0 to 100% before work starts: six outline sections, the assessment, options, and a decision.
 - **The NEON path** `layers`: Needs: what's wanted. Execute: the work. Observe: the results. Normalize: making it the normal way you work. The filled phase is where the project is.
@@ -96,7 +98,7 @@ One project, seen the way you work. Overview says what it is and where it stands
 ### On a free account
 
 - The NEON path shows the phase it's in. Tap a phase to open its work.
-- Pick how to look at it: Overview, Page, Updates, Board, Timeline, or NEON. Everyone sees the same work.
+- Pick how to look at it: Overview, Page, Updates, Work, or NEON. Everyone sees the same work.
 - Updates is the conversation: write to everyone on the project. Each person gets it by email and can reply to that email.
 - Start with Next step.
 - Each NEON phase has its own help. Tap an item's title for its status, owner, due date, details, and comments.
@@ -194,13 +196,13 @@ Page: `newproject`
 Start a project on one screen.
 
 - Only the name is required.
-- Pick how you like to see the work: Page, Updates, Board, Timeline, or NEON (it opens on its current phase). Anyone can switch later, and every project has an Overview.
-- More about it holds the kind of work (Quick fix among them), what done looks like, an example, a target date, and measures.
+- Pick what kind of project it is (Blank, or a service), then name it. Every project has every view and opens on Overview.
+- More about it holds what done looks like, an example, the workflow, and measures.
 - Ask for a quote or a proposal from inside the project.
 
 ### Tour
 
-- **One screen** `wizard`: A name and how you like to see the work. You can change everything later.
+- **One screen** `wizard`: What kind of project, a name, and a sentence. You can change everything later.
 
 ## People
 
@@ -211,6 +213,7 @@ Who's in this organization, and what each person can do.
 - Admins invite by email, resend an invitation, change access, and deactivate or reactivate people.
 - Inviting and access changes ask you to confirm it's you.
 - A suspended account reads only. Its owner, or an admin, can ask to recommission it.
+- Each person is one row: name and access on the first line, email and when they were last seen under the name, and their actions at the end. Press a round action once to see its name, again to do it; Escape or a press elsewhere puts it away.
 
 ### Tour
 
@@ -229,7 +232,7 @@ Every file shared in this organization.
 
 - Choose where to file before you upload: the organization (shared with everyone in it), a project, or one of its phases.
 - Up to 100 MB each.
-- To write instead, open Pages with the pen at the top. A page can be saved here as a copy.
+- To write instead, open Pages with the pen at the top. Save to Files keeps one file per page here and updates it each time you save. A file tagged Page opens to read; Edit in Pages goes back to the page.
 - Move refiles a file. Whoever uploaded it, or an admin, can delete it.
 - To mark up a proposal, upload your edited Word copy here.
 
