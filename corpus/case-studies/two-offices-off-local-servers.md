@@ -16,6 +16,7 @@ consumers: [site, chat, knowledge, ai]
 pdf: true
 key: migration
 order: 4
+service: modernization
 stat_key: "2 servers · 2 offices"
 stat: "· no app rewrite"
 figure_label: "Where both offices' app runs"

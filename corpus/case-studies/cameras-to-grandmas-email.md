@@ -19,6 +19,7 @@ other_order: 3
 other_when: "February 2025"
 other_line: "Cameras, a home network, a password manager, and stronger sign-in for a family."
 order: 6
+service: support
 stat_key: "personal project"
 stat: "· before neon1"
 short_problem: "Home technology needed to be easier to manage and secure."
