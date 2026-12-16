@@ -4,9 +4,9 @@ title: "1NEON page help: the words behind ? on every page"
 summary: "The help 1NEON shows from ? on each signed-in page: what the page is for, how to use it, its tour, and what differs on a free account."
 type: guide
 status: adopted
-updated: 2026-12-10
+updated: 2026-12-15
 created: 2026-11-10
-edition: "1.0"
+edition: "1.1"
 consumers: [portal]
 audience: "People signed in to 1NEON"
 pdf: false
@@ -82,7 +82,7 @@ One project, seen the way you work. Overview says what it is and where it stands
 - On Page, select words or put the cursor on a line and press Make a to-do. It becomes a task on the project and shows in the page with its status.
 - Add call notes starts a call's notes. Type # to name one of the project's items.
 - Until a decision, Ready for Execute shows what's left to outline. Everything in it is optional.
-- A Workbench runs the project as one shared page of notes, to-dos, and files until someone presses Mark done. Editors and admins switch with Run as a Workbench on Overview.
+- A Workbench runs the project as one shared page of notes, to-dos, and files until someone presses Mark done. Editors and admins switch with Run as a Workbench or Run on NEON's phases on Overview, and the decision maker can choose it when approving an option. Every item, file, and record stays.
 - Editors and admins post a status update under Updates, with the project's health.
 - A client admin names the decision maker under People.
 
@@ -227,7 +227,7 @@ Page: `files`
 
 Every file shared in this organization.
 
-- Choose where to file before you upload: the organization, a project, or one of its phases.
+- Choose where to file before you upload: the organization (shared with everyone in it), a project, or one of its phases.
 - Up to 100 MB each.
 - To write instead, open Pages with the pen at the top. A page can be saved here as a copy.
 - Move refiles a file. Whoever uploaded it, or an admin, can delete it.
@@ -315,7 +315,8 @@ The proposal or quote as one document.
 
 - You can read a draft. Approval opens once neon1 issues it, and earlier revisions stay readable.
 - Print or save as PDF. An issued proposal also downloads as Word.
-- To suggest changes, comment on the option or quote.
+- Each page carries the proposal's number, such as 0039-r1. Approving in 1NEON counts the same as signing on paper.
+- To suggest changes, comment on the option or quote, or mark up the Word copy and upload it under Files. When 1NEON asks "Is this a revision of Proposal 0039-r1?", choose Yes.
 - Approve on the project's Needs tab.
 
 ## Invoice
