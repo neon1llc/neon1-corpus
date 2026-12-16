@@ -17,6 +17,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 - 1NEON help and page help say where the portal's More menus (•••) are: deleting an item, moving a project between lanes, and a person's actions.
+- Saga drops its flowchart: the site draws a strip of months from the dated rows below it, so the chart can no longer disagree with the list.
 - 1NEON help (edition 2.25) and the page help (1.2) carry what the portal's Work and Plan views, request triage, labels and relations, Save to Files, and the People rows said only in 1NEON: four answers (deliverables and parts, labels, relations and sub-items, what happens to a request, Save to Files); four trimmed answers return (file limits, suggesting changes to a proposal, where invoices are, a wrong invoice) because the portal's FAQ search and tests rely on them and the matching page-help lines.
 - 1NEON help (edition 2.24) drops 28 answers that the page help already gives (tour, calendar, Kickoff, risks, closeout, Workbench, files, invoices, proposals, and similar how-tos), so Neo's portal guide stays well under its 120,000-character bound. The few facts only they held moved to the page help (1.1).
 - The 1NEON guide, its address table, and 1NEON help name a project's views as Overview, Page, Updates, Work, Plan, and NEON: Work holds the list, board, spreadsheet, calendar, and timeline, Plan holds deliverables and parts, and the old `/board` and `/timeline` addresses open Work.
