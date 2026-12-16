@@ -6,7 +6,7 @@ type: faq
 status: adopted
 updated: 2026-12-15
 created: 2026-11-07
-edition: "2.25"
+edition: "2.26"
 consumers: [site, chat, knowledge, ai, portal]
 pdf: false
 published: "https://neon1.tech/1NEON/"
@@ -118,6 +118,9 @@ My options are issued together as a numbered proposal, such as 0039-r1, each opt
 ### How do I approve an option?
 On **Needs**, compare the options and choose **Approve this option**. Add any conditions, type your full name, and tick the box. Your typed name is your signature. The approval records the option's terms as shown (ID, description, price and whether it's fixed or an estimate, hours, rate, timeline, outside costs, and purchases) with your name and the time. To ask for a change, comment on the option or send a marked-up proposal. [Watch it](https://neon1.tech/1NEON/live?play=decide).
 
+### How do I suggest changes to a proposal?
+Comment on an option, or mark up the Word download and upload it to **Files**. When 1NEON asks "Is this a revision of Proposal 0039-r1?", choose **Yes**. neon1 answers with the next revision. [Watch it](https://neon1.tech/1NEON/live?play=decide).
+
 ### Who buys equipment or software for a project?
 You do, in your organization's name, unless you agree neon1 does. Expected purchases appear under **Purchases** in Execute once you approve. Mark each bought and **Attach the receipt**. neon1 buys only with the decision maker's signature or initials, and is paid back at cost, with the receipt. [Watch it](https://neon1.tech/1NEON/live?play=build).
 
@@ -146,6 +149,9 @@ It keeps one file for the page, named for it. Save again and the same file is up
 
 ### Are files safe?
 Every file is virus-checked before anyone can download it and stays private to your organization.
+
+### What can I upload?
+A free account holds up to 10 files, 10 MB each and 50 MB in all. A client account takes any file up to 100 MB. What not to upload is in the [terms of use](../policies/terms.md).
 
 ## People and access
 
@@ -191,11 +197,17 @@ In **Hours**, under Execute. Each entry has its date, what it went to, and its l
 ### What if the work needs more hours than the estimate?
 The high end is the most you pay for the approved work. Hours past it are listed, not billed. If the work itself must change, neon1 says so before the high end and issues a revision with the new price, and nothing is added until you approve. If the work takes less than the deposit covered, neon1 refunds the difference as a credit.
 
+### Where are invoices and payments?
+In **Invoices**, under Execute, with what's paid and left on each. Each opens on neon1's letterhead with its number, lines, due date, and how to pay, ready to print or save as a PDF. [Watch it](https://neon1.tech/1NEON/live?play=pay).
+
 ### What if my bank payment doesn't go through?
 No money moved. The invoice reopens with the failed payment listed, and 1NEON tells you and neon1 that day. Choose **Pay again** or another way to pay. Nothing is added to what you owe.
 
 ### Is there a fee for paying by card, or for paying late?
 No. The total is what you pay, however you pay, with no card surcharge, late fee, or interest. A late invoice shows as overdue, and you get a reminder the business day after it's due. Once an undisputed amount is more than 7 days overdue, neon1 may pause the affected work after at least 2 business days' written notice to pay.
+
+### What if I think an invoice is wrong?
+Open it and choose **Dispute part of this invoice**, with the amount and why. neon1 answers on the invoice and fixes a real mistake with a credit, or voids it with a reason and issues a new one, on the record. The undisputed amount stays due on the original date.
 
 ### When are invoices sent?
 As your option's **When you pay** says. A deposit, 30% of a fixed price or of an estimate's low end unless the option says otherwise, comes at approval and is due before the work begins. On an estimate, the hours worked are billed every two weeks, and a fixed price by its milestones or on delivery. The final invoice comes at handover, whether or not your review is finished. Purchases are billed at cost with the receipt, and care plans monthly. Other invoices are due in 15 days unless the option says otherwise, and each emails your billing contacts. Watch [the deposit](https://neon1.tech/1NEON/live?play=pay) and [the final invoice](https://neon1.tech/1NEON/live?play=final).
