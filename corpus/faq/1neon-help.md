@@ -4,7 +4,7 @@ title: 1NEON help
 summary: Short answers about using the 1NEON client portal.
 type: faq
 status: adopted
-updated: 2026-12-15
+updated: 2026-12-16
 created: 2026-11-07
 edition: "2.26"
 consumers: [site, chat, knowledge, ai, portal]
@@ -102,7 +102,7 @@ The bell glows. Tap it to see what changed and who changed it. Important changes
 Tick the box beside it. A choice between options counts once one is approved, and a measure at its target. Status updates, decisions, and uploaded files don't count, but a **File needed** does, ticked when you send it. [Watch it](https://neon1.tech/1NEON/live?play=handover).
 
 ### How do I delete something?
-Use the trash button or **Delete** in its panel, and confirm. Approved options and decisions can't be deleted, since they record what was agreed. Files can be deleted by their uploader and admins.
+Open it, choose **Delete** from its More menu (•••), and confirm. Approved options and decisions can't be deleted, since they record what was agreed. Files can be deleted by their uploader and admins.
 
 ### What does the timeline show?
 Under **Projects**, **Timeline** draws each project from start to target date. The dashed line is today, the diamond the target, and red stripes time past the target. [Watch it](https://neon1.tech/1NEON/live?play=care).
