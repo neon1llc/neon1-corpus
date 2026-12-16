@@ -16,6 +16,7 @@ consumers: [site, chat, knowledge, ai]
 pdf: true
 key: accounting
 order: 1
+service: cloud
 stat_key: "~5 min → 14 s"
 stat: "lookup · recall ~70% → 90%+"
 figure_label: "Median time to a checked answer"

@@ -16,6 +16,7 @@ consumers: [site, chat, knowledge, ai]
 pdf: true
 key: dermatology
 order: 2
+service: workflow
 stat_key: "2.6 days → 3.4 hours"
 stat: "· 24 → 8 min staff time"
 figure_label: "Median time to a complete intake"

@@ -16,6 +16,7 @@ consumers: [site, chat, knowledge, ai]
 pdf: true
 key: business
 order: 3
+service: workflow
 stat_key: "2 systems → 1 view"
 stat: "· from the floor or from home"
 figure_label: "Screens to check the business"
