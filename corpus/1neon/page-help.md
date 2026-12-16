@@ -4,7 +4,7 @@ title: "1NEON page help: the words behind ? on every page"
 summary: "The help 1NEON shows from ? on each signed-in page: what the page is for, how to use it, its tour, and what differs on a free account."
 type: guide
 status: adopted
-updated: 2026-12-15
+updated: 2026-12-16
 created: 2026-11-10
 edition: "1.2"
 consumers: [portal]
@@ -57,7 +57,7 @@ Every project, as a list, a board, or a timeline.
 
 - Switch between List, Board, and Timeline.
 - Search, filter by phase or health, or sort the list. The filter stays in the address, so you can share it. Worst first puts off track, at risk, and late projects on top.
-- On the Board, choose Phases or Lanes. In Lanes, editors and admins hold a card or use its Move to menu. Moving past Decide without an approved option asks for a reason.
+- On the Board, choose Phases or Lanes. In Lanes, editors and admins hold a card, or move it from its More menu (•••). Moving past Decide without an approved option asks for a reason.
 - Editors and admins start a New project, and archive or restore one from its row menu.
 
 ### Tour
@@ -213,7 +213,7 @@ Who's in this organization, and what each person can do.
 - Admins invite by email, resend an invitation, change access, and deactivate or reactivate people.
 - Inviting and access changes ask you to confirm it's you.
 - A suspended account reads only. Its owner, or an admin, can ask to recommission it.
-- Each person is one row: name and access on the first line, email and when they were last seen under the name, and their actions at the end. Press a round action once to see its name, again to do it; Escape or a press elsewhere puts it away.
+- Each row says when someone was last seen. What you can do for them is in the More menu (•••) at its end.
 
 ### Tour
 
