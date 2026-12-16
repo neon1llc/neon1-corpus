@@ -216,6 +216,17 @@
       "type": "string",
       "description": "Case study: one line on what happens after handover, for cards and the at-a-glance table."
     },
+    "figure_label": {
+      "type": "string",
+      "description": "Case study: what the card's figure measures, one line above it, such as Median time to a checked answer."
+    },
+    "figure": {
+      "type": "array",
+      "items": { "type": "string", "pattern": "^[^|]+ \\| [^|]+( \\| [^|]+)*$" },
+      "minItems": 2,
+      "maxItems": 2,
+      "description": "Case study: the card's figure, before then after, each as value | part | part. A single numeric part is an amount, drawn to scale against the other row's amount (both rows must then be amounts in one unit). Words are labeled blocks, one per part."
+    },
     "engagement": {
       "type": "string",
       "description": "Case study: the way of engaging it ran as, named as on the Ways to engage page, such as Scoped project."

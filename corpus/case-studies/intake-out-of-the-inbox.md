@@ -9,15 +9,19 @@ area: workflows
 kind: partner
 role: "As neon1, as a subcontractor"
 when: "2026"
-updated: 2026-12-09
+updated: 2026-12-16
 created: 2026-11-06
-edition: "2.2"
+edition: "2.3"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 key: dermatology
 order: 2
 stat_key: "2.6 days → 3.4 hours"
 stat: "· 24 → 8 min staff time"
+figure_label: "Median time to a complete intake"
+figure:
+  - "~2.6 days | 62.4"
+  - "~3.4 hours | 3.4"
 short_problem: "Intake ran through a shared inbox, with staff chasing documents by email."
 short_work: "An AWS portal where patients upload once and staff see what's complete."
 short_results: "Compared four weeks before and after."

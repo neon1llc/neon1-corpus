@@ -5,6 +5,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 ## Unreleased
 
 ### Added
+- The four client case studies carry a figure (`figure_label`, `figure`) that the landing draws on each card: the before and after of its result, to scale where it is an amount.
 - Document blocks from plain Markdown: steps (a numbered list whose items open in bold), key figures (`> [!figures]`), right-aligned number columns, paired bars beside Before and After tables, and GitHub's `important` and `caution` callouts. Documentation (edition 1.8) lists them.
 - Bar lists (`> [!bars]`): a few values of one kind drawn to one scale. Backups show 3-2-1 as key figures, free accounts gain a timeline diagram, and reliability draws uptime targets as bars.
 - History, and case studies updated.

@@ -9,15 +9,19 @@ area: "cloud & AI"
 kind: partner
 role: "As neon1, as a subcontractor"
 when: "2026"
-updated: 2026-12-09
+updated: 2026-12-16
 created: 2026-11-06
-edition: "2.2"
+edition: "2.3"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 key: accounting
 order: 1
 stat_key: "~5 min → 14 s"
 stat: "lookup · recall ~70% → 90%+"
+figure_label: "Median time to a checked answer"
+figure:
+  - "~5 min | 300"
+  - "~14 s | 14"
 short_problem: "Staff spent minutes searching Microsoft 365, or asked a senior colleague."
 short_work: "An AWS Bedrock assistant that answers from approved documents each person may see."
 short_results: "Timed lookups before and after, and scored 80 test questions."

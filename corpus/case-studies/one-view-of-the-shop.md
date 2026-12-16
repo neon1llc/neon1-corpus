@@ -9,15 +9,19 @@ area: workflows
 kind: neon1
 role: "As neon1, my first business client"
 when: "2025"
-updated: 2026-12-09
+updated: 2026-12-16
 created: 2025-09-22
-edition: "2.3"
+edition: "2.4"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 key: business
 order: 3
 stat_key: "2 systems → 1 view"
 stat: "· from the floor or from home"
+figure_label: "Screens to check the business"
+figure:
+  - "2 systems | sales | orders"
+  - "1 view | sales and orders"
 short_problem: "Point-of-sale and order tracking each lived on their own screen."
 short_work: "Tied them together on AWS, shown on wall tablets and a remote view."
 short_results: "The owner can act on problems from anywhere."
