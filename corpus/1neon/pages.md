@@ -47,7 +47,7 @@ How the assessment and outline work is in [how 1NEON accounts work](../guides/fr
 | Projects | `/1NEON/o/{org}/projects` | A **List** (lane, health, Waiting on, Owner, and target date, filtered by phase or health in the address, sorted by phase, worst first, target date, recent changes, or name), a **Board** (every project as a card under its phase with **Phases**, or in its lane with **Lanes**, with "Done when", the count, and any limit; the old `/workflow` address opens it), or a **Timeline** (each project from start to target). **New project** (editors and admins) |
 | New project | `/1NEON/o/{org}/projects/new` | One screen: a name, a sentence, and how to see the work. The kind of work, what done looks like, an example, a target date, sensitive-data flags, and measures are under **More about it** |
 | One phase | `/1NEON/o/{org}/projects?layer={needs\|execute\|observe\|normalize}` | Projects filtered to one phase. The old `/layer/{name}` addresses open it |
-| All clients | `/1NEON/all/workflow` | neon1 only. Every client's projects, read only: a **List** under each client, worst first, with Waiting on (neon1 or Client), or a **Board** by **Phases** or neon1's **Lanes** |
+| All clients | `/1NEON/all/workflow` | neon1 only. Every client's projects, read only: a **List** under each client, worst first, with Waiting on (neon1 or Client), or a **Board** by **Phases** or neon1's **Lanes**. **New organization** opens one with neon1 as its only person |
 
 ## One project
 
