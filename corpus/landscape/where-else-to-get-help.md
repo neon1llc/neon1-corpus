@@ -55,3 +55,7 @@ Prices and terms change, so check each provider's quote before deciding.
 neon1 suits a bounded result that needs judgment across systems: an assessment, an integration, a migration, a network design, or security work. It's built in your accounts, tested against agreed criteria, and handed over to whoever runs it.
 
 Choose someone else for 24/7 coverage, sustained team capacity, formal assurance, or regulated professional judgment. Not sure? Ask, and neon1 will point you elsewhere when someone fits better.
+
+## Sources
+
+- Each provider's own page, linked above, reviewed November 18, 2026

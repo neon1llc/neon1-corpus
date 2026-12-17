@@ -4,9 +4,9 @@ title: "Business associate agreement request, filled in"
 summary: "The BAA questionnaire completed for a fictional physical therapy practice, showing how the decision gets made."
 type: example
 status: adopted
-updated: 2026-11-15
+updated: 2026-12-17
 created: 2025-09-16
-edition: "1.2"
+edition: "1.3"
 consumers: [knowledge, ai]
 pdf: true
 example_of: templates-baa-request
@@ -25,7 +25,7 @@ related: [templates-baa-request]
 
 **Privacy or compliance officer:** Dana Reyes
 
-## Part 1: Are you a covered entity?
+## Are you a covered entity?
 
 - [x] Health care provider that bills electronically (practice, clinic, therapist, pharmacy, lab)
 - [ ] Health plan
@@ -34,7 +34,7 @@ related: [templates-baa-request]
 - [ ] None of these (a business associate agreement probably isn't needed)
 - [ ] Not sure
 
-## Part 2: The project and the data
+## The project and the data
 
 **What the project is about:** Route new patient requests from the website form and the shared inbox into one queue, then into the practice management system, without retyping.
 
@@ -57,7 +57,7 @@ related: [templates-baa-request]
 
 **Smallest amount of health information the work needs:** Name, contact details, referring provider, insurance carrier, and reason for visit, during go-live checks only.
 
-## Part 3: Systems and vendors
+## Systems and vendors
 
 | System or vendor | What it holds | Has its own BAA with you? |
 |---|---|---|
@@ -67,7 +67,7 @@ related: [templates-baa-request]
 
 **Any AI tools involved, and are they covered by a BAA?** None. No patient information goes to an AI service.
 
-## Part 4: What you need in the agreement
+## What you need in the agreement
 
 **Breach and incident reporting window:** 5 days
 
@@ -82,7 +82,7 @@ related: [templates-baa-request]
 - [ ] We'll send ours
 - [x] Start from neon1's example
 
-## Part 5: Result
+## Result
 
 - [ ] No PHI involved. No business associate agreement needed. Safeguards noted in the proposal.
 - [x] PHI involved. Agreement to be signed before any access.
