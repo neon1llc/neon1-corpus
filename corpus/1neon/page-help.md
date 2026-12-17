@@ -4,9 +4,9 @@ title: "1NEON page help: the words behind ? on every page"
 summary: "The help 1NEON shows from ? on each signed-in page: what the page is for, how to use it, its tour, and what differs on a free account."
 type: guide
 status: adopted
-updated: 2026-12-16
+updated: 2026-12-17
 created: 2026-11-10
-edition: "1.2"
+edition: "1.3"
 consumers: [portal]
 audience: "People signed in to 1NEON"
 pdf: false
@@ -74,9 +74,9 @@ Page: `project`
 One project, seen the way you work. Overview says what it is and where it stands.
 
 - The NEON path under the name shows the phase and lane it's in. Tap a phase to open its work.
-- Pick how to look at it: Overview, Page to write together, Updates to talk it through, Work for the list, board, and timeline, Plan for deliverables and parts, or NEON for each phase's work. Everyone sees the same work, and your pick is remembered.
+- Pick how to look at it: Overview, Page to write together, Updates to talk it through, Work for what's being done, Plan for deliverables and parts, or NEON for each phase's work. Everyone sees the same work, and your pick is remembered.
 - Updates is the conversation: write to everyone on the project. Each person gets it by email and can reply to that email.
-- Work lists the project's items. Switch to Board or Timeline, filter with Add filter, and group or order under Display. The address keeps your view, so a link opens it. Deliverable and Part filters have a None choice for work with neither. neon1 saves views as tabs, and can share one with everyone on the project; a shared view shows for you as a tab to open, marked with the people icon, but only neon1 changes it. Ask for something with Request something. Open an item for its labels, relations, and sub-items. neon1 decides requests under Triage.
+- Work lists the project's items, as a List, Board, Spreadsheet, Calendar, or Timeline. Filter with Add filter, and group or order under Display. The address keeps your view, so a link opens it. Deliverable and Part filters have a None choice for work with neither. neon1 saves views as tabs. One marked with the people icon is shared with everyone on the project, to open and not to change. Ask for something with Request something. Open an item for its labels, relations, and sub-items. neon1 decides requests under Triage.
 - Plan shows what's being delivered and when. A deliverable has a due date and how much of its work is done; a part is a stretch of days with its own progress. Tap an item to open it. Parts never share days: dates that overlap another part are refused, naming that part and its dates. neon1 sets them up.
 - Start with Next step, on Overview and in NEON.
 - Once an option is approved, Kickoff lists what's still to settle. Each line opens the place to settle it.
@@ -98,7 +98,7 @@ One project, seen the way you work. Overview says what it is and where it stands
 ### On a free account
 
 - The NEON path shows the phase it's in. Tap a phase to open its work.
-- Pick how to look at it: Overview, Page, Updates, Work, or NEON. Everyone sees the same work.
+- Pick how to look at it: Overview, Page, Updates, Work, Plan, or NEON. Everyone sees the same work.
 - Updates is the conversation: write to everyone on the project. Each person gets it by email and can reply to that email.
 - Start with Next step.
 - Each NEON phase has its own help. Tap an item's title for its status, owner, due date, details, and comments.
@@ -120,7 +120,7 @@ What's wanted, the options, and the decision.
 ### Tour
 
 - **Next step** `next-step`: What has to happen now, and who it's waiting on.
-- **The NEON path** `layers`: Needs, Execute, Observe, and Normalize. The filled phase is where the project is. Tap any to open its work.
+- **The NEON path** `layers`: Needs: what's wanted. Execute: the work. Observe: the results. Normalize: making it the normal way you work. The filled phase is where the project is.
 
 ### On a free account
 
@@ -146,7 +146,7 @@ The work: tasks, purchases, hours, and invoices.
 ### Tour
 
 - **Next step** `next-step`: What has to happen now, and who it's waiting on.
-- **The NEON path** `layers`: Needs, Execute, Observe, and Normalize. The filled phase is where the project is. Tap any to open its work.
+- **The NEON path** `layers`: Needs: what's wanted. Execute: the work. Observe: the results. Normalize: making it the normal way you work. The filled phase is where the project is.
 
 ### On a free account
 
@@ -166,7 +166,7 @@ Whether it worked: measures, checks, and incidents.
 ### Tour
 
 - **Next step** `next-step`: What has to happen now, and who it's waiting on.
-- **The NEON path** `layers`: Needs, Execute, Observe, and Normalize. The filled phase is where the project is. Tap any to open its work.
+- **The NEON path** `layers`: Needs: what's wanted. Execute: the work. Observe: the results. Normalize: making it the normal way you work. The filled phase is where the project is.
 
 ## Normalize
 
@@ -183,7 +183,7 @@ Handover, training, and care.
 ### Tour
 
 - **Next step** `next-step`: What has to happen now, and who it's waiting on.
-- **The NEON path** `layers`: Needs, Execute, Observe, and Normalize. The filled phase is where the project is. Tap any to open its work.
+- **The NEON path** `layers`: Needs: what's wanted. Execute: the work. Observe: the results. Normalize: making it the normal way you work. The filled phase is where the project is.
 
 ### On a free account
 
@@ -261,7 +261,7 @@ Your organization: its details, agreement, data, workflows, and blueprints.
 
 ### Tour
 
-- **Lanes** `stages`: Each row is a column on the board, under its NEON phase.
+- **Lanes** `stages`: Each row is a column on the board, under its phase.
 
 ### On a free account
 
@@ -317,9 +317,9 @@ Page: `proposal`
 The proposal or quote as one document.
 
 - You can read a draft. Approval opens once neon1 issues it, and earlier revisions stay readable.
-- Print or save as PDF. An issued proposal also downloads as Word.
+- Print or PDF prints it or saves a PDF. An issued proposal also downloads as Word.
 - Each page carries the proposal's number, such as 0039-r1. Approving in 1NEON counts the same as signing on paper.
-- To suggest changes, comment on the option or quote, or mark up the Word copy and upload it under Files. When 1NEON asks "Is this a revision of Proposal 0039-r1?", choose Yes.
+- To suggest changes, comment on the option or quote, or mark up the Word copy and upload it under Files. When 1NEON asks "Is this an edited copy of Proposal 0039-r1?", choose "Yes, compare it".
 - Approve on the project's Needs tab.
 
 ## Invoice

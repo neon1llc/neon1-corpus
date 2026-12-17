@@ -4,9 +4,9 @@ title: How neon1.tech works
 summary: "A plain walk through every part of neon1.tech: the page and its sections, the rain, the white rabbit, the Knowledge Center, the blog, the contact form, Neo, the 1NEON portal and its demo, sample, and guided walkthroughs, and how a change goes live."
 type: page
 status: adopted
-updated: 2026-12-09
+updated: 2026-12-17
 created: 2026-11-11
-edition: "1.19"
+edition: "1.20"
 consumers: [ai]
 pdf: true
 audience: "Anyone curious how the site is put together, from clients to engineers"
@@ -100,7 +100,7 @@ Neo is the button at the bottom right of neon1.tech and 1NEON's public pages. Wh
 [neon1.tech/1NEON](https://neon1.tech/1NEON/) is where a client and I run a project. Every project moves through Needs, Execute, Observe, and Normalize, which spell N E O N.
 
 - **Signing in.** There are no passwords. An eight-digit code arrives by email from notify.neon1.tech. You can then add a passkey, an authenticator app, or text codes, which admin actions ask for. People join by invitation or make a free account of their own. Sign-in runs on Amazon Cognito, with the session in cookies page scripts can't read.
-- **Projects.** Each has an overview and a tab per layer. Needs holds the request and my options, each with cost, quality, and effort. The client's decision maker approves one, kept as a record that can't be edited.
+- **Projects.** Each has an Overview, a shared Page, Updates, Work (a list, board, spreadsheet, calendar, or timeline), a Plan of deliverables and parts, and a tab per phase. Needs holds the request and the options, each with cost, quality, and effort. The client's decision maker approves one, kept as a record that can't be edited.
 - **Files** upload straight to a private bucket and can't be downloaded until a malware scan passes.
 - **Notifications.** A bell, plus email or text for the events you choose.
 
@@ -114,13 +114,13 @@ A finished project for each of three fictional clients, for reading: Harborline 
 
 ### The interactive demo at /1NEON/demo
 
-The whole portal, with 1NEON's API running in your browser. You pick who to be. Changes stay on your device in IndexedDB, and "Start over" wipes them. Neo is left out.
+The portal with its API running in your browser. You pick who to be. Changes stay on your device in IndexedDB, and "Start over" wipes them. Trin's answers are scripted, and Neo is left out.
 
 ### The guided walkthrough at /1NEON/live
 
 A cursor plays through the real portal as one of the same three clients. `?scenario=harborline`, `quillwork`, or `fenwick` picks one, and Harborline plays when none is named. It saves nothing and has pause, speed, Back, and Next.
 
-The bare `/1NEON/live` address plays a three-minute preview. `?play=full` plays the whole engagement in about 17 minutes, from sign-in to ongoing care. `?play=free` follows Noor Haddad, who runs Calder Building Supply, from a free account to client. Short demos cover joining from an invitation, adding a passkey, adding an authenticator app, text codes, and the calendar. Passkey requests go to a pretend prompt, so nothing on your device is touched.
+The bare `/1NEON/live` address plays a three-minute preview. `?play=full` plays the whole engagement in about 20 minutes, from sign-in to ongoing care. `?play=free` follows Noor Haddad, who runs Calder Building Supply, from a free account to client. Short demos cover joining from an invitation, adding a passkey, adding an authenticator app, text codes, the calendar, and Trin. Passkey requests go to a pretend prompt, so nothing on your device is touched.
 
 ## How it runs
 

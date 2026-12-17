@@ -1,12 +1,12 @@
 ---
 id: 1neon-guide-projects
-title: "1NEON guide: projects, stages, layers, and items"
-summary: "How a project moves through stages and the four layers, every kind of item and its states, Next step, health, the proposal and its revisions, signed approvals, fixed prices and estimates, hours, purchases, handover acceptance, invoices, and payments."
+title: "1NEON guide: projects, phases, lanes, and work"
+summary: "How projects move through phases and lanes, how work is planned, and how options, approvals, hours, purchases, handover, invoices, and payments work."
 type: guide
 status: adopted
-updated: 2026-12-09
+updated: 2026-12-17
 created: 2026-11-10
-edition: "2.18"
+edition: "2.19"
 consumers: [portal, ai]
 audience: "People signed in to 1NEON, and Neo inside it"
 pdf: false
@@ -14,7 +14,7 @@ order: 2
 origin: "neon1-1NEON packages/domain (model, defaults, access, proposal, billing, agreement) and apps/api/src/routes (projects, items, billing)"
 ---
 
-# 1NEON guide: projects, stages, layers, and items
+# 1NEON guide: projects, phases, lanes, and work
 
 ## A project
 
@@ -23,44 +23,36 @@ A project is one piece of work for one organization. It has:
 - A key (such as `FLOW-1`).
 - A name and summary.
 - An outcome ("what will be true when it's done").
-- A target date, stage, and health.
+- A target date, lane, and health.
 - The people on it.
 - Sensitive-data flags (PII, PHI, or payment data).
-- Items in four layers.
+- Work in the four NEON phases.
 
 Every change records who and when. Every edit carries the version last seen, so two people can't silently overwrite each other. The later save is shown what changed and asked to choose.
 
 An admin can **archive** a project (kept, read only, off the main lists, and **Restore from archive** brings it back) or move it to **Trash** by typing its key. A trashed project leaves every view but is kept, and erased only if the client asks.
 
-## Stages and the board
+## Phases, lanes, and the Projects board
 
-An organization's workflow is a row of stages, each tied to one layer. The defaults:
+A project moves through four **phases**: Needs, Execute, Observe, and Normalize. A **workflow** lays out the **lanes** inside them, and 1NEON comes with three:
 
-| Stage | Layer | Done when |
-|---|---|---|
-| Intake | Needs | Fit call held |
-| Listen | Needs | Discovery complete, baseline metrics recorded |
-| Propose | Needs | Options published to the client |
-| Decide | Needs | An option approved |
-| Build | Execute | All milestone tasks done (limit: 3 projects at once) |
-| Verify | Observe | Checks pass, after metrics recorded |
-| Hand over | Normalize | Handover accepted |
-| Care | Normalize | Ongoing care, or closed |
-| Closed | Normalize | (the end) |
+- **Core**: Needs, Execute, Observe, Normalize, and Closed.
+- **Established**, the default: Intake, Listen, Propose, Decide, Build, Verify, Hand over, Care, and Closed.
+- **Full**: Intake, Discover, Baseline, Options, Proposal, Decision, Kickoff, Build, Review, Test, Measure, Accept, Hand over, Train, Care, Closeout, and Closed.
 
-The **Board** view of Projects shows each project as a card (key, name, health, time in stage) in its stage's column. Editors and admins drag cards, or use **Move to** on a phone. In **Settings**, admins rename, reorder, limit, and hide stages and edit "Done when", confirming it's them to save. A hidden stage still shows while a project is in it.
+Those three are read only. In **Settings**, an admin duplicates one and changes its lanes, their phase, order, limit, and "Done when". A workflow can be the organization's default or belong to one project type.
 
-Two stages keep their roles under any name or position. **Decide** is the gate: moving past it without an approved option asks for a recorded reason. **Closed** ends a project, and **Reopen** (or dragging it back) moves it to the stage before. Moving backward never asks for a reason, and moving never changes health.
+The **Board** view of Projects shows each project as a card (key, name, health, time in its lane), by **Phases** or **Lanes**. Editors and admins drag cards or use **Move to**. Two lanes keep their roles under any name or position. The one that stands for **Decide** is the gate: moving past it without an approved option asks for a recorded reason, and so does moving back to it once one is approved. **Closed** ends a project, and **Reopen** moves it to the lane before. Moving never changes health.
 
 **All clients** (neon1 only) is the same board across every organization, read only.
 
-## The four layers and their items
+## The four phases and their work
 
-A project page has tabs for **Overview** and each layer. The onion beside the name has a ring per layer, Needs in the center, each filling as work gets done.
+The **NEON path** under a project's name shows its phase and lane. Tap a phase to open its work.
 
-| Kind | Layer | What it is | Statuses |
+| Kind | Phase | What it is | Statuses |
 |---|---|---|---|
-| Request | Needs | What the client wants, built as a sentence of taps: what, what for, what happens today, how often, when | To do, In progress, Blocked, Done |
+| Request | Needs | What the client wants, built as a sentence of taps: what, what for, what happens today, how often, when | Backlog, To do, In progress, Blocked, Done, Cancelled |
 | Discovery question | Needs | A question for the people who do the work, answered in their words | same |
 | System or account | Needs | A system, account, vendor, or data source the work touches. Never passwords | same |
 | Requirement | Needs | What the result must do: must, should, or could | same |
@@ -85,6 +77,16 @@ An item's title opens its panel: status, owner, due date, details, and comments.
 Who may do what:
 
 - Anyone who can read the project, viewers too, may add a **request** and comment. Editors and admins add, edit, tick off, and delete other items. Only neon1 writes, shares, and withdraws **options** and makes **proposal revisions**, **invoices**, and **payments**, and issued ones can't be edited or deleted. A client who wants another option comments or adds a request. An **approved option** and its **decision** can't be edited or deleted. To change course, the decision maker approves a different option.
+
+## Work and Plan
+
+**Work** shows the project's items as a List, Board, Spreadsheet, Calendar, or Timeline, filtered, grouped, and ordered as you like. neon1 saves views as tabs and can share one with everyone on the project, decides requests under **Triage**, and archives done or cancelled work.
+
+An item can have a priority, start and due dates, labels, sub-items, and relations: it blocks another, relates to it, or duplicates it.
+
+**Plan** shows deliverables, each with a due date, and parts, each a stretch of days. Both show how much of their work is done. Parts never overlap, and only neon1 sets them up.
+
+A **Workbench** runs a project as one shared page of notes, to-dos, and files. Editors and admins switch with **Run as a Workbench** or **Run on NEON's phases** on Overview, and the decision maker can choose it when approving an option. Every item, file, and record stays.
 
 ## Options and the proposal
 
@@ -112,7 +114,7 @@ A project has one proposal, issued in numbered revisions:
 
 Earlier revisions stay readable, marked "Replaced by a later revision".
 
-**Read the proposal**, under the options (`/1NEON/o/{org}/projects/{KEY}/proposal`), shows discovery, goals, constraints and assumptions, every shared option with what's in and out, a cost table, and what each side will do. **Print or save as PDF** puts its ID and page number on every page. **Download Word** saves `neon1-{org}-proposal-0039-r1.docx`, and a marked-up copy uploaded to Files prompts "Is this a revision of Proposal 0039-r1?"
+**Read the proposal**, under the options (`/1NEON/o/{org}/projects/{KEY}/proposal`), shows discovery, goals, constraints and assumptions, every shared option with what's in and out, a cost table, and what each side will do. **Print or PDF** puts its ID and page number on every page. **Download Word** saves `neon1-{org}-proposal-0039-r1.docx`, and a marked-up copy uploaded to Files prompts "Is this an edited copy of Proposal 0039-r1?"
 
 **Price checks.** Estimates are checked when a revision is issued and again after 30 days. Past that, approval waits until the decision maker chooses **Ask neon1 to refresh** and neon1 issues a revision with checked prices.
 
@@ -175,7 +177,7 @@ Invoices are in Execute (`#billing`). neon1 makes them, and the client sees them
 | Type | When |
 |---|---|
 | Deposit | Drafted at approval: 30% of a fixed price or of an estimate's low end, unless the option states another share. Due when issued, before the work begins |
-| Progress | Added by neon1 for a stage. On an estimate: the hours worked so far, less earlier invoices |
+| Progress | Added by neon1 for a lane. On an estimate: the hours worked so far, less earlier invoices |
 | Final | Drafted when neon1 records the handover: what's left on a fixed price, or the hours worked (never past the high end) less earlier invoices |
 | Purchases at cost | Reimbursement for what neon1 bought, from the receipts |
 | Care plan | The monthly fee for ongoing care |
@@ -203,9 +205,9 @@ Issued invoices and payments are permanent. A mistake is fixed with a **credit**
 4. Client members: "Send {n} files", with **Upload**.
 5. The approver, once every handover step is done: **Review and accept**.
 6. Anyone with open items assigned: "You have {n} open items here".
-7. After an option is approved at or before Decide: "Next, move the project to {next stage}" (**Move to** for neon1, and clients read that neon1 moves it).
+7. After an option is approved at or before Decide: "Next, move the project to {next lane}" (**Move to** for neon1, and clients read that neon1 moves it).
 8. neon1 near Decide: "Add options" when none exist, "Share an option" when none is shared.
-9. Otherwise the stage's goal. neon1 reads "To finish {stage}: {done when}" with **Move to {next stage}** (not past Decide without an approval). A client reads who has the work, what it's done when, and that nothing needs them now.
+9. Otherwise the lane's goal. neon1 reads "To finish {lane}: {done when}" with **Move to {next lane}** (not past Decide without an approval). A client reads who has the work, what it's done when, and that nothing needs them now.
 
 If nothing applies, it says "Nothing needs doing right now." In neon1's own organization, editors get the move as neon1 does.
 
@@ -232,19 +234,19 @@ Only people change it, on the Overview or by posting a status update in Updates,
 - Any sensitive data.
 - Optional measures with baseline and target.
 
-Templates start a project with fitting items:
+Project types start a project with fitting items:
 
 - Blank (`PRJ`).
 - Custom software (`APP`).
-- Cloud migration (`MIG`).
+- Cloud, DevOps, and AI (`CLD`).
 - Modernization (`MOD`).
 - Workflow automation (`FLOW`).
-- Networks, devices, and connected systems (`NET`).
-- AI assistant (`AI`).
-- Security readiness (`SEC`).
-- Personal or home tech (`HOME`).
+- Networks, connected devices, and IoT (`NET`).
+- Security readiness and awareness (`SEC`).
+- General tech support (`SUP`).
+- Quick fix (`FIX`).
 
-Each starts with discovery questions, the systems involved, one requirement, one or two measures, and a check. Every template except Blank and Personal or home tech also starts with a handover checklist:
+Most start with discovery questions, the systems involved, a requirement, and measures or checks. A quick fix is a job of a few hours: one quote, one signature, and one invoice when it's fixed. Larger types add a handover checklist:
 
 - Accounts in the client's name.
 - Admin access transferred.
@@ -255,7 +257,7 @@ Each starts with discovery questions, the systems involved, one requirement, one
 
 ## The Overview tab
 
-Overview shows any decision, the summary and outcome, measures with progress, a side column (health, stage and dates, the latest update with **Post an update**, which opens Updates, sensitive-data flags, people, **Archive this project**). **People on this project** have roles: engineer, sponsor, decision maker, tech contact, stakeholder, and observer. Roles describe work and never grant access, except that a decision maker may approve.
+Overview shows any decision, the summary and outcome, measures with progress, a side column (health, lane and dates, the latest update with **Post an update**, which opens Updates, sensitive-data flags, people, **Run as a Workbench**, **Archive**). **People on this project** have roles: engineer, sponsor, decision maker, tech contact, stakeholder, and observer. Roles describe work and never grant access, except that a decision maker may approve.
 
 ### Ready for Execute
 

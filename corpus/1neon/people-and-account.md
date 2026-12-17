@@ -4,9 +4,9 @@ title: "1NEON guide: sign-in, confirming it's you, notifications, and texts"
 summary: "How people get into 1NEON, why admin actions ask to confirm it's you, the three second steps, notifications, texts, and what to do when something is lost."
 type: guide
 status: adopted
-updated: 2026-12-09
+updated: 2026-12-17
 created: 2026-11-10
-edition: "1.19"
+edition: "1.20"
 consumers: [portal, ai]
 audience: "People signed in to 1NEON, and Neo inside it"
 pdf: false
@@ -43,7 +43,7 @@ Admin actions need a recent second-step confirmation, so a stolen email account 
 
 - Inviting people.
 - Changing access or deactivating someone.
-- Changing settings (stages).
+- Changing workflows and lanes.
 - Naming a decision maker.
 - Deleting a project.
 - Deleting someone else's comment or file.
@@ -70,7 +70,7 @@ The bell glows when something new happens. Each person chooses per group on the 
 
 | Group | What counts | Email by default |
 |---|---|---|
-| Files, People and access, Decisions and options, Agreements, invoices, and payments, Workflow and stages | Uploads and removals, invites and access changes, options proposed or approved, agreements, invoices, and payments, projects created or moved or trashed | Yes |
+| Files, People and access, Decisions and options, Agreements, invoices, and payments, Workflow and lanes | Uploads and removals, invites and access changes, options proposed or approved, agreements, invoices, and payments, projects created or moved or trashed | Yes |
 | Comments, Updates and items, Sign-ins | Comments, status updates and other items, someone signing in | No |
 
 To turn on texts:
@@ -83,6 +83,6 @@ Texts say only that something new is waiting, with a link, and never name the or
 
 ## Your data and urgent problems
 
-Invoices and payments are in each project's Execute layer. An admin can **Download everything** from Settings, under Your data. What the zip holds, and when it ends in -partial.zip, is in the [1NEON help](../faq/1neon-help.md). Data is kept as the record of the work unless the organization asks for deletion.
+Invoices and payments are in each project's Execute phase. An admin can **Download everything** from Settings, under Your data. What the zip holds, and when it ends in -partial.zip, is in the [1NEON help](../faq/1neon-help.md). Data is kept as the record of the work unless the organization asks for deletion.
 
 neon1 is one person working planned hours, with no 24/7 response. For an emergency, contact the provider responsible first. Report a security problem in the portal to security@neon1.tech.

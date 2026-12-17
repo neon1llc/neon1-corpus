@@ -4,9 +4,9 @@ title: "1NEON guide: every page, what it shows, and who can do what"
 summary: "Each signed-in 1NEON page: what it's for, what's on it, its states, and the actions on it with the access each one needs."
 type: guide
 status: adopted
-updated: 2026-12-15
+updated: 2026-12-17
 created: 2026-11-10
-edition: "1.23"
+edition: "1.24"
 consumers: [portal, ai]
 audience: "People signed in to 1NEON, and Neo inside it"
 pdf: false
@@ -31,7 +31,7 @@ Home is a grid of cards. It starts with **Needs you**, **Coming up**, and **Proj
 - **Get started** is a setup checklist that disappears once done: the tour, a first project (editors), inviting the team, and a second step for admin actions (admins).
 - **Your account**, in a free account only, shows the date it's deleted if nothing changes, with **Keep it 30 more days** (once) and **Download a copy**.
 - **Get to know 1NEON**, in the side column for everyone but neon1's own people, links to **A sample project**, **From sign-up to client** (**The guided walkthrough** for neon1's own clients), **Try the demo**, **FAQs**, and, in a free account, **How accounts work**. **Hide** puts it away, and the profile's Tutorial setting brings it back.
-- **Next step**, above Needs you for editors and admins (not neon1's own people), is where a project goes from outlined to assessed. A free account always sees it. A client organization sees it only while a project is waiting for an assessment: no options yet, and in the first stage.
+- **Next step**, above Needs you for editors and admins (not neon1's own people), is where a project goes from outlined to assessed. A free account always sees it. A client organization sees it while a project is waiting for an assessment, or a request for one is saved.
   - With no projects, it says to outline one (up to three) with **Start a project**.
   - A free account lists each project with a six-segment meter of outline sections written, a tip for what's missing, and **Continue**. A fully outlined project says "Fully outlined" with **Review**. A client organization sees only what was sent and when.
   - Under the list, a required note of at least 20 characters and a checkbox for each project, up to three. **Request assessment** opens a last look at the projects, the note, and what each could still say. **Submit request** (or **Submit request anyway**) locks the box. **Keep editing** goes back.
@@ -40,7 +40,7 @@ Home is a grid of cards. It starts with **Needs you**, **Coming up**, and **Proj
 
 How the assessment and outline work is in [how 1NEON accounts work](../guides/free-accounts.md#what-to-write).
 
-## Projects, the board, and layers
+## Projects, the board, and phases
 
 | Page | Address | What it shows |
 |---|---|---|
@@ -51,12 +51,12 @@ How the assessment and outline work is in [how 1NEON accounts work](../guides/fr
 
 ## One project
 
-`/1NEON/o/{org}/projects/{KEY}`, seen through six views: **Overview** (summary, status, people, measures, files), **Page** (one shared page), **Updates** (messages, status updates, comments, and changes in one stream), **Work** (the project's work as a list, board, spreadsheet, calendar, or timeline; the old `/board` and `/timeline` open it), **Plan** (deliverables and parts, with progress), and **NEON**, the four phases as tabs (`/needs`, `/execute`, `/observe`, `/normalize`), opening on the phase of the project's stage. A project opens on the view its person last used, else the one set when it was made, else Overview. The header shows the key, name, health, the view switch, and the NEON path with the stage and time in it. **Next step** shows on Overview and in NEON. A **Workbench** project runs as one shared page instead, open until someone chooses **Mark done**, and **Run as a Workbench** or **Run on NEON's phases** on Overview switches it. Until a decision is made, the Overview shows **Ready for Execute** (see the projects guide). Status updates, with the project's health, are posted in Updates. Files asked for show under Needs with **Upload**, and measures take dated readings.
+`/1NEON/o/{org}/projects/{KEY}`, seen through six views: **Overview** (summary, status, people, measures, files), **Page** (one shared page), **Updates** (messages, status updates, comments, and changes in one stream), **Work** (the project's work as a list, board, spreadsheet, calendar, or timeline; the old `/board` and `/timeline` open it), **Plan** (deliverables and parts, with progress), and **NEON**, the four phases as tabs (`/needs`, `/execute`, `/observe`, `/normalize`), opening on the phase of the project's current lane. A project opens on the view its person last used, else the one set when it was made, else Overview. The header shows the key, name, health, the view switch, and the NEON path with the lane and how long it's been there. **Next step** shows on Overview and in NEON. A **Workbench** project runs as one shared page instead, open until someone chooses **Mark done**, and **Run as a Workbench** or **Run on NEON's phases** on Overview switches it. Until a decision is made, the Overview shows **Ready for Execute** (see the projects guide). Status updates, with the project's health, are posted in Updates. Files asked for show under Needs with **Upload**, and measures take dated readings.
 
 | Action | Who |
 |---|---|
 | Read, comment on items, add a request | Everyone in the organization |
-| Add, edit, tick off, or delete other items. Edit name, summary, outcome, target date. Set health, post a status update, move stage, archive. Change people (not the decision maker) | Editors and admins |
+| Add, edit, tick off, or delete other items. Edit name, summary, outcome, target date. Set health, post a status update, move a project to another lane, archive. Change people (not the decision maker) | Editors and admins |
 | Name or change the decision maker | Client admins, after confirming it's them (in N1-0001 also neon1) |
 | Approve an option, with a typed signature, ask neon1 to refresh a revision past its price check, initial a purchase neon1 buys, check and accept a handover step | The named decision maker, or with none named, a client admin. Approving only from an issued revision, within its price check, once the service agreement is signed |
 | Add, share, or withdraw options, issue the proposal or its next revision. Draft, issue, void, or credit an invoice, record a check, Zelle, or wire payment | neon1 only |
@@ -66,7 +66,7 @@ How the assessment and outline work is in [how 1NEON accounts work](../guides/fr
 
 ## The proposal, an invoice, and the agreement
 
-- **The proposal** (`/1NEON/o/{org}/projects/{KEY}/proposal`) is on neon1's letterhead for everyone in the organization: the latest revision (or the draft before the first), earlier ones marked replaced, and any signed approval. **Print or save as PDF** and **Download Word** keep a copy.
+- **The proposal** (`/1NEON/o/{org}/projects/{KEY}/proposal`) is on neon1's letterhead for everyone in the organization: the latest revision (or the draft before the first), earlier ones marked replaced, and any signed approval. **Print or PDF** and **Download Word** keep a copy.
 - **An invoice** (`/1NEON/o/{org}/projects/{KEY}/invoices/{id}`) is on neon1's letterhead, ready to print or save as a PDF. **Back to invoices** returns to the project.
 - **The service agreement** (`/1NEON/o/{org}/agreement` signed in, `/1NEON/agreement` public) shows its edition and **Signatures**: who signed which edition and when. A client admin signs it once, choosing about anonymous case studies and neon1's client list, and can change either later on the same page.
 - **All clients** also has **Potentials** (`/1NEON/all/prospects`, neon1 only): free accounts that aren't clients yet.
@@ -76,7 +76,7 @@ How the assessment and outline work is in [how 1NEON accounts work](../guides/fr
 - **People** (`/1NEON/o/{org}/people`) shows who's in the organization, with title, access, and status (**Invited**, **Joined**, **Deactivated**). Admins **Invite people** (up to 50 emails at once, with an access level and optional names and titles), see whether each invitation went out (queued, sent, or failed), **Resend** (rate limited), change access or titles, or **deactivate** someone until reactivated. neon1's own access shows without a way to change it.
 - **Files** (`/1NEON/o/{org}/documents`) lists every file. Anyone, viewers too, can **Upload** at Organization level, under a project, or in one of its phases, up to 100 MB each (a free account holds 10 files, 10 MB each and 50 MB in all). **Move** refiles one, and issued proposals are listed too. The filter reads **All**, **Organization**, **Projects**, then the four phases. Files move through **Receiving**, **Checking** (virus and size), **Ready**, **Rejected** (a threat found), or **Failed**. PDFs, pictures, and text open in a tab, and others download. Uploaders and admins can delete.
 - **Settings** (`/1NEON/o/{org}/settings`) has **Where**: the organization's website and where it's based, checked as on sign-up. Any admin can **Change** it without confirming. It's optional. It also shows the agreement's signer and edition (or "not signed yet") with **Read and sign**, the case study and client list choices, **Download everything** under Your data, **Report a bug**, and **Workflows and blueprints**: Core, Established, and Full, read-only, to duplicate into a workflow of your own (each lane's name, phase, "Done when", optional limit, and order), the default workflow and one per project type, and a blueprint per project type. **Save workflows** saves all (admins, after confirming it's them).
-- **Your profile** (`/1NEON/me`) has name, title, phone (only you see it), time zone, motion, menu (Default or Mini), and **Notifications** by group (email, text, or neither). Most changes save by themselves. Also here: texts, **Two-step verification** at `#security`, **Replay the tutorial**, and **Sign out** (also at the top of the open menu, in two taps). Two-step changes and signing out take effect at once.
+- **Your profile** (`/1NEON/me`) has name, title, phone (only you see it), time zone, motion, menu (Default or Mini), and **Notifications** by group (email, text, or neither). Most changes save by themselves. Also here: texts, **Two-step verification** at `#security`, **Replay the tour**, and **Sign out** (also at the top of the open menu, in two taps). Two-step changes and signing out take effect at once.
 - **Contact** (`/1NEON/contact`), in the menu for every account, has email hello@neon1.tech, call or text (424) 32-neon1, and a booked call, with the hours I answer. Anything about a project is best written in that project.
 
 ## Public pages
