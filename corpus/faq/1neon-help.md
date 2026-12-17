@@ -52,7 +52,7 @@ In a new account, yes: while an outline is unfinished and nothing is waiting for
 ## Projects and the four phases
 
 ### What are Needs, Execute, Observe, and Normalize?
-The four phases of every project. **Needs** is what you want and the options, **Execute** the work, **Observe** the results against the goals, and **Normalize** makes it the normal way you work: handover, training, and care. [Watch it](https://neon1.tech/1NEON/live).
+The four phases a project moves through. **Needs** is what you want and the options, **Execute** the work, **Observe** the results against the goals, and **Normalize** makes it the normal way you work: handover, training, and care. [Watch it](https://neon1.tech/1NEON/live).
 
 ### What are Overview, Page, Updates, Work, Plan, and NEON?
 Six ways to see one project. Overview says what it is and where it stands. Page is a shared page to write on. Updates is the conversation, emailed to everyone on the project. Work lists its items, as a list, board, spreadsheet, calendar, or timeline. Plan shows what's being delivered and in which parts, with progress. NEON opens each phase's work. Everyone sees the same work, and your pick is remembered.

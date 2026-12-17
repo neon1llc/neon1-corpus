@@ -21,7 +21,7 @@ row_line: "1NEON, the client portal."
 
 # 1NEON
 
-The neon1 client portal at [neon1.tech/1NEON](https://neon1.tech/1NEON/). Each project runs through four phases: Needs, Execute, Observe, and Normalize. Proposals, signed decisions, files, invoices, and results stay together from first call to handover.
+The neon1 client portal at [neon1.tech/1NEON](https://neon1.tech/1NEON/). Projects run through four phases: Needs, Execute, Observe, and Normalize. Proposals, signed decisions, files, invoices, and results stay together from first call to handover.
 
 - **Available now**, with a client engagement. A free account outlines up to three projects and asks for an assessment. It isn't sold on its own.
 - **Code:** [public](https://github.com/neon1llc/neon1-1NEON) under the MIT license.

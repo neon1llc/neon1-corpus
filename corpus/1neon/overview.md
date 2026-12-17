@@ -16,7 +16,7 @@ origin: "neon1-1NEON apps/web/src (routes, Shell, Help, Palette) and packages/do
 
 # 1NEON guide: overview, names, and addresses
 
-1NEON is neon1's client portal at neon1.tech/1NEON, where each client organization runs its projects with neon1. Every project moves through four phases, N E O N:
+1NEON is neon1's client portal at neon1.tech/1NEON, where each client organization runs its projects with neon1. A project moves through four phases, N E O N:
 
 - **Needs:** what's wanted, and the options.
 - **Execute:** the work.
