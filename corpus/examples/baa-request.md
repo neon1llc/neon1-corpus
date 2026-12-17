@@ -19,9 +19,9 @@ related: [templates-baa-request]
 > [!example] A fictional example
 > Fernwood Physical Therapy, its staff, and every detail below are invented.
 
-**Organization:** Fernwood Physical Therapy
+**Organization:** Fernwood Physical Therapy **Date:** March 10
 
-**Contact and title:** Dana Reyes, owner **Date:** March 10
+**Contact and title:** Dana Reyes, owner
 
 **Privacy or compliance officer:** Dana Reyes
 

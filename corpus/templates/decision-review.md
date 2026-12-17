@@ -4,18 +4,18 @@ title: Decision review
 summary: "A two-page written review of one technology decision: the situation, the options with their costs, a recommendation, and the next step."
 type: template
 status: adopted
-updated: 2026-12-15
+updated: 2026-12-17
 created: 2025-09-16
 consumers: [knowledge, ai]
 pdf: true
-edition: "1.2"
+edition: "1.3"
 origin: "neon1's planning notes, working templates"
 related: [standards-technology-decisions, templates-proposal, guides-before-you-buy]
 ---
 
 # Decision review
 
-**For:** ____ **Date:** ____ **Version:** ____
+**For:** ____ **Version:** ____ **Date:** ____
 
 ## The decision
 

@@ -18,6 +18,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 - The business associate agreement request and its example (editions 1.4 and 1.3) drop "Part 1:" from their heads, since the page draws each section's number.
+- Intake (1.3), the business associate agreement request, and Decision review (1.3) open like the other forms: who or what it is for, then any number or version, then the date, on one row. A change request (1.2) has two lines for why.
 - The 1NEON guides, page help, FAQs, and product page match 1NEON as it is now: phases and lanes, the three workflows, Work's five layouts, Plan, Workbench, current project types, and the words on its buttons.
 - Where else to get help (edition 2.4) sorts its twelve options into three groups: do it yourself, get one thing done, and bring in ongoing help. Its sources section names what was reviewed and when.
 - 1NEON help and page help say where the portal's More menus (•••) are: deleting an item, moving a project between lanes, and a person's actions.
