@@ -17,6 +17,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 - 1NEON help lists the Custom software (`APP`) and Modernization (`MOD`) project templates, and says what a suspended account can do and how to ask for it back.
 
 ### Changed
+- The 1NEON guides, page help, FAQs, and product page match 1NEON as it is now: phases and lanes, the three workflows, Work's five layouts, Plan, Workbench, current project types, and the words on its buttons.
 - Where else to get help (edition 2.4) sorts its twelve options into three groups: do it yourself, get one thing done, and bring in ongoing help. Its sources section, which held only a note, is gone.
 - 1NEON help and page help say where the portal's More menus (•••) are: deleting an item, moving a project between lanes, and a person's actions.
 - Saga drops its flowchart: the site draws a strip of months from the dated rows below it, so the chart can no longer disagree with the list.
