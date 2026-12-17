@@ -17,6 +17,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 - 1NEON help lists the Custom software (`APP`) and Modernization (`MOD`) project templates, and says what a suspended account can do and how to ask for it back.
 
 ### Changed
+- Where else to get help (edition 2.4) sorts its twelve options into three groups: do it yourself, get one thing done, and bring in ongoing help. Its sources section, which held only a note, is gone.
 - 1NEON help and page help say where the portal's More menus (•••) are: deleting an item, moving a project between lanes, and a person's actions.
 - Saga drops its flowchart: the site draws a strip of months from the dated rows below it, so the chart can no longer disagree with the list.
 - 1NEON help (edition 2.25) and the page help (1.2) carry what the portal's Work and Plan views, request triage, labels and relations, Save to Files, and the People rows said only in 1NEON: four answers (deliverables and parts, labels, relations and sub-items, what happens to a request, Save to Files); four trimmed answers return (file limits, suggesting changes to a proposal, where invoices are, a wrong invoice) because the portal's FAQ search and tests rely on them and the matching page-help lines.
