@@ -4,11 +4,11 @@ title: Business associate agreement request
 summary: "The short questionnaire that tells us whether a project involves health information, and if so, what the business associate agreement needs to cover."
 type: template
 status: adopted
-updated: 2026-11-20
+updated: 2026-12-17
 created: 2025-09-16
 consumers: [knowledge, ai]
 pdf: true
-edition: "1.3"
+edition: "1.4"
 origin: "Written for neon1-corpus, based on 45 CFR 160.103 and the HHS guidance on business associates"
 related: [templates-business-associate-agreement, examples-baa-request, forms-intake]
 ---
@@ -24,7 +24,7 @@ related: [templates-business-associate-agreement, examples-baa-request, forms-in
 
 **Privacy or compliance officer:** ____
 
-## Part 1: Are you a covered entity?
+## Are you a covered entity?
 
 - [ ] Health care provider that bills electronically (practice, clinic, therapist, pharmacy, lab)
 - [ ] Health plan
@@ -33,7 +33,7 @@ related: [templates-business-associate-agreement, examples-baa-request, forms-in
 - [ ] None of these (a business associate agreement probably isn't needed)
 - [ ] Not sure
 
-## Part 2: The project and the data
+## The project and the data
 
 **What the project is about:** ____
 ____
@@ -57,7 +57,7 @@ ____
 
 **Smallest amount of health information the work needs:** ____
 
-## Part 3: Systems and vendors
+## Systems and vendors
 
 | System or vendor | What it holds | Has its own BAA with you? |
 |---|---|---|
@@ -67,7 +67,7 @@ ____
 
 **Any AI tools involved, and are they covered by a BAA?** ____
 
-## Part 4: What you need in the agreement
+## What you need in the agreement
 
 **Breach and incident reporting window:** ____ days
 
@@ -82,7 +82,7 @@ ____
 - [ ] We'll send ours
 - [ ] Start from [neon1's example](business-associate-agreement.md)
 
-## Part 5: Result
+## Result
 
 *Completed together after review.*
 
