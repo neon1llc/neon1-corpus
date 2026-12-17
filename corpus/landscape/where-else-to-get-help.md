@@ -31,9 +31,9 @@ Prices and terms change, so check each provider's quote before deciding.
 
 | Option | Best for | Usually charges | Better than neon1 when |
 |---|---|---|---|
-| Free advising: [SCORE's free mentoring](https://www.score.org/how-mentoring-works/), [NY Small Business Development Centers](https://www.nysbdc.org/), public libraries such as the [New York Public Library](https://www.nypl.org/) | Planning and an independent second opinion | Free | You're still deciding what to do, or need business advice beyond technology |
+| Free advising: [SCORE](https://www.score.org/how-mentoring-works/), [NY Small Business Development Centers](https://www.nysbdc.org/), [New York Public Library](https://www.nypl.org/) | Planning and an independent second opinion | Free | You're still deciding what to do, or need business advice beyond technology |
 | Freelance marketplaces: [Upwork](https://www.upwork.com/pricing/client), [Fiverr](https://www.fiverr.com/legal-portal/legal-terms/payment-terms-of-service) | A narrow, well-defined build | The freelancer's price plus platform fees | You can write the specification and check the result yourself |
-| Retail and repair shops, such as Best Buy's [Geek Squad](https://www.bestbuy.com/site/electronics/services/pcmcat1528819595254.c?id=pcmcat1528819595254) | A broken device or a home install | A price per job, or a membership that adds 24/7 support | A device needs parts, a repair, or a walk-in visit |
+| Retail and repair shops: [Geek Squad](https://www.bestbuy.com/site/electronics/services/pcmcat1528819595254.c?id=pcmcat1528819595254) | A broken device or a home install | A price per job, or a membership that adds 24/7 support | A device needs parts, a repair, or a walk-in visit |
 
 ## Bring in ongoing help
 
