@@ -4,11 +4,11 @@ title: Change request
 summary: "How a change to agreed scope is written down, priced, and approved before any work happens."
 type: form
 status: adopted
-updated: 2026-11-15
+updated: 2026-12-17
 created: 2025-09-04
 consumers: [knowledge, ai]
 pdf: true
-edition: "1.1"
+edition: "1.2"
 origin: "neon1's planning notes, working templates"
 related: [templates-proposal, standards-discovery-and-delivery]
 ---
@@ -27,6 +27,7 @@ No extra work or spending starts until this is approved in writing. The original
 ____
 
 **Why:** ____
+____
 
 ## Effect
 

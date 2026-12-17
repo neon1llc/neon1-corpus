@@ -18,9 +18,9 @@ related: [templates-business-associate-agreement, examples-baa-request, forms-in
 > [!note] Why this exists
 > Under HIPAA, a vendor that creates, receives, keeps, or sends protected health information (PHI) for a covered entity is a business associate and needs a signed agreement first. This questionnaire tells us whether yours does, before any access.
 
-**Organization:** ____
+**Organization:** ____ **Date:** ____
 
-**Contact and title:** ____ **Date:** ____
+**Contact and title:** ____
 
 **Privacy or compliance officer:** ____
 
