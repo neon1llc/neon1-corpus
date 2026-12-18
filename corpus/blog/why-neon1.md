@@ -34,7 +34,7 @@ This blog carries answers to questions clients ask, like [what a federal securit
 
 Anyone can open a [free 1NEON account](../guides/free-accounts.md), the portal where I run every client project, and outline what their projects need in their own words. From the account you can ask for an assessment of up to three projects, or book a call, and I'll have read what you wrote before we talk.
 
-The account holds up to 3 projects. Inviting your team, approvals, and billing open once we agree to work together. An account left unchanged for 30 days is removed after a few reminders. To see the portal first, the [guided walkthrough](https://neon1.tech/1NEON/live) plays a made-up project in about three minutes.
+The account holds up to 3 projects. You can invite two more people. Approvals and billing open once we agree to work together. An account left unchanged for 30 days is removed after a few reminders. To see the portal first, the [guided walkthrough](https://neon1.tech/1NEON/live) plays a made-up project in about three minutes.
 
 ## Sources
 

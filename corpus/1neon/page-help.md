@@ -221,7 +221,7 @@ Who's in this organization, and what each person can do.
 
 ### On a free account
 
-- Inviting people opens once you're a client.
+- You can invite up to two more people, as editors or viewers.
 
 ## Files
 
