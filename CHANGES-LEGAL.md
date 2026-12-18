@@ -2,6 +2,12 @@
 
 Every substantive change to the legal pages, newest first, so a lawyer can review it. The terms of use and privacy policy mirror `apps/web/src/legal/` in the 1NEON repo, and the service agreement mirrors `packages/domain/src/agreement.ts`, so a change here is made there too.
 
+## Terms 1.9 and privacy 4.2, December 18, 2026: matching what 1NEON now does
+
+- **policies/terms.md, edition 1.9.** Section 3: a free account holds you and up to two more people, and inviting is no longer listed among the features that wait for a client relationship. Section 2: approving, signing, and accepting a handover need a confirmation from the last 10 minutes, which can be an emailed code. Section 5: neon1 keeps access while work is under way, and once every project is closed a client admin can remove it and give it back later.
+- **policies/privacy.md, edition 4.2.** The emails 1NEON sends now name confirmation codes beside sign-in codes.
+- The owner asked for the terms to match the product (December 18). Not yet reviewed by a lawyer.
+
 ## Service agreement page, December 15, 2026: structure only, no wording changed
 
 - **engagement/service-agreement.md** now also holds the blank services agreement (templates/services-agreement.md, edition 2.2) as the section "The blank agreement (template)" and the partner responsibilities sheet (templates/partner-responsibilities.md, edition 1.2) as the section "Partner responsibilities". The agreement's own text, id, edition (2.5), headings and anchors are untouched, and 1NEON keeps signing the text in `packages/domain/src/agreement.ts`.
