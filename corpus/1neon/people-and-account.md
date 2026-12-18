@@ -70,7 +70,7 @@ The bell glows when something new happens. Each person chooses per group on the 
 
 | Group | What counts | Email by default |
 |---|---|---|
-| Files, People and access, Decisions and options, Agreements, invoices, and payments, Workflow and lanes | Uploads and removals, invites and access changes, options proposed or approved, agreements, invoices, and payments, projects created or moved or trashed | Yes |
+| Files, People and access, Decisions and options, Agreements, invoices, and payments, Workflow and lanes, Project messages, Assigned to you | Uploads and removals, invites and access changes, options proposed or approved, agreements, invoices, and payments, projects created or moved or trashed, messages in a project's Updates, work someone assigns you (only you hear of it) | Yes |
 | Comments, Updates and items, Sign-ins | Comments, status updates and other items, someone signing in | No |
 
 To turn on texts:
