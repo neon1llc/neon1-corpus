@@ -58,11 +58,12 @@ These are made up, for a building-supply yard.
 | | Free account | Client account |
 | --- | --- | --- |
 | Projects | 3 | No set limit |
-| Needs and notes in a project | 50 | No set limit |
+| Open needs and notes in a project | 50 | No set limit |
 | Files | 10 files, 10 MB each, 50 MB total | Up to 100 MB each |
-| Inviting your team, proposals, approvals, and invoices | Once we work together | Yes |
+| People | You and two more, as editors or viewers | Your whole team |
+| Proposals, approvals, and invoices | Once we work together | Yes |
 | Message me in the chat | Yes | Yes |
-| Who sees it | You and me | Your team and me |
+| Who sees it | You, the people you invite, and me | Your team and me |
 
 ## How long it lasts
 

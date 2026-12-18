@@ -164,6 +164,8 @@ Once texts are on. Add your mobile number on your profile, agree to texts, save,
 ### Why does it ask me to confirm it's me?
 Admin actions (inviting people, changing access or settings, and deleting a project or someone else's comment or file) also need a recent confirmation with a passkey, an authenticator app, or a text-message code. That way a stolen email account isn't enough. Add one under Two-step verification on your profile, and a second is a backup. You won't be asked again for 12 hours in that sign-in. [Watch it](https://neon1.tech/1NEON/live?play=passkey).
 
+Approvals and signatures need a confirmation from the last 10 minutes. A code sent to your email works for those, too.
+
 ### Can I use an authenticator app?
 Yes. On your profile, choose **Set up** next to Authenticator app, scan the code with Google Authenticator, Microsoft Authenticator, 1Password, Authy, or similar, and type the 6-digit code. [Watch it](https://neon1.tech/1NEON/live?play=authenticator).
 
@@ -184,7 +186,7 @@ Your email is how 1NEON knows you, so you can't change it on your profile. Ask a
 You can still sign in, read everything, and change your profile. Nothing is deleted. Press Ask to recommission on the banner and say why. An admin can ask for the whole organization or a colleague. An organization nobody opens for 60 days is suspended too, after reminders by email.
 
 ### Who do I ask for access?
-An admin of your organization. If you don't know who that is, or neon1's access needs to change, email [hello@neon1.tech](mailto:hello@neon1.tech).
+An admin of your organization. If you don't know who that is, email [hello@neon1.tech](mailto:hello@neon1.tech). Once every project is closed, an admin can remove neon1's access from neon1's row in People.
 
 ## Invoices and paying
 
