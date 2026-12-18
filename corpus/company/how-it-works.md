@@ -10,7 +10,7 @@ edition: "1.16"
 consumers: [ai]
 pdf: true
 audience: "Anyone curious how the site is put together, from clients to engineers"
-origin: "neon1-site, neon1-1NEON, neon1-chat, neon1-aws-infrastructure, and neon1-corpus source code and READMEs"
+origin: "neon1-site, neon1-1NEON, neon1-chat, neon1-aws-core, and neon1-corpus source code and READMEs"
 related: [company-architecture]
 ---
 
