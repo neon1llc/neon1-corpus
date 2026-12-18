@@ -35,7 +35,7 @@ Your starting point: what needs you, and what changed lately.
 
 - **Next step** `next-step-ask`: Outline a project, then ask for an assessment of up to three. Add a note, then send. You can edit or withdraw it until it goes.
 - **Needs you** `needs-you`: Things waiting on you: approvals, tasks, and files to send. Open one to act on it.
-- **Calendar** `coming-up`: Work due, milestones, targets, and your events. Choose a day to see or add. Past, Overdue, Upcoming, and Repeated open below.
+- **Calendar** `coming-up`: Work due, targets, and your events. Choose a day to see or add. Past, Overdue, Upcoming, and Repeated open below.
 - **Projects at a glance** `glance`: Each project's lane, health, progress, late work, and what's next.
 - **Finished per week** `weekly`: Items finished each week for the last eight weeks.
 - **Get to know 1NEON** `get-to-know`: A way to message me, a sample project, a walkthrough, the demo, and the FAQs. Hide it when you're done.
@@ -84,7 +84,6 @@ One project, seen the way you work. Overview says what it is and where it stands
 - On Page, select words or put the cursor on a line and press Make a to-do. It becomes a task on the project and shows in the page with its status.
 - Add call notes starts a call's notes. Type # to name one of the project's items.
 - Until a decision, Ready for Execute shows what's left to outline. Everything in it is optional.
-- A Workbench runs the project as one shared page of notes, to-dos, and files until someone presses Mark done. Editors and admins switch with Run as a Workbench or Run on NEON's phases on Overview, and the decision maker can choose it when approving an option. Every item, file, and record stays.
 - Editors and admins post a status update under Updates, with the project's health.
 - A client admin names the decision maker under People.
 
@@ -133,7 +132,7 @@ What's wanted.
 
 Page: `execute`
 
-The work: tasks, purchases, hours, and invoices.
+The work's records: purchases, hours, changes, risks, and invoices. Tasks live in Work; Execute counts them and links there.
 
 - Tap an item's title for its owner, due date, details, and comments.
 - You buy listed purchases in your organization's name and attach the receipt. neon1 buys one only after the decision maker initials it, and bills it at cost.
@@ -150,7 +149,7 @@ The work: tasks, purchases, hours, and invoices.
 
 ### On a free account
 
-The work: tasks, milestones, and changes.
+The work's records: changes, risks, and purchases. Tasks live in Work.
 
 - Tap an item's title for its owner, due date, details, and comments.
 
