@@ -259,6 +259,8 @@
     "row_line": { "type": "string", "description": "Product page: the row's one line." },
     "repo_rows": { "type": "array", "items": { "type": "string" }, "description": "Rows for repositories with no product page, each as group | order | repository | name | license | line." },
     "landing_fit": { "type": "array", "items": { "type": "string", "pattern": "^[^:]+: ." }, "description": "Contact: the landing's facts list, each as label: parts, the parts divided by a backslash." },
+    "quote": { "type": "string", "description": "Client case study: the client's own words, exactly as they approved them in writing, shown beside the landing's cases." },
+    "quote_by": { "type": "string", "description": "Client case study: who the quote is from, as they approved it, such as a name and business." },
     "landing_steps": { "type": "array", "items": { "type": "string", "pattern": "^[^:]+: ." }, "maxItems": 3, "description": "Contact: the landing's steps from first call to the work, each as title: text, with Markdown links." }
   },
   "additionalProperties": false,

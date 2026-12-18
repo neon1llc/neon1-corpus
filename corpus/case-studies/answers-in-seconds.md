@@ -9,9 +9,9 @@ area: "cloud & AI"
 kind: partner
 role: "As neon1, as a subcontractor"
 when: "2026"
-updated: 2026-12-16
+updated: 2026-12-18
 created: 2026-11-06
-edition: "2.3"
+edition: "2.4"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 key: accounting
@@ -28,6 +28,8 @@ short_work: "An AWS Bedrock assistant that answers from approved documents each 
 short_results: "Timed lookups before and after, and scored 80 test questions."
 short_after: "Next, an MCP server so agents search with the same permissions."
 engagement: "Scoped project"
+quote: "The work helped quicken the direction that we were moving on for some time, working toward a completely centralized single cloud for our org, assets and products used. And using AI safely and intentionally. The knowledge base project was a push forward for us on both fronts."
+quote_by: "Boris M., Boris M Tax"
 highlights:
   - "Microsoft 365 stays the source"
   - "Answers cite their document"
@@ -63,6 +65,10 @@ I was the lead engineer, subcontracted to the firm that held the contract. We de
 | Interruptions of senior staff per week | ~18 | ~7 |
 
 Measured on 80 representative questions, including ones it should refuse. A fast answer from the wrong document counted as a failure. Interruptions come from a staff survey. These results describe that test set, so each answer carries citations to check.
+
+> "The work helped quicken the direction that we were moving on for some time, working toward a completely centralized single cloud for our org, assets and products used. And using AI safely and intentionally. The knowledge base project was a push forward for us on both fronts."
+>
+> Boris M., Boris M Tax
 
 ## After handover
 

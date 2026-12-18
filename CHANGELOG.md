@@ -5,6 +5,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 ## Unreleased
 
 ### Added
+- Permission-aware document assistant carries the client's own words, approved in writing (`quote`, `quote_by`), on its page and for the landing.
 - Contact (edition 1.19) carries the landing's three steps from first call to the work (`landing_steps`), which replace its "first call" and "then" facts.
 - Case studies name the service they show (`service`), so a case's page can point to that service.
 - The four client case studies carry a figure (`figure_label`, `figure`) that the landing draws on each card: the before and after of its result, to scale where it is an amount.
