@@ -32,8 +32,9 @@ A free account holds:
 - Up to 3 projects.
 - 50 open items in a project (finished ones don't count).
 - 10 files, 10 MB each, 50 MB in all.
+- You and up to two more people, as editors or viewers.
 
-It has no inviting, approvals, proposals, billing, or Neo until neon1 converts it to a client account. A client account takes any file up to 100 MB. The assessment, the call, and deletion timing are in [How 1NEON accounts work](../guides/free-accounts.md). **Keep it 30 more days** (once) and **Download a copy** are on Home's **Your account**.
+It has no approvals, proposals, billing, or Neo until neon1 converts it to a client account. A client account takes any file up to 100 MB. The assessment, the call, and deletion timing are in [How 1NEON accounts work](../guides/free-accounts.md). **Keep it 30 more days** (once) and **Download a copy** are on Home's **Your account**.
 
 An email address can't be changed on the profile. An admin invites the new address and deactivates the old one.
 
@@ -49,6 +50,12 @@ Admin actions need a recent second-step confirmation, so a stolen email account 
 - Deleting someone else's comment or file.
 
 1NEON asks "Confirm it's you" and offers the person's second steps. Once confirmed, it doesn't ask again for 12 hours in that sign-in.
+
+Approving an option, a change, or a purchase, accepting a handover step, and signing the service agreement commit the organization, so each needs a confirmation from the last 10 minutes. A code sent to your email works for these, as do the second steps below. In a free account, inviting people takes the same check.
+
+## neon1's access
+
+neon1 is in every client organization and keeps access while work is under way. Once every project is closed or archived, an admin can choose **Remove neon1's access** on neon1's row in People, and **Give neon1 access again** later. Both show in the organization's activity.
 
 The second steps are added on the profile under **Two-step verification** (`/1NEON/me#security`):
 
