@@ -19,6 +19,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 - 1NEON help lists the Custom software (`APP`) and Modernization (`MOD`) project templates, and says what a suspended account can do and how to ask for it back.
 
 ### Changed
+- How neon1 is built (edition 1.21) describes the home page as it is now: services, work, products, writing, contact, and the footer's About link.
 - About neon1 (edition 2.16) is the about page the site's footer links to: it ends with links to Saga, the capability statement, how neon1 is built, how AI is used, and the state registration. The landing no longer has an about section, so `landing_about` is gone.
 - The business associate agreement request and its example (editions 1.4 and 1.3) drop "Part 1:" from their heads, since the page draws each section's number.
 - Intake (1.3), the business associate agreement request, and Decision review (1.3) open like the other forms: who or what it is for, then any number or version, then the date, on one row. A change request (1.2) has two lines for why.
