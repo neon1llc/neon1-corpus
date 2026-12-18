@@ -224,15 +224,13 @@ Only people change it, on the Overview or by posting a status update in Updates,
 
 ## Starting a project
 
-**New project** (editors and admins) asks for:
+**New project** (editors and admins) asks for a name and, if wanted, a short summary. Three menus under them have defaults:
 
-- A template.
-- A name and what it is.
-- What will be true when it's done.
-- One real example of today's work.
-- A target date.
-- Any sensitive data.
-- Optional measures with baseline and target.
+- **Type**: Blank or one of the services. It sets the key (`PRJ`, `FLOW`, and so on) and the starter items.
+- **Workflow**: the lanes the project moves along, shown under the four phases. The default comes from the type or the organization.
+- **Target date**.
+
+What done looks like is written on the Overview, the real example is the first question in Needs, and measures are added in Observe.
 
 Project types start a project with fitting items:
 

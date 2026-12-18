@@ -62,7 +62,7 @@ Every project, as a list, a board, or a timeline.
 
 ### Tour
 
-- **New project** `new-project`: What kind of project, and a name.
+- **New project** `new-project`: A name, then the type, workflow, and target date from the menus under it.
 - **Your projects** `project-list`: Each row shows the lane, health, who it's waiting on, its owner, and its target date. A late target is red.
 - **Lanes** `board-column`: Columns run left to right, from the first call to care after handover.
 - **Projects** `board-card`: Hold a card to move it to another lane, or open it to see the work.
