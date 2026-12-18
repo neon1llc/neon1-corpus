@@ -22,6 +22,9 @@ Signed in? Tap **?** at the top right of any page for help with that page.
 ### What is 1NEON?
 The portal where we run your projects together: what you need, the work, the results, and the handover. [Watch it](https://neon1.tech/1NEON/live).
 
+### What if 1NEON is paused?
+During a pause, 1NEON is read only for everyone but neon1. A banner on the site and sign-in says so, and nothing is lost.
+
 ### Can I try it first?
 Yes, without signing in. The [guided walkthrough](https://neon1.tech/1NEON/live) plays a made-up project on the real portal in about three minutes, and the full story takes about 20 minutes. The [sample project](https://neon1.tech/1NEON/example) is a made-up project to read. The [interactive demo](https://neon1.tech/1NEON/demo/) is a working copy where you pick who to be, and changes stay in your browser until **Start over**. [From sign-up to client](https://neon1.tech/1NEON/live?play=free) follows one account from sign-up to client. Short walkthroughs show one thing: [joining from an invitation](https://neon1.tech/1NEON/live?play=invite), [adding a passkey](https://neon1.tech/1NEON/live?play=passkey), [adding an authenticator app](https://neon1.tech/1NEON/live?play=authenticator), and [texts and text codes](https://neon1.tech/1NEON/live?play=texts).
 
@@ -161,6 +164,12 @@ A free account holds up to 10 files, 10 MB each and 50 MB in all. A client accou
 
 ### What can viewers, editors, and admins do?
 Viewers read and comment. Editors also add and change work. Admins also invite people and change access and settings. [Watch it](https://neon1.tech/1NEON/live?play=team).
+
+### What do Suspended and Off mean?
+A Suspended account is read only. An Off organization or account can't be opened until neon1 turns it back on. Nothing is deleted.
+
+### Can access come back on its own?
+Yes. neon1 can set a date for Suspended or Off access to end.
 
 ### How do I invite someone?
 Admins choose **Invite people** on **People**, and the person gets an email link. If it didn't go out or got lost, choose **Resend**. [Watch it](https://neon1.tech/1NEON/live?play=team).
