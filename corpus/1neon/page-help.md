@@ -4,9 +4,9 @@ title: "1NEON page help: the words behind ? on every page"
 summary: "The help 1NEON shows from ? on each signed-in page: what the page is for, how to use it, its tour, and what differs on a free account."
 type: guide
 status: adopted
-updated: 2026-12-17
+updated: 2026-12-18
 created: 2026-11-10
-edition: "1.3"
+edition: "1.4"
 consumers: [portal]
 audience: "People signed in to 1NEON"
 pdf: false
@@ -295,7 +295,7 @@ Chat, email, call or text, send a message, or book a call.
 - Chat is shared with everyone in your organization. Turn on private to keep a message between you and me.
 - Write about a project in that project, so it stays together.
 
-## All clients
+## Projects (All clients)
 
 Page: `all`
 
@@ -303,12 +303,34 @@ Every client's projects in one read-only view.
 
 - Switch between List and Board. The list puts off track, at risk, and late projects first under each client, and says whether each waits on neon1 or the client.
 - On the Board, choose Phases or neon1's Lanes. A card notes the client's own lane where its name differs.
-- Open a client or a project to make changes. Archived projects are left out.
-- New organization opens one with neon1 as its only person. Nobody is emailed until you invite them from its People page.
+- Open a client or a project to make changes. Archived projects are left out, and test organizations show with Show test.
 
 ### Tour
 
 - **Read only** `board-column`: Look across clients here. Changes happen inside each client.
+
+## Clients
+
+Page: `clients`
+
+Every organization: its alerts, people, access, age, and last activity, with recommission requests above.
+
+- Filter by kind (Client or Free), access (Open, Suspended, or Off), or tag. Search looks inside every organization, its people, projects, work, pages, files, and activity, and shows where it matched.
+- Tick organizations, or Select all shown after filtering, to add or remove a tag, suspend, turn off, or open them at once. A message and an end date are optional.
+- Open a row for its dates and people. Each person's menu shows their activity and suspends or turns off that one account.
+- Red dots count projects off track or late, amber at risk, and green the open recommission requests.
+- New organization opens one with neon1 as its only person. Nobody is emailed until you invite them from its People page.
+- Free accounts also have Promote, Keep, and Delete. Clients have Make potential and Keep off the inactivity clock.
+
+## Settings (All clients)
+
+Page: `allsettings`
+
+Switches for all of 1NEON, and every timer it runs on.
+
+- Pause 1NEON makes every organization read only for everyone but neon1, with a message on the sign-in screen, the site, and every page. Set an end, or Resume.
+- Free sign-up opens or pauses Create an account. A pause also stops sign-up.
+- Timers lists each clock and reminder, with where the public pages state it.
 
 ## Proposal
 
@@ -343,13 +365,3 @@ neon1's terms for all work with your organization.
 - Choose about anonymized case studies and neon1's client list. Nothing is selected for you.
 - An admin can change either choice later on this page.
 - Signatures lists each signature and its edition, with a copy to download.
-
-## Potentials
-
-Page: `prospects`
-
-Free accounts and clients you made potentials, with recommission requests and every suspension above them.
-
-- Promote makes one a client. You can also suspend, keep, or delete an account, and pause sign-up.
-- Recommission lifts a suspension. Set aside closes a request without lifting it.
-- The chat inbox here lists potentials only.

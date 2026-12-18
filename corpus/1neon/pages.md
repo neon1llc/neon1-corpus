@@ -4,9 +4,9 @@ title: "1NEON guide: every page, what it shows, and who can do what"
 summary: "Each signed-in 1NEON page: what it's for, what's on it, its states, and the actions on it with the access each one needs."
 type: guide
 status: adopted
-updated: 2026-12-17
+updated: 2026-12-18
 created: 2026-11-10
-edition: "1.24"
+edition: "1.25"
 consumers: [portal, ai]
 audience: "People signed in to 1NEON, and Neo inside it"
 pdf: false
@@ -47,7 +47,7 @@ How the assessment and outline work is in [how 1NEON accounts work](../guides/fr
 | Projects | `/1NEON/o/{org}/projects` | A **List** (lane, health, Waiting on, Owner, and target date, filtered by phase or health in the address, sorted by phase, worst first, target date, recent changes, or name), a **Board** (every project as a card under its phase with **Phases**, or in its lane with **Lanes**, with "Done when", the count, and any limit; the old `/workflow` address opens it), or a **Timeline** (each project from start to target). **New project** (editors and admins) |
 | New project | `/1NEON/o/{org}/projects/new` | A name, a short summary, and three menus: type, workflow (its lanes under the four phases), and target date |
 | One phase | `/1NEON/o/{org}/projects?layer={needs\|execute\|observe\|normalize}` | Projects filtered to one phase. The old `/layer/{name}` addresses open it |
-| All clients | `/1NEON/all/workflow` | neon1 only. Every client's projects, read only: a **List** under each client, worst first, with Waiting on (neon1 or Client), or a **Board** by **Phases** or neon1's **Lanes**. **New organization** opens one with neon1 as its only person |
+| All clients: Projects | `/1NEON/all/workflow` | neon1 only. Every client's projects, read only: a **List** under each client, worst first, with Waiting on (neon1 or Client), or a **Board** by **Phases** or neon1's **Lanes**. **Show test** adds test organizations |
 
 ## One project
 
@@ -69,7 +69,14 @@ How the assessment and outline work is in [how 1NEON accounts work](../guides/fr
 - **The proposal** (`/1NEON/o/{org}/projects/{KEY}/proposal`) is on neon1's letterhead for everyone in the organization: the latest revision (or the draft before the first), earlier ones marked replaced, and any signed approval. **Print or PDF** and **Download Word** keep a copy.
 - **An invoice** (`/1NEON/o/{org}/projects/{KEY}/invoices/{id}`) is on neon1's letterhead, ready to print or save as a PDF. **Back to invoices** returns to the project.
 - **The service agreement** (`/1NEON/o/{org}/agreement` signed in, `/1NEON/agreement` public) shows its edition and **Signatures**: who signed which edition and when. A client admin signs it once, choosing about anonymous case studies and neon1's client list, and can change either later on the same page.
-- **All clients** also has **Potentials** (`/1NEON/all/prospects`, neon1 only): free accounts that aren't clients yet.
+
+## All clients: Clients and Settings
+
+neon1 only.
+
+- **Clients** (`/1NEON/all/clients`) lists every organization with its alerts (red: off track or late, amber: at risk, green: recommission requests), people, access, age, and last activity, and the recommission requests above. Filters: kind (**Client**, **Free**), access (**Open**, **Suspended**, **Off**), and tag, plus **Show test**. Search looks inside every organization and shows where each matched. Ticked organizations take a tag, or are suspended, turned off, or opened together, with an optional message and end date. A row opens to its dates and people, each with **Activity**, suspend, and turn off. **New organization** opens one with neon1 as its only person. The old Potentials address opens Clients filtered to Free.
+- **Suspended** is read only. **Off** can't be opened at all, and shows its message instead. Either applies to an organization or one person, and ends on its date or when neon1 opens it.
+- **Settings** (`/1NEON/all/settings`) has **Pause 1NEON** (every organization read only for everyone but neon1, with a message on the sign-in screen, the site, and every page, and an optional end), **Free sign-up**, and **Timers**, every clock and reminder with where the public pages state it.
 
 ## People, files, and settings
 
