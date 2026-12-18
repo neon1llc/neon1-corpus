@@ -51,11 +51,9 @@ Admin actions need a recent second-step confirmation, so a stolen email account 
 
 1NEON asks "Confirm it's you" and offers the person's second steps. Once confirmed, it doesn't ask again for 12 hours in that sign-in.
 
-Approving an option, a change, or a purchase, accepting a handover step, and signing the service agreement commit the organization, so each needs a confirmation from the last 10 minutes. A code sent to your email works for these, as do the second steps below. In a free account, inviting people takes the same check.
+Approvals, accepted handover steps, and signing the agreement need a confirmation from the last 10 minutes, and an emailed code works for them. So does a free account's invite.
 
-## neon1's access
-
-neon1 is in every client organization and keeps access while work is under way. Once every project is closed or archived, an admin can choose **Remove neon1's access** on neon1's row in People, and **Give neon1 access again** later. Both show in the organization's activity.
+neon1 keeps access while work is under way. Once every project is closed or archived, an admin can remove it from neon1's row in People, and give it back. Both show in the activity.
 
 The second steps are added on the profile under **Two-step verification** (`/1NEON/me#security`):
 
