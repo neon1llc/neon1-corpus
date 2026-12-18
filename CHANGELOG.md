@@ -19,6 +19,8 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 - 1NEON help lists the Custom software (`APP`) and Modernization (`MOD`) project templates, and says what a suspended account can do and how to ask for it back.
 
 ### Changed
+- 1NEON's All clients (pages 1.25, overview 1.16, page help 1.4, FAQs 2.28): its first page is called Projects, and Potentials becomes Clients, every organization with alerts, filters, search inside each, tags, and Suspended or Off access for many at once, each able to end on a date. A new Settings page holds Pause 1NEON (read only everywhere, with a notice on the sign-in screen and the site), free sign-up, and every timer. Two FAQs say what Suspended, Off, and a pause mean.
+- Terms (edition 1.9) name turning an account off beside suspending it, and that the portal may be read only for maintenance.
 - How neon1 is built (edition 1.21) describes the home page as it is now: services, work, products, writing, contact, and the footer's About link.
 - About neon1 (edition 2.16) is the about page the site's footer links to: it ends with links to Saga, the capability statement, how neon1 is built, how AI is used, and the state registration. The landing no longer has an about section, so `landing_about` is gone.
 - The business associate agreement request and its example (editions 1.4 and 1.3) drop "Part 1:" from their heads, since the page draws each section's number.
