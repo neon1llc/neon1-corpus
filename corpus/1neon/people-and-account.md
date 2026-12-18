@@ -30,7 +30,7 @@ Either way, people sign in with an 8-digit code sent to their email (valid a few
 A free account holds:
 
 - Up to 3 projects.
-- 50 items in a project.
+- 50 open items in a project (finished ones don't count).
 - 10 files, 10 MB each, 50 MB in all.
 
 It has no inviting, approvals, proposals, billing, or Neo until neon1 converts it to a client account. A client account takes any file up to 100 MB. The assessment, the call, and deletion timing are in [How 1NEON accounts work](../guides/free-accounts.md). **Keep it 30 more days** (once) and **Download a copy** are on Home's **Your account**.
@@ -71,7 +71,7 @@ The bell glows when something new happens. Each person chooses per group on the 
 | Group | What counts | Email by default |
 |---|---|---|
 | Files, People and access, Decisions and options, Agreements, invoices, and payments, Workflow and lanes, Project messages, Assigned to you | Uploads and removals, invites and access changes, options proposed or approved, agreements, invoices, and payments, projects created or moved or trashed, messages in a project's Updates, work someone assigns you (only you hear of it) | Yes |
-| Comments, Updates and items, Sign-ins | Comments, status updates and other items, someone signing in | No |
+| Comments, Updates and items, Sign-ins and file opens | Comments, status updates and other items, someone signing in or opening a file | No |
 
 To turn on texts:
 
