@@ -72,11 +72,9 @@ How the assessment and outline work is in [how 1NEON accounts work](../guides/fr
 
 ## All clients: Clients and Settings
 
-neon1 only.
-
-- **Clients** (`/1NEON/all/clients`) lists every organization with its alerts (red: off track or late, amber: at risk, green: recommission requests), people, access, age, and last activity, and the recommission requests above. Filters: kind (**Client**, **Free**), access (**Open**, **Suspended**, **Off**), and tag, plus **Show test**. Search looks inside every organization and shows where each matched. Ticked organizations take a tag, or are suspended, turned off, or opened together, with an optional message and end date. A row opens to its dates and people, each with **Activity**, suspend, and turn off. **New organization** opens one with neon1 as its only person. The old Potentials address opens Clients filtered to Free.
-- **Suspended** is read only. **Off** can't be opened at all, and shows its message instead. Either applies to an organization or one person, and ends on its date or when neon1 opens it.
-- **Settings** (`/1NEON/all/settings`) has **Pause 1NEON** (every organization read only for everyone but neon1, with a message on the sign-in screen, the site, and every page, and an optional end), **Free sign-up**, and **Timers**, every clock and reminder with where the public pages state it.
+- **Clients** (`/1NEON/all/clients`, neon1 only): every organization with alerts (red off track or late, amber at risk, green recommission requests), people, access, age, and last activity. Filter by kind, access, or tag, or search inside them all. Tick several to tag, suspend, turn off, or open them, optionally until a date. A row opens to its dates and people. **New organization** is here. Potentials' old address opens it filtered to Free.
+- **Suspended** is read only; **Off** can't be opened. Either fits an organization or one person.
+- **Settings** (`/1NEON/all/settings`): **Pause 1NEON** (read only for all but neon1, with a notice on sign-in and the site), **Free sign-up**, and **Timers**.
 
 ## People, files, and settings
 
