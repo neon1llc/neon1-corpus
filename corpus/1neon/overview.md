@@ -4,9 +4,9 @@ title: "1NEON guide: overview, names, and addresses"
 summary: "What 1NEON is, how its frame works, every kind of ID and name it shows, and the address of every page."
 type: guide
 status: adopted
-updated: 2026-12-17
+updated: 2026-12-18
 created: 2026-11-10
-edition: "1.15"
+edition: "1.16"
 consumers: [portal, ai]
 audience: "People signed in to 1NEON, and Neo inside it"
 pdf: false
@@ -46,7 +46,7 @@ Items are shown by title. Their IDs only appear in links (`#item-…`).
 ## The frame around every signed-in page
 
 - **Menu** (top left, **Menu** at the bottom on phones) opens every page. Choosing **Mini** on the profile also keeps a slim column of icons.
-- **Organization chooser** at the top of the menu switches organizations. neon1 also sees **All clients**, read only.
+- **Organization chooser** at the top of the menu switches organizations. neon1 also sees **All clients**: **Projects** (every client's, read only), **Clients**, and **Settings**.
 - **Search** (the button, Ctrl K or ⌘K) finds pages, projects, work, people, and files, and starts common actions.
 - **?** (top right) opens help for the page in view, with **Tour this page** (a spotlight tour, where the page has one) and **Full tour**.
 - **The bell** glows when something new happened in the organization and lists what changed and who did it.
@@ -73,7 +73,7 @@ Signed-in pages live under `https://neon1.tech/1NEON/`. `{org}` is the organizat
 | People, Files, Settings | `/1NEON/o/{org}/people`, `/documents`, `/settings` |
 | Home's charts | `/1NEON/o/{org}/workspace#insights` |
 | Your profile | `/1NEON/me` (two-step verification at `/1NEON/me#security`) |
-| All clients (neon1 only) | `/1NEON/all/workflow` |
+| All clients (neon1 only) | `/1NEON/all/workflow` (Projects), `/1NEON/all/clients`, `/1NEON/all/settings` |
 | FAQs, public | `/1NEON/faqs` |
 | Guided walkthrough, public | `/1NEON/live` (whole story: `?play=full`. Short ones: `?play=free`, `invite`, `passkey`, `authenticator`, `texts`, `calendar`. One chapter: `?play=signin`, `profile`, `team`, `start`, `needs`, `listen`, `propose`, `decide`, `pay`, `build`, `change`, `observe`, `handover`, `final`, `care`, client: `&scenario=harborline`, `quillwork`, or `fenwick`) |
 | Sample project, public | `/1NEON/example` (`?scenario=harborline`, `quillwork`, or `fenwick`) |
