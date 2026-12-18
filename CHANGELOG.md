@@ -5,6 +5,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 ## Unreleased
 
 ### Added
+- Contact (edition 1.19) carries the landing's three steps from first call to the work (`landing_steps`), which replace its "first call" and "then" facts.
 - Case studies name the service they show (`service`), so a case's page can point to that service.
 - The four client case studies carry a figure (`figure_label`, `figure`) that the landing draws on each card: the before and after of its result, to scale where it is an amount.
 - Document blocks from plain Markdown: steps (a numbered list whose items open in bold), key figures (`> [!figures]`), right-aligned number columns, paired bars beside Before and After tables, and GitHub's `important` and `caution` callouts. Documentation (edition 1.8) lists them.
@@ -17,6 +18,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 - 1NEON help lists the Custom software (`APP`) and Modernization (`MOD`) project templates, and says what a suspended account can do and how to ask for it back.
 
 ### Changed
+- About neon1 (edition 2.16) is the about page the site's footer links to: it ends with links to Saga, the capability statement, how neon1 is built, how AI is used, and the state registration. The landing no longer has an about section, so `landing_about` is gone.
 - The business associate agreement request and its example (editions 1.4 and 1.3) drop "Part 1:" from their heads, since the page draws each section's number.
 - Intake (1.3), the business associate agreement request, and Decision review (1.3) open like the other forms: who or what it is for, then any number or version, then the date, on one row. A change request (1.2) has two lines for why.
 - The 1NEON guides, page help, FAQs, and product page match 1NEON as it is now: phases and lanes, the three workflows, Work's five layouts, Plan, Workbench, current project types, and the words on its buttons.
