@@ -61,7 +61,7 @@ The **NEON path** under a project's name shows its phase and lane. Tap a phase t
 | Constraint or assumption | Needs | What the work depends on or is limited by, printed in the proposal | same as requests |
 | Proposal revision | Needs | One issued, frozen revision, such as 0039-r1, made only by **Issue the proposal** | a record |
 | File needed | Needs | A file neon1 asked the client for | Done once sent |
-| Task, Milestone | Execute | A piece of work someone can finish, or a point everyone can see, such as a launch | same as requests |
+| Task | Work (counted in Execute) | A piece of work someone can finish. A dated outcome, such as a launch, is a deliverable in Plan | same as requests |
 | Change request | Execute | A change to what was agreed, with its effect on cost and dates | same |
 | Hours | Execute | Time neon1 worked on one day, in quarter hours, and what it went to. Only neon1 adds entries | a record |
 | Purchase | Execute | Something to buy for the approved option, with who buys it and its receipt | Open, Bought, Installed (done), Returned |
@@ -85,8 +85,6 @@ Who may do what:
 An item can have a priority, start and due dates, labels, sub-items, and relations: it blocks another, relates to it, or duplicates it.
 
 **Plan** shows deliverables, each with a due date, and parts, each a stretch of days. Both show how much of their work is done. Parts never overlap, and only neon1 sets them up.
-
-A **Workbench** runs a project as one shared page of notes, to-dos, and files. Editors and admins switch with **Run as a Workbench** or **Run on NEON's phases** on Overview, and the decision maker can choose it when approving an option. Every item, file, and record stays.
 
 ## Options and the proposal
 
@@ -255,7 +253,7 @@ Most start with discovery questions, the systems involved, a requirement, and me
 
 ## The Overview tab
 
-Overview shows any decision, the summary and outcome, measures with progress, a side column (health, lane and dates, the latest update with **Post an update**, which opens Updates, sensitive-data flags, people, **Run as a Workbench**, **Archive**). **People on this project** have roles: engineer, sponsor, decision maker, tech contact, stakeholder, and observer. Roles describe work and never grant access, except that a decision maker may approve.
+Overview shows any decision, the summary and outcome, measures with progress, a side column (health, lane and dates, the latest update with **Post an update**, which opens Updates, sensitive-data flags, people, **Archive**). **People on this project** have roles: engineer, sponsor, decision maker, tech contact, stakeholder, and observer. Roles describe work and never grant access, except that a decision maker may approve.
 
 ### Ready for Execute
 
