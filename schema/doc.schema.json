@@ -258,8 +258,8 @@
     "row_license": { "type": "string", "description": "Product page: the license as the row states it, code first." },
     "row_line": { "type": "string", "description": "Product page: the row's one line." },
     "repo_rows": { "type": "array", "items": { "type": "string" }, "description": "Rows for repositories with no product page, each as group | order | repository | name | license | line." },
-    "landing_about": { "type": "array", "items": { "type": "string" }, "description": "About: the landing's about paragraphs, with Markdown links." },
-    "landing_fit": { "type": "array", "items": { "type": "string", "pattern": "^[^:]+: ." }, "description": "Contact: the landing's facts list, each as label: parts, the parts divided by a backslash." }
+    "landing_fit": { "type": "array", "items": { "type": "string", "pattern": "^[^:]+: ." }, "description": "Contact: the landing's facts list, each as label: parts, the parts divided by a backslash." },
+    "landing_steps": { "type": "array", "items": { "type": "string", "pattern": "^[^:]+: ." }, "maxItems": 3, "description": "Contact: the landing's steps from first call to the work, each as title: text, with Markdown links." }
   },
   "additionalProperties": false,
   "x-types": {

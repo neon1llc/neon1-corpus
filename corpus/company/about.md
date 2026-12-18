@@ -5,15 +5,10 @@ summary: "neon1 is Pradeep's independent engineering and technology consulting p
 type: page
 consumers: [site, chat, knowledge, ai]
 pdf: false
-origin: "neon1-site src/app/public/index.html#why"
 status: adopted
-updated: 2026-12-09
+updated: 2026-12-18
 created: 2025-09-07
-edition: "2.15"
-landing_about:
-  - "I'm [Pradeep](https://www.linkedin.com/in/pradeep-tathineni/), and [neon1](/knowledge/company/about/) is my independent consulting practice."
-  - "Before neon1, I spent more than eight years as a cloud and DevOps engineer, mostly on AWS. I validated a data migration for a government science program, modernized applications and automated releases in financial services, hardened infrastructure for a national news organization, and built monitoring and reporting at a cybersecurity company."
-  - "I do the work myself. When work calls for a better-suited third party, such as a contractor or specialist, I say so and can help source and vet the best options."
+edition: "2.16"
 ---
 
 # About neon1
@@ -29,3 +24,11 @@ I was consulting independently before I formed the LLC to give the practice a na
 What I publish builds on years of my own work, and AI now helps me research, polish, and review it. I make the decisions and approve every release. [How I work with AI](../policies/ai-use.md) has the detail.
 
 I take a few clients at a time. When work calls for a better-suited third party, such as a contractor or specialist, I say so and can help source and vet the best options. See [when I work and what I cover](../faq/working-with-neon1.md), then [contact me](../engagement/contact.md).
+
+## More about neon1
+
+- [Saga](history.md): what neon1 has done since 2024, with its records
+- [Capability statement](../engagement/capabilities.md): services, experience, and credentials on one page
+- [How neon1 is built](architecture.md): the systems behind this site and 1NEON
+- [How I work with AI](../policies/ai-use.md): where AI helps and what stays my decision
+- [State registration](registration.md): the LLC's New York record
