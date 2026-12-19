@@ -7,6 +7,7 @@ status: adopted
 updated: 2026-11-20
 created: 2025-09-10
 edition: "1.5"
+landing_read: 3
 consumers: [knowledge, ai]
 pdf: true
 featured: true

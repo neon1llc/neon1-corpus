@@ -11,6 +11,7 @@ status: adopted
 updated: 2026-12-09
 created: 2025-09-10
 edition: "1.9"
+landing_read: 4
 consumers: [knowledge, ai]
 pdf: true
 audience: "Families and households"

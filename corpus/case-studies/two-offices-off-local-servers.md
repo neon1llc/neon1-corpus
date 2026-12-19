@@ -9,9 +9,9 @@ area: migration
 kind: neon1
 role: "As neon1"
 when: "2025"
-updated: 2026-12-16
+updated: 2026-12-18
 created: 2025-09-22
-edition: "2.2"
+edition: "2.3"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 key: migration
@@ -21,8 +21,9 @@ stat_key: "2 servers · 2 offices"
 stat: "· no app rewrite"
 figure_label: "Where both offices' app runs"
 figure:
-  - "On site | server | server"
+  - "2 offices | local server | local server"
   - "AWS | app | database | files"
+figure_link: "VPN"
 short_problem: "The app, database, and files lived on two local servers both offices used."
 short_work: "Moved them to AWS with their technical lead, linked over a VPN."
 short_results: "Both offices moved without an application rewrite."

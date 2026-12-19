@@ -6,7 +6,7 @@ type: page
 consumers: [site, chat, knowledge, ai]
 pdf: false
 stage: "local developer preview, not production-supported"
-origin: "neon1-site src/app/public/index.html#work"
+origin: "neon1-site src/app/public/index.html#products"
 status: adopted
 updated: 2026-12-09
 created: 2026-11-03

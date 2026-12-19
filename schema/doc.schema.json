@@ -228,6 +228,7 @@
       "maxItems": 2,
       "description": "Case study: the card's figure, before then after, each as value | part | part. A single numeric part is an amount, drawn to scale against the other row's amount (both rows must then be amounts in one unit). Words are labeled blocks, one per part."
     },
+    "figure_link": { "type": "string", "description": "Case study: the after row's blocks are ringed as one whole, and a dashed line leads from the ring to this word, such as VPN." },
     "engagement": {
       "type": "string",
       "description": "Case study: the way of engaging it ran as, named as on the Ways to engage page, such as Scoped project."
@@ -261,6 +262,7 @@
     "landing_fit": { "type": "array", "items": { "type": "string", "pattern": "^[^:]+: ." }, "description": "Contact: the landing's facts list, each as label: parts, the parts divided by a backslash." },
     "quote": { "type": "string", "description": "Client case study: the client's own words, exactly as they approved them in writing, shown beside the landing's cases." },
     "quote_by": { "type": "string", "description": "Client case study: who the quote is from, as they approved it, such as a name and business." },
+    "landing_read": { "type": "integer", "minimum": 1, "description": "Blog post or guide: its place in the landing's articles, 1 first." },
     "landing_steps": { "type": "array", "items": { "type": "string", "pattern": "^[^:]+: ." }, "maxItems": 3, "description": "Contact: the landing's steps from first call to the work, each as title: text, with Markdown links." }
   },
   "additionalProperties": false,

@@ -7,6 +7,7 @@ status: adopted
 updated: 2026-12-17
 created: 2026-11-09
 edition: "2.4"
+landing_read: 5
 reviewed: 2026-11-18
 consumers: [chat, knowledge, ai]
 pdf: true

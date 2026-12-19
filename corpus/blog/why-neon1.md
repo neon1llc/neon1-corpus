@@ -12,6 +12,7 @@ status: adopted
 updated: 2026-12-09
 created: 2026-11-15
 edition: "1.11"
+landing_read: 1
 consumers: [blog, ai]
 pdf: false
 audience: "Anyone deciding whether neon1 is worth a conversation"
