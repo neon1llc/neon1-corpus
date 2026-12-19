@@ -4,9 +4,9 @@ title: "Intake, filled in"
 summary: "The intake form completed for a fictional physical therapy practice after a first call."
 type: example
 status: adopted
-updated: 2026-12-17
+updated: 2026-12-18
 created: 2025-09-16
-edition: "1.3"
+edition: "1.4"
 consumers: [knowledge, ai]
 pdf: true
 example_of: forms-intake
@@ -21,7 +21,7 @@ related: [forms-intake]
 
 ## You
 
-**Business or household:** Fernwood Physical Therapy, a two-location outpatient practice **Date:** March 3
+**Business, team, or household:** Fernwood Physical Therapy, a two-location outpatient practice **Date:** March 3
 
 **Decision maker:** Dana Reyes, owner and lead physical therapist
 

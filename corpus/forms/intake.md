@@ -4,11 +4,11 @@ title: Intake
 summary: "The first record of a possible project: the problem, who's involved, and whether it's a fit."
 type: form
 status: adopted
-updated: 2026-12-17
+updated: 2026-12-18
 created: 2025-09-04
 consumers: [knowledge, ai]
 pdf: true
-edition: "1.3"
+edition: "1.4"
 origin: "neon1's planning notes, working templates"
 related: [forms-discovery, standards-discovery-and-delivery, examples-intake]
 ---
@@ -19,7 +19,7 @@ Filled in during or right after the first call. No passwords, health details, or
 
 ## You
 
-**Business or household:** ____ **Date:** ____
+**Business, team, or household:** ____ **Date:** ____
 
 **Decision maker:** ____
 
@@ -35,7 +35,7 @@ ____
 **The last time it happened:** ____
 ____
 
-**Current steps and tools:** ____
+**Current steps, tools, and providers:** ____
 
 **How often, how long, and what it costs:** ____
 
