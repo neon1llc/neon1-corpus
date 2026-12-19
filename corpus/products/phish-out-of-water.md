@@ -6,7 +6,7 @@ type: page
 consumers: [site, ai]
 pdf: false
 stage: "public, first release"
-origin: "neon1-site src/app/public/index.html#work"
+origin: "neon1-site src/app/public/index.html#products"
 status: adopted
 updated: 2026-12-09
 created: 2026-11-12

@@ -6,7 +6,7 @@ type: page
 consumers: [site, chat, knowledge, ai]
 pdf: false
 stage: "public, early release"
-origin: "neon1-site src/app/public/index.html#work; aws-clip README.md at v0.2.1"
+origin: "neon1-site src/app/public/index.html#products; aws-clip README.md at v0.2.1"
 status: adopted
 updated: 2026-12-09
 created: 2026-09-13

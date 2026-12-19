@@ -4,11 +4,11 @@ title: Capability statement
 summary: "neon1 on one page for a buyer, partner, or procurement office: what it does, how it differs, work it has delivered, and the company's details."
 type: page
 status: adopted
-updated: 2026-12-09
+updated: 2026-12-18
 created: 2025-08-05
 consumers: [chat, knowledge, ai]
 pdf: true
-edition: "3.2"
+edition: "3.3"
 audience: "Business buyers, partners, and procurement offices that ask for a capability statement before talking"
 related: [company-mission, company-registration, company-contact, services, company-charter]
 ---
@@ -36,7 +36,7 @@ Seven services: [custom software](../guides/use-case-custom-software.md), [workf
 | Accounting firm | neon1 subcontracted engagement | [Permission-aware document assistant](../case-studies/answers-in-seconds.md) over the firm's Microsoft 365 documents, on Amazon Bedrock | Median lookup from about 5 minutes to 14 seconds, and recall from about 70% to over 90%, on an 80-question test set |
 | Dermatology practice | neon1 subcontracted engagement | [Patient intake portal](../case-studies/intake-out-of-the-inbox.md), serverless on AWS | Median intake from 2.6 days to 3.4 hours, and staff time from 24 to 8 minutes each |
 | Automotive business | neon1 engagement | [Two-site server migration](../case-studies/two-offices-off-local-servers.md) to AWS, with the client's technical lead | Both offices moved with no application rewrite |
-| Small local business | neon1 engagement | [Operations integration and monitoring](../case-studies/one-view-of-the-shop.md) on AWS | Point-of-sale and order tracking joined into one view, so the owner can act on problems without being on site |
+| Small local business | neon1 engagement | [Operations integration and monitoring](../case-studies/one-view-of-the-shop.md) on AWS | Point-of-sale, order tracking, and inventory tagging joined into one view, so the owner can act on problems without being on site |
 | Schools, families, and teams | Community education | [Security awareness sessions](../case-studies/security-for-non-security-people.md) | Practical online safety steps |
 
 ## Company data

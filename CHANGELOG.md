@@ -5,6 +5,8 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 ## Unreleased
 
 ### Added
+- Five blog posts and guides name their place in the landing's articles (`landing_read`): Why I started neon1, Before you buy a new tool, Backups you can trust, A password manager for your family, and Where else to get help.
+- A case's figure can ring its after blocks and link them to a word (`figure_link`); Two-site server migration rings what moved to AWS and links it to the VPN.
 - Permission-aware document assistant carries the client's own words, approved in writing (`quote`, `quote_by`), on its page and for the landing.
 - Contact (edition 1.19) carries the landing's three steps from first call to the work (`landing_steps`), which replace its "first call" and "then" facts.
 - Case studies name the service they show (`service`), so a case's page can point to that service.
@@ -19,6 +21,8 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 - 1NEON help lists the Custom software (`APP`) and Modernization (`MOD`) project templates, and says what a suspended account can do and how to ask for it back.
 
 ### Changed
+- Operations integration and monitoring names all three systems (inventory tagging joins point-of-sale and order tracking), and its outcome reads "remote-enabled, unified operations". The capability statement and Saga agree.
+- How neon1 is built names the home page's sections as they are now: work is craft, and writing is articles.
 - 1NEON's All clients (pages 1.25, overview 1.16, page help 1.4, FAQs 2.28): its first page is called Projects, and Potentials becomes Clients, every organization with alerts, filters, search inside each, tags, and Suspended or Off access for many at once, each able to end on a date. A new Settings page holds Pause 1NEON (read only everywhere, with a notice on the sign-in screen and the site), free sign-up, and every timer. Two FAQs say what Suspended, Off, and a pause mean.
 - Terms (edition 1.9) name turning an account off beside suspending it, and that the portal may be read only for maintenance.
 - How neon1 is built (edition 1.21) describes the home page as it is now: services, work, products, writing, contact, and the footer's About link.

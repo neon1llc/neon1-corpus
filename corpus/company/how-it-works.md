@@ -6,7 +6,7 @@ type: page
 status: adopted
 updated: 2026-12-18
 created: 2026-11-11
-edition: "1.21"
+edition: "1.22"
 consumers: [ai]
 pdf: true
 audience: "Anyone curious how the site is put together, from clients to engineers"
@@ -32,9 +32,9 @@ One long page of sections:
 
 1. **Landing.** The default Sentinel look says who neon1 is for, with "Describe what you need" and email, booking, and portal links. The optional Matrix look is the neon1 wordmark over the rain, with "1 is glad to be of service." A switch in the bar and in the footer changes the look.
 2. **Services.** Seven services, each with when it's worth calling and its details, then "Start wherever you are."
-3. **Work.** Client case study cards with my role, the problem, the work, and the results, a client's own words on one of them, and links to the smaller work.
+3. **Craft.** Client case study cards with my role, the problem, the work, and the results, a client's own words on one of them, and links to the smaller work.
 4. **Products.** 1NEON's screens from a made-up client, then neon1's public tools, guides, and repositories, each with its version and license. Only the MIT, Apache-2.0, and CC BY-SA ones are open source. The rest are source-available under FSL-1.1, with text under CC BY-ND.
-5. **Writing.** The latest blog posts and featured guides.
+5. **Articles.** Five to start with from the blog and the Knowledge Center's guides.
 6. **Contact.** The three steps from a first call to work in 1NEON, where and when I work, a booking link, email, phone, the contact form, and links to how a project runs and to common questions.
 
 The footer links to [About neon1](about.md), the Knowledge Center, the blog, GitHub, What's new, the saga, and the policies.
