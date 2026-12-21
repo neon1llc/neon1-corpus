@@ -7,9 +7,9 @@ consumers: [site, chat, knowledge, ai, portal]
 pdf: true
 origin: "neon1-site src/app/public/index.html#faq"
 status: adopted
-updated: 2026-12-15
+updated: 2026-12-21
 created: 2026-11-07
-edition: "1.35"
+edition: "1.36"
 home:
   - "Can I start without a call?"
   - "How do you treat our data and accounts?"
@@ -39,6 +39,10 @@ Neither the call nor the assessment needs the other first. [Book a call](https:/
 I use only the access the job needs, keep your information confidential, and remove my access when we're done. We sign a short [service agreement](../engagement/service-agreement.md) once, before any paid work.
 
 What you approve in a [proposal](../examples/proposal.md) is what we both agree to. Personal or health data needs the right agreement first, such as a Business Associate Agreement.
+
+## Isn't publishing how you work a security risk?
+
+No. Security here rests on what stays secret: keys, passwords, sign-in codes, and your data. The design is public on purpose, so anyone can check it, and a flaw gets fixed rather than hidden. [Secure in the open](../standards/security-and-data.md#secure-in-the-open) has the principle behind it.
 
 ## Do you use AI?
 

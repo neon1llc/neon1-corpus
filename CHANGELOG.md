@@ -5,6 +5,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 ## Unreleased
 
 ### Added
+- Security and data (edition 1.8) adds Secure in the open: Kerckhoffs's principle, why publishing neon1's design is safe, and what stays secret. The FAQ (edition 1.36), glossary (edition 1.11), and How neon1.tech works (edition 1.23) point to it.
 - Cookie notice 2.0 and privacy 5.0 describe visit counting on neon1.tech, which happens only with consent.
 - Five blog posts and guides name their place in the landing's articles (`landing_read`): Why I started neon1, Before you buy a new tool, Backups you can trust, A password manager for your family, and Where else to get help.
 - A case's figure can ring its after blocks and link them to a word (`figure_link`); Two-site server migration rings what moved to AWS and links it to the VPN.
