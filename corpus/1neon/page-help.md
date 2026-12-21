@@ -4,9 +4,9 @@ title: "1NEON page help: the words behind ? on every page"
 summary: "The help 1NEON shows from ? on each signed-in page: what the page is for, how to use it, its tour, and what differs on a free account."
 type: guide
 status: adopted
-updated: 2026-12-18
+updated: 2026-12-21
 created: 2026-11-10
-edition: "1.4"
+edition: "1.5"
 consumers: [portal]
 audience: "People signed in to 1NEON"
 pdf: false
@@ -257,6 +257,7 @@ Your organization: its details, agreement, data, workflows, and blueprints.
 - Open Workflows and blueprints. Core, Established, and Full each say when to pick them and list their lanes. Duplicate one to make a workflow of your own, then add, rename, reorder, limit, or hide its lanes.
 - Choose the default workflow, and a different one for any project type.
 - Under Blueprints, open a project type to see what each lane asks in the workflow shown. Duplicate a blueprint to change its starters, add people with their roles, and set a target date in days after the start, then link it to a workflow of your own.
+- neon1 can Reset an organization, keeping its people, settings and workflows, or shared files, or Delete it. Either goes to the archive first for the days chosen, and Legal hold stops both.
 
 ### Tour
 
@@ -321,6 +322,7 @@ Every organization: its alerts, people, access, age, and last activity, with rec
 - Red dots count projects off track or late, amber at risk, and green the open recommission requests.
 - New organization opens one with neon1 as its only person. Nobody is emailed until you invite them from its People page.
 - Free accounts also have Promote, Keep, and Delete. Clients have Make potential and Keep off the inactivity clock.
+- Archived lists deleted organizations and resets until their purge date. Restore puts one back as it was.
 
 ## Settings (All clients)
 

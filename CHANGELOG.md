@@ -24,6 +24,9 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 - 1NEON help lists the Custom software (`APP`) and Modernization (`MOD`) project templates, and says what a suspended account can do and how to ask for it back.
 
 ### Changed
+- Privacy (edition 5.3) carries 1NEON's own copy: a deletion or a fresh-start reset is archived, closed to everyone, and deleted within 30 days of the request.
+- 1NEON page help (edition 1.5) names Archived in Clients, and Reset, Delete, and Legal hold in an organization's Settings.
+- Saga (edition 1.6) adds Bright and the decision to keep neon1's design public.
 - Operations integration and monitoring names all three systems (inventory tagging joins point-of-sale and order tracking), and its outcome reads "remote-enabled, unified operations". The capability statement and Saga agree.
 - How neon1 is built names the home page's sections as they are now: work is craft, and writing is articles.
 - The intake form (edition 1.4), its worked example, and the discovery form (edition 1.2) ask for a business, team, or household and for providers alongside tools, matching who neon1 works with.
