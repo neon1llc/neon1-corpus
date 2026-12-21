@@ -5,6 +5,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 ## Unreleased
 
 ### Added
+- Cookie notice 2.0 and privacy 5.0 describe visit counting on neon1.tech, which happens only with consent.
 - Five blog posts and guides name their place in the landing's articles (`landing_read`): Why I started neon1, Before you buy a new tool, Backups you can trust, A password manager for your family, and Where else to get help.
 - A case's figure can ring its after blocks and link them to a word (`figure_link`); Two-site server migration rings what moved to AWS and links it to the VPN.
 - Permission-aware document assistant carries the client's own words, approved in writing (`quote`, `quote_by`), on its page and for the landing.
