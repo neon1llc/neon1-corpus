@@ -7,12 +7,12 @@ consumers: [site, knowledge, ai]
 pdf: false
 origin: "neon1-aws-core, neon1-site, neon1-1NEON, neon1-chat, and neon1-corpus"
 status: adopted
-updated: 2026-12-09
+updated: 2026-12-21
 created: 2026-11-11
-edition: "1.12"
+edition: "1.13"
 repo_rows:
   - "tools | 3 | refmark | refmark | MIT | Flags changed sources your documents cite, for review."
-  - "site | 1 | neon1-aws-infrastructure | neon1-aws-infrastructure | FSL-1.1 code, CC BY-ND 4.0 text | Terraform for neon1.tech on AWS."
+  - "site | 1 | neon1-aws-core | neon1-aws-core | FSL-1.1 code, CC BY-ND 4.0 text | Terraform for neon1.tech on AWS."
   - "site | 2 | neon1-site | neon1-site | FSL-1.1 code, CC BY-ND 4.0 text | The neon1.tech website, its Knowledge Center, and its blog."
   - "site | 3 | neon1-corpus | neon1-corpus | FSL-1.1 code, CC BY-ND 4.0 text | neon1's public writing, in Markdown, shared by the site, 1NEON, and Neo."
   - "site | 4 | neon1-chat | neon1-chat | FSL-1.1 code, CC BY-ND 4.0 text | Neo, the site's assistant, answering from neon1's public pages."
@@ -462,7 +462,7 @@ stateDiagram-v2
 
 ## Where to read more
 
-- [neon1-aws-core](https://github.com/neon1llc/neon1-aws-core): the DNS, the CloudFront distribution, its routers and release store, the deploy permissions, and dev.neon1.tech (`site-dev/`).
+- [neon1-aws-core](https://github.com/neon1llc/neon1-aws-core): the DNS, the CloudFront distribution, its routers and release store, the deploy permissions, and dev.neon1.tech (`edge-dev/`).
 - [neon1-site](https://github.com/neon1llc/neon1-site): the website and the Knowledge Center.
 - [neon1-1NEON](https://github.com/neon1llc/neon1-1NEON): the portal, its API, and its infrastructure.
 - [neon1-chat](https://github.com/neon1llc/neon1-chat): Neo.

@@ -24,6 +24,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 - 1NEON help lists the Custom software (`APP`) and Modernization (`MOD`) project templates, and says what a suspended account can do and how to ask for it back.
 
 ### Changed
+- How neon1 is built (edition 1.13) lists the infrastructure repository as neon1-aws-core and its dev stack as `edge-dev/`.
 - Privacy (edition 5.3) carries 1NEON's own copy: a deletion or a fresh-start reset is archived, closed to everyone, and deleted within 30 days of the request.
 - 1NEON page help (edition 1.5) names Archived in Clients, and Reset, Delete, and Legal hold in an organization's Settings.
 - Saga (edition 1.6) adds Bright and the decision to keep neon1's design public.
