@@ -11,7 +11,7 @@ edition: "0.2"
 consumers: [blog, ai]
 pdf: false
 audience: "Prospective clients and anyone curious about running a business in the open"
-related: [standards-security-and-data, company-charter, company-sources, standards-operating-principles]
+related: [policy-security, company-charter, company-sources, standards-operating-principles]
 ---
 
 # Why I publish how neon1 works
@@ -34,7 +34,7 @@ The best evidence is probably protecting your phone right now. In August 1998, N
 
 When the design is public, the only things left to keep secret are keys, passwords, sign-in codes, and clients' information. That's a short list, and it's the list I protect. Everything else has to hold up when a stranger reads it.
 
-That raises the bar every week. A shortcut in a public repository is a shortcut anyone can find. The corpus that feeds the website refuses to export anything that looks like an account number or a personal email address. A policy can't quietly change, because every edit is dated in public history. And a standard that says I test restores is one a client can hold me to, because they've read it. [Secure in the open](https://neon1.tech/knowledge/standards/security-and-data/#secure-in-the-open) has the short version of the rule as neon1 applies it.
+That raises the bar every week. A shortcut in a public repository is a shortcut anyone can find. The corpus that feeds the website refuses to export anything that looks like an account number or a personal email address. A policy can't quietly change, because every edit is dated in public history. And a standard that says I test restores is one a client can hold me to, because they've read it. [Secure in the open](https://neon1.tech/knowledge/policies/security/#secure-in-the-open) has the short version of the rule as neon1 applies it.
 
 Openness doesn't make anything safe by itself. [Heartbleed](https://heartbleed.com/), a flaw in public encryption code used by much of the internet, shipped in March 2012 and wasn't found until April 2014. Public code is checkable, which isn't the same as checked. The work still has to be done. What openness removes is the option to skip it and hope nobody looks.
 
@@ -68,7 +68,7 @@ Kerckhoffs wrote for armies, but his test works on anyone you're about to trust,
 - [AES development](https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines/archived-crypto-projects/aes-development), NIST: the fifteen candidates of 1998 and the selection of Rijndael in 2000.
 - [The Heartbleed bug](https://heartbleed.com/), Synopsys: the OpenSSL flaw, released March 2012 and disclosed April 2014.
 - [FTC and Illinois take action against a company that created thousands of fake business listings](https://www.ftc.gov/news-events/news/press-releases/2026/05/ftc-illinois-take-action-stop-deceptive-conduct-company-created-thousands-business-listings-fake), Federal Trade Commission (May 11, 2026): the fake listings and reviews, as alleged in the complaint.
-- [Secure in the open](../standards/security-and-data.md#secure-in-the-open), neon1: the principle as neon1 applies it.
+- [Secure in the open](../policies/security.md#secure-in-the-open), neon1: the principle as neon1 applies it.
 - [Privacy policy](../policies/privacy.md), neon1: what happens to information clients share.
 - [CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0/), Creative Commons, and the [Functional Source License](https://fsl.software/): the licenses on neon1's documents and most of its code.
 - [Where I learn from](../company/sources.md), neon1: the reading list behind neon1's standards.
