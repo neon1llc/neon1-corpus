@@ -5,7 +5,7 @@ summary: "Architecture decision records for neon1's systems: what I chose, why, 
 type: page
 consumers: [ai]
 pdf: false
-origin: "neon1-chat, neon1-aws-infrastructure, neon1-1NEON, neon1-corpus, git history, and AWS Cost Explorer for neon1's account"
+origin: "neon1-chat, neon1-aws-core, neon1-1NEON, neon1-corpus, git history, and AWS Cost Explorer for neon1's account"
 status: adopted
 updated: 2026-11-26
 created: 2026-11-24
@@ -62,7 +62,7 @@ I'd drop the skip if a release passed this way and failed live. GitHub also skip
 ## Sources
 
 - [neon1-chat](https://github.com/neon1llc/neon1-chat#readme): Neo's model, limits, and checks.
-- [neon1-aws-infrastructure](https://github.com/neon1llc/neon1-aws-infrastructure#readme): budgets, blocks, and releases.
+- [neon1-aws-core](https://github.com/neon1llc/neon1-aws-core#readme): budgets, blocks, and releases.
 - [neon1-1NEON deploy workflow](https://github.com/neon1llc/neon1-1NEON/blob/main/.github/workflows/deploy.yml): the skip and the release condition.
 - Git history in these repositories: the dates.
 - AWS Cost Explorer for neon1's account, November 2026: token prices.
