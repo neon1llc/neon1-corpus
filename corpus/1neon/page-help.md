@@ -257,7 +257,6 @@ Your organization: its details, agreement, data, workflows, and blueprints.
 - Open Workflows and blueprints. Core, Established, and Full each say when to pick them and list their lanes. Duplicate one to make a workflow of your own, then add, rename, reorder, limit, or hide its lanes.
 - Choose the default workflow, and a different one for any project type.
 - Under Blueprints, open a project type to see what each lane asks in the workflow shown. Duplicate a blueprint to change its starters, add people with their roles, and set a target date in days after the start, then link it to a workflow of your own.
-- neon1 can Reset an organization, keeping its people, settings and workflows, or shared files, or Delete it. Either goes to the archive first for the days chosen, and Legal hold stops both.
 
 ### Tour
 
@@ -321,8 +320,8 @@ Every organization: its alerts, people, access, age, and last activity, with rec
 - Open a row for its dates and people. Each person's menu shows their activity and suspends or turns off that one account.
 - Red dots count projects off track or late, amber at risk, and green the open recommission requests.
 - New organization opens one with neon1 as its only person. Nobody is emailed until you invite them from its People page.
-- Free accounts also have Promote, Keep, and Delete. Clients have Make potential and Keep off the inactivity clock.
-- Archived lists deleted organizations and resets until their purge date. Restore puts one back as it was.
+- Free accounts also have Promote and Keep. Clients have Make potential and Keep off the inactivity clock.
+- Reset and Delete archive first for the days you pick: up to 30 for a real organization, 90 for a test one. Archived lists each with its purge date and Restore. Reset can keep people, settings and workflows, or shared files.
 
 ## Settings (All clients)
 
