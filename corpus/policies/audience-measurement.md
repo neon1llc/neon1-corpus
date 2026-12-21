@@ -27,7 +27,7 @@ Measurement would be off until you choose **Accept** or choose individual measur
 
 ## Browser storage and retention
 
-The site would save your choice in the browser’s local storage under `neon1.amplify.choice` until you change it or clear site data. An HttpOnly, Secure, SameSite=Lax cookie named `amplify_consent` would be scoped to `/amplify` and could remain for up to 180 days. It carries an opaque receipt, not your account details. The server uses the receipt to check consent and remove linked raw events on withdrawal. Receipt records may be retained for up to 180 days. Raw event retention would be limited by the operating settings to at most 30 days. Reports use counts with small groups suppressed.
+The site would save your choice in the browser’s local storage under `neon1.amplify.choice` until you change it or clear site data. An HttpOnly, Secure, SameSite=Lax cookie named `amplify_consent` would be scoped to `/amplify` and could remain for up to 180 days. It carries an opaque receipt, not your account details. The server uses the receipt to check consent and remove linked raw events on withdrawal. Receipt records may be retained for up to 180 days. Raw event retention would be limited by the operating settings to at most 30 days. Aggregate reports may be retained for up to 395 days, according to the operating settings. Reports use counts with small groups suppressed.
 
 ## Other site functions
 
