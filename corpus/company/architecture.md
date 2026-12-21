@@ -5,7 +5,7 @@ summary: "Diagrams of the website, Knowledge Center, 1NEON, Neo, and the infrast
 type: page
 consumers: [site, knowledge, ai]
 pdf: false
-origin: "neon1-aws-infrastructure, neon1-site, neon1-1NEON, neon1-chat, and neon1-corpus"
+origin: "neon1-aws-core, neon1-site, neon1-1NEON, neon1-chat, and neon1-corpus"
 status: adopted
 updated: 2026-12-09
 created: 2026-11-11
@@ -462,7 +462,7 @@ stateDiagram-v2
 
 ## Where to read more
 
-- [neon1-aws-infrastructure](https://github.com/neon1llc/neon1-aws-infrastructure): the DNS, the CloudFront distribution, its routers and release store, the deploy permissions, and dev.neon1.tech (`site-dev/`).
+- [neon1-aws-core](https://github.com/neon1llc/neon1-aws-core): the DNS, the CloudFront distribution, its routers and release store, the deploy permissions, and dev.neon1.tech (`site-dev/`).
 - [neon1-site](https://github.com/neon1llc/neon1-site): the website and the Knowledge Center.
 - [neon1-1NEON](https://github.com/neon1llc/neon1-1NEON): the portal, its API, and its infrastructure.
 - [neon1-chat](https://github.com/neon1llc/neon1-chat): Neo.
