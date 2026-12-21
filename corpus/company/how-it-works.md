@@ -16,7 +16,7 @@ related: [company-architecture]
 
 # How neon1.tech works
 
-The code is public in neon1's [GitHub repositories](https://github.com/neon1llc), and none of its security depends on that code staying secret ([secure in the open](../standards/security-and-data.md#secure-in-the-open)). For diagrams, see [How neon1 is built](architecture.md).
+The code is public in neon1's [GitHub repositories](https://github.com/neon1llc), and none of its security depends on that code staying secret ([secure in the open](../policies/security.md#secure-in-the-open)). For diagrams, see [How neon1 is built](architecture.md).
 
 ## The short version
 
