@@ -4,9 +4,9 @@ title: Saga
 summary: "What neon1 has done since the first free projects in 2024, with links to the public records: filings, client work, products, releases, and decisions."
 type: page
 status: adopted
-updated: 2026-12-18
+updated: 2026-12-21
 created: 2025-09-07
-edition: "1.5"
+edition: "1.6"
 consumers: [knowledge, chat, ai]
 pdf: false
 audience: "Clients, partners, and anyone checking how long neon1 has been working and on what"
@@ -21,6 +21,8 @@ The records are the [state registration](registration.md), case studies, release
 
 | When | What happened | Record |
 |---|---|---|
+| December 21, 2026 | Bright, free courses and tutoring for any age, started as a work in progress | [Bright](../products/bright.md) |
+| December 21, 2026 | Decision: neon1's design is public on purpose, and only keys, codes, and client data stay secret | [Secure in the open](../policies/security.md#secure-in-the-open) |
 | December 8, 2026 | Decision: the site leads with delivered work, and lists the same services as the booking page | [Site release notes](https://github.com/neon1llc/neon1-site/blob/main/CHANGELOG.md) |
 | November 25, 2026 | Releases: site v0.89.0, 1NEON v0.29.0, Neo v0.5.0, infrastructure v0.14.0, and corpus v0.54.1 | [Release notes](https://github.com/neon1llc) |
 | November 19, 2026 | Decision: services, engagement types, and case-study kinds settled | [Corpus release notes](https://github.com/neon1llc/neon1-corpus/blob/main/CHANGELOG.md) |
