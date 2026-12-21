@@ -19,11 +19,11 @@ related: [policy-cookies, policy-privacy]
 
 ## What the option would do
 
-With your permission, I would count visits to public pages, named links, scroll milestones and time spent in named sections. The options available can be reduced by the site’s operating settings. Measurement does not include messages, search words, form entries, account activity, learner activity, full URLs or arbitrary page text. It does not link these counts to an account or use them for advertising.
+With your permission, neon1 would count visits to public pages, named links, scroll milestones and time spent in named sections. The options available can be reduced by the site’s operating settings. Measurement does not include messages, search words, form entries, account activity, learner activity, full URLs or arbitrary page text. It does not link these counts to an account or use them for advertising.
 
 ## Your choice
 
-Measurement would be off until you choose **Accept** or choose individual measurements in **Privacy settings**. The choices cover page views, named links and search actions, section time, and scroll milestones. You could turn it off in the same settings at any time. A choice would enable collection for up to 30 minutes. After that, I would ask again before collecting. Changing a selection replaces the previous receipt. Turning it off stops collection in the page and requests deletion of the raw events linked to that receipt. If the request fails, the page shows that deletion is awaiting confirmation and offers a retry.
+Measurement would be off until you choose **Accept** or choose individual measurements in **Privacy settings**. The choices cover page views, named links and search actions, section time, and scroll milestones. You could turn it off in the same settings at any time. A choice would enable collection for up to 30 minutes. After that, neon1 would ask again before collecting. Changing a selection replaces the previous receipt. Turning it off stops collection in the page and requests deletion of the raw events linked to that receipt. If the request fails, the page shows that deletion is awaiting confirmation and offers a retry.
 
 ## Browser storage and retention
 
