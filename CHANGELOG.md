@@ -26,7 +26,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 ### Changed
 - How neon1 is built (edition 1.13) lists the infrastructure repository as neon1-aws-core and its dev stack as `edge-dev/`.
 - Privacy (edition 5.3) carries 1NEON's own copy: a deletion or a fresh-start reset is archived, closed to everyone, and deleted within 30 days of the request.
-- 1NEON page help (edition 1.5) names Archived in Clients, and Reset, Delete, and Legal hold in an organization's Settings.
+- 1NEON page help (edition 1.5) says in Clients that Reset and Delete archive first, and how long.
 - Saga (edition 1.6) adds Bright and the decision to keep neon1's design public.
 - Operations integration and monitoring names all three systems (inventory tagging joins point-of-sale and order tracking), and its outcome reads "remote-enabled, unified operations". The capability statement and Saga agree.
 - How neon1 is built names the home page's sections as they are now: work is craft, and writing is articles.
