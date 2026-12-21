@@ -4,11 +4,11 @@ title: Discovery and outcome record
 summary: "What's learned about one real task before a solution is proposed: steps, baseline, desired result, and options."
 type: form
 status: adopted
-updated: 2026-11-15
+updated: 2026-12-18
 created: 2025-09-04
 consumers: [knowledge, ai]
 pdf: true
-edition: "1.1"
+edition: "1.2"
 origin: "neon1's internal handbook, discovery and outcome form"
 related: [forms-intake, templates-proposal, standards-discovery-and-delivery]
 ---
@@ -29,7 +29,7 @@ An empty field is an open question. Don't assume an answer.
 ____
 ____
 
-**Current tools and subscriptions:** ____
+**Current tools, providers, and subscriptions:** ____
 
 **How often, and the normal volume:** ____
 

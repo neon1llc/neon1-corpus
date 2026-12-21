@@ -26,6 +26,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 ### Changed
 - Operations integration and monitoring names all three systems (inventory tagging joins point-of-sale and order tracking), and its outcome reads "remote-enabled, unified operations". The capability statement and Saga agree.
 - How neon1 is built names the home page's sections as they are now: work is craft, and writing is articles.
+- The intake form (edition 1.4), its worked example, and the discovery form (edition 1.2) ask for a business, team, or household and for providers alongside tools, matching who neon1 works with.
 - 1NEON's All clients (pages 1.25, overview 1.16, page help 1.4, FAQs 2.28): its first page is called Projects, and Potentials becomes Clients, every organization with alerts, filters, search inside each, tags, and Suspended or Off access for many at once, each able to end on a date. A new Settings page holds Pause 1NEON (read only everywhere, with a notice on the sign-in screen and the site), free sign-up, and every timer. Two FAQs say what Suspended, Off, and a pause mean.
 - Terms (edition 1.9) name turning an account off beside suspending it, and that the portal may be read only for maintenance.
 - How neon1 is built (edition 1.21) describes the home page as it is now: services, work, products, writing, contact, and the footer's About link.
