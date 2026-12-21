@@ -4,9 +4,9 @@ title: Glossary
 summary: "The names and technical terms used across neon1's documents, each in a sentence or two."
 type: page
 status: adopted
-updated: 2026-12-08
+updated: 2026-12-21
 created: 2025-08-05
-edition: "1.10"
+edition: "1.11"
 consumers: [ai]
 pdf: true
 origin: "neon1's internal glossary, extended with the terms the standards use"
@@ -52,6 +52,7 @@ related: [company-names, standards-reliability-and-recovery, standards-security-
 | Term | Meaning |
 |---|---|
 | **MFA** | Multi-factor authentication: a second proof of identity beyond a password |
+| **Kerckhoffs's principle** | A system should stay secure even if everything about it except the key is public. Also called open design. See [secure in the open](../standards/security-and-data.md#secure-in-the-open) |
 | **Least privilege** | Giving each person or system only the access the job needs |
 | **PHI** | Protected health information under HIPAA, the U.S. health privacy law |
 | **BAA** | Business associate agreement: required before a vendor handles PHI for a health practice |

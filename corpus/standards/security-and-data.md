@@ -4,11 +4,11 @@ title: Security and data
 summary: How neon1 handles your accounts, access, and information, and the baseline every project starts from.
 type: standard
 status: adopted
-updated: 2026-11-20
+updated: 2026-12-21
 created: 2025-08-26
 consumers: [ai]
 pdf: true
-edition: "1.7"
+edition: "1.8"
 order: 10
 origin: "neon1's internal handbook, security and data"
 related: [standards-ai-quality, standards-reliability-and-recovery, policy-privacy, templates-business-associate-agreement]
@@ -52,6 +52,12 @@ For a vulnerability I ask whether the affected part is present, reachable, being
 
 neon1's promises and a vendor's are kept apart. The right agreements for your data and location come before work starts, such as a [business associate agreement](../templates/business-associate-agreement.md) for health information. A vendor's compliance badge doesn't cover a custom setup or how I handle the data. Real customer information never appears in a public demo, forum post, or code issue, and screenshots, file names, logs, comments, and revision history are scrubbed.
 
+## Secure in the open
+
+neon1 publishes its standards, policies, and templates, and the code for neon1.tech, 1NEON, Neo, and the infrastructure under them. That works because no protection depends on how anything works staying secret. Auguste Kerckhoffs set the rule for military ciphers in [1883](https://www.petitcolas.net/kerckhoffs/): a system should stay safe even if the enemy knows everything about it except the key. Saltzer and Schroeder named it [open design](https://web.mit.edu/Saltzer/www/publications/protection/Basic.html) in 1975, and NIST's [server security guide](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-123.pdf) says security "should not depend on the secrecy of the implementation."
+
+So the secrets stay small: keys, passwords, sign-in codes, and your information. Everything else can be read and has to hold up when it is. Hiding a detail can slow an attacker, but it never counts as a control. A design that is safe only while hidden gets fixed. Anyone who finds a flaw can report it under the [security policy](../policies/security.md).
+
 ## Before you rely on it
 
 Access is right, normal and failure paths behave as agreed, findings are fixed or knowingly accepted, recovery is believable, recurring charges are understood, and you can run it. Anything important that's unknown is resolved or limits the release.
@@ -65,3 +71,6 @@ Access is right, normal and failure paths behave as agreed, findings are fixed o
 - [Secure Software Development Framework, SP 800-218](https://csrc.nist.gov/pubs/sp/800/218/final), NIST: security practices across development.
 - [Threat modeling](https://community.owasp.org/Threat_Modeling), OWASP: asking what could go wrong before building.
 - [Privacy Framework](https://www.nist.gov/privacy-framework), NIST: treating personal data as a risk to people.
+- [La cryptographie militaire](https://www.petitcolas.net/kerckhoffs/), Auguste Kerckhoffs (1883): the principle that a system must stay safe when everything but the key is known.
+- [The protection of information in computer systems](https://web.mit.edu/Saltzer/www/publications/protection/Basic.html), Jerome Saltzer and Michael Schroeder (1975): open design among the eight design principles.
+- [Guide to general server security, SP 800-123](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-123.pdf), NIST (2008): open design as a server security principle.

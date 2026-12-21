@@ -4,9 +4,9 @@ title: How neon1.tech works
 summary: "A plain walk through every part of neon1.tech: the page and its sections, the rain, the white rabbit, the Knowledge Center, the blog, the contact form, Neo, the 1NEON portal and its demo, sample, and guided walkthroughs, and how a change goes live."
 type: page
 status: adopted
-updated: 2026-12-18
+updated: 2026-12-21
 created: 2026-11-11
-edition: "1.22"
+edition: "1.23"
 consumers: [ai]
 pdf: true
 audience: "Anyone curious how the site is put together, from clients to engineers"
@@ -16,7 +16,7 @@ related: [company-architecture]
 
 # How neon1.tech works
 
-The code is public in neon1's [GitHub repositories](https://github.com/neon1llc). For diagrams, see [How neon1 is built](architecture.md).
+The code is public in neon1's [GitHub repositories](https://github.com/neon1llc), and none of its security depends on that code staying secret ([secure in the open](../standards/security-and-data.md#secure-in-the-open)). For diagrams, see [How neon1 is built](architecture.md).
 
 ## The short version
 
