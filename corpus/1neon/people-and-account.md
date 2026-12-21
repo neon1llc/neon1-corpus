@@ -4,9 +4,9 @@ title: "1NEON guide: sign-in, confirming it's you, notifications, and texts"
 summary: "How people get into 1NEON, why admin actions ask to confirm it's you, the three second steps, notifications, texts, and what to do when something is lost."
 type: guide
 status: adopted
-updated: 2026-12-17
+updated: 2026-12-21
 created: 2026-11-10
-edition: "1.20"
+edition: "1.21"
 consumers: [portal, ai]
 audience: "People signed in to 1NEON, and Neo inside it"
 pdf: false
@@ -84,7 +84,7 @@ To turn on texts:
 2. Agree to texts and save.
 3. Type the 6-digit code 1NEON texts you.
 
-Texts say only that something new is waiting, with a link, and never name the organization, projects, or files. Reply STOP to turn them off, and agree again to turn them back on. Changing the number turns texts and text codes off until the new one is confirmed.
+Each text says what happened, where, and who did it, with a short link that opens the item after sign-in. Amounts, message text, and files never go by text. Test organizations never text neon1. Reply STOP to turn them off, and agree again to turn them back on. Changing the number turns texts and text codes off until the new one is confirmed.
 
 ## Your data and urgent problems
 

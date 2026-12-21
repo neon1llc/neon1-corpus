@@ -2,6 +2,10 @@
 
 Every substantive change to the legal pages, newest first, so a lawyer can review it. The terms of use and privacy policy mirror `apps/web/src/legal/` in the 1NEON repo, and the service agreement mirrors `packages/domain/src/agreement.ts`, so a change here is made there too.
 
+## Privacy 5.1, December 21, 2026: what a text says
+
+- **policies/privacy.md, edition 5.1.** Text notices now name the organization, project, the person who acted, and sometimes an item's title, with a short link. They never carry amounts, message text, or files. The carrier registration's sample messages already showed this detail. Not yet reviewed by a lawyer.
+
 ## Security disclosure 1.6, December 21, 2026: why the design is public
 
 - **policies/security.md, edition 1.6.** New section "Secure in the open" explains that protection never depends on the design staying secret (Kerckhoffs's principle) and lists what stays secret: keys, passwords, sign-in codes, and client information. No reporting step, timing, safe-harbor promise, or scope changed.
