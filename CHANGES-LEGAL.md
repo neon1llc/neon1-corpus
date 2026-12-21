@@ -2,6 +2,11 @@
 
 Every substantive change to the legal pages, newest first, so a lawyer can review it. The terms of use and privacy policy mirror `apps/web/src/legal/` in the 1NEON repo, and the service agreement mirrors `packages/domain/src/agreement.ts`, so a change here is made there too.
 
+## Cookie notice 2.0 and privacy 5.0, December 21, 2026: opt-in visit counting
+
+- **policies/cookies.md, edition 2.0, and policies/privacy.md, edition 5.0.** neon1.tech can count public page views, link and search use, time on sections, and scroll depth, only after a visitor accepts. The notice lists the saved choice, the `amplify_consent` receipt cookie (180 days), raw events (30 days at most), totals (395 days at most), and how to turn it off. The earlier statements that the site has no analytics and sets no cookies are replaced.
+- The banner offers Accept and Customize; refusing is closing or ignoring it, and turning off is in settings. EU regulators expect a refuse button on the first layer, so this is for a lawyer to check before the site targets EU visitors. Not yet reviewed by a lawyer.
+
 ## Terms 1.9 and privacy 4.2, December 18, 2026: matching what 1NEON now does
 
 - **policies/terms.md, edition 1.9.** Section 3: a free account holds you and up to two more people, and inviting is no longer listed among the features that wait for a client relationship. Section 2: approving, signing, and accepting a handover need a confirmation from the last 10 minutes, which can be an emailed code. Section 5: neon1 keeps access while work is under way, and once every project is closed a client admin can remove it and give it back later.
