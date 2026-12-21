@@ -52,7 +52,7 @@ related: [company-names, standards-reliability-and-recovery, standards-security-
 | Term | Meaning |
 |---|---|
 | **MFA** | Multi-factor authentication: a second proof of identity beyond a password |
-| **Kerckhoffs's principle** | A system should stay secure even if everything about it except the key is public. Also called open design. See [secure in the open](../standards/security-and-data.md#secure-in-the-open) |
+| **Kerckhoffs's principle** | A system should stay secure even if everything about it except the key is public. Also called open design. See [secure in the open](../policies/security.md#secure-in-the-open) |
 | **Least privilege** | Giving each person or system only the access the job needs |
 | **PHI** | Protected health information under HIPAA, the U.S. health privacy law |
 | **BAA** | Business associate agreement: required before a vendor handles PHI for a health practice |

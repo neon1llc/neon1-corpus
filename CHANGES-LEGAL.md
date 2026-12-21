@@ -2,6 +2,10 @@
 
 Every substantive change to the legal pages, newest first, so a lawyer can review it. The terms of use and privacy policy mirror `apps/web/src/legal/` in the 1NEON repo, and the service agreement mirrors `packages/domain/src/agreement.ts`, so a change here is made there too.
 
+## Security disclosure 1.6, December 21, 2026: why the design is public
+
+- **policies/security.md, edition 1.6.** New section "Secure in the open" explains that protection never depends on the design staying secret (Kerckhoffs's principle) and lists what stays secret: keys, passwords, sign-in codes, and client information. No reporting step, timing, safe-harbor promise, or scope changed.
+
 ## Cookie notice 2.0 and privacy 5.0, December 21, 2026: opt-in visit counting
 
 - **policies/cookies.md, edition 2.0, and policies/privacy.md, edition 5.0.** neon1.tech can count public page views, link and search use, time on sections, and scroll depth, only after a visitor accepts. The notice lists the saved choice, the `amplify_consent` receipt cookie (180 days), raw events (30 days at most), totals (395 days at most), and how to turn it off. The earlier statements that the site has no analytics and sets no cookies are replaced.

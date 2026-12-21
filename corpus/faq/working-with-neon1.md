@@ -42,7 +42,7 @@ What you approve in a [proposal](../examples/proposal.md) is what we both agree 
 
 ## Isn't publishing how you work a security risk?
 
-No. Security here rests on what stays secret: keys, passwords, sign-in codes, and your data. The design is public on purpose, so anyone can check it, and a flaw gets fixed rather than hidden. [Secure in the open](../standards/security-and-data.md#secure-in-the-open) has the principle behind it.
+No. Security here rests on what stays secret: keys, passwords, sign-in codes, and your data. The design is public on purpose, so anyone can check it, and a flaw gets fixed rather than hidden. [Secure in the open](../policies/security.md#secure-in-the-open) has the principle behind it.
 
 ## Do you use AI?
 
