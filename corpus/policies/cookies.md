@@ -4,7 +4,7 @@ title: Cookie and browser storage notice
 summary: "The only cookies and browser storage neon1.tech and 1NEON use, and why."
 type: policy
 status: adopted
-updated: 2026-12-21
+updated: 2026-12-22
 created: 2026-11-06
 edition: "2.0"
 consumers: [site, knowledge, ai]
@@ -21,7 +21,7 @@ This notice is part of the [privacy and data policy](https://neon1.tech/1NEON/pr
 
 ## neon1.tech
 
-The website sets no cookie unless you let it count your visit. Until a page asks and you choose **Accept**, or pick counts under **Customize**, nothing is measured. The counts cover public pages: page views, link and search use, time on sections, and scroll depth. They leave out what you type, your account, and full addresses of pages elsewhere, and are not used for advertising. **privacy settings** at the foot of a page changes your choice or turns it off, which also asks neon1 to delete the raw events of that choice. Raw events are kept at most 30 days, and totals at most 395 days.
+The website sets no cookie unless you let it count your visit. Until a page asks and you choose **Accept**, or pick counts under **Customize**, nothing is measured. **Reject**, beside **Accept**, keeps it off. The counts cover public pages: page views, link and search use, time on sections, and scroll depth. They leave out what you type, your account, and full addresses of pages elsewhere, and are not used for advertising. **privacy settings** at the foot of a page changes your choice or turns it off, which also asks neon1 to delete the raw events of that choice. Raw events are kept at most 30 days, and totals at most 395 days.
 
 | Saved item, only where a page asks | What it's for | How long it lasts |
 |---|---|---|
