@@ -6,7 +6,7 @@ type: policy
 status: adopted
 updated: 2026-12-22
 created: 2026-11-06
-edition: "1.13"
+edition: "1.14"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/1NEON/terms"
@@ -15,7 +15,7 @@ origin: neon1-1NEON apps/web/src/legal/terms-of-use.md
 
 # Terms of use
 
-This update lets a free account approve an option, initial a change, and accept a handover, and add up to five viewers, who only read, beside its two invited editors (section 3).
+This update says when an organization or a person is suspended automatically, and what a suspension leaves open (section 5).
 
 These terms cover your use of neon1.tech and the 1NEON client portal, which are run by neon1 LLC ("neon1", "I", "me"). Paid work is governed by a separate agreement or signed proposal. If that agreement conflicts with these terms, the agreement wins.
 
@@ -53,7 +53,7 @@ I work to keep the portal available and secure, but it's provided "as is" and ma
 
 ## 5. Ending access
 
-Your organization can stop using 1NEON at any time, and anyone with a free account can ask me to delete it. An admin can download all of its data from Settings (Download everything) at any time, or ask me for it. neon1 keeps access to your organization while work is under way; once every project is closed, an admin can remove that access from People, and give it back later. I may suspend or turn off an account that breaks these terms or puts others at risk, and I'll tell you why unless the law or a security reason prevents it. Data is retained and deleted as described in the [privacy policy](https://neon1.tech/1NEON/privacy).
+Your organization can stop using 1NEON at any time, and anyone with a free account can ask me to delete it. An admin can download all of its data from Settings (Download everything) at any time, or ask me for it. neon1 keeps access to your organization while work is under way; once every project is closed, an admin can remove that access from People, and give it back later. I may suspend or turn off an account that breaks these terms or puts others at risk, and I'll tell you why unless the law or a security reason prevents it. Two suspensions happen automatically. A client organization with no sign-in or change for 60 days is suspended, after reminder emails to its admins at 30, 45, and 53 days. Someone the chat has muted automatically three times in 30 days is suspended. A suspended organization or person can still sign in, read everything, pay invoices, and change their profile, and nothing is deleted. **Ask to recommission** on the banner reaches me, and I review each request. Data is retained and deleted as described in the [privacy policy](https://neon1.tech/1NEON/privacy).
 
 ## 6. Liability
 

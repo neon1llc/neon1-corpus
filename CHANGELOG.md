@@ -6,6 +6,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- Terms of use (edition 1.14) and the FAQ (edition 2.42): the two automatic suspensions, what stays open, and how to ask to recommission.
 - Privacy (edition 6.3): in Bright, AI drafts from a tutor's notes about a child under 13 only when the parent chose it.
 - Ways to engage (edition 1.1), Services (edition 2.17), and Contact (edition 1.21): a quick fix is the smallest way to engage, and larger work is a project in parts, the word used everywhere else.
 - How I work with AI (edition 2.6) and the 1NEON FAQ (edition 2.40): adding AI credit opens with Bright; until then Trin waits for the next month's free credit.
