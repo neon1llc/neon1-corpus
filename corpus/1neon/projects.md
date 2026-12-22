@@ -6,7 +6,7 @@ type: guide
 status: adopted
 updated: 2026-12-22
 created: 2026-11-10
-edition: "2.21"
+edition: "2.22"
 consumers: [portal, ai]
 audience: "People signed in to 1NEON, and Neo inside it"
 pdf: false
@@ -43,6 +43,8 @@ A project moves through four **phases**: Needs, Execute, Observe, and Normalize.
 Those three are read only. In **Settings**, an admin duplicates one and changes its lanes, their phase, order, limit, and "Move on when", a lane's guidance for when work is ready for the next one. A workflow can be the organization's default or belong to one project type.
 
 The **Board** view of Projects shows each project as a card (key, name, health, time in its lane), by **Phases** or **Lanes**. Editors and admins drag cards or use **Move to**. Two lanes keep their roles under any name or position. The one that stands for **Decide** is the gate: moving past it without an approved option asks for a recorded reason, and so does moving back to it once one is approved. **Closed** ends a project and cancels the template items nobody used, and **Reopen** moves it to the lane before and opens them again. Moving never changes health.
+
+1NEON also comes with other workflows to pick at **New project**: Core (one stage per layer), Full (seventeen stages), and **Quick list**, for a checklist or a small job with nothing to approve. A Quick list has two stages, To do and Done, opens on **Work**, and moves to Done with no approved option and no reason.
 
 **All clients** (neon1 only) is the same board across every organization, read only.
 
