@@ -12,7 +12,7 @@ consumers: [knowledge, ai]
 pdf: true
 featured: true
 audience: "Owners and office managers"
-related: [standards-technology-decisions, templates-decision-review]
+related: [standards-technology-decisions, templates-decision-review, guides-ai-at-work, guides-cloud-bills]
 ---
 
 # Before you buy a new tool

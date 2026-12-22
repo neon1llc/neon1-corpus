@@ -4,9 +4,9 @@ title: Where I learn from
 summary: "The standards bodies, government guides, and practitioners whose published work shapes how neon1 works, grouped by topic, with what each one is for."
 type: page
 status: adopted
-updated: 2026-11-20
+updated: 2026-12-22
 created: 2025-08-12
-edition: "1.5"
+edition: "1.6"
 consumers: [ai]
 pdf: true
 audience: "Anyone who wants to go past neon1's documents to where the practice comes from"
@@ -32,6 +32,11 @@ related: [standards-writing, standards-documentation, standards-operating-princi
 - **[Small business cybersecurity](https://www.nist.gov/itl/smallbusinesscyber)**, NIST
 - **[Small organisations guide to cyber security](https://www.ncsc.gov.uk/collection/small-organisations-guide-to-cyber-security)**, UK National Cyber Security Centre
 - **[CIS Controls](https://www.cisecurity.org/controls)**, Center for Internet Security
+- **[Cyber Essentials](https://www.cisa.gov/cyber-essentials)**, US Cybersecurity and Infrastructure Security Agency
+- **[Cybersecurity for small business](https://www.ftc.gov/business-guidance/small-businesses/cybersecurity)** and **[Data breach response](https://www.ftc.gov/business-guidance/resources/data-breach-response-guide-business)**, US Federal Trade Commission
+- **[Small Business Guide: Response and Recovery](https://www.ncsc.gov.uk/collection/small-business-guidance--response-and-recovery)** and **[Email security and anti-spoofing](https://www.ncsc.gov.uk/collection/email-security-and-anti-spoofing)**, UK National Cyber Security Centre
+- **[DMARC overview](https://dmarc.org/overview/)**, DMARC.org, and **[Email sender guidelines](https://support.google.com/a/answer/81126)**, Google
+- **[Registrants](https://www.icann.org/registrants)**, ICANN
 - **[Digital identity guidelines, SP 800-63B](https://pages.nist.gov/800-63-4/sp800-63b.html)**, NIST
 - **[Passkeys](https://fidoalliance.org/passkeys/)**, FIDO Alliance
 - **[Application Security Verification Standard](https://asvs.owasp.org/)** and the **[cheat sheet series](https://cheatsheetseries.owasp.org/)**, OWASP
