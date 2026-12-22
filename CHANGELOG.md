@@ -5,6 +5,8 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 ## Unreleased
 
 ### Changed
+- 1NEON projects (edition 2.22), page help, and the FAQ: Quick list is the fourth built-in workflow, and invoices are listed on Files.
+- Bright says what each skill level means and what a parent sees.
 - 1NEON projects: ending on written notice records the date the notice went out and waits the agreement's 14 days.
 - Free accounts can sign the service agreement, approve an option, initial a change, and accept a handover after confirming it's them: terms (edition 1.11) match the portal's wording, and free accounts, page help, and Why I started neon1 agree. Proposals and billing still open once we work together.
 - Free accounts have Trin, with a smaller monthly limit: How 1NEON accounts work (edition 1.17) and the FAQ (edition 2.33).
