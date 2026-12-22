@@ -45,9 +45,9 @@ Trin, the project assistant inside 1NEON, answers questions about your organizat
 
 ## AI credit
 
-Where an AI tool in Bright asks a model to write something for you, it's paid for from AI credit. Every adult account gets $0.25 of free credit each month, and all free credit together is capped at $2 a month, so free use can't run past neon1's budget. Past that you can add credit, from $10.
+Where an AI tool in Bright asks a model to write something for you, it's paid for from AI credit. Every adult account gets $0.75 of free credit each month, and all free credit together is capped at $15 a month, so free use can't run past neon1's budget. Past that you can add credit: $5, $10, $20 or $50, or any whole dollar from $5 to $500.
 
-Credit is priced at what the use costs me and nothing more: what Amazon charges for the words the model read and wrote, a fraction of a cent for the servers that run it, and the card or bank fee on what you paid. Adding $10 by bank costs $10.08 and by card $10.61, and your account shows that breakdown before you pay. I make no money from it, because the lessons and sources it works from are public, and I don't think I should charge for what's free. Credit doesn't expire, and I'll refund what you haven't used. Each answer shows what it cost, and your account lists every use. Children's accounts never reach it.
+Credit is priced at what the use costs me and nothing more: what Amazon charges for the words the model read and wrote, a fraction of a cent for the servers that run it, and the card or bank fee on what you paid. Adding $10 by bank costs $10.08 and by card $10.61 (the card fee is 2.9% plus 30 cents, the bank fee 0.8%), and your account shows that breakdown before you pay. I make no money from it, because the lessons and sources it works from are public, and I don't think I should charge for what's free. Credit doesn't expire, and I'll refund what you haven't used. Each answer shows what it cost, and your account lists every use. Children's accounts never reach it.
 
 ## AI in what I build for you
 
