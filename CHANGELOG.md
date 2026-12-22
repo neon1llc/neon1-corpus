@@ -5,6 +5,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 ## Unreleased
 
 ### Changed
+- Free accounts have Trin, with a smaller monthly limit: How 1NEON accounts work (edition 1.17) and the FAQ (edition 2.33).
 - Neo and Trin read the same everywhere: the 1NEON overview (edition 1.17) and How neon1.tech works (edition 1.24) describe the Neo that runs in 1NEON today and that the demo includes it; Neo's directives (edition 3.14) send questions about your own work to Trin or neon1; the FAQ (edition 2.32) says Trin leaves flagged projects out; Architecture decisions (edition 1.2) gives the current prompt size.
 
 ### Added

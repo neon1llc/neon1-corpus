@@ -6,7 +6,7 @@ type: guide
 status: adopted
 updated: 2026-12-22
 created: 2026-11-15
-edition: "1.16"
+edition: "1.17"
 consumers: [knowledge, ai, portal]
 pdf: false
 audience: "Anyone with a project in mind who'd rather write it down first"
@@ -63,6 +63,7 @@ These are made up, for a building-supply yard.
 | People | You and two more editors, plus five viewers | Your whole team |
 | Proposals, approvals, and invoices | Once we work together | Yes |
 | Message me in the chat | Yes | Yes |
+| Trin, the project assistant | Yes, with a smaller monthly limit | Yes |
 | Who sees it | You, the people you invite, and me | Your team and me |
 
 ## How long it lasts
