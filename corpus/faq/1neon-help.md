@@ -6,7 +6,7 @@ type: faq
 status: adopted
 updated: 2026-12-22
 created: 2026-11-07
-edition: "2.30"
+edition: "2.31"
 consumers: [site, chat, knowledge, ai, portal]
 pdf: false
 published: "https://neon1.tech/1NEON/"
