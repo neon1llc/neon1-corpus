@@ -6,7 +6,7 @@ type: page
 status: adopted
 updated: 2026-12-22
 created: 2026-11-11
-edition: "1.24"
+edition: "1.25"
 consumers: [ai]
 pdf: true
 audience: "Anyone curious how the site is put together, from clients to engineers"
@@ -24,7 +24,7 @@ The code is public in neon1's [GitHub repositories](https://github.com/neon1llc)
 - **Its words** come from neon1-corpus, a set of Markdown documents. The page, the Knowledge Center, the blog, and Neo all read from it, and a new release reaches the site within about 15 minutes.
 - **1NEON** is the client portal at neon1.tech/1NEON. It's a React app with its own API, and it has three public ways to look around without an account.
 - **Neo** is the chat in the corner. It answers about neon1 from neon1's public documents, and answers general technology questions as general information.
-- **It all runs on AWS**, defined in Terraform. Every repository deploys itself when a change reaches main.
+- **It all runs on AWS**, defined in Terraform. The website, 1NEON, Neo, and the corpus deploy themselves when a change reaches main.
 
 ## The home page
 
@@ -41,13 +41,13 @@ The footer links to [About neon1](about.md), the Knowledge Center, the blog, Git
 
 An index beside the page marks the section in view. A link like `#case-accounting` opens that case study.
 
-### The menu and the trip to 1NEON
+### Moving between pages
 
-Links to 1NEON fade through black rain so the two feel like one place.
+Matrix pages cross-fade. Sentinel pages simply change.
 
 ### Security rules on the page
 
-CloudFront serves every page with a strict content security policy. Scripts, styles, fonts, and network calls may only come from neon1.tech, and inline scripts and styles are blocked, so nothing can call an outside service or load a tracker.
+CloudFront serves every page with a strict content security policy, with inline scripts and styles blocked. The website loads and calls only neon1.tech. 1NEON adds Cloudflare's bot check on sign-up and file uploads to its documents bucket.
 
 ## The rain and the white rabbit
 
@@ -86,14 +86,14 @@ Neo is the button at the bottom right of neon1.tech and 1NEON. When you ask some
 1. The chat window sends your question and the conversation so far to `neon1.tech/chat/api/chat`.
 2. CloudFront forwards it with a secret header, so the API can't be reached around neon1.tech's limits.
 3. The function checks your limits in DynamoDB first.
-4. It sends the model every document published for the chat, with Neo's rules and your conversation. There's no search index. The model is Qwen3 Next 80B on Amazon Bedrock, chosen by testing several models on the same questions.
+4. It sends the model every document published for the chat, four repository READMEs, Neo's rules, and your conversation. There's no search index. The model is Qwen3 Next 80B on Amazon Bedrock, chosen by testing several models on the same questions.
 5. The reply is checked before you see it. Links stay only if the corpus has them, and the length is capped.
 
 - **Limits.** Six questions a minute and 15 an hour per visitor, and 60 a day for the whole site, after which Neo says to try again tomorrow. Going over earns a cooldown that grows with each strike in a day: 2 minutes, 10, an hour, then a day. Repeating a question three times in ten minutes, or pushing Neo off topic, also counts. Visitors are counted by a salted hash of their network address, and entries expire by themselves.
 - **Privacy.** The conversation lives only in the open page, and the function never logs it. Amazon says Bedrock doesn't train on it, and that some models may keep it for abuse detection.
 - **Staying current.** Every Monday, Neo's repository rebuilds its copy of the corpus and, if anything changed, offers the update for my review. Neo can trail a release by up to a week.
 - **Inside 1NEON.** Signed in, it's the same Neo, answering from the same public documents, next to a tab for messaging neon1.
-- **Trin.** Inside an organization, a second tab holds Trin, the project assistant. It searches that organization's projects, items, and pages, mixing word matches with embeddings kept per organization for up to 120 days, and sends the best ten pieces with the question to the same model. Answers cite where each fact came from. Each person gets 40 questions a day, and a monthly cap bounds the cost, with smaller caps for free accounts so they never use up what clients rely on.
+- **Trin.** Inside an organization, a second tab holds Trin, the project assistant. It searches that organization's projects, items, and pages, mixing word matches with embeddings kept per organization for up to 120 days, and sends the best ten pieces with the question to the same model. Projects flagged for personal, health, or payment data are left out. Answers cite where each fact came from. Each person gets 40 questions a day, and a monthly cap bounds the cost, with smaller caps for free accounts so they never use up what clients rely on.
 
 ## The 1NEON portal
 
@@ -124,7 +124,7 @@ The bare `/1NEON/live` address plays a three-minute preview. `?play=full` plays 
 
 ## How it runs
 
-Work starts on its own branch, with checks on every push, and I review each batch, and nothing reaches neon1.tech until it passes. Each repository then deploys itself when the change merges to main, and every deploy stops if a check fails. A deploy never mixes old and new files: everything goes up together as one release, and rollback is one write back to an earlier release in seconds. A release takes minutes. 1NEON takes longer when its browser walkthroughs have to run.
+Work starts on its own branch, with checks on every push, and I review each batch, and nothing reaches neon1.tech until it passes. The website, 1NEON, Neo, and the corpus then deploy themselves when the change merges to main, and every deploy stops if a check fails. A deploy never mixes old and new files: everything goes up together as one release, and rollback is one write back to an earlier release in seconds. A release takes minutes. 1NEON takes longer when its browser walkthroughs have to run.
 
 It all runs in one AWS account in us-east-1, sized to what it serves today and scaled by use. Mail runs on Google Workspace. [How neon1 is built](architecture.md) has the diagrams, the AWS services, and what data each part keeps.
 

@@ -7,9 +7,9 @@ consumers: [site, knowledge, ai]
 pdf: false
 origin: "neon1-aws-core, neon1-site, neon1-1NEON, neon1-chat, and neon1-corpus"
 status: adopted
-updated: 2026-12-21
+updated: 2026-12-22
 created: 2026-11-11
-edition: "1.13"
+edition: "1.14"
 repo_rows:
   - "tools | 3 | refmark | refmark | MIT | Flags changed sources your documents cite, for review."
   - "site | 1 | neon1-aws-core | neon1-aws-core | FSL-1.1 code, CC BY-ND 4.0 text | Terraform for neon1.tech on AWS."
@@ -259,7 +259,7 @@ flowchart TB
 |---|---|---|
 | **Website** | neon1.tech, from whole releases in the site bucket. | dev.neon1.tech, with its own bucket, distribution, and release store. Every branch push builds a preview. |
 | **Knowledge Center and blog** | Built with every site deploy, and republished within about 15 minutes of a new corpus release. | Built from the newest corpus release or a corpus branch. PDFs are copied, not printed. |
-| **1NEON** | neon1.tech/1NEON, with its own API, table, buckets, and sign-in pool. Malware scanning and seven-year record protection are on. | dev.neon1.tech/1NEON, with generated test data only. Only neon1's accounts can sign in, mail goes only to neon1, and texts and malware scan are off. |
+| **1NEON** | neon1.tech/1NEON, with its own API, table, buckets, and sign-in pool. Malware scanning and seven-year record protection are on. | dev.neon1.tech/1NEON, with generated test data only. Only neon1's accounts can sign in, mail goes only to neon1, and texts go only to test numbers, and malware scan is off. |
 | **Neo** | neon1.tech/chat/api, from the corpus copy it was last released with. | No dev copy. Dev uses the live Neo. |
 
 ## What data each part keeps
@@ -287,9 +287,9 @@ flowchart LR
 
 | Part | What it keeps | How long |
 |---|---|---|
-| **Website** | No accounts, cookies, analytics, or trackers. Contact form messages are emailed to hello@neon1.tech, not stored. Form limits count senders by a one-way code of their address. | CloudFront handles IP addresses and browser details to deliver pages, and AWS may keep them briefly. Form counters expire a day after the first count. |
+| **Website** | No accounts or ad trackers. One cookie keeps the look you pick. Contact form messages are emailed to hello@neon1.tech, not stored. Form limits count senders by a one-way code of their address. | CloudFront handles IP addresses and browser details to deliver pages, and AWS may keep them briefly. Form counters expire a day after the first count. |
 | **Neo** | No question or answer text. A one-way fingerprint of each question to spot repeats, and visitor counts by one-way code. Logs hold timing, length, and errors. Bedrock logging is off. | Fingerprints ten minutes. Logs two weeks. |
-| **1NEON projects** | Accounts, projects, decisions, comments, and activity in DynamoDB, and files in the documents bucket, each organization kept separate. | Deleted when an organization asks. Database backups roll off after 35 days, earlier file copies after 90. |
+| **1NEON projects** | Accounts, projects, decisions, comments, and activity in DynamoDB, and files in the documents bucket, each organization kept separate. | Deleted when an organization asks, after an archive of up to 30 days. Signed and billed records stay seven years. Database backups roll off after 35 days, earlier file copies after 90. |
 | **Trin** | No question or answer text. Embeddings of each organization's project text, kept in that organization's partition, to find what fits a question. Logs hold counts, timing, and cost. | Embeddings up to 120 days, and deleted with the organization. |
 | **1NEON records** | A copy of every signature, issued invoice, and payment under S3 Object Lock, kept for seven years as a business practice. | Write-protected for seven years. |
 | **1NEON system records** | The audit log of sign-ins and changes, and email and text delivery records. | Audit log up to three years, delivery records 30 days, API logs 90 days. |
@@ -298,23 +298,23 @@ The [privacy and data policy](../policies/privacy.md) is the full statement and 
 
 ## How a change ships
 
-A change starts on its own branch, where checks run on every push. Website and 1NEON changes can be seen on dev. I review each batch, and it goes to production once it passes. It merges to main and the pipeline runs every check again, deploys, confirms the live version, and tags the release. GitHub Actions signs in to AWS with short-lived OpenID Connect credentials, and each role trusts only its own repository, so no repository holds AWS keys.
+A change starts on its own branch, where checks run on every push. Website and 1NEON changes can be seen on dev. I review each batch, and it goes to production once it passes. It merges to main and the pipeline checks it, deploys, confirms the live version, and tags the release. GitHub Actions signs in to AWS with short-lived OpenID Connect credentials, and each role trusts only its own repository, so no repository holds AWS keys.
 
 ```mermaid
-%% alt: Flowchart of how any change ships. A change is pushed to a work branch, and checks run on every push. The website and 1NEON can show the branch on dev.neon1.tech. If it isn't ready yet, the work continues on the branch. Once I've reviewed the batch, the branch merges to main. Main runs every check again: secret scans, tests, browser and walkthrough checks, and Terraform checks. If any fail, nothing deploys. If they pass, the pipeline gets a short-lived AWS role through OpenID Connect, deploys, and confirms the live version. Once it's confirmed, the release is tagged vX.Y.Z from the changelog. After that, main is merged back into dev.
+%% alt: Flowchart of how any change ships. A change is pushed to a work branch, and checks run on every push. The website and 1NEON can show the branch on dev.neon1.tech. If it isn't ready yet, the work continues on the branch. Once I've reviewed the batch, the branch merges to main. Main runs its checks: secret scans, tests, browser and walkthrough checks, and Terraform checks. If any fail, nothing deploys. If they pass, the pipeline gets a short-lived AWS role through OpenID Connect, deploys, and confirms the live version. Once it's confirmed, the release is tagged vX.Y.Z from the changelog. After that, main is merged back into dev.
 flowchart TD
   push["Push a work branch"]:::step --> ci["Checks on every push"]:::check
   ci --> devsee["Seen on dev.neon1.tech<br/>website and 1NEON"]:::dev
   devsee --> ready{"Ready to release?"}:::decision
   ready -->|not yet| push
   ready -->|"reviewed"| main["Merge to main"]:::step
-  main --> gates{"Every check again:<br/>secrets, tests, browser,<br/>walkthroughs, Terraform"}:::decision
+  main --> gates{"Checks:<br/>secrets, tests, browser,<br/>walkthroughs, Terraform"}:::decision
   gates -->|any fail| stop["Nothing deploys"]:::stop
   gates -->|all pass| oidc["Short-lived AWS role<br/>through OpenID Connect"]:::security
   oidc --> deploy["Deploy"]:::prod
   deploy --> verify{"Live version<br/>confirmed?"}:::decision
   verify -->|yes| tag["Tag vX.Y.Z<br/>from the changelog"]:::step
-  verify -->|no| back["Roll back"]:::stop
+  verify -->|no| back["Roll back by hand"]:::stop
   tag --> sync["Main merged back into dev"]:::dev
 
   classDef step fill:#e8f5ea,stroke:#3b8f4a,color:#123d1b

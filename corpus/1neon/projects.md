@@ -6,7 +6,7 @@ type: guide
 status: adopted
 updated: 2026-12-22
 created: 2026-11-10
-edition: "2.22"
+edition: "2.23"
 consumers: [portal, ai]
 audience: "People signed in to 1NEON, and Neo inside it"
 pdf: false
@@ -30,21 +30,22 @@ A project is one piece of work for one organization. It has:
 
 Every change records who and when. Every edit carries the version last seen, so two people can't silently overwrite each other. The later save is shown what changed and asked to choose.
 
-An admin can **archive** a project (kept, read only, off the main lists, and **Restore from archive** brings it back) or move it to **Trash** by typing its key. A trashed project leaves every view but is kept, and erased only if the client asks.
+Editors and admins can **Archive** a project (kept, read only, off the main lists), and **Restore from archive** brings it back.
 
 ## Phases, lanes, and the Projects board
 
-A project moves through four **phases**: Needs, Execute, Observe, and Normalize. A **workflow** lays out the **lanes** inside them, and 1NEON comes with three:
+A project moves through four **phases**: Needs, Execute, Observe, and Normalize. A **workflow** lays out the **lanes** inside them, and 1NEON comes with four:
 
 - **Core**: Needs, Execute, Observe, Normalize, and Closed.
 - **Established**, the default: Intake, Listen, Propose, Decide, Build, Verify, Hand over, Care, and Closed.
 - **Full**: Intake, Discover, Baseline, Options, Proposal, Decision, Kickoff, Build, Review, Test, Measure, Accept, Hand over, Train, Care, Closeout, and Closed.
+- **Quick list**: To do and Done.
 
-Those three are read only. In **Settings**, an admin duplicates one and changes its lanes, their phase, order, limit, and "Move on when", a lane's guidance for when work is ready for the next one. A workflow can be the organization's default or belong to one project type.
+Built-in workflows are read only. In **Settings**, an admin duplicates one and changes its lanes, their phase, order, limit, and "Move on when", a lane's guidance for when work is ready for the next one. A workflow can be the organization's default or belong to one project type.
 
 The **Board** view of Projects shows each project as a card (key, name, health, time in its lane), by **Phases** or **Lanes**. Editors and admins drag cards or use **Move to**. Two lanes keep their roles under any name or position. The one that stands for **Decide** is the gate: moving past it without an approved option asks for a recorded reason, and so does moving back to it once one is approved. **Closed** ends a project and cancels the template items nobody used, and **Reopen** moves it to the lane before and opens them again. Moving never changes health.
 
-1NEON also comes with other workflows to pick at **New project**: Core (one stage per layer), Full (seventeen stages), and **Quick list**, for a checklist or a small job with nothing to approve. A Quick list has two stages, To do and Done, opens on **Work**, and moves to Done with no approved option and no reason.
+Pick a workflow at **New project**. A **Quick list**, for a checklist or a small job with nothing to approve, opens on **Work** and moves to Done with no approved option and no reason.
 
 **All clients** (neon1 only) is the same board across every organization, read only.
 
@@ -69,6 +70,8 @@ The **NEON path** under a project's name shows its phase and lane. Tap a phase t
 | Purchase | Execute | Something to buy for the approved option, with who buys it and its receipt | Open, Bought, Installed (done), Returned |
 | Invoice | Execute | A bill for work or purchases, numbered when issued | Draft, Issued, Paid, Void |
 | Payment | Execute | Money received against one invoice | a record |
+| Risk | Execute | Something that could prevent the agreed outcome, with likelihood, impact, and mitigation | same as requests |
+| Outside approval | Execute | An approval needed from someone outside, such as a landlord or licensed trade | same as requests |
 | Status update | Execute | One line on how it's going, with a health. Posting it sets the project's health | a record |
 | Measure | Observe | A number that shows it worked: unit, baseline, target (a goal to reach, or a limit to stay under or above), dated readings, which can be dated earlier for a result found later | Done at its target; a limit shows when it's passed |
 | Check, Incident | Observe | Something to test before calling it done, or something that broke and what fixed it | same as requests |
@@ -116,7 +119,7 @@ Earlier revisions stay readable, marked "Replaced by a later revision".
 
 **Read the proposal**, under the options (`/1NEON/o/{org}/projects/{KEY}/proposal`), shows discovery, goals, constraints and assumptions, every shared option with what's in and out, a cost table, and what each side will do. **Print or PDF** puts its ID and page number on every page. **Download Word** saves `neon1-{org}-proposal-0039-r1.docx`, and a marked-up copy uploaded to Files prompts "Is this an edited copy of Proposal 0039-r1?"
 
-**Price checks.** Estimates are checked when a revision is issued and again after 30 days. Past that, approval waits until the decision maker chooses **Ask neon1 to refresh** and neon1 issues a revision with checked prices.
+**Price checks.** Estimates are checked when a revision is issued and again after 30 days. Past that, approval waits until neon1 issues a revision with checked prices. The decision maker can choose **Ask neon1 to refresh**.
 
 **Changes of scope.** A request added after approval asks "Does this change what was approved?" (**Yes, it changes it**, **No**, or **Not sure**). One marked as a change is flagged for, and answered in, the next revision.
 
@@ -138,18 +141,18 @@ Approving also adds the option's expected purchases to Execute, and drafts a dep
 
 Only a client admin, after confirming it's them, can name or change the decision maker, under People on the Overview. If a decision maker leaves the organization, the organization's admins decide until a new one is named, and the project's activity says so.
 
-**Approval limits.** The decision maker can give a sponsor, stakeholder, or tech contact a dollar limit, set beside their name under People. That person can then initial changes and agree purchases up to that amount, and each approval shows whose limit it rests on. Options, the decision, and the handover stay with the decision maker. neon1 never holds a limit.
+**Approval limits.** The decision maker or a client admin can give a sponsor, stakeholder, or tech contact a dollar limit, set beside their name under People. That person can then initial changes and agree purchases up to that amount, and each approval shows whose limit it rests on. Options, the decision, and the handover stay with the decision maker. neon1 never holds a limit, and nobody's limit covers an amount they set.
 
 ### Changing the decision
 
-Until the handover is accepted, the decision maker can choose a different option with **Choose this instead**. The screen says **Change to 0039-r1-C?** and shows what it replaces, what was already invoiced, the hours already logged, and the deposit asked now. A reason is required, and the change is signed like an approval.
+Until any handover step is accepted, the decision maker can choose a different option with **Choose this instead**. The screen says **Change to 0039-r1-C?** and shows what it replaces, what was already invoiced, the hours already logged, and the deposit asked now. A reason is required, and the change is signed like an approval.
 
 - Nothing is billed twice. Money invoiced for the replaced decision counts toward the new one, so its deposit asks only for the difference, or nothing. An unissued deposit draft for the replaced decision is removed.
 - Hours already logged count toward the new option's hours, and its high end still caps the total.
-- If what was invoiced comes to more than the new option can cost, accepting the handover drafts a credit for the difference.
+- If what was invoiced comes to more than the new option can cost, recording or accepting the handover drafts a credit for the difference.
 - The replaced decision stays in Needs, marked "replaced by a later decision", and the new one shows **Why it changed**. Everyone following Decisions and options is told.
 - Going back to a replaced option waits until neon1 confirms it in the next revision with checked prices, then it shows **Go back to this option**.
-- Once the handover is accepted, the decision stays.
+- Once any handover step is accepted, the decision stays.
 
 ## The service agreement
 
@@ -181,8 +184,8 @@ Invoices are in Execute (`#billing`), and every issued one is also listed on Fil
 | Type | When |
 |---|---|
 | Deposit | Drafted at approval: 30% of a fixed price or of an estimate's low end, unless the option states another share. Due when issued, before the work begins |
-| Progress | Added by neon1 for a lane. On an estimate: the hours worked so far, less earlier invoices |
-| Final | Drafted when neon1 records the handover: what's left on a fixed price, or the hours worked (never past the high end) less earlier invoices |
+| Progress | Added by neon1 as work goes. On an estimate: the hours worked so far, less earlier invoices |
+| Final | Drafted when neon1 records the handover, or at acceptance if none exists: what's left on a fixed price, or the hours worked (never past the high end) less earlier invoices |
 | Purchases at cost | Reimbursement for what neon1 bought, from the receipts |
 | Care plan | The monthly fee for ongoing care |
 | Credit | Reduces an issued invoice it names |
@@ -191,24 +194,24 @@ Invoices are in Execute (`#billing`), and every issued one is also listed on Fil
 
 An invoice reads as **Draft**, **Open**, **Partly paid**, **Overdue** (past due with an undisputed balance), **Paid in full**, **Void**, or **Credit**. The business day after an invoice is due, everyone with **Agreements, invoices, and payments** notices on gets a reminder.
 
-**Disputing an invoice.** The decision maker or a client admin chooses **Dispute part of this invoice**, with the amount and why. neon1 sees it at once and answers on the invoice, with a credit, a corrected invoice, or an explanation, and marks it resolved. The undisputed amount stays due on the original date, and neon1 doesn't pause work only because an amount is genuinely disputed while it's being resolved.
+**Disputing an invoice.** The decision maker, or an admin or editor of your organization, chooses **Dispute part of this invoice**, with the amount and why. neon1 sees it at once and answers on the invoice, with a credit, a corrected invoice, or an explanation, and marks it resolved. The undisputed amount stays due on the original date, and neon1 doesn't pause work only because an amount is genuinely disputed while it's being resolved.
 
 - **Online:** **See and pay**, then **Pay**, opens Stripe Checkout, bank transfer (ACH) first and card too. 1NEON never sees card or bank details. A card payment shows as paid at once. A bank payment shows as **bank payment clearing** until the bank clears it in a few business days. Meanwhile **Pay** is gone and nothing counts it overdue, so nobody pays twice. If the bank refuses it, no money moved, and the invoice reopens with the failed payment listed and **Pay again**. Everyone with those notices on is told when a bank payment starts, clears, or fails.
 - **By check, Zelle, or wire:** neon1 records it with **Record a payment** on arrival: amount, how it arrived, date, and a check number or confirmation.
 - No surcharge for any way of paying.
 
-Issued invoices and payments are permanent. A mistake is fixed with a **credit** or by voiding with a reason (**Void invoice**), both kept on record. An invoice with payments, or one clearing, is credited rather than voided. One whose only payment failed can be voided. Every signature, issued invoice, and payment is also kept write-protected for seven years.
+Issued invoices and payments are permanent. A mistake is fixed with a **credit** or by voiding with a reason (**Void**), both kept on record. An invoice with payments, or one clearing, is credited rather than voided. One whose only payment failed can be voided. Every signature, issued invoice, and payment is also kept write-protected for seven years.
 
 ## Next step
 
-**Next step**, at the top of every project, shows the one thing to do now and who it waits on. The first that applies wins:
+**Next step**, on a project's Overview and NEON view, shows the one thing to do now and who it waits on. A closed project shows **Handed over** or **Closed**, with **Reopen** for editors. The first that applies wins:
 
 1. Client members: an invoice to pay ("Invoice INV-0039-01 is ready", **overdue**, or "didn't go through"), with **See and pay**. An invoice covered by a clearing bank payment isn't listed.
-2. neon1: invoice drafts to check (**Check invoices**), then shared options not yet in an issued revision (**Issue the proposal** or **Issue r2**).
-3. Options are shared: the approver sees "Choose an option" with **Compare options** (or that estimates are due a price check, or neon1 is preparing the proposal). Everyone else sees "Waiting on {decision maker} to choose an option", with **See options**.
+2. neon1: invoice drafts to check (**Check invoices**), records ahead of the board (**Move to {lane}**, also shown to editors in neon1's own organization), a quick fix to quote (**Quote and issue**), then shared options not yet in an issued revision (**Issue the proposal** or **Issue r2**).
+3. Options are shared (a quick fix says "Approve the quote"): the approver sees "Choose an option" with **Compare options** (or that estimates are due a price check, or neon1 is preparing the proposal). Everyone else sees "Waiting on {decision maker} to choose an option", with **See options**.
 4. Client members: "Send {n} files", with **Upload**.
-5. The approver, once every handover step is done: **Review and accept**.
-6. Anyone with open items assigned: "You have {n} open items here".
+5. The approver, once every handover step is done: **Review and accept**. Whoever may initial: a change or purchase, with **Review and approve**.
+6. Anyone with open items assigned: "Yours to do: {item}", with **Open it**. Others: "Waiting on {decision maker} to approve: {item}", with **See it**.
 7. After an option is approved at or before Decide: "Next, move the project to {next lane}" (**Move to** for neon1, and clients read that neon1 moves it).
 8. neon1 near Decide: "Add options" when none exist, "Share an option" when none is shared.
 9. Otherwise the lane's goal. neon1 reads "To finish {lane}: {done when}" with **Move to {next lane}** (not past Decide without an approval). A client reads that nothing needs them now and, in plain words, what neon1 is doing. A free account is asked to fill in the outline and request an assessment from Home.
@@ -259,7 +262,7 @@ Most start with discovery questions, the systems involved, a requirement, and me
 
 ## The Overview tab
 
-Overview shows any decision, the summary and outcome, measures with progress, a side column (health, lane and dates, the latest update with **Post an update**, which opens Updates, sensitive-data flags, people, **Archive**). **People on this project** have roles: engineer, sponsor, decision maker, tech contact, stakeholder, and observer. Roles describe work and never grant access, except that a decision maker may approve.
+Overview shows due dates, latest updates, the summary and outcome, any decision, and a **Kickoff** checklist until it's settled. Beside them are **Status** (health, target date, workflow, **Post an update**, **Status report**, and sensitive-data flags), care hours, people, measures with progress, project files, and **Archive**. **People on this project** have roles: engineer, sponsor, decision maker, tech contact, stakeholder, and observer. Roles describe work and never grant access, except that a decision maker may approve.
 
 ### Ready for Execute
 
@@ -268,7 +271,7 @@ Until a decision exists, Overview shows **Ready for Execute**: a percent, a bar,
 | Step | Counts for |
 |---|---|
 | **Outline** | 10 for each of six parts, up to 60 |
-| **Assessment** | 10, once the project was sent for assessment from Home's Next step, or an option has been proposed |
+| **Assessment** | 10, once the project was sent for assessment from Home's Next step, neon1 moved it past its first lane, or an option has been proposed |
 | **Options** | 10, once an option is proposed or approved |
 | **Decision** | 20, once an option is approved or a decision exists |
 

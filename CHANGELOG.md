@@ -5,6 +5,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 ## Unreleased
 
 ### Changed
+- The 1NEON guide, page help, FAQ, free accounts, contact, Bright, How neon1.tech works, Architecture decisions, and Neo's directives match what the products do today: Quick list, approval limits, texts, risks and outside approvals, Next step, Home cards, and how changes ship.
 - 1NEON projects (edition 2.22), page help, and the FAQ: Quick list is the fourth built-in workflow, and invoices are listed on Files.
 - Bright says what each skill level means and what a parent sees.
 - 1NEON projects: ending on written notice records the date the notice went out and waits the agreement's 14 days.

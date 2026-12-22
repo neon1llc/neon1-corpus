@@ -6,7 +6,7 @@ type: guide
 status: adopted
 updated: 2026-12-22
 created: 2026-11-15
-edition: "1.17"
+edition: "1.18"
 consumers: [knowledge, ai, portal]
 pdf: false
 audience: "Anyone with a project in mind who'd rather write it down first"
@@ -21,7 +21,7 @@ related: [product-1neon, faq-working-with-neon1, policy-terms, policy-privacy]
 
 ## How it goes
 
-1. **Sign up** with your email, your name, which describes you best, and your organization's name if you have one. A website or location is optional. A code emailed to you finishes it.
+1. **Sign up** with your email, your name, and which describes you best, plus your organization's name unless you're an individual (optional for "Something else"). A website or location is optional. Agree to the [terms](https://neon1.tech/1NEON/terms); you must be at least 18. A code emailed to you finishes it.
 2. **Outline a project.** **Next step** on Home and the project's **Overview** show six optional parts to write, with a tip for each missing one. [What to write](#what-to-write) shows what a good answer looks like.
 3. **Ask for an assessment** from **Next step**: choose one to three projects and add a required note of a sentence or two. neon1 replies by email with a likely approach and the first questions to settle. It isn't a design, a proposal, or the paid [assessment](../engagement/index.md) with costed next steps. neon1 gets it 30 minutes after your last change, so you can edit or withdraw it until then.
 4. **We talk,** if you like. Message me in the chat (the round Neo button, then **neon1**), or book a call from **Next step**. [Contact](../engagement/contact.md) has other ways and when I'm available. Options come afterward, in writing.
@@ -58,8 +58,8 @@ These are made up, for a building-supply yard.
 | | Free account | Client account |
 | --- | --- | --- |
 | Projects | 3 | No set limit |
-| Open needs and notes in a project | 50 | No set limit |
-| Files | 10 files, 25 MB each, 50 MB total | Up to 100 MB each |
+| Open items in a project | 50 | No set limit |
+| Files | 10 files, 25 MB each, 50 MB total: PDFs, pictures, text, CSV, Word, Excel, and PowerPoint | Up to 100 MB each |
 | People | You and two more editors, plus five viewers | Your whole team |
 | Signing the service agreement, approving an option, initials on a change, accepting a handover | Yes, after confirming it's you | Yes |
 | Proposals and invoices | Once we work together | Yes |
