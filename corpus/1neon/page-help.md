@@ -4,9 +4,9 @@ title: "1NEON page help: the words behind ? on every page"
 summary: "The help 1NEON shows from ? on each signed-in page: what the page is for, how to use it, its tour, and what differs on a free account."
 type: guide
 status: adopted
-updated: 2026-12-21
+updated: 2026-12-22
 created: 2026-11-10
-edition: "1.5"
+edition: "1.6"
 consumers: [portal]
 audience: "People signed in to 1NEON"
 pdf: false
@@ -242,7 +242,7 @@ Every file shared in this organization.
 ### On a free account
 
 - Choose where to file before you upload: the organization, a project, or one of its phases.
-- 10 files, 10 MB each and 50 MB in all.
+- 10 files, 25 MB each and 50 MB in all.
 - Whoever uploaded a file, or an admin, can delete it.
 
 ## Settings
