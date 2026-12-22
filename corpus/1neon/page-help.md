@@ -221,7 +221,7 @@ Who's in this organization, and what each person can do.
 
 ### On a free account
 
-- You can invite up to two more people, as editors or viewers.
+- You can invite up to two more editors and up to five viewers.
 
 ## Files
 
