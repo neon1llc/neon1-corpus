@@ -311,7 +311,7 @@
     {
       "repo": "neon1-1NEON",
       "path": "apps/web/src/help/faqs.md",
-      "sentence": "It goes to me 30 minutes after your last change, so you can **Edit** or **Withdraw** it until then.",
+      "sentence": "neon1 gets it 30 minutes after your last change, so you can **Edit** or **Withdraw** it until then.",
       "corpusFile": "faq-1neon-help.md",
       "reason": "Existing public FAQ copy; render or generate it from the current corpus FAQ, as listed in REPORT.md."
     },
