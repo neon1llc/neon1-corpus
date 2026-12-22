@@ -9,7 +9,7 @@ origin: "neon1-aws-core, neon1-site, neon1-1NEON, neon1-chat, and neon1-corpus"
 status: adopted
 updated: 2026-12-22
 created: 2026-11-11
-edition: "1.15"
+edition: "1.16"
 repo_rows:
   - "tools | 3 | refmark | refmark | MIT | Flags changed sources your documents cite, for review."
   - "site | 1 | neon1-aws-core | neon1-aws-core | FSL-1.1 code, CC BY-ND 4.0 text | Terraform for neon1.tech on AWS."
@@ -291,7 +291,7 @@ flowchart LR
 | **Bug reports** | The report is emailed to neon1. Screenshots are kept, private, in the documents bucket. | Screenshots 90 days. |
 | **Neo** | No question or answer text. A one-way fingerprint of each question to spot repeats, and visitor counts by one-way code. Logs hold timing, length, and errors. Bedrock logging is off. | Fingerprints ten minutes. Logs two weeks. |
 | **1NEON projects** | Accounts, projects, decisions, comments, and activity in DynamoDB, and files in the documents bucket, each organization kept separate. | Deleted when an organization asks, after an archive of up to 30 days. Signed and billed records stay seven years. Database backups roll off after 35 days, earlier file copies after 90. |
-| **Trin** | No question or answer text. Embeddings of each organization's project text, kept in that organization's partition, to find what fits a question. Logs hold counts, timing, and cost. | Embeddings up to 120 days, and deleted with the organization. |
+| **Trin** | No question or answer text. Embeddings of each organization's project text, kept in that organization's partition, to find what fits a question, and of the public 1NEON guide and FAQ, kept once for everyone. Logs hold counts, timing, and cost. | Embeddings up to 120 days, and deleted with the organization. |
 | **1NEON records** | A copy of every signature, issued invoice, and payment under S3 Object Lock, kept for seven years as a business practice. | Write-protected for seven years. |
 | **1NEON system records** | The audit log of sign-ins and changes, and email and text delivery records. | Audit log up to three years, delivery records 30 days, API logs 90 days. |
 
@@ -416,14 +416,14 @@ sequenceDiagram
 The website, the Knowledge Center, 1NEON's guide, and Neo all read from neon1-corpus, a repository of Markdown documents. Each tagged release publishes a bundle for each reader, so one correction reaches all of them.
 
 ```mermaid
-%% alt: Flowchart of the corpus. Markdown documents in neon1-corpus are checked by a linter for front matter, links, and anything private. A tagged release exports a bundle for each reader. The site bundle feeds the case studies and questions on neon1.tech. The knowledge bundle feeds the Knowledge Center and its PDFs. The chat bundle feeds Neo, refreshed weekly. The portal bundle feeds the 1NEON guide used by Neo inside 1NEON.
+%% alt: Flowchart of the corpus. Markdown documents in neon1-corpus are checked by a linter for front matter, links, and anything private. A tagged release exports a bundle for each reader. The site bundle feeds the case studies and questions on neon1.tech. The knowledge bundle feeds the Knowledge Center and its PDFs. The chat bundle feeds Neo, refreshed weekly. The portal bundle feeds the 1NEON guide that Trin searches inside 1NEON.
 flowchart TB
   md["neon1-corpus<br/>Markdown documents"]:::source --> lint["Lint checks<br/>front matter, links,<br/>nothing private"]:::check
   lint --> tag["Tagged release<br/>vX.Y.Z"]:::step
   tag -->|site bundle| site["neon1.tech<br/>case studies,<br/>questions"]:::reader
   tag -->|knowledge bundle| kc["Knowledge Center<br/>pages and PDFs"]:::reader
   tag -->|chat bundle| neo["Neo<br/>refreshed weekly"]:::reader
-  tag -->|portal bundle| guide["1NEON guide<br/>for Neo<br/>in the portal"]:::reader
+  tag -->|portal bundle| guide["1NEON guide<br/>for Trin<br/>in the portal"]:::reader
 
   classDef source fill:#e8f5ea,stroke:#3b8f4a,color:#123d1b
   classDef check fill:#fff8e6,stroke:#d9b44a,color:#3d2f05
