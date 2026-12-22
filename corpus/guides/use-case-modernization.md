@@ -4,9 +4,9 @@ title: "Modernization"
 summary: "Greenfield, migrate, retrofit, upgrade, or repair: from a full redesign to a targeted fix, one approach or several."
 type: guide
 status: adopted
-updated: 2026-12-09
+updated: 2026-12-22
 created: 2025-09-10
-edition: "1.1"
+edition: "1.2"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 audience: "Businesses and organizations running systems that are aging, fragile, costly, or hard to change"
@@ -61,6 +61,6 @@ From most to least involved. Most projects use one, and some combine several.
 
 ## Keep what works
 
-I change only what earns the change. Data, behavior, and integrations that work stay as they are, and every step has a way back. You keep your systems, data, accounts, and the records of what changed.
+Only what earns the change is changed. Data, behavior, and integrations that work stay as they are, and every step has a way back. You keep your systems, data, accounts, and the records of what changed.
 
 [Book a call](../engagement/contact.md) with the system, its age, and what's going wrong.

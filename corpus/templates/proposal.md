@@ -4,12 +4,12 @@ title: Proposal
 summary: "The proposal neon1 sends after discovery: your problem, the result, options with what's in and out and honest hours, who does what, price, and acceptance."
 type: template
 status: adopted
-updated: 2026-11-27
+updated: 2026-12-22
 created: 2025-09-26
 consumers: [knowledge, ai]
 pdf: true
 featured: true
-edition: "2.1"
+edition: "2.2"
 origin: "neon1's November 2026 planning notes, working templates, and past proposals (structure only)"
 related: [examples-proposal-options, examples-proposal, policy-service-agreement, forms-change-request, forms-discovery, templates-decision-review]
 ---
@@ -40,7 +40,7 @@ ____
 
 **Today:** ____ **Target:** ____ **How it's measured:** ____
 
-I note today's number before the work starts and measure it the same way at handover.
+neon1 notes today's number before the work starts and measures it the same way at handover.
 
 ## Included
 
@@ -76,15 +76,15 @@ I note today's number before the work starts and measure it the same way at hand
 
 ## What each of us will do
 
-| You will | I will |
+| You will | neon1 will |
 |---|---|
-| Decide through ____, and answer questions within ____ business days | Say when I'm working and what I'll do, and answer in my working hours (Monday to Thursday 6pm to 9pm, Friday 6pm to 8pm, and weekends 8am to 8pm, Eastern time), usually within a day |
+| Decide through ____, and answer questions within ____ business days | Say when it's working and what it will do, and answer in its working hours (Monday to Thursday 6pm to 9pm, Friday 6pm to 8pm, and weekends 8am to 8pm, Eastern time), usually within a day |
 | Give access to ____, in your own accounts | Use only that access, keep it confidential, and remove it at handover |
 | Provide safe sample data, or approve real data under the agreed safeguards | Keep what you send in this project only, and use it only for this work |
 | Make time for testing and training: ____ | Test against the acceptance checks, show you the result, and train your team |
 | Pay outside costs directly, in your name | Leave a runbook and every login in your name |
 
-If something outside either of our control holds the work up, I'll pause the timeline, tell you the same day, and give you a new date.
+If something outside your control and neon1's holds the work up, neon1 will pause the timeline, tell you the same day, and give you a new date.
 
 ## Schedule
 

@@ -8,9 +8,9 @@ pdf: false
 stage: "public, first release"
 origin: "neon1-site src/app/public/index.html#products"
 status: adopted
-updated: 2026-12-09
+updated: 2026-12-22
 created: 2026-11-12
-edition: "1.8"
+edition: "1.9"
 related: [product-phish-out-of-water, product-ready-secure-go, services]
 row_group: guides
 row_order: 2
@@ -37,4 +37,4 @@ Only a licensed CPA firm can issue a SOC 2 report. It doesn't yet cover the Proc
 
 ## Next step
 
-For help applying it, see my [security readiness](../guides/use-case-security-readiness.md) work, or [contact me](../engagement/contact.md).
+For help applying it, see neon1's [security readiness](../guides/use-case-security-readiness.md) work, or [contact neon1](../engagement/contact.md).

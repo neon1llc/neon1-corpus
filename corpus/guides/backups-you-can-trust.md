@@ -4,9 +4,9 @@ title: "Backups you can trust"
 summary: "How a small office or household checks that its backups would restore what it needs."
 type: guide
 status: adopted
-updated: 2026-11-20
+updated: 2026-12-22
 created: 2025-09-10
-edition: "1.5"
+edition: "1.6"
 landing_read: 3
 consumers: [chat, knowledge, ai]
 pdf: true
@@ -61,7 +61,7 @@ Write down anything confusing or slow.
 - Keep the instructions somewhere you can reach if your main computer fails.
 - Make sure more than one person knows how to get the data back.
 
-A backup review is one of the smallest projects I take on.
+A backup review is one of the smallest projects neon1 takes on.
 
 ## Sources
 

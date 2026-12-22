@@ -1,12 +1,12 @@
 ---
 id: guides-use-case-workflows
 title: "Workflow automation"
-summary: "Integrating business systems, automating processes, and building the software in between: when it's worth it, what I deliver, how I pick the tool."
+summary: "Integrating business systems, automating processes, and building the software in between: when it's worth it, what you get, how the tool is picked."
 type: guide
 status: adopted
-updated: 2026-12-09
+updated: 2026-12-22
 created: 2025-09-10
-edition: "2.5"
+edition: "2.6"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 audience: "Businesses and organizations whose systems need to work together, and the people who run them"
@@ -21,7 +21,7 @@ card_when:
   - "Documents arrive in volume and need extraction with human review."
 card_facts:
   - "You get: An integration map, data ownership rules, a working implementation in your accounts, tests including failure cases, monitoring, and a runbook for each integration."
-  - "The lightest tool that works: A native integration or a platform such as n8n, Zapier, or Make, when it covers the need, and I set it up. A documented manual step, when volume is low. Custom code for the rest. Your systems of record stay in place, and your accounts and data stay yours."
+  - "The lightest tool that works: A native integration or a platform such as n8n, Zapier, or Make, when it covers the need, set up for you. A documented manual step, when volume is low. Custom code for the rest. Your systems of record stay in place, and your accounts and data stay yours."
 card_related: "[Patient intake portal](/#case-dermatology) and [operations integration and monitoring](/#case-business)."
 card_cta: "Discuss a workflow project"
 ---
@@ -37,7 +37,7 @@ card_cta: "Discuss a workflow project"
 - Documents arrive in volume and need structured extraction with human review.
 - A customer-facing or internal application is needed beside the existing stack.
 
-## What I do
+## What neon1 does
 
 - **Integration.** APIs, webhooks, and event-driven sync between CRM, ERP, point-of-sale, accounting, scheduling, and document systems, with identifiers mapped and a clear source of truth for each record.
 - **Exception handling.** Retries, idempotency, reconciliation reports, and a queue for anything that needs a person, so failures are visible rather than silent.
@@ -61,10 +61,10 @@ card_cta: "Discuss a workflow project"
 
 ## The lightest tool that works
 
-I start with what you already own, then choose the lightest tool that covers the need:
+The work starts with what you already own, then takes the lightest tool that covers the need:
 
 - **Native integration or marketplace app.**
-- **Integration platform,** such as n8n, Zapier, or Make, which I recommend and can set up.
+- **Integration platform,** such as n8n, Zapier, or Make, which neon1 recommends and can set up.
 - **A documented manual step,** where volume is low and it costs less than software.
 - **Custom code** for the rest.
 

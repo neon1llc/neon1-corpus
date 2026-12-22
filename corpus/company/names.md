@@ -9,7 +9,7 @@ origin: "neon1-site src/app/public/index.html#why"
 status: adopted
 updated: 2026-12-22
 created: 2025-09-07
-edition: "1.6"
+edition: "1.7"
 ---
 
 # The names
@@ -20,7 +20,7 @@ The name nods to Neo from *The Matrix*, who brought peace between man and machin
 
 ## "1 is glad to be of service."
 
-The slogan nods to Robin Williams' Andrew from *Bicentennial Man*, a machine who spends two centuries being of service while searching for his humanity. The 1 is me, Pradeep, neon1's sole owner.
+The slogan nods to Robin Williams' Andrew from *Bicentennial Man*, a machine who spends two centuries being of service while searching for his humanity. The 1 is Pradeep, neon1's sole owner.
 
 ## The legal names
 
