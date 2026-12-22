@@ -6,7 +6,7 @@ type: faq
 status: adopted
 updated: 2026-12-22
 created: 2026-11-07
-edition: "2.41"
+edition: "2.42"
 consumers: [site, chat, knowledge, ai, portal]
 pdf: false
 published: "https://neon1.tech/1NEON/"
@@ -190,7 +190,7 @@ You can still sign in with an emailed code. The second step is only for admin ac
 Your email is how 1NEON knows you, so you can't change it on your profile. Ask an admin to invite the new address and deactivate the old one, or email [hello@neon1.tech](mailto:hello@neon1.tech). Earlier work stays under the old address.
 
 ### My account says it's suspended.
-You can still sign in, read everything, and change your profile. Nothing is deleted. Press Ask to recommission on the banner and say why. An admin can ask for the whole organization or a colleague. A client organization with no sign-in or change for 60 days is suspended too, after reminders by email.
+You can still sign in, read everything, and change your profile. Nothing is deleted. Press Ask to recommission on the banner and say why. An admin can ask for the whole organization or a colleague. A client organization with no sign-in or change for 60 days is suspended too, after reminders by email at 30, 45, and 53 days. So is someone the chat has muted automatically three times in 30 days. The [terms of use](../policies/terms.md) say the same.
 
 ### Who do I ask for access?
 An admin of your organization. If you don't know who that is, email [hello@neon1.tech](mailto:hello@neon1.tech). An admin can remove neon1's access once every project is closed.
