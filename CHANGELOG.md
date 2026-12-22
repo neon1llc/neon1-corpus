@@ -7,6 +7,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 ### Changed
 
 - Less first person across 60 documents: "you" first, neon1 as the actor, and "I" only in About, the founding story, blog posts, and case-study role lines. "How I price my work" is now "How neon1 prices its work", "How I work with AI" is "How neon1 uses AI", "Where I learn from" is "Where neon1 learns from", and "Open-source tools on my shortlist" is "on neon1's shortlist". Addresses are unchanged. The writing standard states the rule. The service agreement, privacy policy, terms, and cookie notice keep their wording for legal review.
+- 1NEON pages and page help, the FAQ, and How neon1 uses AI: adding AI credit is on your 1NEON profile, under **AI credit**, by bank or card at cost, the same prices as Bright.
 - Privacy policy (edition 6.4) and Bright (1.4): AI drafts about a teen stay off until the teen or a guardian turns them on.
 - Terms of use (edition 1.15): a Bright section, drafted for legal review: who can use it, teens, AI credit, and refunds.
 - Service agreement (2.6, unreleased), FAQ (2.43), page help (1.12), and projects (2.28): a quick fix's charge at issue is capped at the quote plus what was approved in writing, and tax.
