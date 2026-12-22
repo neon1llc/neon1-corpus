@@ -30,7 +30,7 @@ Every setup is different, so I price each piece of work on its own, in writing, 
 
 ## Quick fixes
 
-A fix of a few hours gets one quote instead of a proposal: a capped estimate or a fixed price. Nothing is paid up front. You save a card or bank account when you approve it, and the price is charged once you accept the fix.
+A fix of a few hours gets one quote instead of a proposal: a capped estimate or a fixed price. Nothing is paid up front. You save a card or bank account when you approve it. Accepting the fix holds the price on the card, and the final invoice is charged once I've reviewed it.
 
 ## What moves a price
 
