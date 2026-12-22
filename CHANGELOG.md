@@ -6,6 +6,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- 1NEON pages and page help, the FAQ, and How I work with AI: adding AI credit is on your 1NEON profile, under **AI credit**, by bank or card at cost, the same prices as Bright.
 - Privacy policy (edition 6.4) and Bright (1.4): AI drafts about a teen stay off until the teen or a guardian turns them on.
 - Terms of use (edition 1.15): a Bright section, drafted for legal review: who can use it, teens, AI credit, and refunds.
 - Service agreement (2.6, unreleased), FAQ (2.43), page help (1.12), and projects (2.28): a quick fix's charge at issue is capped at the quote plus what was approved in writing, and tax.
