@@ -25,7 +25,7 @@ Most attacks on small offices are not clever. They use a reused password, an unp
 
 | # | Step | Why it matters | How |
 |---|---|---|---|
-| 1 | Turn on a second sign-in step for email, admin, banking, and remote access | Stolen passwords are one of the most common ways in | [Turning on MFA in a small office](../blog/mfa-in-a-small-office.md) |
+| 1 | Turn on a second sign-in step for email, admin, banking, and remote access | Stolen passwords are one of the most common ways in | [Turning on MFA in a small office](https://neon1.tech/blog/mfa-in-a-small-office/) |
 | 2 | Give everyone a password manager and their own account | Shared and reused passwords spread one leak everywhere | [A password manager for your family](password-manager-for-family.md) works the same way for a team |
 | 3 | Back up, keep one copy offline, and test a restore | Ransomware and mistakes are survivable only with a working copy | [Backups you can trust](backups-you-can-trust.md) |
 | 4 | Turn on automatic updates for computers, phones, browsers, and the router | Many attacks use flaws that already have a fix | Each device's settings, then check monthly |
