@@ -7,9 +7,9 @@ consumers: [site, chat, knowledge, ai, portal]
 pdf: true
 origin: "neon1-site src/app/public/index.html#faq"
 status: adopted
-updated: 2026-12-21
+updated: 2026-12-22
 created: 2026-11-07
-edition: "1.36"
+edition: "1.37"
 home:
   - "Can I start without a call?"
   - "How do you treat our data and accounts?"
@@ -46,7 +46,7 @@ No. Security here rests on what stays secret: keys, passwords, sign-in codes, an
 
 ## Do you use AI?
 
-Yes. It helps me research, polish my writing, review, and build faster, and I direct it. I make the decisions, approve every release, and answer for the result. [How I work with AI](../policies/ai-use.md) has the detail.
+Yes. It helps me research, polish my writing, review, and build faster, and I direct it. I make the decisions, approve every release, and answer for the result. Where Bright's AI tools write something for you, you get a small free amount each month, and past it you pay what it costs me, nothing more. [How I work with AI](../policies/ai-use.md) has the detail.
 
 ## What if something urgent comes up?
 
