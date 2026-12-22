@@ -174,7 +174,7 @@ Accepting a handover can carry a few words about the work. neon1 quotes them, wi
 
 ## Invoices and paying
 
-Invoices are in Execute (`#billing`). neon1 makes them, and the client sees them only once issued.
+Invoices are in Execute (`#billing`), and every issued one is also listed on Files. neon1 makes them, and the client sees them only once issued.
 
 | Type | When |
 |---|---|
