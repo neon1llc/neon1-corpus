@@ -6,9 +6,9 @@ type: guide
 status: adopted
 updated: 2026-12-22
 created: 2026-11-10
-edition: "2.25"
+edition: "2.26"
 consumers: [portal, ai]
-audience: "People signed in to 1NEON, and Neo inside it"
+audience: "People signed in to 1NEON, and Trin inside it"
 pdf: false
 order: 2
 origin: "neon1-1NEON packages/domain (model, defaults, access, proposal, billing, agreement) and apps/api/src/routes (projects, items, billing)"
@@ -125,7 +125,7 @@ Earlier revisions stay readable, marked "Replaced by a later revision".
 
 ## Approving and signing
 
-**Approve this option** is offered only to the project's named **decision maker** (or several, any of whom may approve), or if nobody is named, an **admin of the client organization**. It's never offered to neon1, except in neon1's own organization (N1-0001), where neon1 is the client. Neo never approves for anyone. It points to **Approve this option**.
+**Approve this option** is offered only to the project's named **decision maker** (or several, any of whom may approve), or if nobody is named, an **admin of the client organization**. It's never offered to neon1, except in neon1's own organization (N1-0001), where neon1 is the client. Trin never approves for anyone. It points to **Approve this option**.
 
 Approving needs all of these, and 1NEON says which is missing:
 

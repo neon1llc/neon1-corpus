@@ -6,9 +6,9 @@ type: guide
 status: adopted
 updated: 2026-12-22
 created: 2026-11-10
-edition: "1.23"
+edition: "1.24"
 consumers: [portal, ai]
-audience: "People signed in to 1NEON, and Neo inside it"
+audience: "People signed in to 1NEON, and Trin inside it"
 pdf: false
 order: 4
 origin: "neon1-1NEON apps/api/src (auth, factors, me, notifications) and apps/web/src/pages/Me.tsx"

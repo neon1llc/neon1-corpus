@@ -6,9 +6,9 @@ type: guide
 status: adopted
 updated: 2026-12-22
 created: 2026-11-10
-edition: "1.20"
+edition: "1.21"
 consumers: [portal, ai]
-audience: "People signed in to 1NEON, and Neo inside it"
+audience: "People signed in to 1NEON, and Trin inside it"
 pdf: false
 order: 1
 origin: "neon1-1NEON apps/web/src (routes, Shell, Help, Palette) and packages/domain"
@@ -50,8 +50,8 @@ Items are shown by title. Their IDs only appear in links (`#item-…`).
 - **Search** (the button, Ctrl K or ⌘K) finds pages, projects, work, people, and files, and starts common actions.
 - **?** (top right) opens help for the page in view, with **Tour this page** (a spotlight tour, where the page has one) and **Full tour**.
 - **The bell** glows when something new happened in the organization and lists what changed and who did it.
-- **Neo** sits at the bottom right. It answers questions from neon1's public pages and links to them. It can't see your organization's work or change anything.
-- **Trin**, the project assistant, is a tab in the same window inside an organization that has it. It answers questions about that organization's projects, items, and pages, leans on the project in view, and links to where it found each answer. It can't change anything. Neo and Trin are marked AI in the window, so the neon1 tab is the one a person answers. Each person can ask it 40 questions a day, paid from their AI credit.
+- **Neo** sits at the bottom right, the same everywhere. It answers about neon1 from neon1's public pages and links to them. It can't see your organization's work or change anything.
+- **Trin**, the project assistant, is a tab in the same window inside an organization that has it, and the one to ask while you work in 1NEON. It answers questions about that organization's projects, items, and pages, and how to do things in 1NEON from this guide and the FAQ. It leans on the project in view, and links to where it found each answer. It can't change anything. Neo and Trin are marked AI in the window, so the neon1 tab is the one a person answers. Each person can ask it 40 questions a day, paid from their AI credit.
 
 Themes: Sentinel (**Providence** light, the default, and **Desert of the real** dark) and Matrix (**Awake** light and **Plugged** dark). The menu switches each way.
 
