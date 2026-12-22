@@ -4,7 +4,7 @@ title: Privacy and data policy
 summary: "What neon1 collects on neon1.tech, in Neo, in the 1NEON portal, and in client work, where it goes, how long it's kept, and what you can do about it."
 type: policy
 status: adopted
-updated: 2026-12-21
+updated: 2026-12-22
 created: 2026-11-06
 edition: "5.3"
 consumers: [site, knowledge, ai]
@@ -16,7 +16,7 @@ related: [policy-cookies, policy-ai-use, policy-terms, policy-service-agreement,
 
 # Privacy and data policy
 
-This edition adds that neon1.tech can count visits to its public pages, only if you accept, that texts now say what happened and where, and that a deletion or reset is archived for up to 30 days first.
+This edition adds that neon1.tech counts visits to its public pages unless you turn it off, that texts now say what happened and where, and that a deletion or reset is archived for up to 30 days first.
 
 neon1 LLC ("neon1", "I", "me") runs the website neon1.tech, Neo (the assistant on the website), and the 1NEON client portal at neon1.tech/1NEON, and does technology work for clients. This policy covers all of them. The [cookie and browser storage notice](https://neon1.tech/1NEON/cookies) is part of it. [How neon1 is built](https://neon1.tech/knowledge/company/architecture/) describes the systems.
 
@@ -24,7 +24,7 @@ neon1 LLC ("neon1", "I", "me") runs the website neon1.tech, Neo (the assistant o
 
 ### The website
 
-neon1.tech has no accounts. It counts visits to public pages only if you accept, as the [cookie and browser storage notice](https://neon1.tech/1NEON/cookies) describes. The servers that deliver it (Amazon CloudFront) handle your IP address and browser details to send you the pages, and Amazon may keep them briefly for security and operations. I don't turn on access logs for the website. Your browser saves the rain display settings you pick, on your device only.
+neon1.tech has no accounts. It counts visits to public pages unless you turn it off or your browser sends Global Privacy Control, as the [cookie and browser storage notice](https://neon1.tech/1NEON/cookies) describes. The servers that deliver it (Amazon CloudFront) handle your IP address and browser details to send you the pages, and Amazon may keep them briefly for security and operations. I don't turn on access logs for the website. Your browser saves the rain display settings you pick, on your device only.
 
 ### The contact form and email
 
@@ -188,7 +188,7 @@ Your organization's administrator controls who can access its workspace. If a re
 
 ## Cookies and browser storage
 
-The website sets a cookie only if you accept visit counts. The portal uses only the cookies it needs to sign you in, so it shows no consent banner. The [cookie and browser storage notice](https://neon1.tech/1NEON/cookies) lists each one and how long it lasts. Any other optional cookie or storage will ask for your consent first.
+The website sets one cookie for visit counts, unless you turn them off. The portal uses only the cookies it needs to sign you in, so it shows no consent banner. The [cookie and browser storage notice](https://neon1.tech/1NEON/cookies) lists each one and how long it lasts. Any other optional cookie or storage will ask for your consent first.
 
 ## Children
 
