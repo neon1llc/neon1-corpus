@@ -74,7 +74,7 @@ The bell glows when something new happens. Each person chooses per group on the 
 
 | Group | What counts | Email by default |
 |---|---|---|
-| Files, People and access, Decisions and options, Agreements, invoices, and payments, Workflow and lanes, Project messages, Assigned to you | Uploads and removals, invites and access changes, options proposed or approved, agreements, invoices, and payments, projects created or moved or trashed, messages in a project's Updates, work someone assigns you (only you hear of it) | Yes |
+| Files, People and access, Decisions and options, Agreements, invoices, and payments, Workflow and lanes, Project messages, Assigned to you, Work due | Uploads and removals, invites and access changes, options proposed or approved, agreements, invoices, and payments, projects created or moved or trashed, messages in a project's Updates, work someone assigns you (only you hear of it), and one email a business day listing your work overdue or due by the next business day |  Yes |
 | Comments, Updates and items, Sign-ins and file opens | Comments, status updates and other items, someone signing in or opening a file | No |
 
 The service agreement's written notices always come by email. A free account also gets **Outline tips** by email, about 3 and 7 days after the last change.
