@@ -4,9 +4,9 @@ title: 1NEON help
 summary: Short answers about using the 1NEON client portal.
 type: faq
 status: adopted
-updated: 2026-12-21
+updated: 2026-12-22
 created: 2026-11-07
-edition: "2.29"
+edition: "2.30"
 consumers: [site, chat, knowledge, ai, portal]
 pdf: false
 published: "https://neon1.tech/1NEON/"
@@ -154,7 +154,7 @@ It keeps one file for the page, named for it. Save again and the same file is up
 Every file is virus-checked before anyone can download it and stays private to your organization.
 
 ### What can I upload?
-A free account holds up to 10 files, 10 MB each and 50 MB in all. A client account takes any file up to 100 MB. What not to upload is in the [terms of use](../policies/terms.md).
+A free account holds up to 10 files, 25 MB each and 50 MB in all. A client account takes any file up to 100 MB. What not to upload is in the [terms of use](../policies/terms.md).
 
 ## People and access
 

@@ -4,9 +4,9 @@ title: "How 1NEON accounts work"
 summary: "Start before we talk: make a 1NEON account, outline up to three projects, then ask for an assessment. The 30-minute call is the other way in."
 type: guide
 status: adopted
-updated: 2026-12-09
+updated: 2026-12-22
 created: 2026-11-15
-edition: "1.15"
+edition: "1.16"
 consumers: [knowledge, ai, portal]
 pdf: false
 audience: "Anyone with a project in mind who'd rather write it down first"
@@ -59,7 +59,7 @@ These are made up, for a building-supply yard.
 | --- | --- | --- |
 | Projects | 3 | No set limit |
 | Open needs and notes in a project | 50 | No set limit |
-| Files | 10 files, 10 MB each, 50 MB total | Up to 100 MB each |
+| Files | 10 files, 25 MB each, 50 MB total | Up to 100 MB each |
 | People | You and two more, as editors or viewers | Your whole team |
 | Proposals, approvals, and invoices | Once we work together | Yes |
 | Message me in the chat | Yes | Yes |

@@ -4,9 +4,9 @@ title: "1NEON guide: sign-in, confirming it's you, notifications, and texts"
 summary: "How people get into 1NEON, why admin actions ask to confirm it's you, the three second steps, notifications, texts, and what to do when something is lost."
 type: guide
 status: adopted
-updated: 2026-12-21
+updated: 2026-12-22
 created: 2026-11-10
-edition: "1.21"
+edition: "1.22"
 consumers: [portal, ai]
 audience: "People signed in to 1NEON, and Neo inside it"
 pdf: false
@@ -31,7 +31,7 @@ A free account holds:
 
 - Up to 3 projects.
 - 50 open items in a project (finished ones don't count).
-- 10 files, 10 MB each, 50 MB in all.
+- 10 files, 25 MB each, 50 MB in all.
 - You and up to two more people, as editors or viewers.
 
 It has no approvals, proposals, billing, or Neo until neon1 converts it to a client account. A client account takes any file up to 100 MB. The assessment, the call, and deletion timing are in [How 1NEON accounts work](../guides/free-accounts.md). **Keep it 30 more days** (once) and **Download a copy** are on Home's **Your account**.
