@@ -6,7 +6,7 @@ type: page
 status: adopted
 updated: 2026-12-22
 created: 2026-11-11
-edition: "1.25"
+edition: "1.27"
 consumers: [ai]
 pdf: true
 audience: "Anyone curious how the site is put together, from clients to engineers"
@@ -30,7 +30,7 @@ The code is public in neon1's [GitHub repositories](https://github.com/neon1llc)
 
 One long page of sections:
 
-1. **Landing.** The default Sentinel look says who neon1 is for, with "Describe what you need" and email, booking, and portal links. The optional Matrix look is the neon1 wordmark over the rain, with "1 is glad to be of service." A switch in the bar and in the footer changes the look.
+1. **Landing.** The default Sentinel look says who neon1 is for, with "Describe what you need" and email, booking, and portal links. The optional Matrix look is the neon1 wordmark over the rain, with "1 is glad to be of service." A switch in the bar changes the look, and Settings in the footer sets theme, light or dark, size, and motion.
 2. **Services.** Seven services, each with when it's worth calling and its details, then "Start wherever you are."
 3. **Craft.** Client case study cards with my role, the problem, the work, and the results, a client's own words on one of them, and links to the smaller work.
 4. **Products.** 1NEON's screens from a made-up client, then neon1's public tools, guides, and repositories, each with its version and license. Only the MIT, Apache-2.0, and CC BY-SA ones are open source. The rest are source-available under FSL-1.1, with text under CC BY-ND.
@@ -92,8 +92,8 @@ Neo is the button at the bottom right of neon1.tech and 1NEON. When you ask some
 - **Limits.** Six questions a minute and 15 an hour per visitor, and 60 a day for the whole site, after which Neo says to try again tomorrow. Going over earns a cooldown that grows with each strike in a day: 2 minutes, 10, an hour, then a day. Repeating a question three times in ten minutes, or pushing Neo off topic, also counts. Visitors are counted by a salted hash of their network address, and entries expire by themselves.
 - **Privacy.** The conversation lives only in the open page, and the function never logs it. Amazon says Bedrock doesn't train on it, and that some models may keep it for abuse detection.
 - **Staying current.** Every Monday, Neo's repository rebuilds its copy of the corpus and, if anything changed, offers the update for my review. Neo can trail a release by up to a week.
-- **Inside 1NEON.** Signed in, it's the same Neo, answering from the same public documents, next to a tab for messaging neon1.
-- **Trin.** Inside an organization, a second tab holds Trin, the project assistant. It searches that organization's projects, items, and pages, mixing word matches with embeddings kept per organization for up to 120 days, and sends the best ten pieces with the question to the same model. Projects flagged for personal, health, or payment data are left out. Answers cite where each fact came from. Each person gets 40 questions a day, and a monthly cap bounds the cost, with smaller caps for free accounts so they never use up what clients rely on.
+- **Inside 1NEON.** Signed in, it's the same Neo, answering from the same public documents, next to tabs for Trin and for messaging neon1.
+- **Trin.** Inside an organization, a second tab holds Trin, the project assistant. It searches that organization's projects, items, and pages, mixing word matches with embeddings kept per organization for up to 120 days, and sends the best ten pieces with the question to the same model. The 1NEON guide and FAQ are searched the same way, up to three of the ten, with embeddings made once for everyone, so Trin also answers how to do things in 1NEON. Projects flagged for personal, health, or payment data are left out. Answers cite where each fact came from. Each person gets 40 questions a day. Each question holds its worst-case cost on the account's AI credit, the ledger Bright uses, and is charged what it really used, free $0.75 a month first, then added credit. All free use is capped together, so it never uses up what clients rely on.
 
 ## The 1NEON portal
 
@@ -130,4 +130,4 @@ It all runs in one AWS account in us-east-1, sized to what it serves today and s
 
 ## One source for the words
 
-neon1-corpus holds neon1's public words as Markdown, checked by a linter for headers, links, and anything that looks private. Each tagged release exports a bundle per reader: **site**, **blog**, **knowledge**, **chat** (for Neo), and **portal** (for Neo inside 1NEON). The site rebuilds within about 15 minutes of a new release, and Neo's refresh runs every Monday.
+neon1-corpus holds neon1's public words as Markdown, checked by a linter for headers, links, and anything that looks private. Each tagged release exports a bundle per reader: **site**, **blog**, **knowledge**, **chat** (for Neo), and **portal** (for Trin inside 1NEON). The site rebuilds within about 15 minutes of a new release, and Neo's refresh runs every Monday.

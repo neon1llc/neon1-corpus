@@ -6,7 +6,7 @@ type: policy
 status: adopted
 updated: 2026-12-22
 created: 2026-11-06
-edition: "5.4"
+edition: "6.2"
 consumers: [site, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/1NEON/privacy"
@@ -16,7 +16,7 @@ related: [policy-cookies, policy-ai-use, policy-terms, policy-service-agreement,
 
 # Privacy and data policy
 
-This edition adds that neon1.tech counts visits to its public pages unless you turn it off, that texts now say what happened and where, and that a deletion or reset is archived for up to 30 days first.
+This edition names saved cards and bank accounts, and the provider that carries Bright's live sessions. The edition before it added [Bright](#bright), neon1's place to learn and be tutored: who can use it, how children's and teens' information is handled, who sees what, when consent withdrawn means erasure, and how long an inactive account is kept. An earlier edition added that neon1.tech counts visits to its public pages unless you turn it off, that texts say what happened and where, and that a deletion or reset is archived for up to 30 days first.
 
 neon1 LLC ("neon1", "I", "me") runs the website neon1.tech, Neo (the assistant on the website), and the 1NEON client portal at neon1.tech/1NEON, and does technology work for clients. This policy covers all of them. The [cookie and browser storage notice](https://neon1.tech/1NEON/cookies) is part of it. [How neon1 is built](https://neon1.tech/knowledge/company/architecture/) describes the systems.
 
@@ -57,17 +57,15 @@ The portal is available to people invited by me or by an administrator of their 
 - **Authenticator app key:** if you set up an authenticator app, the portal creates the app's secret key and keeps it, encrypted, so it can check your 6-digit codes. Only the portal's server reads it, you see it once during setup, and it's deleted when you remove the app. 
 - **Project content:** what you and your colleagues add, such as requirements, decisions, tasks, metrics, comments, and files. Every uploaded file is scanned for malware (Amazon GuardDuty) before anyone can download it, and a file that fails the scan is blocked.
 - **Signatures:** when you sign the service agreement (with your case-study and naming choices, and any later change to them), approve an option, or accept a handover (including any words you leave about the work and whether I may quote them), the portal records your name, email address, the time, your IP address and browser, and a fingerprint of exactly what you signed, so either of us can later show what was agreed.
-- **Invoices and payments:** invoices name your organization and the person they're billed to. When you pay online, you enter your card or bank details on Stripe's own payment page. I never see or store them. Stripe receives the amount, the invoice number, a short description naming your organization and project, and your email address, and tells the portal whether the payment succeeded. Payments by check or transfer are recorded by hand.
+- **Invoices and payments:** invoices name your organization and the person they're billed to. When you pay online, you enter your card or bank details on Stripe's own payment page. I never see or store them. An admin can save a card or US bank account with Stripe for automatic charges. 1NEON keeps its brand or bank, last four digits, and expiry, who saved it, and the authorization they agreed to, which is kept like a signature. Stripe receives the amount, the invoice number, a short description naming your organization and project, and your email address, and tells the portal whether the payment succeeded. Payments by check or transfer are recorded by hand.
 - **Activity records:** who changed what and when, kept as an audit trail so both sides have a reliable history of the work, including handovers, review requests, invoice disputes, reminders, pauses, and endings.
-- **Chat with neon1:** messages you send me in 1NEON's chat. Everyone in your organization can read its ordinary messages. A message marked private can be read only by its author and me, and I can read every message in your organization's chat; private doesn't mean encrypted end to end. If you edit a message, I keep its earlier versions with it. Chat messages are part of your organization's project records and are kept and deleted like them. To limit abuse, the chat counts messages per person and per network address, using a one-way code of the address, not the address itself. I may flag, mute, or ban someone from chat, and the chat mutes someone automatically for a day after repeated refused messages. Your browser keeps an unsent draft on your device.
+- **Chat with neon1:** messages you send me in 1NEON's chat. Everyone in your organization can read its ordinary messages. A message marked private can be read only by its author and me, and I can read every message in your organization's chat; private doesn't mean encrypted end to end. If you edit a message, I keep up to 20 earlier versions with it. Chat messages are part of your organization's project records and are kept and deleted like them. To limit abuse, the chat counts messages per person and per network address, using a one-way code of the address, not the address itself. I may flag, mute, or ban someone from chat, and the chat mutes someone automatically for a day after repeated refused messages. Your browser keeps an unsent draft on your device.
 
 **Emails and texts.** The portal emails you what you need (invitations, sign-in and confirmation codes, security notices, and invoices) and notices about the kinds of changes you choose, each of which you can turn off in your profile. If you add a mobile number and agree to texts, 1NEON first texts a 6-digit code to confirm the number is yours (only a one-way code of it is stored, and it expires in 10 minutes). After that, it texts you about the kinds of changes you choose. Each text says what happened, with your organization's name, the project, who did it, and sometimes an item's title, plus a link that opens it after you sign in. It never carries amounts, message text, or files. Changing your number turns texts off until the new number is confirmed. Frequency varies with your projects, up to 10 notices a day. Message and data rates may apply. Reply STOP to opt out or HELP for help, or turn texts off in your profile at any time. A STOP reply is recorded, and turning texts back on needs a new code. I use your mobile number and text-message consent to send the notices you choose, manage opt-outs, and prevent misuse. I keep the limited records described in the retention schedule below. I never sell or share mobile numbers or text consent for another party's marketing.
 
-**Neo inside the portal.** A signed-in version of Neo can help inside 1NEON, but it's turned off today. If I turn it on, I'll update this policy first. When it's on and you ask it a question, it sends your question and what it reads in 1NEON as you, such as the projects, items, options, file names, and comments you can already see, to an Anthropic model that Amazon runs in Bedrock in the United States, so it can answer. It sends nothing about organizations you can't see, nothing when you aren't asking, and it can't change anything until you approve it.
+**Trin, the project assistant.** Inside an organization that has it, Trin answers questions about that organization's own work. When you ask it something, it sends your question, the last few turns of the conversation, and the parts of your organization's projects, items, and pages, and of 1NEON's own guide and FAQ, that best fit it to a model (Qwen3 Next 80B) that Amazon runs in Bedrock in the United States. To find those parts, it turns your organization's text into lists of numbers with an Amazon embedding model and keeps them, by organization, for up to 120 days; they're deleted with your organization's data. The guide and FAQ are public text, the same for everyone, so their numbers are kept once for all organizations. It doesn't read files, comments, chat, proposals, or invoices, sends nothing about other organizations, and can't change anything. The portal doesn't store your questions or Trin's answers, and its logs hold only counts, timing, and cost. Bedrock's own logging is off, and Amazon says Bedrock doesn't use prompts or answers to train models.
 
-**Trin, the project assistant.** Inside an organization that has it, Trin answers questions about that organization's own work. When you ask it something, it sends your question, the last few turns of the conversation, and the parts of your organization's projects, items, and pages that best fit it to a model (Qwen3 Next 80B) that Amazon runs in Bedrock in the United States. To find those parts, it turns your organization's text into lists of numbers with an Amazon embedding model and keeps them, by organization, for up to 120 days; they're deleted with your organization's data. It doesn't read files, comments, chat, proposals, or invoices, sends nothing about other organizations, and can't change anything. The portal doesn't store your questions or Trin's answers, and its logs hold only counts, timing, and cost. Bedrock's own logging is off, and Amazon says Bedrock doesn't use prompts or answers to train models.
-
-**AI credit.** Bright's AI tools are paid for from a balance on your neon1 account. It records each use (when, which tool, how many tokens went in and out, and the cost) and each payment, never the text. To add credit you pay on Stripe's page, as for an invoice.
+**AI credit.** Bright's AI tools and Trin are paid for from one balance on your neon1 account. It records each use (when, which tool, how many tokens went in and out, and the cost) and each payment, never the text. To add credit you pay on Stripe's page, as for an invoice.
 
 Please don't put passwords, keys, or other secrets in the portal.
 
@@ -81,7 +79,7 @@ You can make your own 1NEON account from neon1.tech to describe your projects' n
 - **A one-way fingerprint of your IP address,** used to limit how many sign-ups come from one place, and kept with your account's sign-up record. The address itself isn't stored.
 - **What you add:** the projects, needs, comments, and files you put in the account, as in any portal account, and any assessment or call you ask for from it, which reaches me by email.
 
-Only you and I see a free account. I use it to understand your needs, advise you, suggest options, and offer to talk. I don't add you to a mailing list. The portal emails you your sign-in codes and, if nothing in the account changes, check-ins and a final notice on the schedule below.
+Only you, the people you add, and I see a free account. I use it to understand your needs, advise you, suggest options, and offer to talk. I don't add you to a mailing list. The portal emails you your sign-in codes and, if nothing in the account changes, check-ins and a final notice on the schedule below.
 
 
 ### Work on your own systems
@@ -96,6 +94,44 @@ Much of my work happens in your accounts and systems rather than in 1NEON. There
 ### Regulated data
 
 The portal and my standard services aren't designed for health records, payment card data, or similar regulated personal data. I won't take on work involving such data until the right agreement is signed first, such as a [business associate agreement](https://neon1.tech/knowledge/templates/business-associate-agreement/) for health information.
+
+## Bright
+
+Bright, at neon1.tech/bright, is neon1's place to learn and be tutored. It's in development and isn't open yet. It uses your neon1 account, so everything above about accounts, sign-in, providers, storage, and security applies to it too. This section adds what is particular to Bright.
+
+### Who can use it
+
+- Adults can learn on their own or be tutored.
+- Teens 13 to 17 can learn on their own. Tutoring turns on only once a parent or guardian is linked.
+- Children under 13 join only through a parent's or guardian's own verified account. The parent gives the child a single-use sign-in code or QR code, so a child needs no email address or password.
+
+### Children's and teens' information
+
+For a learner, Bright holds a name, a birth month and year (to set the age group), the devices signed in, and what the learner does: lesson progress, self-checks, practice answers, skill levels, notebook entries, messages, sessions, assignments, and recaps. For a child under 13, the parent agrees to each use of the child's information separately, gets an email confirming it with a link to withdraw, and can withdraw at any time. Bright keeps a record of each consent. It has no ads and no third-party analytics, never sells information, and doesn't share it except with the providers listed below. Live sessions carry audio and video through LiveKit and are never recorded. Every message between a tutor and a learner under 18 is visible to the learner's guardian, and Bright has no private channel.
+
+### Who sees what
+
+- **You and your work.** Your notebook and pages are private to you. Only what you choose to share is shared.
+- **Guardians.** A guardian of a learner under 18 sees the sessions, assignments, messages, recaps, and skill levels, and can get a weekly email of what moved. A guardian's access ends automatically when the learner turns 18.
+- **Tutor.** Pradeep Tathineni teaches in Bright. He sees the sessions, assignments, messages, and levels of the learners he teaches. For a teen he teaches, he also sees the teen's own practice: lesson progress, self-checks, skill levels, and practice history. A teen can't hide it. A teen's notebook and pages stay private. For an adult, solo study stays private.
+- **Tutoring for an adult.** A tutor can't turn tutoring on for an adult alone. It becomes an invitation the adult accepts.
+- **A colleague who helps with a learner under 18** sees nothing until the learner's guardian approves. A colleague for an adult sees only the subjects the adult's tutoring grants.
+- **Supporters** are adults an adult learner chooses, such as a family member. A supporter sees only what the learner grants, subject by subject, and nothing by default. The learner can take a grant back at any time.
+- **Teachers and onlookers** are adults a guardian or an adult learner invites. Each sees only the subjects chosen for them.
+
+### Withdrawing consent and erasure
+
+If a parent withdraws consent for a child under 13 without asking me to erase, I erase the child's Bright data 30 days later. I email the parent 7 days before, and the parent can download a copy meanwhile. Giving consent again cancels it.
+
+A request to erase, or to download a copy, has a 14-day grace period, during which you can cancel it. Erasure removes the learner's records, files, device sign-ins, and invitations. Bright keeps the consent record and a note that the erasure happened.
+
+### Inactive learners
+
+If a learner hasn't studied for a while, Bright emails a nudge to continue or to ask their tutor for help, after 7, 21, and 45 days. Each kind of email can be switched on or off for each person in their Bright account. A minor's guardians get a copy, and their choices apply to the teen's emails too. After 12 months without study I delete the learner's Bright data, after a warning at 11 months to the learner and any guardian, with a copy of their data offered first. Studying again cancels it. Accounts with tutoring on are kept while it continues. Deleting Bright data never deletes the shared neon1 account.
+
+### AI in Bright
+
+A tutor can have an AI model draft a recap or a message from the tutor's own notes. Names, email addresses, and phone numbers are removed before the text is sent to an Anthropic model that Amazon runs in Bedrock in the United States. Bright's assistant is for adults only and answers from public course content. Amazon says Bedrock doesn't use prompts or answers to train models, and I don't use Bright information to train them either.
 
 ## How I use it
 
@@ -122,6 +158,7 @@ I use a small number of service providers, all based in the United States, each 
 | Google (Google Workspace) | My business email and calendar | Emails you send me, contact form messages, and bookings |
 | Calendly | Booking calls from the website | What you enter when you book |
 | Cloudflare (Turnstile) | Tells people from automated scripts on the 1NEON sign-up form | Your IP address and browser details while you fill in the sign-up form |
+| LiveKit | Carries live audio and video in Bright sessions, with nothing recorded | Audio, video, shared screens, and display names during a session |
 
 I disclose information only to these providers, when the law requires it, or to protect the rights and safety of people using neon1's services. If I add a provider that receives your information, I'll update this list first.
 
@@ -144,11 +181,12 @@ Clients' projects and files are never deleted on a schedule, and I never sell, r
 | Portal server logs (request time, route, IP address, status, and errors, never what you sent) | 90 days |
 | Neo's logs (timing, length, and errors, never the text) | 14 days |
 | Trin's search index (lists of numbers made from your organization's text) | Up to 120 days, and deleted with your organization's data |
-| AI credit records (the date, which tool, how many words the model read and wrote, and what it cost, never your question or the answer) | 7 years, as payment records |
+| AI credit records (the date, which tool, how many tokens went in and out, and what it cost, never your question or the answer) | 7 years, as payment records |
 | Contact form counters | A day after their first count |
 | Free accounts (everything in them, including files, trashed projects too) | Deleted 30 days after the last change anyone in the account made, unless we're working together or I've told you I'm keeping it. Home shows the date, and **Keep it** adds 30 days to it, once. A suspended account waits for my review instead. You can ask me to delete one sooner. Check-ins come after 7 and 14 days and a final notice after 21 |
 | A deleted account's sign-in details, security and audit records, queued notices, and unsent requests | Removed when the account is deleted. Delivery records, server logs, and backups follow their own periods |
 | A protected identifier made from a deleted account's confirmed mobile number | Kept for 30 days to prevent immediate reuse in 1NEON, then deleted. It cannot be used to send messages |
+| Bright learner data | After 12 months without study, with a warning at 11 months. 30 days after a parent withdraws consent for a child under 13 without asking to erase, with a reminder 7 days before. 14 days after a request to erase. The consent record and a note that the erasure happened are kept |
 | What a request to delete or reset clears | Archived, closed to everyone and restorable, then deleted within 30 days of the request |
 | A record that a deletion happened: when, how much was removed, and who asked | Kept |
 | An unconfirmed sign-up, and sign-up counters (one-way fingerprints of addresses and emails) | One day, and two days |
@@ -191,11 +229,11 @@ Your organization's administrator controls who can access its workspace. If a re
 
 ## Cookies and browser storage
 
-The website sets one cookie for visit counts, unless you turn them off. The portal uses only the cookies it needs to sign you in, so it shows no consent banner. The [cookie and browser storage notice](https://neon1.tech/1NEON/cookies) lists each one and how long it lasts. Any other optional cookie or storage will ask for your consent first.
+The website sets one cookie for visit counts, unless you turn them off, and one that remembers the look you pick. The portal uses only the cookies it needs to sign you in, so it shows no consent banner. The [cookie and browser storage notice](https://neon1.tech/1NEON/cookies) lists each one and how long it lasts. Any other optional cookie or storage will ask for your consent first.
 
 ## Children
 
-neon1's services are for adults and businesses. I don't knowingly collect information from children under 13.
+neon1's services are for adults and businesses, except [Bright](#bright), which welcomes learners of any age. Outside Bright I don't knowingly collect information from children under 13. In Bright, a child under 13 joins only through a parent's account and the parent's consent.
 
 ## Changes
 

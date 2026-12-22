@@ -6,9 +6,9 @@ type: guide
 status: adopted
 updated: 2026-12-22
 created: 2026-11-10
-edition: "2.25"
+edition: "2.26"
 consumers: [portal, ai]
-audience: "People signed in to 1NEON, and Neo inside it"
+audience: "People signed in to 1NEON, and Trin inside it"
 pdf: false
 order: 2
 origin: "neon1-1NEON packages/domain (model, defaults, access, proposal, billing, agreement) and apps/api/src/routes (projects, items, billing)"
@@ -125,7 +125,7 @@ Earlier revisions stay readable, marked "Replaced by a later revision".
 
 ## Approving and signing
 
-**Approve this option** is offered only to the project's named **decision maker** (or several, any of whom may approve), or if nobody is named, an **admin of the client organization**. It's never offered to neon1, except in neon1's own organization (N1-0001), where neon1 is the client. Neo never approves for anyone. It points to **Approve this option**.
+**Approve this option** is offered only to the project's named **decision maker** (or several, any of whom may approve), or if nobody is named, an **admin of the client organization**. It's never offered to neon1, except in neon1's own organization (N1-0001), where neon1 is the client. Trin never approves for anyone. It points to **Approve this option**.
 
 Approving needs all of these, and 1NEON says which is missing:
 
@@ -156,7 +156,7 @@ Until any handover step is accepted, the decision maker can choose a different o
 
 ## The service agreement
 
-neon1's [service agreement](../engagement/service-agreement.md) covers every project with an organization, and anyone can read it at `/1NEON/agreement`. A client admin signs it once at `/1NEON/o/{org}/agreement` (from **Settings** or the notice under the options) with a typed name and the consent box, before the first approval. As they sign, they give the organization's legal name and mailing address, confirm they're authorized to sign for it, and choose about anonymized case studies (yes, decide later, no) and neon1's client list (ask first, yes, no). Nothing is selected for them. An admin can change either choice on the same page. The signature records the edition, a SHA-256 fingerprint of its text, the time, and where it came from, and the signed text can be downloaded. Edition 2.5 is signed before the next approval. Approvals made under an earlier edition keep its terms, and an earlier signer's case-study choice stays at decide later until an admin chooses. Changing a choice also asks the admin to confirm they're authorized to make it.
+neon1's [service agreement](../engagement/service-agreement.md) covers every project with an organization, and anyone can read it at `/1NEON/agreement`. A client admin signs it once at `/1NEON/o/{org}/agreement` (from **Settings** or the notice under the options) with a typed name and the consent box, before the first approval. As they sign, they give the organization's legal name and mailing address, confirm they're authorized to sign for it, and choose about anonymized case studies (yes, decide later, no) and neon1's client list (ask first, yes, no). Nothing is selected for them. An admin can change either choice on the same page. The signature records the edition, a SHA-256 fingerprint of its text, the time, and where it came from, and the signed text can be downloaded. Edition 2.5 or later is signed before the next approval. Approvals made under an earlier edition keep its terms, and an earlier signer's case-study choice stays at decide later until an admin chooses. Changing a choice also asks the admin to confirm they're authorized to make it.
 
 ## Purchases, hours, and handover
 
@@ -197,7 +197,7 @@ An invoice reads as **Draft**, **Open**, **Partly paid**, **Overdue** (past due 
 **Disputing an invoice.** The decision maker, or an admin or editor of your organization, chooses **Dispute part of this invoice**, with the amount and why. neon1 sees it at once and answers on the invoice, with a credit, a corrected invoice, or an explanation, and marks it resolved. The undisputed amount stays due on the original date, and neon1 doesn't pause work only because an amount is genuinely disputed while it's being resolved.
 
 - **Online:** **See and pay**, then **Pay**, opens Stripe Checkout, bank transfer (ACH) first and card too. 1NEON never sees card or bank details. A card payment shows as paid at once. A bank payment shows as **bank payment clearing** until the bank clears it in a few business days. Meanwhile **Pay** is gone and nothing counts it overdue, so nobody pays twice. If the bank refuses it, no money moved, and the invoice reopens with the failed payment listed and **Pay again**. Everyone with those notices on is told when a bank payment starts, clears, or fails.
-- **Saved card or bank account:** a client admin saves one in **Settings** (or on the agreement page after signing), through Stripe Checkout, after reading and ticking the payment authorization. 1NEON keeps the brand or bank, last four digits, who saved it, when, and the authorization's edition and fingerprint. A quick fix's invoice is issued and charged when the fix is accepted. Any other invoice except a deposit is due, and charged, three business days after it's issued, and its page and email say so. **Pay another way** before then turns the charge off for that invoice, which then stays due on that date. A disputed amount isn't charged. A card is charged at once. A bank charge shows as clearing like a bank payment. A failed charge is tried once more three business days later, except when the bank needs the client to confirm, and then the invoice is paid another way. Removing the card or account turns off every charge not yet made. neon1 can also choose **Charge** on an issued invoice.
+- **Saved card or bank account:** a client admin saves one in **Settings** (or on the agreement page after signing), through Stripe Checkout, after reading and ticking the payment authorization. 1NEON keeps the brand or bank, last four digits, who saved it, when, and the authorization's edition and fingerprint. When a quick fix is accepted, its price is held on the saved card, not taken, and its final invoice is drafted. neon1 reviews it (sales tax, extra hours or purchases the client approved) and issues it, which charges it that day: from the hold when the total fits within it and the hold is under six days old, otherwise the hold is freed and the card charged afresh. A bank account can't be held, so it is charged when the invoice is issued. Deleting the draft frees the hold. Any other invoice except a deposit is due, and charged, three business days after it's issued, and its page and email say so. **Pay another way** before then turns the charge off for that invoice, which then stays due on that date. A disputed amount isn't charged. A card is charged at once. A bank charge shows as clearing like a bank payment. A failed charge is tried once more three business days later, except when the bank needs the client to confirm, and then the invoice is paid another way. Removing the card or account turns off every charge not yet made. neon1 can also choose **Charge** on an issued invoice.
 - **By check, Zelle, or wire:** neon1 records it with **Record a payment** on arrival: amount, how it arrived, date, and a check number or confirmation.
 - No surcharge for any way of paying.
 
@@ -252,7 +252,7 @@ Project types start a project with fitting items:
 - General tech support (`SUP`).
 - Quick fix (`FIX`).
 
-Most start with discovery questions, the systems involved, a requirement, and measures or checks. A quick fix is a job of a few hours: one quote, one signature, and one charge to the saved card or bank account when the fix is accepted. Approving it needs one saved. Until the fix is accepted, neon1 can grow it into a project of another type (**Grow into a project**): same key, quote, signature, hours, and history, with no hour cap and the full proposal. The signed quote holds until the client approves the next revision. Larger types add a handover checklist:
+Most start with discovery questions, the systems involved, a requirement, and measures or checks. A quick fix is a job of a few hours: one quote, one signature, and one invoice once the fix is accepted and neon1 has reviewed it. Approving it needs a saved card or bank account. Until the fix is accepted, neon1 can grow it into a project of another type (**Grow into a project**): same key, quote, signature, hours, and history, with no hour cap and the full proposal. The signed quote holds until the client approves the next revision. Larger types add a handover checklist:
 
 - Accounts in the client's name.
 - Admin access transferred.

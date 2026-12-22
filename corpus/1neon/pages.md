@@ -6,9 +6,9 @@ type: guide
 status: adopted
 updated: 2026-12-22
 created: 2026-11-10
-edition: "1.28"
+edition: "1.29"
 consumers: [portal, ai]
-audience: "People signed in to 1NEON, and Neo inside it"
+audience: "People signed in to 1NEON, and Trin inside it"
 pdf: false
 order: 3
 origin: "neon1-1NEON apps/web/src/pages and components/Help.tsx"
@@ -85,4 +85,4 @@ How the assessment and outline work is in [how 1NEON accounts work](../guides/fr
 
 ## Public pages
 
-The sign-in screen (`/1NEON/`), FAQs, service agreement, sample project, guided walkthrough, interactive demo, and policies are open without signing in. Neo on the sign-in screen is the public Neo, which only knows neon1's public pages.
+The sign-in screen (`/1NEON/`), FAQs, service agreement, sample project, guided walkthrough, interactive demo, and policies are open without signing in. Neo on the sign-in screen is the same public Neo, which only knows neon1's public pages.
