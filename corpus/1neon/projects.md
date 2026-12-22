@@ -136,6 +136,8 @@ Approving also adds the option's expected purchases to Execute, and drafts a dep
 
 Only a client admin, after confirming it's them, can name or change the decision maker, under People on the Overview. If a decision maker leaves the organization, the organization's admins decide until a new one is named, and the project's activity says so.
 
+**Approval limits.** The decision maker can give a sponsor, stakeholder, or tech contact a dollar limit, set beside their name under People. That person can then initial changes and agree purchases up to that amount, and each approval shows whose limit it rests on. Options, the decision, and the handover stay with the decision maker. neon1 never holds a limit.
+
 ### Changing the decision
 
 Until the handover is accepted, the decision maker can choose a different option with **Choose this instead**. The screen says **Change to 0039-r1-C?** and shows what it replaces, what was already invoiced, the hours already logged, and the deposit asked now. A reason is required, and the change is signed like an approval.
