@@ -60,7 +60,7 @@ These are made up, for a building-supply yard.
 | Projects | 3 | No set limit |
 | Open needs and notes in a project | 50 | No set limit |
 | Files | 10 files, 25 MB each, 50 MB total | Up to 100 MB each |
-| People | You and two more, as editors or viewers | Your whole team |
+| People | You and two more editors, plus five viewers | Your whole team |
 | Proposals, approvals, and invoices | Once we work together | Yes |
 | Message me in the chat | Yes | Yes |
 | Who sees it | You, the people you invite, and me | Your team and me |

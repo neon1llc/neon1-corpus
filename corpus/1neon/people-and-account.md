@@ -32,7 +32,7 @@ A free account holds:
 - Up to 3 projects.
 - 50 open items in a project (finished ones don't count).
 - 10 files, 25 MB each, 50 MB in all.
-- You and up to two more people, as editors or viewers.
+- You and up to two more editors, plus up to five viewers.
 
 It has no approvals, proposals, billing, or Neo until neon1 converts it to a client account. A client account takes any file up to 100 MB. The assessment, the call, and deletion timing are in [How 1NEON accounts work](../guides/free-accounts.md). **Keep it 30 more days** (once) and **Download a copy** are on Home's **Your account**.
 
