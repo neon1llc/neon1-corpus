@@ -2,6 +2,11 @@
 
 Every substantive change to the legal pages, newest first, so a lawyer can review it. The terms of use and privacy policy mirror `apps/web/src/legal/` in the 1NEON repo, and the service agreement mirrors `packages/domain/src/agreement.ts`, so a change here is made there too.
 
+## Service agreement 2.6, December 22, 2026: a saved card or bank account
+
+- **engagement/service-agreement.md, edition 2.6,** and `packages/domain/src/agreement.ts`. Paying adds a paragraph: a client admin may save a card or US bank account under a separate payment authorization shown in 1NEON; a quick fix has no deposit, needs a saved method, and is charged when accepted; any other non-deposit invoice is charged three business days after issue unless the client pays it another way first; a disputed amount isn't charged; a failed charge is retried once three business days later. Due dates say "or on its charge date". A 2.5 signature still covers approvals, because charging needs the separate authorization. The blank template is unchanged.
+- The authorization text is `AUTOPAY_TEXT` (edition 1.0) in `packages/domain/src/autopay.ts`. For a lawyer: Nacha's authorization and variable-amount notice rules for ACH debits (is three business days' notice enough, and is the invoice email the notice), card-on-file merchant-initiated terms, how revocation works, and retry wording. Not yet reviewed by a lawyer.
+
 ## Privacy 5.2, December 21, 2026: the phone alert provider
 
 - **policies/privacy.md, edition 5.2.** The provider table adds Pushover, which delivers neon1's own phone alerts. An alert names the person, the organization, and the kind of request or project, and never carries message text. Not yet reviewed by a lawyer.

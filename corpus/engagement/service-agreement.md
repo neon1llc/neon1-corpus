@@ -4,19 +4,19 @@ title: Service agreement
 summary: "neon1's service agreement, signed once in 1NEON: how work is agreed, paid for, reviewed, and accepted, who owns it, and how the agreement ends."
 short:
   - "One agreement covers every project, and each option you approve sets its scope, price, and timeline."
-  - "A deposit is due before work begins; other invoices in 15 days. Paying never depends on, or counts as, accepting the work."
+  - "A deposit is due before work begins; others in 15 days or charged to a saved card. Paying never depends on, or counts as, accepting the work."
   - "You review and accept the work yourself; silence never counts, and you choose about case studies."
 type: policy
 status: adopted
-updated: 2026-12-15
+updated: 2026-12-22
 created: 2026-11-12
-edition: "2.5"
+edition: "2.6"
 consumers: [site, chat, knowledge, ai, portal]
 pdf: true
 featured: true
 published: "https://neon1.tech/1NEON/agreement"
 section_notes:
-  - "top | The text below up to the heading The blank agreement (template) is the service agreement, edition 2.5, that a client signs in 1NEON. Quote it as the signed agreement."
+  - "top | The text below up to the heading The blank agreement (template) is the service agreement, edition 2.6, that a client signs in 1NEON. Quote it as the signed agreement."
   - "The blank agreement (template) | This section is the blank services agreement, a form for a client and neon1 to sign on paper or electronically outside 1NEON. It is not the agreement signed in 1NEON, and its fill-in blanks and numbered clauses are not that agreement's wording. Answer questions about what a client signed in 1NEON from the text above, and say when an answer comes from this blank form."
   - "Partner responsibilities | This section is a fill-in sheet for work shared with another firm. It is not part of the agreement a client signs in 1NEON."
 related: [templates-proposal, policy-terms, 1neon-guide-projects, standards-operating-principles]
@@ -25,7 +25,7 @@ origin: neon1-1NEON packages/domain/src/agreement.ts
 
 # Service agreement
 
-Edition 2.5
+Edition 2.6
 
 This agreement is between neon1 LLC, doing business as neon1 ("neon1", "I", "me"), 418 Broadway, Ste R, Albany, NY 12207, and the organization named where it is signed in 1NEON ("you"), at the legal name and mailing address recorded with the signature. It covers every project I do for you while it is in effect.
 
@@ -45,7 +45,9 @@ A project usually starts with a deposit of 30% of its fixed price or the low end
 
 Any required deposit is due before the work begins. It counts toward later invoices, and I refund any unearned amount when the project ends.
 
-Each other invoice is due within 15 days unless we agree otherwise in writing. Payment for properly performed work does not depend on you recording acceptance, and paying an invoice does not mean you have accepted the work or given up a valid claim. You can pay by bank transfer (ACH), card, check, Zelle, or wire.
+Each other invoice is due within 15 days unless we agree otherwise in writing, or on its charge date when it is charged to a saved card or bank account. Payment for properly performed work does not depend on you recording acceptance, and paying an invoice does not mean you have accepted the work or given up a valid claim. You can pay by bank transfer (ACH), card, check, Zelle, or wire.
+
+An admin of your organization can save a card or US bank account in 1NEON, under the payment authorization shown there, and remove or replace it at any time. A quick fix has no deposit, so it needs a saved card or bank account, and its price is charged when you accept it as done. With one saved, any other invoice except a deposit is charged to it three business days after it is issued, unless you choose to pay that invoice another way before then. An amount you dispute is not charged while the dispute is open. If a charge fails, I may try once more three business days later, and then the invoice is paid another way.
 
 If you believe an invoice includes work that wasn't agreed, performed, or delivered as required, tell me promptly, in 1NEON or by email, which amount you dispute and why.
 
