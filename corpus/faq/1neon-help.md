@@ -6,7 +6,7 @@ type: faq
 status: adopted
 updated: 2026-12-22
 created: 2026-11-07
-edition: "2.42"
+edition: "2.43"
 consumers: [site, chat, knowledge, ai, portal]
 pdf: false
 published: "https://neon1.tech/1NEON/"
@@ -111,7 +111,7 @@ Open it, choose **Delete** from its More menu (•••), and confirm. Approved
 Under **Projects**, **Timeline** draws each project from start to target date. The line is today, the diamond the target, and the red stretch time past it. In a project, **Work** has a Timeline of its items. [Watch it](https://neon1.tech/1NEON/live?play=care).
 
 ### Is there a simpler way for a small job?
-Yes. For a fix of a few hours, I start a **Quick fix** with no proposal. I send one quote: an estimate capped at the most hours quoted, or a fixed price when the job is small and well defined. Nothing is paid up front. **Next step** says **Approve the quote**: an admin saves a card or bank account if none is saved, and you sign once. When it's fixed, you accept that one step with your signature, and the price is held on the saved card, not taken. neon1 reviews the final invoice, adding any sales tax and extra hours you approved, and it's charged when it's issued. Your organization still signs the service agreement once before its first approval.
+Yes. For a fix of a few hours, I start a **Quick fix** with no proposal. I send one quote: an estimate capped at the most hours quoted, or a fixed price when the job is small and well defined. Nothing is paid up front. **Next step** says **Approve the quote**: an admin saves a card or bank account if none is saved, and you sign once. When it's fixed, you accept that one step with your signature, and the price is held on the saved card, not taken. neon1 reviews the final invoice, adding any sales tax and extra hours you approved, and it's charged when it's issued. A total above the quote and what you approved in writing isn't charged that day. It waits three business days, and you can pay it another way. Your organization still signs the service agreement once before its first approval.
 
 ### What if a quick fix turns out bigger?
 neon1 grows it into a project. It keeps its key, the quote you signed, the hours worked, and every comment. The signed quote holds until you approve revised terms, issued as the next revision, and the hours already worked count toward them. Once you've accepted the fix, more work is a new project.
@@ -210,7 +210,7 @@ The high end is the most you pay for the approved work. Hours past it are listed
 **Files** lists every issued invoice, unpaid first, with its amount and project. A project's **Invoices**, under Execute, shows what's paid and left on each. Each opens on neon1's letterhead with its number, lines, due date, and how to pay, ready to print or save as a PDF. [Watch it](https://neon1.tech/1NEON/live?play=pay).
 
 ### Can we save a card or bank account?
-Yes. An admin saves one under **Settings**, through Stripe, and can replace or remove it there. A quick fix needs one: accepting it holds the price on the card, and the reviewed invoice is charged when neon1 issues it. Other invoices, except deposits, are charged three business days after they're issued. The invoice and its email show the day, and **Pay another way** before then lets you pay it differently, and it's then due 15 days after it was issued. A disputed amount isn't charged. If a charge fails, it's tried once more three business days later, and then you pay the invoice another way. 1NEON never sees your card or bank details.
+Yes. An admin saves one under **Settings**, through Stripe, and can replace or remove it there. A quick fix needs one: accepting it holds the price on the card, and the reviewed invoice is charged when neon1 issues it, up to the quote plus what you approved in writing. Other invoices, except deposits, are charged three business days after they're issued. The invoice and its email show the day, and **Pay another way** before then lets you pay it differently, and it's then due 15 days after it was issued. A disputed amount isn't charged. If a charge fails, it's tried once more three business days later, and then you pay the invoice another way. 1NEON never sees your card or bank details.
 
 ### What if my bank payment doesn't go through?
 No money moved. The invoice reopens with the failed payment listed, and 1NEON tells you and neon1 that day. Choose **Pay again** or another way to pay. Nothing is added to what you owe.

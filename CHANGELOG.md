@@ -6,6 +6,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- Service agreement (2.6, unreleased), FAQ (2.43), page help (1.12), and projects (2.28): a quick fix's charge at issue is capped at the quote plus what was approved in writing, and tax.
 - Terms of use (edition 1.14) and the FAQ (edition 2.42): the two automatic suspensions, what stays open, and how to ask to recommission.
 - Privacy (edition 6.3): in Bright, AI drafts from a tutor's notes about a child under 13 only when the parent chose it.
 - Ways to engage (edition 1.1), Services (edition 2.17), and Contact (edition 1.21): a quick fix is the smallest way to engage, and larger work is a project in parts, the word used everywhere else.
