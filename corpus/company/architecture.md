@@ -9,7 +9,7 @@ origin: "neon1-aws-core, neon1-site, neon1-1NEON, neon1-chat, and neon1-corpus"
 status: adopted
 updated: 2026-12-22
 created: 2026-11-11
-edition: "1.14"
+edition: "1.15"
 repo_rows:
   - "tools | 3 | refmark | refmark | MIT | Flags changed sources your documents cite, for review."
   - "site | 1 | neon1-aws-core | neon1-aws-core | FSL-1.1 code, CC BY-ND 4.0 text | Terraform for neon1.tech on AWS."
@@ -288,6 +288,7 @@ flowchart LR
 | Part | What it keeps | How long |
 |---|---|---|
 | **Website** | No accounts or ad trackers. One cookie keeps the look you pick. Contact form messages are emailed to hello@neon1.tech, not stored. Form limits count senders by a one-way code of their address. | CloudFront handles IP addresses and browser details to deliver pages, and AWS may keep them briefly. Form counters expire a day after the first count. |
+| **Bug reports** | The report is emailed to neon1. Screenshots are kept, private, in the documents bucket. | Screenshots 90 days. |
 | **Neo** | No question or answer text. A one-way fingerprint of each question to spot repeats, and visitor counts by one-way code. Logs hold timing, length, and errors. Bedrock logging is off. | Fingerprints ten minutes. Logs two weeks. |
 | **1NEON projects** | Accounts, projects, decisions, comments, and activity in DynamoDB, and files in the documents bucket, each organization kept separate. | Deleted when an organization asks, after an archive of up to 30 days. Signed and billed records stay seven years. Database backups roll off after 35 days, earlier file copies after 90. |
 | **Trin** | No question or answer text. Embeddings of each organization's project text, kept in that organization's partition, to find what fits a question. Logs hold counts, timing, and cost. | Embeddings up to 120 days, and deleted with the organization. |
