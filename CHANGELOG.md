@@ -6,7 +6,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
-- How I work with AI (edition 2.6) and the 1NEON FAQ (edition 2.39): adding AI credit opens with Bright; until then Trin waits for the next month's free credit.
+- How I work with AI (edition 2.6) and the 1NEON FAQ (edition 2.40): adding AI credit opens with Bright; until then Trin waits for the next month's free credit.
 - 1NEON page help (edition 1.11) adds Status report and Closeout record, the bell, archived projects, how Updates folds, who decides a request, constraints, reporting an incident, Report a bug and Feedback, and the AI credit line. 1NEON projects (edition 2.27), page help, and the FAQ (edition 2.40): an invoice taken off its automatic charge is due 15 days after it was issued.
 - Cookie notice (edition 3.1) lists Bright's sign-in cookies and its reading choice.
 - Cookie notice (edition 3.0) carries the opt-out visit counting under a new number. Privacy (edition 6.1) names saved cards and bank accounts, LiveKit for Bright's live sessions, the look cookie, and up to 20 earlier versions of an edited chat message. Terms (edition 1.12) and privacy say the people you add see a free account too. CHANGES-LEGAL lists each edition since 1.10, 5.3, and 2.3.
