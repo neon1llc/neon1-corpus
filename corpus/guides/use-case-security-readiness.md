@@ -72,7 +72,7 @@ The sessions are informational and hands-on, not certified training.
 3. **Hands-on time.** Everyone turns on two-step sign-in for their most important account and checks their recovery details.
 4. **A one-page takeaway** with what to do when something looks wrong and who to tell.
 
-To change controls as well as habits, pair a session with [security readiness](#what-i-do) work.
+To change controls as well as habits, pair a session with [security readiness](#what-neon1-does) work.
 
 ### What people leave able to do
 
