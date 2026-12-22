@@ -4,9 +4,9 @@ title: How I price my work
 summary: "How a neon1 project is priced: a first call, a written estimate for each piece of work, changes agreed first, approval before work starts, and payment."
 type: page
 status: adopted
-updated: 2026-12-10
+updated: 2026-12-22
 created: 2026-11-13
-edition: "1.16"
+edition: "2.0"
 consumers: [knowledge, chat, ai]
 pdf: true
 featured: true
@@ -27,6 +27,10 @@ Every setup is different, so I price each piece of work on its own, in writing, 
 3. **Parts for larger work.** A bigger build or move is split into parts. Each part has its own scope, estimate, and handover, and you approve it before it starts.
 4. **Changes agreed first.** Nothing is added to the estimate until you've agreed to it. [More below](#when-the-price-can-change).
 5. **Your approval to begin.** Work starts after you approve an option and sign.
+
+## Quick fixes
+
+A fix of a few hours gets one quote instead of a proposal: a capped estimate or a fixed price. Nothing is paid up front, and one invoice follows once you accept the fix.
 
 ## What moves a price
 
