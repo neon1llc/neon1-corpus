@@ -1,30 +1,30 @@
 ---
 id: product-ready-secure-go
 title: "Ready, Secure, Go"
-summary: "Security readiness for every space, in plain language."
+summary: "Educational security guidance and self-checks for different environments; not a certification or assurance assessment."
 type: page
 consumers: [site, chat, knowledge, ai]
 pdf: false
 stage: "public, first release"
 origin: "neon1-site src/app/public/index.html#work"
 status: adopted
-updated: 2026-11-15
+updated: 2026-11-19
 created: 2026-11-06
-edition: "1.8"
+edition: "1.9"
 ---
 
 # Ready, Secure, Go
 
-*Public · v0.1.2*
+*Public release · v0.1.4*
 
-**Security steps for each kind of space.** Plain-language guidance for a phone, a home network, a classroom, a small office, or a company heading into SOC 2: five things worth doing first, then what's next. It's open on [GitHub](https://github.com/neon1llc/ready-secure-go).
+**Security guidance by environment.** Use relevant checks alongside the controls and requirements you already have. Introductory steps are available, but completed self-checks do not establish maturity, compliance, or audit readiness. It's open on [GitHub](https://github.com/neon1llc/ready-secure-go).
 
 - **What's in it:** ten spaces, from Me to Builders, each with five first steps; a readiness check; practices by level; playbooks for when something goes wrong; teach kits; and printable handouts. It was called neon1 Ready until November 2026.
 - **Licenses:** written material under CC BY-SA 4.0, code under MIT.
 
 ## Companion guides
 
-Five deeper guides sit alongside it, each on GitHub under the same licenses. They're training material, not legal or audit advice. Have a qualified specialist review anything you rely on for a regulated decision.
+Five deeper guides sit alongside it, each on GitHub under the same licenses. They are educational material, not certified training, legal advice, or independent assurance. Have a qualified specialist review anything you rely on for a regulated decision.
 
 - [SOC 2 readiness, step by step](https://github.com/neon1llc/soc-2-readiness): modules, starter controls, and evidence checklists for a company preparing for its first audit.
 - [Incident response for small teams](https://github.com/neon1llc/incident-response-for-small-teams): a runbook, playbooks, and tabletop exercises.
@@ -38,4 +38,4 @@ Its scope is stable. Updates fix accuracy and sources, with no new modules for n
 
 ## Next step
 
-[Security awareness and readiness](../engagement/index.md) sessions cover the same ground in person, and [a password manager for your family](../guides/password-manager-for-family.md) is a good first step. [Get in touch](../engagement/contact.md) to ask about a session.
+[Security readiness](../engagement/index.md#security-readiness) provides separately scoped assessment and implementation support, and [a password manager for your family](../guides/password-manager-for-family.md) is a good first step. [Get in touch](../engagement/contact.md) to ask about a session.

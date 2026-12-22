@@ -1,24 +1,24 @@
 ---
 id: product-soc-it-2-me
 title: "SOC 2 readiness, step by step"
-summary: "Hands-on SOC 2 readiness training for small and growing companies."
+summary: "Educational SOC 2 preparation exercises and evidence templates; not an assurance assessment or an audit-readiness determination."
 type: page
 consumers: [ai]
 pdf: false
 stage: "public, first release"
 origin: "neon1-site src/app/public/index.html#work"
 status: adopted
-updated: 2026-11-15
+updated: 2026-11-19
 created: 2026-11-12
-edition: "1.3"
+edition: "1.4"
 related: [product-phish-out-of-water, product-ready-secure-go, services]
 ---
 
 # SOC 2 readiness, step by step
 
-*Public · v0.1.3*
+*Public release · v0.1.4*
 
-**SOC 2 readiness, as a course you can work through.** Open training that takes a company from a customer's first "do you have a SOC 2 report?" to ready for a first audit, without buying a compliance platform first. It's open on [GitHub](https://github.com/neon1llc/soc-2-readiness).
+**SOC 2 readiness, as a course you can work through.** Educational modules and exercises for organizing security-review work. Completing them does not establish audit readiness; scope, evidence quality, control operation, and the appointed auditor determine the assessment. It's open on [GitHub](https://github.com/neon1llc/soc-2-readiness).
 
 - **Who it's for:** founders, operators, and the person who just became "the security owner" at a software or services company, plus trainers who want material to teach from.
 - **What's in it:** eight modules, each with an exercise on your own company; a map of 44 starter controls with owners, frequency, and evidence, tied to the SOC 2 Trust Services Criteria and ISO/IEC 27001:2022; evidence checklists by area; templates for risk, access, vendor, and incident work; a 90-day plan; and a workshop guide.
@@ -27,8 +27,8 @@ related: [product-phish-out-of-water, product-ready-secure-go, services]
 
 ## Current limits
 
-It's readiness training, not audit or legal advice. Only a licensed CPA firm can issue a SOC 2 report, and the audit opinion belongs to the auditor. It doesn't yet cover the Processing Integrity or Privacy criteria.
+It is educational material, not certified training, audit assurance, or legal advice. Only a licensed CPA firm can issue a SOC 2 report, and the audit opinion belongs to the auditor. It doesn't yet cover the Processing Integrity or Privacy criteria.
 
 ## Next step
 
-For help applying it, neon1's [SOC 2 readiness](../engagement/index.md) work maps controls, gathers evidence, and fixes the basics before the auditor arrives. [Get in touch](../engagement/contact.md) to talk it through.
+For help applying it, neon1's [security readiness](../engagement/index.md#security-readiness) work can assess requirements, prioritize technical remediation, and organize evidence within an agreed scope. [Get in touch](../engagement/contact.md) to talk it through.

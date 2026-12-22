@@ -4,11 +4,11 @@ title: Discovery and delivery
 summary: How a neon1 project moves from your problem to a result you can run, step by step.
 type: standard
 status: adopted
-updated: 2026-11-15
+updated: 2026-11-19
 created: 2026-11-01
 consumers: [ai]
 pdf: true
-edition: "1.4"
+edition: "1.5"
 order: 4
 origin: "neon1's internal handbook, discovery and delivery"
 related: [company-process, forms-discovery, templates-proposal, forms-release-and-handover]
@@ -18,23 +18,23 @@ related: [company-process, forms-discovery, templates-proposal, forms-release-an
 
 Every project follows one path, scaled to size. The [process page](../engagement/process.md) is the one-minute version.
 
-## Understand one real task
+## Understand the objective and existing environment
 
 I ask for the last finished example, the next one coming, and a recent failure. With your permission I watch the work happen, often over a short screen share: who starts it, what comes in, where it waits, which steps need judgment, and what "done" means.
 
-The result is a plain problem statement, such as "When a new request arrives, the receptionist copies it into two places and sometimes misses the requested date." "Build an AI agent" is a solution, not a problem statement.
+Establish the objective, existing capabilities, decision owners, technical constraints, and what would justify the investment. An integration, a new service, an architecture assessment, and a capacity improvement need different evidence. A proposed technology is an option to evaluate.
 
 I don't copy private records into my notes because they were on screen. For personal clients I ask about comfort, accessibility, shared devices, and who will help later, and write steps out.
 
 ## Measure the starting point
 
-Before changing anything I time a few real examples, measuring effort, waiting, errors, and exceptions separately. Then we write one outcome, one measure of success, and one guardrail. For example: cut retyping time without increasing wrong customer records.
+Choose a baseline appropriate to the objective: reconciliation errors, response time, utilization, operating cost, recovery, or another agreed measure. Record the method and limitations. Define acceptance and a guardrail such as maintaining data integrity during a migration.
 
 Saved minutes aren't automatically money; any dollar value on time has its assumption written beside it.
 
 ## Compare the options
 
-At least four: improve the process, configure what you have, adopt a new service, or build something narrow, plus "do nothing for now." Each gets its ongoing cost, learning effort, data handling, maintainer, failure behavior, and exit.
+Compare the viable approaches: internal execution, configuring existing tools, adopting a product, integration, custom implementation, or deferring the work. Do not manufacture alternatives to fill a proposal. Each gets its ongoing cost, learning effort, data handling, maintainer, failure behavior, and exit.
 
 ## Agree on a bounded result
 
@@ -50,7 +50,7 @@ Checks follow the promise: a valid request arrives once, missing fields are expl
 
 ## Teach and hand over
 
-I show one ordinary task, you do it, then you fix a harmless mistake on purpose. Where you hesitate, the instructions improve.
+Review the implementation and evidence with its technical owner. Where practical instruction is needed, rehearse an ordinary task and a recoverable failure. Adapt documentation to the people who will maintain the result.
 
 The handover covers the workflow, who owns each account, recurring costs, routine steps, common errors, backup and recovery, vendor contacts, support terms, how to export, and known limits. Passwords go in a password manager, never the handover document. We record acceptance against the agreed checks, and I remove access I no longer need. The [release and handover record](../forms/release-and-handover.md) is the checklist.
 

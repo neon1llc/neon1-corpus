@@ -1,6 +1,6 @@
 ---
 id: case-answers-in-seconds
-title: "Answers in seconds, with sources"
+title: "Permission-aware organizational knowledge assistant"
 summary: "Staff spent minutes searching Microsoft 365, or asked a senior colleague."
 type: case-study
 status: adopted
@@ -9,23 +9,23 @@ area: "cloud & AI"
 kind: partner
 role: "As neon1, as a subcontractor"
 when: "2026"
-updated: 2026-11-15
+updated: 2026-11-19
 created: 2026-11-06
-edition: "1.7"
+edition: "1.8"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 key: accounting
 order: 1
-stat_key: "~5 min → 14 s"
-stat: "lookup · recall 72% → 94%"
+stat_key: "Permission-aware retrieval"
+stat: "· subcontracted implementation"
 short_problem: "Staff spent minutes searching Microsoft 365, or asked a senior colleague."
 short_work: "An AWS Bedrock assistant that answers from approved documents each person may see."
-short_results: "Timed real lookups before and after, and scored 80 test questions."
+short_results: "Evaluation described; figures are author-reported, not independently verified."
 short_after: "Next, an MCP server so agents search with the same permissions."
 origin: "neon1-site src/app/public/index.html#case-accounting"
 ---
 
-# Answers in seconds, with sources
+# Permission-aware organizational knowledge assistant
 
 ## The problem
 
@@ -35,7 +35,7 @@ The ask: staff ask normal questions and get the approved answer with its documen
 
 ## The work
 
-This was my first project with an AWS partner, [Xenoss](https://xenoss.io), which held the contract and brought me in as a subcontractor. We designed it together and Xenoss maintains it. I handled ingestion, embeddings, retrieval, and answer quality.
+The contracting consultancy brought me in as a subcontractor. We designed it together, and the consultancy maintains it. I handled ingestion, embeddings, retrieval, and answer quality.
 
 - Only approved Microsoft 365 libraries sync into versioned, encrypted S3, with source, version, and access details.
 - Bedrock Knowledge Bases, Titan embeddings, and OpenSearch Serverless run hybrid search, so exact form numbers match as well as reworded questions.
@@ -43,6 +43,8 @@ This was my first project with an AWS partner, [Xenoss](https://xenoss.io), whic
 - Terraform and GitHub Actions deploy it, and CloudWatch tracks ingestion, retrieval, and answer time.
 
 ## The results
+
+These figures are author-reported from project write-ups. They have not been independently verified, and the original measurement records are not available for review. They describe the reported evaluation, not a guarantee or a prediction for another project.
 
 | Measure                                  | Before       | After  |
 |------------------------------------------|--------------|--------|
@@ -56,11 +58,6 @@ Measured on 80 representative questions, including ones it should refuse, judged
 
 These results describe that test set, not a guarantee, so each answer carries citations to check.
 
-In the client's words:
-
-> "For a while now we've been working on getting the whole firm onto one cloud: our files, our client documents, and the software we run on. We also wanted to start using AI, but carefully, and on our terms. The knowledge base moved us forward on both."
->
-> Boris M., Boris M Tax
 
 ## After handover
 

@@ -1,46 +1,46 @@
 ---
 id: guides-use-case-workflows
-title: "Use case: one workflow, no more retyping"
-summary: "How a typical business workflow engagement goes, from the first call to a handover the staff can run."
+title: "Business systems integration"
+summary: "Evaluate cross-system synchronization, reconciliation, and exception handling without replacing capable existing systems."
 type: guide
 status: adopted
-updated: 2026-11-15
+updated: 2026-11-19
 created: 2026-11-09
-edition: "1.2"
+edition: "1.3"
 consumers: [knowledge, ai]
 pdf: true
-audience: "Owners of small service businesses"
+audience: "Business owners, operations leaders, and technical teams"
 related: [services, standards-discovery-and-delivery, examples-proposal]
 ---
 
-> [!note] A typical pattern, not a client story
-> For real projects, see the [case studies](https://neon1.tech/knowledge/#case-studies).
+# Business systems integration
 
-# Use case: one workflow, no more retyping
+> [!example] Illustrative engagement, not a client result
+> This scenario shows how to evaluate and deliver an integration. Scope and feasibility depend on the actual systems.
 
 ## The situation
 
-Requests arrive by web form, email, and phone, and someone copies each into the scheduling or practice system, then a tracking spreadsheet. Things get missed or entered twice, and Monday mornings vanish into data entry.
+An established retailer uses a POS, an online store, inventory software, and accounting. The systems work individually. Different identifiers, API limits, returns, and delayed updates make reconciliation across channels difficult.
 
-## How it usually goes
+## Compare approaches
 
-1. **First call, 15 minutes.** We find the one workflow that costs the most and check that I'm the right fit.
-2. **Discovery, a session or two.** I watch the real task, time a few examples, and write down what "fixed" looks like and what must not change.
-3. **Proposal.** Options, from a better procedure to configuring what you already pay for to a small integration, each with its ongoing cost and a way out.
-4. **Build, in small steps.** You see a working version early, with made-up data, before anything touches real records.
-5. **Handover.** The person who does the work runs it alone, fixes a deliberate mistake, and keeps a one-page guide.
-6. **Follow-up, a month later.** We compare missed and duplicate requests with the baseline.
+Check native integrations and the existing providers first. Compare an integration platform, a targeted adapter, and a scheduled reconciliation report. Evaluate vendor permissions, rate limits, total cost, operating responsibility, and the effort of recovering a failed update.
 
-## What usually changes
+## Define the result
 
-- Requests land once, in one place, and reach the system of record without retyping.
-- Nothing waits unseen, because a daily summary lists anything unanswered.
-- The tracking spreadsheet is retired, or kept as an export rather than a second copy.
+Agree the source of truth for each field, an identifier map, update deadlines, and the exceptions that require a person. Success might mean every synthetic event is either reconciled once or appears in an actionable exception queue. Set actual thresholds from business requirements.
 
-## What usually doesn't
+## Implement and test
 
-Your tools usually stay. Often the fix is configuring what's there and adding one small connection.
+- Replay duplicate events and verify they do not create duplicate records.
+- Isolate unknown identifiers and inconsistent refunds for review rather than guessing.
+- Make delayed vendor updates visible and recover without losing the original event.
+- Reconcile totals against each system before enabling writes.
 
-## Paperwork you'd see
+A vendor may not expose the API the project needs. In that case, a read-only report or a narrower scope can be more useful than a fragile integration.
 
-[Intake](../forms/intake.md), [discovery record](../forms/discovery.md), [proposal](../templates/proposal.md), [release and handover record](../forms/release-and-handover.md), and a [business associate agreement](../templates/business-associate-agreement.md) if health information is involved. The [filled-out examples](https://neon1.tech/knowledge/#examples) show all of them for a fictional practice.
+## Handover
+
+Provide the integration map, configuration and code, test evidence, exception procedure, vendor dependencies, and named maintenance responsibilities. Keep existing systems operating during rollout and document how to disable the integration.
+
+[Inspect a fictional integration project](https://neon1.tech/1NEON/example), or [discuss your environment](../engagement/contact.md).

@@ -4,11 +4,11 @@ title: Charter
 summary: What neon1 is for, who it serves first, the values it works by, and what it leaves to others.
 type: page
 status: adopted
-updated: 2026-11-15
+updated: 2026-11-19
 created: 2026-11-05
 consumers: [ai]
 pdf: true
-edition: "1.7"
+edition: "1.8"
 origin: "neon1's internal handbook, charter (public parts)"
 related: [company-mission, standards-operating-principles, company-about, company-names, services]
 ---
@@ -46,11 +46,9 @@ Moving everything to the cloud, or to an AI model, is never the default answer.
 - **Your independence.** You own your accounts and billing. You get the docs, the exports, and a clean way out.
 - **Reuse before building.** Existing tools and open-source software come first. I build only the part nothing else covers.
 
-## Who I serve first
+## Who I work with
 
-1. **Owner-operated service businesses and small practices** losing time between email, spreadsheets, point of sale, documents, and apps that don't talk to each other.
-2. **Technical small businesses** that need clarity on their cloud accounts, repeatable deployments, and recovery.
-3. **Individuals, homes, and connected devices**, when the travel, safety, and upkeep make sense.
+Businesses, technical teams, and individuals with a defined engineering objective. Existing technical capability is an input to the project, not a reason to assume that someone needs introductory help. See [services and engagement boundaries](../engagement/index.md) and [customers](../standards/customers.md).
 
 ## What I refer to others
 
@@ -68,7 +66,7 @@ Paid work is paid. Separately, I set aside a little time each month for communit
 
 ## Products
 
-neon1 also builds tools: [1NEON](../products/1neon.md), the client workspace, [AWS CLIP](../products/aws-clip.md), [Ready, Secure, Go](../products/ready-secure-go.md), and [DeployOps](../products/deploy-ops.md), all public and growing toward v1.0. I also publish teaching material under CC BY-SA 4.0 and MIT: [SOC 2 readiness, step by step](../products/soc-it-2-me.md), a [phishing awareness session kit](../products/phish-out-of-water.md), a [household tech handbook](../products/home-is-where-the-smart-is.md), [compliance basics for small businesses](../products/you-have-20-seconds-to-comply.md), and [incident response for small teams](../products/there-are-no-incidents.md). None of them is sold as a service until it can be supported like one.
+neon1 also builds tools: [1NEON](../products/1neon.md), the client workspace, [AWS CLIP](../products/aws-clip.md), [Ready, Secure, Go](../products/ready-secure-go.md), and [DeployOps](../products/deploy-ops.md), with their own public availability, licenses, and development status. I also publish teaching material under CC BY-SA 4.0 and MIT: [SOC 2 readiness, step by step](../products/soc-it-2-me.md), a [phishing awareness session kit](../products/phish-out-of-water.md), a [household tech handbook](../products/home-is-where-the-smart-is.md), [compliance basics for small businesses](../products/you-have-20-seconds-to-comply.md), and [incident response for small teams](../products/there-are-no-incidents.md). None of them is sold as a service until it can be supported like one.
 
 ## Related companies
 

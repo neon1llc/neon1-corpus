@@ -4,11 +4,11 @@ title: Discovery and outcome record
 summary: "What's learned about one real task before a solution is proposed: steps, baseline, desired result, and options."
 type: form
 status: adopted
-updated: 2026-11-15
+updated: 2026-11-19
 created: 2026-11-01
 consumers: [knowledge, ai]
 pdf: true
-edition: "1.1"
+edition: "1.2"
 origin: "neon1's internal handbook, discovery and outcome form"
 related: [forms-intake, templates-proposal, standards-discovery-and-delivery]
 ---
@@ -23,9 +23,9 @@ An empty field is an open question. Don't assume an answer.
 
 **Decision maker:** ____ **Person doing the work:** ____
 
-## The task
+## Objective and context
 
-**The last real example, start to finish.** What started it, what information was needed, who handled each step, where it waited, and what counted as done:
+**The representative task, proposed capability, or decision.** Existing systems, dependencies, constraints, decision owners, and what would justify the investment:
 
 ____
 
@@ -33,19 +33,19 @@ ____
 
 **Current tools and subscriptions:** ____
 
-**How often, and the normal volume:** ____
+**Relevant scale, volume, performance, and cost:** ____
 
 **Exceptions and recent failures:** ____
 
-**People affected, accessibility needs, and how they prefer to learn:** ____
+**People affected, accessibility needs, and maintenance responsibilities:** ____
 
 ## Baseline
 
 | | Observed | How we know |
 |---|---|---|
 | Examples looked at | ____ | ____ |
-| Hands-on time per case | ____ | ____ |
-| Waiting time per case | ____ | ____ |
+| Relevant effort or performance measure | ____ | ____ |
+| Relevant capacity or continuity measure | ____ | ____ |
 | Errors or rework | ____ | ____ |
 | Current workaround | ____ | ____ |
 

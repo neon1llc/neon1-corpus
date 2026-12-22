@@ -4,9 +4,9 @@ title: Where I learn from
 summary: "The standards bodies, government guides, and practitioners whose published work shapes how neon1 works, grouped by topic, with what each one is for."
 type: page
 status: adopted
-updated: 2026-11-15
+updated: 2026-11-19
 created: 2026-11-11
-edition: "1.4"
+edition: "1.5"
 consumers: [knowledge, ai]
 pdf: true
 audience: "Anyone who wants to go past neon1's documents to where the practice comes from"
@@ -53,7 +53,7 @@ related: [standards-writing, standards-documentation, standards-operating-princi
 - **[Secure Software Development Framework, SP 800-218](https://csrc.nist.gov/pubs/sp/800/218/final)**, NIST. Security practices across the whole development cycle.
 - **[Code review guidelines](https://google.github.io/eng-practices/review/)**, Google. What a reviewer looks for, and how to keep reviews quick and kind.
 - **[The practical test pyramid](https://martinfowler.com/articles/practical-test-pyramid.html)**, Ham Vocke on Martin Fowler's site. Many small fast tests, fewer slow ones.
-- **[DORA research](https://dora.dev/)**, DevOps Research and Assessment. Four measures of how well a team delivers software.
+- **[DORA delivery metrics](https://dora.dev/guides/dora-metrics/)**, DevOps Research and Assessment. Five measures of software delivery performance, with definitions and interpretation limits.
 - **[Semantic Versioning](https://semver.org/)**, **[Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/)**, and **[Keep a Changelog](https://keepachangelog.com/en/1.1.0/)**. Version numbers, commit messages, and changelogs that mean something.
 - **[Pro Git](https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell)**, Scott Chacon and Ben Straub. Git itself, explained.
 - **[Documenting architecture decisions](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions)**, Michael Nygard. A one-page record of why a big choice was made.

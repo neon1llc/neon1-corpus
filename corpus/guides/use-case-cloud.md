@@ -1,47 +1,43 @@
 ---
 id: guides-use-case-cloud
-title: "Use case: a cloud account you can trust"
-summary: "How a typical cloud engineering engagement goes for a small technical team: inventory, infrastructure as code, deploys, and tested recovery."
+title: "Focused cloud modernization"
+summary: "A scoped assessment or migration within an existing engineering team, with explicit acceptance, cost, cutover, rollback, and ownership."
 type: guide
 status: adopted
-updated: 2026-11-15
+updated: 2026-11-19
 created: 2026-11-09
-edition: "1.2"
+edition: "1.3"
 consumers: [knowledge, ai]
 pdf: true
-audience: "Technical small businesses and startups"
+audience: "Engineering leads, CTOs, and technical teams"
 related: [services, standards-technology-decisions, standards-reliability-and-recovery, standards-development]
 ---
 
-> [!note] A typical pattern, not a client story
-> For real projects, see the [case studies](https://neon1.tech/knowledge/#case-studies).
+# Focused cloud modernization
 
-# Use case: a cloud account you can trust
+> [!example] Illustrative engagement, not a client result
+> This scenario assumes a capable engineering team with established infrastructure and release practices.
 
 ## The situation
 
-A small team's cloud account grew by hand. Nobody's sure what every resource is for, who can change what, or what the bill pays for. Deploys mostly work, from one laptop. Backups probably exist.
+A software team wants to move one workload while continuing its product commitments. It already uses infrastructure as code, monitoring, and reviewed releases. An independent engineer owns the migration assessment and implementation within the team's conventions.
 
-## How it usually goes
+## Establish the decision
 
-1. **Inventory.** Every account, resource, role, and recurring cost listed with an owner, plus the unknowns.
-2. **Access first.** Named accounts, multi-factor sign-in, least privilege, and no long-lived keys on laptops.
-3. **Infrastructure as code.** Important resources are imported into Terraform and reviewed like code, so the account can be rebuilt and changes leave a record.
-4. **Deploys from CI.** Short-lived credentials, checks before every deploy, a version you can verify live, and a known rollback.
-5. **Recovery, proven.** The data that matters gets an independent backup, and a restore is tested and timed.
-6. **Cost.** A budget, alerts, and a monthly look at cost per useful result.
+Review dependencies, service objectives, access boundaries, utilization, recurring cost, and the team's proposed architecture. Compare retaining the current workload, targeted configuration changes, a managed service, and migration. Include engineering effort and operational responsibility in the comparison.
 
-## What usually changes
+## Agree the scope
 
-- The account can be explained on one page, and rebuilt from the repository.
-- Deploys stop depending on one person's machine.
-- There's a measured recovery time instead of a guess.
-- The bill has fewer surprises, and often fewer forgotten resources.
+Define the workload and excluded dependencies, the client's technical owner, review points, data reconciliation, cutover conditions, and rollback triggers. Schedule follows these constraints and current capacity rather than a generic project duration.
 
-## What usually doesn't
+## Implement and evaluate
 
-The architecture usually stays recognizable. The goal is making what you have clear, safe, and repeatable, not a rewrite.
+Use a representative non-production environment to check compatibility, performance, access, deployment, failure recovery, and operating cost. Preserve existing delivery controls. Record failures and their resolutions when encountered; postpone cutover if an acceptance condition is unmet.
 
-## Related
+## Transfer ownership
 
-[Technology decisions](../standards/technology-decisions.md), [reliability and recovery](../standards/reliability-and-recovery.md), [development](../standards/development.md), and the [tool decision form](../forms/tool-decision.md).
+The team reviews the infrastructure changes, operational instructions, test evidence, and rollback procedure. Remove temporary access and establish the maintenance owner. The review may conclude that keeping the current architecture is the better investment.
+
+For AI applications, establish a separate evaluation of existing products, data permissions, source quality, failure behavior, and cost. A successful prototype does not establish reliable production behavior.
+
+[Discuss an architecture review or scoped implementation](../engagement/contact.md).

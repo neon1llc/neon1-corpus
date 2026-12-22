@@ -1,6 +1,6 @@
 ---
 id: case-two-offices-off-local-servers
-title: Two offices off local servers
+title: "Two-site infrastructure migration"
 summary: "The app, database, and files lived on two local servers both offices used."
 type: case-study
 status: adopted
@@ -9,23 +9,23 @@ area: migration
 kind: neon1
 role: "As neon1"
 when: "2025"
-updated: 2026-11-15
+updated: 2026-11-19
 created: 2026-11-06
-edition: "1.4"
+edition: "1.5"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 key: migration
 order: 4
-stat_key: "2 servers · 2 offices"
-stat: "· no app rewrite"
+stat_key: "Phased infrastructure migration"
+stat: "· client technical owner"
 short_problem: "The app, database, and files lived on two local servers both offices used."
 short_work: "Moved them to AWS with their technical lead, linked over a VPN."
-short_results: "Re-ran daily tasks from each office and reconciled every record."
+short_results: "Migration checks are described by the author; underlying records are not published."
 short_after: "Change more only when the data says so."
 origin: "neon1-site src/app/public/index.html#case-migration"
 ---
 
-# Two offices off local servers
+# Two-site infrastructure migration
 
 ## The problem
 
@@ -41,6 +41,8 @@ He led the inventory and dependency discovery. I owned the AWS design, sizing, a
 - Data was seeded ahead, and the cutover kept a fallback until both offices signed off.
 
 ## The results
+
+This is an author-reported implementation account. The checks below describe the reported project work, not an independent assurance review.
 
 | Check                              | Result                           |
 |------------------------------------|----------------------------------|

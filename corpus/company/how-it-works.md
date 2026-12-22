@@ -4,9 +4,9 @@ title: How neon1.tech works
 summary: "A plain walk through every part of neon1.tech: the page and its sections, the rain, the white rabbit, the Knowledge Center, the blog, the contact form, Neo, the 1NEON portal and its demo, sample, and guided walkthroughs, and how a change goes live."
 type: page
 status: adopted
-updated: 2026-11-17
+updated: 2026-11-19
 created: 2026-11-11
-edition: "1.9"
+edition: "1.10"
 consumers: [ai]
 pdf: true
 audience: "Anyone curious how the site is put together, from clients to engineers"
@@ -20,7 +20,7 @@ The code is public in neon1's [GitHub repositories](https://github.com/neon1llc)
 
 ## The short version
 
-- **The website** is plain HTML, CSS, and JavaScript. There's no framework, no tracking, and no ads.
+- **The website** is plain HTML, CSS, and JavaScript. There's no frontend framework or advertising. The [privacy policy](../policies/privacy.md) describes data handling.
 - **Its words** come from neon1-corpus, a set of Markdown documents. The page, the Knowledge Center, the blog, and Neo all read from it, and a new release reaches the site within about 15 minutes.
 - **1NEON** is the client portal at neon1.tech/1NEON. It's a React app with its own API, and it has three public ways to look around without an account.
 - **Neo** is the chat in the corner. It answers about neon1 from neon1's public documents, and answers general technology questions as general information.
@@ -30,7 +30,7 @@ The code is public in neon1's [GitHub repositories](https://github.com/neon1llc)
 
 One long page of views, each about one screen:
 
-1. **Landing.** The neon1 wordmark over the rain, with "1 is glad to be of service."
+1. **Landing.** Sentinel defaults to the engineering offer, relevant capabilities, and links to work and contact. Matrix is an optional creative first section with the wordmark and motto.
 2. **Services.** Four kinds of help, and a note that the first 15-minute call is free.
 3. **Process.** The five steps: listen, propose, decide, build, and hand over.
 4. **Client work.** Case study cards with my role, the problem, the work, and the results.
@@ -48,7 +48,7 @@ Links to 1NEON fade through black rain so the two feel like one place.
 
 ### Security rules on the page
 
-CloudFront serves every page with a strict content security policy. Scripts, styles, fonts, and network calls may only come from neon1.tech, and inline scripts and styles are blocked, so nothing can call an outside service or load a tracker.
+CloudFront serves every page with a strict content security policy. Scripts, styles, fonts, and network calls may only come from neon1.tech, and inline scripts and styles are blocked, to limit what the page can load. The deployed policy and the privacy notice determine the actual boundaries.
 
 ## The rain and the white rabbit
 
@@ -93,19 +93,19 @@ Neo is the button at the bottom right of neon1.tech and 1NEON's public pages. Wh
 - **Limits.** Six questions a minute and 60 an hour per visitor, and 500 a day for the whole site. Going over earns a cooldown that grows with each strike in a day: 2 minutes, 10, an hour, then a day. Repeating a question three times in ten minutes, or pushing Neo off topic, also counts. Visitors are counted by a salted hash of their network address, and entries expire by themselves.
 - **Privacy.** The conversation lives only in the open page, and the function never logs it. Amazon says Bedrock doesn't train on it, and that some models may keep it for abuse detection.
 - **Staying current.** Every Monday, Neo's repository rebuilds its copy of the corpus and opens a pull request if anything changed. Neo can trail a release by up to a week.
-- **Inside 1NEON.** Signed-in people get a separate Neo that knows the portal's guide and their own data, through the same permission checks as the page. It acts only after "Yes, do it."
+- **Inside 1NEON.** Signed-in Neo is a separate, configuration-dependent capability. The source leaves it off unless a model is configured. Where enabled, portal authorization and explicit confirmation govern supported actions; this description does not establish that a deployment has enabled it. Public Neo has no portal-data access.
 
 ## The 1NEON portal
 
 [neon1.tech/1NEON](https://neon1.tech/1NEON/) is where a client and I run a project. Every project moves through Needs, Execute, Observe, and Normalize, which spell N E O N.
 
-- **Signing in.** There are no passwords. An eight-digit code arrives by email from notify.neon1.tech. You can then add a passkey, an authenticator app, or text codes, which admin actions ask for. Only invited addresses can make an account. Sign-in runs on Amazon Cognito, with the session in cookies page scripts can't read.
+- **Signing in.** There are no passwords. An eight-digit code arrives by email from notify.neon1.tech. You can then add a passkey, an authenticator app, or text codes, which admin actions ask for. People can create a free account or join an organization by invitation. Sign-in runs on Amazon Cognito, with the session in cookies page scripts can't read.
 - **Projects.** Each has an overview and a tab per layer. Needs holds the request and my options, each with cost, quality, and effort. The client's decision maker approves one, kept as a record that can't be edited.
 - **Files** upload straight to a private bucket and can't be downloaded until a malware scan passes.
 - **Notifications.** A bell, plus email or text for the events you choose.
 - **Themes and modes.** Matrix has Awake (light) and Plugged (dark). Sentinel has Providence (light) and Desert of the real (dark). Switching the family preserves the mode. The profile also offers Match my device.
 
-Every change writes an audit record. Its messages go into an outbox in the same transaction, and a worker sends the outbox every minute and retries failures, so a saved change can't lose its email.
+Every change writes an audit record. Its messages go into an outbox in the same transaction, and a worker sends the outbox every minute and retries failures, to make delivery recoverable. Failed or delayed notifications still require monitoring and intervention.
 
 ## Trying 1NEON without an account
 
@@ -138,11 +138,11 @@ After a deploy, each pipeline confirms the live version and tags the release fro
 
 ### The release switch
 
-A deploy never mixes old and new files. Everything goes up together into `releases/<id>/`, named by a fingerprint of its contents. Only then does the deploy write that id to a CloudFront key value store, which a CloudFront Function reads on every request. Every visitor moves at once. The last 5 releases are kept, and a rollback is one write back to an earlier id, done in seconds.
+A deploy never mixes old and new files. Everything goes up together into `releases/<id>/`, named by a fingerprint of its contents. Only then does the deploy write that id to a CloudFront key value store, which a CloudFront Function reads on every request. New requests resolve through that release selection; caches and pages already open can retain an earlier version. The last 5 releases are kept, and rollback selects a retained release. Recovery timing depends on the service and cache behavior.
 
 ## Where it runs
 
-One AWS account in us-east-1, sized to cost a few dollars a month while it's quiet.
+One AWS account in us-east-1. Charges depend on enabled services and actual use; no current monthly bill is established here.
 
 | Part | AWS service |
 |---|---|

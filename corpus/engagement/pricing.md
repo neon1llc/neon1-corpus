@@ -4,9 +4,9 @@ title: How I price my work
 summary: "How a neon1 project is priced: a fixed price or a capped estimate, rough ranges, what the price includes, when it can change, and how paying works."
 type: page
 status: adopted
-updated: 2026-11-16
+updated: 2026-11-19
 created: 2026-11-13
-edition: "1.4"
+edition: "1.5"
 consumers: [knowledge, chat, ai]
 pdf: true
 featured: true
@@ -27,18 +27,18 @@ Each option in a proposal says which of two ways it's priced.
 - **A fixed price** is for well-understood work. It's the whole price for the work described and changes only if you approve a change to the work.
 - **An estimate** is for work with an unknown in it. It's a range of hours at the rate the proposal states. You pay for the hours I work, each listed in [1NEON](../products/1neon.md). The total never passes the high end unless you approve a change first.
 
-## What projects usually cost
+## Published illustrative ranges
 
-As of November 2026. A rough guide, not a quote.
+Published in November 2026. These are illustrative scope examples, not a quote, a claim about completed transaction prices, or a limit on the engineering work available. A project is estimated from its requirements and constraints.
 
-| Kind of work | Often around | For example |
+| Kind of work | Published range | For example |
 |---|---|---|
 | A small fix or setup, a few hours | $150 to $750 | A shared inbox sorted with rules and reply templates, or a new office laptop set up and secured |
-| A workflow project, one to four weeks | $1,000 to $3,000 | Orders from email, voicemail, and a web form landing in one list, with a daily summary for the staff |
+| A workflow project, one to four weeks | $1,000 to $3,000 | A bounded integration or reconciliation workflow, subject to vendor access, data quality, and agreed validation |
 | A larger build or a move, several weeks or more | $3,000 or more, in phases you approve one at a time | A small portal in your own cloud account, or a move to a new system with your data intact |
 | Care after a project | A monthly plan | Updates, checks, and a set response time, written into a [care plan](../templates/care-plan.md) |
 
-## A worked example
+## One introductory worked example
 
 The [proposal for Maple Street Bakery](../examples/proposal-options.md), a fictional bakery, gives one problem three prices. Staff retype about 40 orders a night from email, voicemail, and Instagram.
 
@@ -48,7 +48,7 @@ The [proposal for Maple Street Bakery](../examples/proposal-options.md), a ficti
 | B. Solid setup | Every order in one list however it arrived, a bake sheet for the kitchen, a dry run on a past week of real orders, and a runbook | $2,200 to $2,800 |
 | C. Fuller build | Everything in B, plus an online order page with payment and reminders | $3,200 to $3,900 |
 
-She chose B. The figures are illustrative.
+The fictional client chose B. This example demonstrates proposal and approval mechanics, not the full scope of workflow engineering. Other engagements may use one recommendation or different alternatives. [Services](index.md) describes broader buying situations.
 
 ## What the price includes
 
@@ -81,19 +81,7 @@ These ranges aren't a floor. I sometimes price below them for a neighborhood bus
 
 A website can't see your setup, so one number here would be wrong for most readers. Every proposal shows the hours behind each price.
 
-## How this compares
-
-Published 2026 figures for the United States and New York:
-
-- General IT consulting firms quote about $150 to $300 an hour, and a one-time assessment at $1,500 to $5,000.
-- Modeled contract rates in New York run about $90 to $115 an hour for a business systems analyst, and $114 to $170 for a software engineer.
-- A simple automation from a freelancer runs about $500 to $1,500, and a multi-step one from an agency $3,000 to $8,000.
-- Managed IT for a small New York office runs about $85 to $200 per person each month.
-
 ## Sources
 
-- [How much does IT consulting cost in 2026?](https://consilien.com/news/it-consulting-cost), Consilien: typical hourly rates and engagement prices for IT consulting firms.
-- [Contract Rate Index, New York, 2026-Q4](https://www.kore1.com/it-contractor-rates-new-york/), KORE1: modeled New York contract rates by role, from BLS wage data.
-- [How much does Zapier development cost?](https://www.lowcode.agency/blog/how-much-does-zapier-development-cost-your-business), LowCode Agency: project prices for simple and multi-step automations.
-- [Managed IT cost for NYC small businesses](https://interdatalink.com/managed-it-cost-nyc-small-business-pricing-guide/), Interdatalink: per-person monthly prices for managed IT in New York.
-- [Should you make your prices public on your website?](https://www.forrester.com/blogs/prices-public-on-website), Forrester: publishing ranges and cost drivers while keeping quotes for the conversation.
+- [Services](index.md): scope and buying situations. The ranges above retain neon1's published examples and do not establish a market benchmark.
+- [Service agreement](service-agreement.md): the contractual terms. This clarification does not alter existing agreements, prices, payment terms, or support obligations.

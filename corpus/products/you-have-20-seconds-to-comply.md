@@ -8,15 +8,15 @@ pdf: false
 stage: "public, first release"
 origin: "neon1-site src/app/public/index.html#work"
 status: adopted
-updated: 2026-11-15
+updated: 2026-11-19
 created: 2026-11-12
-edition: "1.3"
+edition: "1.4"
 related: [product-soc-it-2-me, product-phish-out-of-water, product-ready-secure-go, services]
 ---
 
 # Compliance basics for small businesses
 
-*Public · v0.1.2*
+*Public release · v0.1.3*
 
 **Compliance rules explained by domain, with training.** Open guides for the owner, office manager, or IT lead who has to work out what a rule asks and train staff on it, without a compliance department. It's open on [GitHub](https://github.com/neon1llc/compliance-basics).
 
@@ -33,4 +33,4 @@ It explains rules in plain words and points to the official text. It's training,
 
 ## Next step
 
-For help applying it, neon1's [security awareness and readiness](../engagement/index.md) work turns a walkthrough into training sessions, policies, and records that fit your business. [Get in touch](../engagement/contact.md) to talk it through.
+For help applying it, neon1's [security readiness](../engagement/index.md#security-readiness) work provides separately scoped technical assessment and implementation support. Informational workshops do not confer certification or determine compliance. [Get in touch](../engagement/contact.md) to talk it through.

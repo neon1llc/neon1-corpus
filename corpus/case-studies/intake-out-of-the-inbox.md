@@ -1,6 +1,6 @@
 ---
 id: case-intake-out-of-the-inbox
-title: "Intake, out of the shared inbox"
+title: "Patient intake and EHR integration"
 summary: "Intake ran through one inbox, with staff chasing and retyping documents."
 type: case-study
 status: adopted
@@ -9,23 +9,23 @@ area: workflows
 kind: partner
 role: "As neon1, as a subcontractor"
 when: "2026"
-updated: 2026-11-15
+updated: 2026-11-19
 created: 2026-11-06
-edition: "1.4"
+edition: "1.5"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 key: dermatology
 order: 2
-stat_key: "2.6 days → 3.4 hours"
-stat: "· 24 → 8 min staff time"
+stat_key: "Patient intake integration"
+stat: "· subcontracted implementation"
 short_problem: "Intake ran through one inbox, with staff chasing and retyping documents."
 short_work: "An AWS portal where patients upload once and staff see what's complete."
-short_results: "Compared four weeks before and after."
+short_results: "Before-and-after figures are author-reported, not independently verified."
 short_after: "I maintain it and tune it as the practice grows."
 origin: "neon1-site src/app/public/index.html#case-dermatology"
 ---
 
-# Intake, out of the shared inbox
+# Patient intake and EHR integration
 
 ## The problem
 
@@ -33,7 +33,7 @@ A new practice and its sister location ran intake through a shared Microsoft 365
 
 ## The work
 
-I mapped the process with staff, separating patient waiting time from staff handling time, then built a Terraform-managed serverless portal. [Xenoss](https://xenoss.io) held the contract, brought me in as a subcontractor, and helped on design and maintenance.
+I mapped the process with staff, separating patient waiting time from staff handling time, then built a Terraform-managed serverless portal. The contracting consultancy brought me in as a subcontractor and helped on design and maintenance.
 
 - CloudFront, WAF, and a private S3 site serve the portal. API Gateway, Cognito, and Python Lambda run the workflow.
 - Each intake has one state in DynamoDB. Documents upload to an encrypted S3 vault, locked until a malware scan passes.
@@ -41,6 +41,8 @@ I mapped the process with staff, separating patient waiting time from staff hand
 - Emails never include patient details, and access, encryption, and audit logging were set up front.
 
 ## The results
+
+These figures are author-reported from project write-ups. They have not been independently verified, and the original measurement records are not available for review. They describe the reported evaluation, not a guarantee or a prediction for another project.
 
 | Measure                                      | Before             | After      |
 |----------------------------------------------|--------------------|------------|
@@ -53,4 +55,4 @@ Four weeks before and after, same definitions. At about 250 intakes a month, tha
 
 ## After handover
 
-The EHR stays the clinical record. Xenoss and I maintain the portal, watch the measures, and tune it as both locations grow.
+The EHR stays the clinical record. The contracting consultancy and I maintain the portal, watch the measures, and tune it as both locations grow.

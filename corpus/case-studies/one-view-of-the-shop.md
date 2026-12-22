@@ -1,6 +1,6 @@
 ---
 id: case-one-view-of-the-shop
-title: One view of the business
+title: "Business operations integration and monitoring"
 summary: "A small business's point-of-sale, order tracking, and cameras each had their own screen, and none showed the business as a whole."
 type: case-study
 status: adopted
@@ -9,22 +9,22 @@ area: workflows
 kind: neon1
 role: "As neon1, my first client"
 when: "2025"
-updated: 2026-11-15
+updated: 2026-11-19
 created: 2026-11-15
-edition: "1.0"
+edition: "1.1"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 key: business
 order: 3
-stat_key: "faster time to act"
-stat: "· from the floor or from home"
+stat_key: "Cross-system visibility"
+stat: "· owner-reported outcome"
 short_problem: "The point-of-sale, order tracking, and cameras each lived on their own screen."
 short_work: "Tied their events together on AWS, shown on wall tablets and a remote view."
-short_results: "Compared how quickly the owner could act on a problem, before and after."
+short_results: "Operational visibility described; no independently verified improvement figure."
 short_after: "I manage it remotely, and computer vision is next."
 ---
 
-# One view of the business
+# Business operations integration and monitoring
 
 ## The problem
 
@@ -44,6 +44,8 @@ The ask: see what's happening in the business, from the floor or from home, with
 I chose middleware only where it earned its place: joining events across systems and keeping their history. For anything else, each vendor's own app was cheaper, so that's what the staff still use.
 
 ## The results
+
+This is an author-reported implementation account. The checks below describe the reported project work, not an independent assurance review.
 
 The measure was the owner's time to act: how long it took to notice and deal with a point-of-sale problem, an order that didn't match its items, or data that didn't add up. Before, that waited until the owner was on site. With the remote view alongside time on site, the owner deals with them much sooner than checking on site alone allowed.
 

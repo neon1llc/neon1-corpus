@@ -1,12 +1,12 @@
 ---
 id: landscape-where-else-to-get-help
 title: Where else to get help
-summary: "The other places a small business or household can get technology help, who each one suits, and when they'd serve you better than neon1."
+summary: "Alternatives to an independent engineering engagement, according to the objective, existing capability, operating responsibility, and cost."
 type: comparison
 status: adopted
-updated: 2026-11-18
+updated: 2026-11-19
 created: 2026-11-09
-edition: "1.4"
+edition: "1.5"
 reviewed: 2026-11-18
 consumers: [knowledge, ai]
 pdf: true
@@ -20,7 +20,11 @@ Prices change, so check each provider.
 
 | Option | Best for | Usually charges | Better than neon1 when |
 |---|---|---|---|
-| Doing it yourself, with vendor support | One task inside a tool you already use | Included in your subscription | The product's own features and help cover it |
+| Existing internal expertise | Work your team understands and can prioritize | Staff time and opportunity cost | Ownership, capacity, and economics favor internal delivery |
+| Native capabilities and vendor support | A requirement already covered by existing software | Check the purchased plan and support terms | Configuration or an existing integration meets the requirement |
+| AI assistants and coding agents | Research, drafting, implementation assistance, and testing under an accountable owner | Subscription or usage charges, plus review and operation | You can evaluate, integrate, secure, and maintain the result |
+| SaaS, integration platforms, and reusable software | A recurring capability covered by an established product | License, usage, integration, and operating cost | The product meets the requirements with less ongoing burden |
+| Defer or make no change | A low-value or poorly understood initiative | The cost and risk of keeping the current approach | The expected benefit does not justify implementation and maintenance |
 | Free advising: [SCORE's free mentoring](https://www.score.org/how-mentoring-works/), [NY Small Business Development Centers](https://www.nysbdc.org/), public libraries such as the [New York Public Library](https://www.nypl.org/) | Planning and an independent second opinion | Free | You're still deciding what to do, or need business advice beyond technology |
 | Freelance marketplaces: [Upwork](https://www.upwork.com/pricing/client), [Fiverr](https://www.fiverr.com/legal-portal/legal-terms/payment-terms-of-service) | A narrow, well-defined build | The freelancer's price plus any platform fees shown for that contract or order | You can write the specification and check the result yourself |
 | Managed service providers (MSPs) | Help desk, devices, and security for a team | A monthly fee per user or device | Your staff need a help desk or someone to answer at 2 a.m. |
@@ -34,11 +38,11 @@ Prices change, so check each provider.
 
 - **Freelancers:** quality, handover, and documentation vary. Make sure accounts are in your name.
 - **MSPs:** long contracts, tools and accounts in the provider's name, and exit fees. Ask what the monthly price includes, what costs extra, and how you'd leave before signing.
-- **Repair shops:** they fix the device in front of them, rarely how your tools work together.
+- **Repair shops:** confirm whether the provider covers repair, configuration, integration, and ongoing support; the offered scope varies.
 
 ## Where neon1 fits
 
-Owner-run businesses, small practices, and households that want their tools working together, and to understand and own the result, documented at handover. neon1 isn't the choice for 24/7 coverage, a large team, formal assurance, or regulated professional judgment. If you're not sure, ask, and I'll point you elsewhere when someone fits better.
+A defined assessment, integration, migration, implementation, or technical decision where independent engineering responsibility is useful. Work fits the existing business, technical team, or individual's environment, with agreed acceptance and ownership. neon1 isn't the choice for 24/7 coverage, a large team, formal assurance, or regulated professional judgment. If you're not sure, ask, and I'll point you elsewhere when someone fits better.
 
 ## Sources
 

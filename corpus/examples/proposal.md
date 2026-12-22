@@ -4,9 +4,9 @@ title: "Proposal, filled in"
 summary: "A complete neon1 proposal for a fictional physical therapy practice's intake project."
 type: example
 status: adopted
-updated: 2026-11-15
+updated: 2026-11-19
 created: 2026-11-09
-edition: "1.5"
+edition: "1.6"
 consumers: [knowledge, ai]
 pdf: true
 example_of: templates-proposal
@@ -33,7 +33,7 @@ New patient requests arrive by website form, phone message, and a shared inbox. 
 
 ## The result
 
-Every new patient request lands once, in one queue, and reaches the practice management system without retyping, with nothing waiting more than one business day unseen.
+Supported patient-form requests reach the practice management system once. Email referrals share a review queue; voicemail remains staff-entered. The target is to surface every pending request within one business day, with duplicates and incomplete requests held for review.
 
 ## Included
 

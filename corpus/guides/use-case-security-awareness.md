@@ -1,43 +1,42 @@
 ---
 id: guides-use-case-security-awareness
-title: "Use case: security awareness for a team or family"
-summary: "How a typical plain-language security session goes, and what people leave able to do."
+title: "Security readiness review"
+summary: "Scope technical risks, prioritize remediation, validate controls, and prepare evidence for a customer security review."
 type: guide
 status: adopted
-updated: 2026-11-15
+updated: 2026-11-19
 created: 2026-11-09
-edition: "1.5"
+edition: "1.6"
 consumers: [knowledge, ai]
 pdf: true
-audience: "Teams, organizations, and families"
+audience: "Business and technical owners preparing a security review"
 related: [services, guides-password-manager-for-family, standards-security-and-data]
 ---
 
-> [!note] A typical pattern, not a client story
-> For real projects, see the [case studies](https://neon1.tech/knowledge/#case-studies).
+# Security readiness review
 
-# Use case: security awareness for a team or family
+> [!example] Illustrative engagement, not a client result
+> This is technical risk and implementation support, not formal assurance or certified training.
 
 ## The situation
 
-Someone nearly fell for a fake invoice, a "your account is locked" text, or a call from "the bank." People want to be safer, but most training they've seen was scary or boring.
+An organization has established controls and an upcoming customer security review. It wants to assess the requested evidence, identify material gaps, and implement agreed changes without disrupting operations.
 
-## How it usually goes
+## Establish the scope
 
-1. **A short conversation first** about who's in the room, what devices and accounts matter most, and anything that has already happened.
-2. **One session, about an hour,** in plain language, built around real examples: phishing emails and texts, fake support calls, payment fraud, password reuse, and data brokers.
-3. **Hands-on time.** Everyone turns on two-step sign-in for their most important account and checks their recovery details, during the session.
-4. **A one-page takeaway** with what to do when something looks wrong and who to tell.
+Identify systems, data, existing controls, contractual requirements, and the person responsible for each decision. Use risk to prioritize work. A framework such as NIST CSF can organize the review; it does not establish certification.
 
-Companies heading into an audit can add SOC 2 readiness work: mapping controls, gathering evidence, and fixing the basics first. The audit opinion comes from an independent auditor.
+## Assess and implement
 
-## What people leave able to do
+Review agreed areas such as access lifecycle, configuration, network boundaries, data protection, recovery, and incident preparedness. Record findings with evidence, impact, dependencies, and a recommended action. Implement the accepted changes through the organization's existing process.
 
-- Spot the signs of a phishing message and check it a safe way
-- Use a password manager and two-step sign-in on what matters most
-- Recover an account, or know who to call
-- Report something suspicious without feeling foolish
+## Validate and hand over
 
-## Related
+Check the controls changed, document remaining risks, and assemble evidence that a customer or appointed auditor can evaluate. A recovery exercise should show what restored and what remains untested. Awareness information or a workshop can accompany technical work when that addresses a specific need.
 
-[A password manager for your family](password-manager-for-family.md), [security and data](../standards/security-and-data.md), [Ready, Secure, Go](../products/ready-secure-go.md), neon1's security readiness guide, and the [phishing awareness session kit](../products/phish-out-of-water.md) behind these sessions.
+neon1 does not issue audit opinions, certify compliance, provide legal advice, or offer emergency incident response. Licensed, regulated, and specialist work goes to an appropriately qualified provider.
+
+## Sources
+
+- [NIST CSF 2.0 Small Business Quick-Start Guide](https://csrc.nist.gov/pubs/sp/1300/final): a risk-management starting point, adaptable to an organization's existing controls.
+- [Discuss a security readiness project](../engagement/contact.md).

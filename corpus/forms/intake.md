@@ -4,11 +4,11 @@ title: Intake
 summary: "The first record of a possible project: the problem, who's involved, and whether it's a fit."
 type: form
 status: adopted
-updated: 2026-11-15
+updated: 2026-11-19
 created: 2026-11-01
 consumers: [knowledge, ai]
 pdf: true
-edition: "1.1"
+edition: "1.2"
 origin: "neon1's November 2026 planning notes, working templates"
 related: [forms-discovery, standards-discovery-and-delivery, examples-intake]
 ---
@@ -19,7 +19,7 @@ Filled in during or right after the free first call. Don't write passwords, heal
 
 ## You
 
-**Business or household:** ____
+**Individual, team, or organization:** ____
 
 **Date:** ____ **Decision maker:** ____
 
@@ -27,19 +27,19 @@ Filled in during or right after the free first call. Don't write passwords, heal
 
 **Best way to reach you:** ____
 
-## The problem
+## Objective and existing environment
 
 **In your words:** ____
 
 ____
 
-**The last time it happened:** ____
+**Representative task, proposed change, or decision:** ____
 
 ____
 
-**Current steps and tools:** ____
+**Existing systems, providers, and technical conventions:** ____
 
-**How often, how long, and what it costs:** ____
+**Current baseline, operating cost, and available evidence:** ____
 
 - [ ] Known
 - [ ] Rough estimate

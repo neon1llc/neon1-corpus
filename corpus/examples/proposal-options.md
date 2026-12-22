@@ -4,12 +4,12 @@ title: "Proposal with options, filled in"
 summary: "A complete neon1 proposal with three options for a fictional bakery's order list: discovery, goals, what's in and out, the hours behind each price, when the client pays, what each side will do, and the agreement."
 type: example
 status: adopted
-updated: 2026-11-15
+updated: 2026-11-19
 created: 2026-11-11
-edition: "2.6"
+edition: "2.7"
 consumers: [knowledge, ai]
 pdf: true
-featured: true
+featured: false
 example_of: templates-proposal
 fictional: true
 kind: demonstration
@@ -19,9 +19,9 @@ related: [templates-proposal, templates-services-agreement, examples-proposal, f
 # Proposal with options, filled in
 
 > [!example] A fictional example
-> Maple Street Bakery, its people, and every detail below are invented. It's the bakery from the [1NEON walkthrough](https://neon1.tech/1NEON/live?play=decide). Hours are real estimates for the work described. The hourly rate and dollar amounts are left out of public examples. A real proposal states them.
+> Maple Street Bakery, its people, and every detail below are invented. This is an introductory proposal example; the [integration demonstration](https://neon1.tech/1NEON/example) shows a different engineering engagement. Vendor charges and hardware prices below are fictional budgeting assumptions, not current offers or verified prices. It's the bakery from the [1NEON walkthrough](https://neon1.tech/1NEON/live?play=decide). Hours are real estimates for the work described. The hourly rate and dollar amounts are left out of public examples. A real proposal states them.
 
-**neon1 proposal for:** Maple Street Bakery, "Orders without retyping"
+**neon1 proposal for:** Maple Street Bakery, "One reconciled order list"
 
 **Proposal number:** 0039 **Revision:** r1 **Date:** October 1
 
@@ -41,7 +41,7 @@ related: [templates-proposal, templates-services-agreement, examples-proposal, f
 
 **What "better" means, in Maria's words**
 
-"Nobody retypes an order, Dee's bake sheet is waiting for her at 4am, and we don't have to stop taking holiday orders two days early like last year."
+"Reduce the nightly consolidation, keep phone and Instagram orders visible, and have Dee's bake sheet ready at 4am."
 
 **What can't change**
 
@@ -51,7 +51,7 @@ related: [templates-proposal, templates-services-agreement, examples-proposal, f
 **Limits found before any option was written**
 
 - **Instagram messages stay manual for now.** Official Instagram messaging access needs a Meta developer app, permissions, and upkeep as Meta's rules change. That costs more than it saves for about six orders a night. An instant reply sends the order form's link, and staff enter the rest in a short staff form. It can be added later if Instagram orders grow.
-- Voicemail orders depend on the phone service emailing transcripts. Most services do. If the bakery's doesn't, a free Google Voice number can take the after-hours calls.
+- Voicemail import depends on the actual provider supporting emailed transcripts, its permissions, charges, and transcript quality. Confirm those before implementation; otherwise staff use the entry form. A provider change needs separate approval.
 - The week side by side with the old way has to finish before the holiday rush starts.
 
 ## Objectives
@@ -65,7 +65,7 @@ related: [templates-proposal, templates-services-agreement, examples-proposal, f
 
 **Requirements**
 
-- No order is copied from one place to another by hand (must have)
+- Supported email and form orders do not need nightly copying; phone, Instagram, and uncertain transcripts remain staff-entered or reviewed (must have)
 - Works on a phone (must have)
 - Running before the holiday rush (should have)
 
@@ -93,13 +93,13 @@ An order form that customers fill in themselves, feeding one order list.
 
 ### B. Solid setup (recommended)
 
-Every order in one list by 7pm, however it arrived, and the kitchen's bake sheet made from that list.
+Supported imports and staff-entered phone and Instagram orders share one list, with a kitchen bake sheet generated from the reviewed records.
 
 **Includes**
 
 - Everything in A
 - Order emails and voicemail transcripts read into the same list as they arrive. Each is marked to check, with a link to the original, so a person confirms it in seconds and nothing is trusted blindly
-- A 20-second staff form for phone calls and Instagram messages, and a flag when the same order seems to have arrived twice
+- A short staff-entry form for phone calls and Instagram messages, and a flag when the same order seems to have arrived twice
 - A 7pm email to you and Sam with tomorrow's pickups and anything still to check, and a bake sheet for Dee with tomorrow's totals by item, ready before 4am
 - Pickup tags printed from the list
 - A safety net: a nightly copy of the list, an alert to you if no orders arrive during opening hours, and each person signing in as themselves in place of the shared password
@@ -111,13 +111,13 @@ Every order in one list by 7pm, however it arrived, and the kitchen's bake sheet
 
 **Depends on:** your phone service emailing voicemail transcripts. Instagram messages stay manual for now (see the limits above).
 
-**Target result:** every order is in one list by 7pm, with under 10 minutes of checking a night, and no order missed.
+**Target result:** orders received before the 7pm cutoff are reconciled in one list; later orders and uncertain records remain visible for the next review. Under 10 minutes of checking and zero missed orders are fictional evaluation targets, not guaranteed results.
 
 **neon1's time:** 22 to 28 hours **Timeline:** 4 weeks, the last one side by side **Paid directly by you:** nothing each month. It runs in the Google account you already pay for.
 
 **To buy, in the bakery's name:** a label printer for pickup bags, such as a Brother QL-820NWB, about $180 to $220. It prints a pickup tag from each order in the list.
 
-**Why I recommend it:** it ends the nightly retyping without asking one customer to change how they order, and it's running before the holiday rush. The online order page in C can follow later, and nothing in B is redone.
+**Why I recommend it:** it reduces nightly consolidation while keeping manual entry for channels without a suitable supported integration, and it's running before the holiday rush. The online order page in C can follow later, and nothing in B is redone.
 
 ### C. Fuller build
 

@@ -8,20 +8,20 @@ pdf: false
 stage: "public, first release"
 origin: "neon1-site src/app/public/index.html#work"
 status: adopted
-updated: 2026-11-15
+updated: 2026-11-19
 created: 2026-11-12
-edition: "1.3"
+edition: "1.4"
 related: [product-soc-it-2-me, product-phish-out-of-water, product-ready-secure-go]
 ---
 
 # Incident response for small teams
 
-*Public · v0.1.1*
+*Public release · v0.1.2*
 
 **Plan for a security incident, practice it, and handle a real one.** Open on [GitHub](https://github.com/neon1llc/incident-response-for-small-teams) for owners, office managers, IT providers, and trainers at businesses with 2 to 50 people, especially those holding client financial, tax, or health information.
 
 - **The runbook:** get ready, decide whether it's an incident (with four severity levels), the first hour, contain, investigate, notify, recover, and learn, following NIST SP 800-61 Rev. 3.
-- **Playbooks** for the six incidents small businesses see most: business email compromise, ransomware, a lost or stolen device, a compromised account, a vendor breach, and client data sent to the wrong person.
+- **Playbooks** for six incident scenarios: business email compromise, ransomware, a lost or stolen device, a compromised account, a vendor breach, and client data sent to the wrong person.
 - **Tabletop exercises:** a facilitator guide and six 60 to 90 minute exercises, one per playbook, with staged injects, questions, and what good answers sound like.
 - **Templates:** a one-page response plan, a contact sheet, an incident log, a notification worksheet, an after-action report, and a tabletop record.
 - **Notification rules:** example deadlines from named U.S. federal and New York rules, including the FTC Safeguards Rule, HIPAA, Regulation S-P, 23 NYCRR 500, and New York's 30-day breach notice, each linked to the rule's text.

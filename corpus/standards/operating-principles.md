@@ -4,11 +4,11 @@ title: Operating principles
 summary: "The habits behind every neon1 engagement, and what each one means in practice."
 type: standard
 status: adopted
-updated: 2026-11-15
+updated: 2026-11-19
 created: 2026-11-01
 consumers: [ai]
 pdf: true
-edition: "2.2"
+edition: "2.3"
 order: 3
 origin: "neon1's internal handbook, operating principles"
 related: [company-charter, standards-discovery-and-delivery]
@@ -18,7 +18,7 @@ related: [company-charter, standards-discovery-and-delivery]
 
 ## Begin with the work
 
-The person who does the task shows me the last real example, and I note how often it happens, what goes wrong, and the existing workaround. A request for "AI" sometimes needs a clearer form or a shared folder, and that's a fine answer.
+Establish the objective or decision, the existing environment, and why outside engineering would be useful. Review a representative task where relevant. A new capability, architecture evaluation, and recurring operational issue need different evidence. Compare established products and internal execution before proposing custom work.
 
 ## Leave ownership with you
 
@@ -40,9 +40,9 @@ A system can run around the clock while I work by appointment, so every service 
 
 I check what you already pay for before adding anything, counting maintenance, vendor changes, access, and recovery. Self-hosted free software still costs someone's time.
 
-## Make you an effective participant
+## Work with the responsible owner
 
-I explain choices in terms of your task, show the routine, have you do it, and have you fix one common mistake on purpose. A tool that adds work or watches staff in ways they'd object to counts against itself.
+Explain decisions and tradeoffs at the depth the recipient needs. An engineering team may need a code and architecture review; another owner may want practical instruction and a recovery rehearsal. Check handover against agreed responsibilities. Do not introduce hidden monitoring of staff.
 
 ## Make failure recoverable
 
@@ -50,7 +50,7 @@ Before a change, I know how to undo it, recover the data, and keep the business 
 
 ## Choosing engagements
 
-A project fits when the problem repeats, success can be described, the data is yours to share, the work fits the calendar, and there's a manual fallback. I talk with both the person who pays and the people who use it.
+A project fits when the objective is useful, acceptance can be evaluated, data and access are authorized, responsibility is clear, and the work fits available capacity. Agree appropriate rollback, recovery, or continuity arrangements for its risks. Consult the decision maker and the people who will use and maintain the result.
 
 I refer out continuous emergency support, safety-critical equipment, regulated professional judgment, specialist security assurance, and large migrations.
 

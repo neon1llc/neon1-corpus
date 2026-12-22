@@ -7,14 +7,14 @@ consumers: [knowledge, ai]
 pdf: false
 origin: "neon1-aws-infrastructure, neon1-site, neon1-1NEON, neon1-chat, and neon1-corpus"
 status: adopted
-updated: 2026-11-15
+updated: 2026-11-19
 created: 2026-11-11
-edition: "1.6"
+edition: "1.7"
 ---
 
 # How neon1 is built
 
-neon1 runs on a few AWS services, sized to cost a few dollars a month while it's quiet. Everything is defined in code in public [GitHub](https://github.com/neon1llc) repositories.
+neon1 uses AWS services with usage-based charges. Current cost depends on traffic, storage, model usage, and enabled features; no current monthly bill is established here. Everything is defined in code in public [GitHub](https://github.com/neon1llc) repositories.
 
 ## The whole picture
 
@@ -43,7 +43,7 @@ flowchart TB
   classDef external fill:#f1f3f5,stroke:#7b8794,color:#1f2933
 ```
 
-- **Website.** Plain HTML, CSS, and JavaScript, with no framework and no tracking. Its security policy blocks every outside file.
+- **Website.** Plain HTML, CSS, and JavaScript, without a frontend framework. Its content security policy limits permitted resource origins; the deployed policy and privacy notice determine actual data-handling boundaries.
 - **1NEON.** A single-page app with its own API. Sign-in is an emailed code or a passkey through Cognito, with no passwords. Files go from the browser to a private bucket and are scanned for malware. Invoices are paid on Stripe's checkout page, so card and bank details never reach neon1.
 - **Neo.** A function that answers from neon1's public documents with a model on Amazon Bedrock. Per-visitor limits keep it fair and cheap.
 - **Watching it.** Alarms and monthly budgets email Pradeep when something fails or costs more than expected.
@@ -109,10 +109,10 @@ sequenceDiagram
 
 ## Visiting neon1.tech
 
-Each deploy uploads a whole new site folder, and one release store tells CloudFront which folder is live. Every file in a visit comes from the same release.
+Each deploy uploads a whole new site folder, and one release store tells CloudFront which folder is live. Requests resolve through the selected release. Caches, pages already open, and a release switch between requests can retain or mix versions; shared immutable assets and retained releases support compatibility and rollback.
 
 ```mermaid
-%% alt: Sequence diagram of a visit. The browser opens neon1.tech. It asks Route 53 for the address and gets CloudFront's address. It requests the page from CloudFront. The site router function reads the live release from the release store and rewrites the address into that release's folder. CloudFront returns a cached copy or fetches it from the private S3 bucket, adding security headers. The browser then loads the page's scripts, styles, fonts, and media the same way, all from the same release, and draws the page.
+%% alt: Sequence diagram of a visit. The browser opens neon1.tech. It asks Route 53 for the address and gets CloudFront's address. It requests the page from CloudFront. The site router function reads the live release from the release store and rewrites the address into that release's folder. CloudFront returns a cached copy or fetches it from the private S3 bucket, adding security headers. The browser then loads the page's scripts, styles, fonts, and media the same way, through the active routing and caches, and draws the page.
 sequenceDiagram
   autonumber
   actor B as Browser
@@ -136,7 +136,7 @@ sequenceDiagram
     C-->>B: page, with security headers
   end
   B->>C: scripts, styles, fonts, media
-  Note over C,S: every file comes from the same release, so a page and its scripts always match
+  Note over C,S: release routing and retained assets support compatibility and caches and in-flight requests can span a switch
   C-->>B: files
   Note over B: the page draws
 ```
@@ -200,7 +200,7 @@ sequenceDiagram
 
 ## Production and dev, part by part
 
-Production serves clients and visitors. Dev is a private copy for trying changes, with its own buckets, distribution, release store, backend, sign-in pool, and permissions, so it can't reach production or client data.
+Production serves clients and visitors. Dev is a private copy for trying changes, with its own buckets, distribution, release store, backend, sign-in pool, and permissions, to separate tenant application data and authentication. Public chat is an explicit exception: dev can use the production public Neo backend and its usage budget. Never send private portal or customer data to that public assistant.
 
 ```mermaid
 %% alt: Diagram of production and dev side by side. Production, at neon1.tech, is open to everyone: CloudFront serves the website's releases, 1NEON with its own API, table, buckets, and sign-in pool holding real client data, and Neo. Dev, at dev.neon1.tech, sits behind a sign-in gate that needs a secret link and then a passkey or email code from a neon1 admin. Its own CloudFront serves branch previews and the dev release of the website, and a separate 1NEON with its own API, table, buckets, and sign-in pool holding generated test data only. Dev sends chat questions to the live Neo. Production's client data is never copied to dev.
@@ -322,17 +322,17 @@ flowchart TD
 ### Deploying the website
 
 ```mermaid
-%% alt: Flowchart of a site deploy. A change is merged to main on GitHub. GitHub Actions runs the checks: HTML, links, the asset manifest, and browser tests. If any fail, nothing is deployed. If they pass, the job gets short-lived AWS credentials through OpenID Connect, uploads shared fonts and media, uploads the whole release into its own folder, and then switches the release store to it, so every visitor moves at once. It confirms the live site serves the new version, tags the release, and keeps the last five releases for a one-step rollback.
+%% alt: Flowchart of a site deploy. A change is merged to main on GitHub. GitHub Actions runs the checks: HTML, links, the asset manifest, and browser tests. If any fail, nothing is deployed. If they pass, the job gets short-lived AWS credentials through OpenID Connect, uploads shared fonts and media, uploads the whole release into its own folder, and then switches the release store to it, so new requests resolve through the new selection, subject to caches and pages already open. It confirms the live site serves the new version, tags the release, and keeps the last five releases for a one-step rollback.
 flowchart TD
   merge["Merge to main"]:::step --> checks{"Checks pass?<br/>HTML, links, assets,<br/>browser tests"}:::decision
   checks -->|no| stop["Nothing deploys"]:::stop
   checks -->|yes| oidc["Short-lived AWS role<br/>through OpenID Connect"]:::security
   oidc --> shared["Upload shared fonts and media"]:::step
   shared --> release["Upload the whole release<br/>to releases/&lt;id&gt;/"]:::step
-  release --> switch["Switch the release store,<br/>so every visitor moves at once"]:::network
+  release --> switch["Switch the release store,<br/>so new requests resolve through the new selection, subject to caches and pages already open"]:::network
   switch --> verify{"Live site serves<br/>the new version?"}:::decision
   verify -->|yes| tag["Tag vX.Y.Z on GitHub"]:::step
-  verify -->|no| rollback["make rollback:<br/>back in seconds"]:::stop
+  verify -->|no| rollback["make rollback:<br/>select retained release"]:::stop
   tag --> keep["Keep the last 5 releases"]:::step
 
   classDef step fill:#e8f5ea,stroke:#3b8f4a,color:#123d1b
@@ -353,7 +353,7 @@ A version number says what changed. A release level says how far it has been pro
 | **Released** | The right version is live | Pradeep said deploy, the pipeline deployed it, the live version matches, and the tag exists |
 | **Qualified** | Real use and recovery are established | Representative real use, a safe production check, and a tested recovery path |
 
-A tag means Released, never Qualified on its own. The [versioning standard](../standards/versioning.md) has the rules.
+A tag records a version. Verify the published artifact and deployment separately; a tag alone establishes neither runtime readiness nor qualification. The [versioning standard](../standards/versioning.md) has the rules.
 
 ## Trying a change on dev first
 

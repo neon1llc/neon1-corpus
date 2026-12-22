@@ -4,10 +4,10 @@ title: State registration
 summary: "neon1 LLC's public record with the New York Department of State: its ID, status, filings, registered agent, and assumed name, and how to check the live record yourself."
 type: page
 status: adopted
-updated: 2026-11-15
+updated: 2026-11-19
 created: 2026-11-11
 reviewed: 2026-11-11
-edition: "1.3"
+edition: "1.4"
 consumers: [knowledge, ai]
 pdf: true
 audience: "Clients, partners, and anyone confirming that neon1 LLC is a registered, active business"
@@ -17,11 +17,11 @@ related: [company-names, company-contact, company-charter]
 
 # State registration
 
-Copied from the state's public record. If the two differ, the [live record](#check-the-live-record) is right.
+Snapshot documented November 11, 2026, rather than a live status check. A new inquiry on November 19, 2026 could not be completed. Confirm current status and filings in the [live record](#check-the-live-record) before relying on them.
 
 ## The record at a glance
 
-| Field | On record |
+| Field | Documented November 11, 2026 |
 |---|---|
 | Entity name | NEON1 LLC |
 | DOS ID | 7668765 |

@@ -1,12 +1,12 @@
 ---
 id: landscape-open-source-shortlist
-title: Open-source tools on my shortlist
-summary: "The open-source projects I'd look at first for common small-business needs, what each is for, and what to check before relying on one."
+title: Software candidates to evaluate
+summary: "Software candidates across different license models, their possible uses, and the checks required before adoption."
 type: comparison
 status: adopted
-updated: 2026-11-15
+updated: 2026-11-19
 created: 2026-11-01
-edition: "1.2"
+edition: "1.3"
 reviewed: 2026-11-01
 consumers: [knowledge, ai]
 pdf: true
@@ -15,10 +15,10 @@ origin: "neon1's November 2026 research notes, GitHub tooling catalog (96 reposi
 related: [standards-technology-decisions, forms-tool-decision, guides-before-you-buy]
 ---
 
-# Open-source tools on my shortlist
+# Software candidates to evaluate
 
 > [!warning] A shortlist, not a recommendation
-> Repositories, purpose, and licenses reviewed in November 2026. That's discovery, not a production test, a security review, or a promise of fit. "Free" software still costs time to host, update, and back up. The [technology decisions](../standards/technology-decisions.md) standard explains how a tool earns its place.
+> This discovery list contains open-source, source-available, and mixed-license projects. It does not establish current license rights or qualify any product for adoption. That's discovery, not a production test, a security review, or a promise of fit. "Free" software still costs time to host, update, and back up. The [technology decisions](../standards/technology-decisions.md) standard explains how a tool earns its place.
 
 ## How to read this
 
@@ -26,7 +26,7 @@ related: [standards-technology-decisions, forms-tool-decision, guides-before-you
 - **Needs an owner** means it can be excellent but needs real technical or domain ownership.
 - **In use here** means neon1's own public repositories use it today.
 
-I left off projects that cost more to run than they save at small-business scale, or had an unresolved concern at review.
+Evaluate fit against your workload, existing tools, expertise, and operating economics. A project being listed is not evidence that it will save money or fit your environment.
 
 ## Automation
 
@@ -73,7 +73,7 @@ I left off projects that cost more to run than they save at small-business scale
 | Project | What it's for | Fit |
 |---|---|---|
 | [Uptime Kuma](https://github.com/louislam/uptime-kuma) | Simple uptime checks and alerts | Worth a small trial. Don't host it on the server it watches |
-| [Sentry](https://github.com/getsentry/sentry) | Error tracking for apps | Worth a small trial, often as the hosted service |
+| [Sentry](https://github.com/getsentry/sentry) | Error tracking for apps | Worth a small trial, often as the hosted service. Current Sentry source uses the Functional Source License; check the chosen version and hosting terms |
 | [Grafana](https://github.com/grafana/grafana), [Prometheus](https://github.com/prometheus/prometheus), [OpenTelemetry Collector](https://github.com/open-telemetry/opentelemetry-collector) | Metrics, dashboards, and tracing | Needs an owner |
 
 ## Backup
@@ -96,7 +96,7 @@ I left off projects that cost more to run than they save at small-business scale
 
 | Project | What it's for | Fit |
 |---|---|---|
-| [Terraform](https://github.com/hashicorp/terraform) | Cloud infrastructure as code | In use here |
+| [Terraform](https://github.com/hashicorp/terraform) | Cloud infrastructure as code | In use here. Current HashiCorp source uses the Business Source License; check the version and permitted use |
 | [OpenTofu](https://github.com/opentofu/opentofu) | An open-source fork of Terraform | Worth a small trial |
 | [Playwright](https://github.com/microsoft/playwright) | Browser testing, and printing these PDFs | In use here |
 | [Lighthouse](https://github.com/GoogleChrome/lighthouse), [axe-core](https://github.com/dequelabs/axe-core) | Performance and accessibility checks | Worth a small trial |

@@ -7,14 +7,14 @@ consumers: [site, chat, knowledge, ai, portal]
 pdf: false
 origin: "neon1-site src/app/public/index.html#contact"
 status: adopted
-updated: 2026-11-16
+updated: 2026-11-19
 created: 2025-09-07
-edition: "1.8"
+edition: "1.9"
 ---
 
 # Contact
 
-Tell me what's on your mind, or ask for an opinion on how your operations run today.
+Describe the objective, existing environment, and constraints. You can ask about an assessment, a technical decision, or an implementation. No portal account is required.
 
 | | |
 |---|---|
@@ -28,9 +28,9 @@ Tell me what's on your mind, or ask for an opinion on how your operations run to
 
 - **Where:** remote across the US, or on site within about 30 miles of Queens, NY. Outside the US, ask.
 - **When:** Monday to Thursday 6pm to 9pm, Friday 6pm to 8pm, and weekends 8am to 8pm, Eastern time.
-- **Size:** a week or two up to six weeks, with a few clients at a time, so each gets my full attention.
-- **First call:** free and 15 minutes. The main pain points and your options.
-- **After:** a short proposal with options and estimates. Nothing starts until you pick one.
+- **Size:** focused assessments and scoped implementations. Schedule and capacity are confirmed before a proposal becomes a commitment.
+- **First call:** free and 15 minutes. The objective, fit, and appropriate next step.
+- **After:** a scoped recommendation or proposal, with alternatives where useful. Nothing starts until you approve it.
 
 ## Availability and urgent issues
 

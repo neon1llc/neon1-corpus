@@ -8,17 +8,17 @@ pdf: false
 stage: "public, first release"
 origin: "neon1-site src/app/public/index.html#work"
 status: adopted
-updated: 2026-11-15
+updated: 2026-11-19
 created: 2026-11-12
-edition: "1.3"
+edition: "1.4"
 related: [guides-password-manager-for-family, guides-backups-you-can-trust, product-phish-out-of-water]
 ---
 
 # Household tech handbook
 
-*Public · v0.1.3*
+*Public release · v0.1.4*
 
-**The handbook for a family's unofficial tech lead,** the person everyone calls when the Wi-Fi drops or a strange text arrives. It helps them set things up once so the same problems stop coming back. It's open on [GitHub](https://github.com/neon1llc/household-tech-handbook).
+**The handbook for a family's unofficial tech lead,** the person everyone calls when the Wi-Fi drops or a strange text arrives. It offers procedures, inventories, and recovery preparation to adapt to the household's existing systems. It's open on [GitHub](https://github.com/neon1llc/household-tech-handbook).
 
 - **What's in it:** twelve chapters covering a map of the household's tech, a family password manager, backups, the router and Wi-Fi, devices and updates, kids' devices, helping aging parents, the smart home, credit freezes and bank alerts, buying and retiring devices, emergencies and digital legacy, and what to do when something goes wrong.
 - **Fill-in sheets:** a household tech sheet, a device inventory, an emergency card, and an account recovery sheet. None of them holds passwords.
