@@ -6,7 +6,7 @@ type: policy
 status: adopted
 updated: 2026-12-22
 created: 2026-11-09
-edition: "2.5"
+edition: "2.6"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/knowledge/policies/ai-use/"
@@ -45,7 +45,7 @@ Trin, the project assistant inside 1NEON, answers questions about your organizat
 
 ## AI credit
 
-Where an AI tool asks a model to work for you, it's paid for from AI credit: Bright's writing tools, and Trin in 1NEON. One balance covers both, on one account. Every adult account gets $0.75 of free credit each month, and all free credit together is capped at $15 a month, so free use can't run past neon1's budget. Neo on neon1.tech stays free. Past that you can add credit: $5, $10, $20 or $50, or any whole dollar from $5 to $500.
+Where an AI tool asks a model to work for you, it's paid for from AI credit: Bright's writing tools, and Trin in 1NEON. One balance covers both, on one account. Every adult account gets $0.75 of free credit each month, and all free credit together is capped at $15 a month, so free use can't run past neon1's budget. Neo on neon1.tech stays free. Adding credit beyond that opens with Bright: $5, $10, $20 or $50, or any whole dollar from $5 to $500.
 
 Credit is priced at what the use costs me and nothing more: what Amazon charges for the words the model read and wrote, a fraction of a cent for the servers that run it, and the card or bank fee on what you paid. Adding $10 by bank costs $10.08 and by card $10.61 (the card fee is 2.9% plus 30 cents, the bank fee 0.8%), and your account shows that breakdown before you pay. I make no money from it, because the lessons and sources it works from are public, and I don't think I should charge for what's free. Credit doesn't expire, and I'll refund what you haven't used. Each answer shows what it cost, and your account lists every use. Children's accounts never reach it.
 
