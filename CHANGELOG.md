@@ -22,7 +22,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 - 1NEON help, the guide, and page help: a client's decision maker decides requests, parts run side by side, a constraint can block a task, and anyone on a project can report an incident.
 - Bright (edition 1.0), neon1's place to learn and be tutored, in development: free courses, tutoring with sessions, assignments, messages, and levels, and how children and teens join. The glossary (edition 1.12) names it.
 - Security disclosure (edition 1.6) adds Secure in the open: Kerckhoffs's principle, why publishing neon1's design is safe, and what stays secret. Security and data (edition 1.8), the FAQ (edition 1.36), the glossary (edition 1.11), and How neon1.tech works (edition 1.23) point to it.
-- Cookie notice 2.0 and privacy 5.0 describe visit counting on neon1.tech, which happens only with consent; Reject sits beside Accept.
+- Cookie notice 2.0 and privacy 5.0 describe visit counting on neon1.tech: on unless you turn it off, a Yes or No for each kind of count, and never for a browser that sends Global Privacy Control.
 - Five blog posts and guides name their place in the landing's articles (`landing_read`): Why I started neon1, Before you buy a new tool, Backups you can trust, A password manager for your family, and Where else to get help.
 - A case's figure can ring its after blocks and link them to a word (`figure_link`); Two-site server migration rings what moved to AWS and links it to the VPN.
 - Permission-aware document assistant carries the client's own words, approved in writing (`quote`, `quote_by`), on its page and for the landing.
