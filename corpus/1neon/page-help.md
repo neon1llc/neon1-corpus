@@ -126,7 +126,7 @@ What's wanted, the options, and the decision.
 What's wanted.
 
 - Add requests and the details behind them. Tap an item's title to comment.
-- Approving an option asks the decision maker to confirm it's them, free accounts too.
+- Approving an option needs the service agreement signed once, and asks the decision maker to confirm it's them, free accounts too.
 
 ## Execute
 
