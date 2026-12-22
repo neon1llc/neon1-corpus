@@ -3,7 +3,7 @@ id: product-home-is-where-the-smart-is
 title: "Household tech handbook"
 summary: "A household tech handbook for the person who looks after a family's devices and accounts."
 type: page
-consumers: [site, ai]
+consumers: [chat, site, ai]
 pdf: false
 stage: "public, first release"
 origin: "neon1-site src/app/public/index.html#products"

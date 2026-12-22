@@ -7,7 +7,7 @@ status: adopted
 updated: 2026-11-20
 created: 2025-09-10
 edition: "1.5"
-consumers: [knowledge, ai]
+consumers: [chat, knowledge, ai]
 pdf: true
 audience: "Health practices and their vendors"
 related: [templates-baa-request, templates-business-associate-agreement, examples-baa-request]

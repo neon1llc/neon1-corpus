@@ -10,7 +10,7 @@ status: adopted
 updated: 2026-12-22
 created: 2026-12-22
 edition: "1.0"
-consumers: [knowledge, ai]
+consumers: [chat, knowledge, ai]
 pdf: true
 audience: "Owners, office managers, and anyone who pays bills"
 related: [guides-security-baseline, guides-first-hour, guides-email-authentication, blog-mfa-in-a-small-office]

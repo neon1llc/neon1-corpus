@@ -3,7 +3,7 @@ id: product-there-are-no-incidents
 title: "Incident response for small teams"
 summary: "Incident response training for small businesses: a runbook, playbooks, tabletop exercises, and templates."
 type: page
-consumers: [site, ai]
+consumers: [chat, site, ai]
 pdf: false
 stage: "public, first release"
 origin: "neon1-site src/app/public/index.html#products"

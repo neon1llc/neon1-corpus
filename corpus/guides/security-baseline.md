@@ -10,7 +10,7 @@ status: adopted
 updated: 2026-12-22
 created: 2026-12-22
 edition: "1.0"
-consumers: [knowledge, ai]
+consumers: [chat, knowledge, ai]
 pdf: true
 featured: true
 audience: "Owners and office managers of offices with 1 to 50 people"

@@ -7,7 +7,7 @@ status: adopted
 updated: 2026-12-22
 created: 2026-11-15
 edition: "1.18"
-consumers: [knowledge, ai, portal]
+consumers: [chat, knowledge, ai, portal]
 pdf: false
 audience: "Anyone with a project in mind who'd rather write it down first"
 related: [product-1neon, faq-working-with-neon1, policy-terms, policy-privacy]

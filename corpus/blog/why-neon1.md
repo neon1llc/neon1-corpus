@@ -13,7 +13,7 @@ updated: 2026-12-22
 created: 2026-11-15
 edition: "1.12"
 landing_read: 1
-consumers: [blog, ai]
+consumers: [chat, blog, ai]
 pdf: false
 audience: "Anyone deciding whether neon1 is worth a conversation"
 related: [guides-free-accounts, company-process, product-1neon]

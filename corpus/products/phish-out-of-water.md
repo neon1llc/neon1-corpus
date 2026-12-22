@@ -3,7 +3,7 @@ id: product-phish-out-of-water
 title: "Phishing awareness session kit"
 summary: "A security awareness session kit: slides, hands-on exercises, and a one-page takeaway."
 type: page
-consumers: [site, ai]
+consumers: [chat, site, ai]
 pdf: false
 stage: "public, first release"
 origin: "neon1-site src/app/public/index.html#products"

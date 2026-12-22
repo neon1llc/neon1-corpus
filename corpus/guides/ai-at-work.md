@@ -10,7 +10,7 @@ status: adopted
 updated: 2026-12-22
 created: 2026-12-22
 edition: "1.0"
-consumers: [knowledge, ai]
+consumers: [chat, knowledge, ai]
 pdf: true
 audience: "Owners and teams starting to use AI assistants"
 related: [policy-ai-use, standards-ai-quality, guides-before-you-buy, guides-cloud-bills]
