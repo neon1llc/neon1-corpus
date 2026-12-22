@@ -4,9 +4,9 @@ title: How I work with AI
 summary: "How AI supports my research, review, and building, what stays with me, and how your information is kept out of it."
 type: policy
 status: adopted
-updated: 2026-12-08
+updated: 2026-12-22
 created: 2026-11-09
-edition: "2.2"
+edition: "2.3"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/knowledge/policies/ai-use/"
@@ -42,6 +42,12 @@ Neo, the chat on neon1.tech and in 1NEON, is an automated assistant and says so.
 ## Trin
 
 Trin, the project assistant inside 1NEON, answers questions about your organization's own projects, items, and pages, with a link to where it found each answer. It's an automated assistant too: it suggests, can't change anything, and keeps neither your questions nor its answers. What it sends to its model, and for how long its search index lasts, is in the [privacy policy](privacy.md).
+
+## AI credit
+
+Where an AI tool in Bright asks a model to write something for you, it's paid for from AI credit. Every adult account gets $0.25 of free credit each month, and all free credit together is capped at $2 a month, so free use can't run past neon1's budget. Past that you can add credit, from $10.
+
+Credit is priced at what the use costs me and nothing more: what Amazon charges for the words the model read and wrote, a fraction of a cent for the servers that run it, and the card or bank fee on what you paid. Adding $10 by bank costs $10.08 and by card $10.61, and your account shows that breakdown before you pay. I make no money from it, because the lessons and sources it works from are public, and I don't think I should charge for what's free. Credit doesn't expire, and I'll refund what you haven't used. Each answer shows what it cost, and your account lists every use. Children's accounts never reach it.
 
 ## AI in what I build for you
 

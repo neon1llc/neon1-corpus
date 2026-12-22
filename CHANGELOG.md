@@ -17,6 +17,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 - Neo and Trin read the same everywhere: the 1NEON overview (edition 1.17) and How neon1.tech works (edition 1.24) describe the Neo that runs in 1NEON today and that the demo includes it; Neo's directives (edition 3.14) send questions about your own work to Trin or neon1; the FAQ (edition 2.32) says Trin leaves flagged projects out; Architecture decisions (edition 1.2) gives the current prompt size.
 
 ### Added
+- AI credit in Bright: a free monthly amount, then credit at exactly cost with the card or bank fee shown, refundable and never expiring. How I work with AI (edition 2.3), privacy (edition 5.4), and the FAQ (edition 1.37).
 - Blog: Turning on multi-factor authentication in a small office.
 - A client admin can save a card or US bank account in 1NEON under a payment authorization: a quick fix needs one and is charged when accepted, and other invoices except deposits are charged three business days after issue unless paid another way. Service agreement (edition 2.6; 2.5 signatures still cover approvals), pricing (edition 1.17, which now describes quick fixes), projects (edition 2.25), page help (edition 1.10), and the FAQ (edition 2.36).
 - A quick fix that turns out bigger grows into a project in place, keeping its key, signed quote, hours, and history; revised terms take over once the client approves them. Projects (edition 2.24), the overview (edition 1.19), page help (edition 1.9), and the FAQ (edition 2.35).
