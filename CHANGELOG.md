@@ -5,7 +5,6 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 ## Unreleased
 
 ### Changed
-- How I price my work (edition 2.0): quick fixes get one quote, nothing up front, and one invoice once accepted.
 - Architecture decisions (edition 1.15): bug-report screenshots are deleted after 90 days.
 - The 1NEON guide, page help, FAQ, free accounts, contact, Bright, How neon1.tech works, Architecture decisions, and Neo's directives match what the products do today: Quick list, approval limits, texts, risks and outside approvals, Next step, Home cards, and how changes ship.
 - 1NEON projects (edition 2.22), page help, and the FAQ: Quick list is the fourth built-in workflow, and invoices are listed on Files.
