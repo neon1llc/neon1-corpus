@@ -6,7 +6,7 @@ type: guide
 status: adopted
 updated: 2026-12-22
 created: 2026-11-10
-edition: "1.6"
+edition: "1.7"
 consumers: [portal]
 audience: "People signed in to 1NEON"
 pdf: false
