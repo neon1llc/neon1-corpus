@@ -10,7 +10,7 @@ edition: "2.5"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 audience: "Engineering leads, technical founders, and businesses running software in the cloud"
-related: [services, standards-technology-decisions, standards-reliability-and-recovery, standards-development, standards-ai-quality]
+related: [services, standards-technology-decisions, standards-reliability-and-recovery, standards-development, standards-ai-quality, guides-cloud-bills, guides-ai-at-work]
 card_order: 3
 card_key: cloud
 card_line: "Design, build, and improve cloud infrastructure, delivery, and AI applications, weighing reliability, security, and cost."

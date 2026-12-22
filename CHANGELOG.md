@@ -18,6 +18,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Added
 - AI credit in Bright: a free monthly amount, then credit at exactly cost with the card or bank fee shown, refundable and never expiring. How I work with AI (edition 2.3), privacy (edition 5.4), and the FAQ (edition 1.37).
+- Eight guides for small offices: A security baseline for a small office, Stop fake invoices and payment changes, The first hour after something goes wrong, Stop others sending email as you, Own your domain, accounts, and records, When someone joins or leaves, Keep cloud bills from surprising you, and Using AI tools at work. Security readiness (edition 1.6), Where I learn from (edition 1.6), and Neo's directives (edition 3.16) point to them.
 - Blog: Turning on multi-factor authentication in a small office.
 - A client admin can save a card or US bank account in 1NEON under a payment authorization: a quick fix needs one and is charged when accepted, and other invoices except deposits are charged three business days after issue unless paid another way. Service agreement (edition 2.6; 2.5 signatures still cover approvals), pricing (edition 1.17, which now describes quick fixes), projects (edition 2.25), page help (edition 1.10), and the FAQ (edition 2.36).
 - A quick fix that turns out bigger grows into a project in place, keeping its key, signed quote, hours, and history; revised terms take over once the client approves them. Projects (edition 2.24), the overview (edition 1.19), page help (edition 1.9), and the FAQ (edition 2.35).
