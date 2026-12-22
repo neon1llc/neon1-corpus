@@ -4,9 +4,9 @@ title: Version control
 summary: "How neon1 uses git: branch names, commit messages, merges, protected branches, and the history rules, and which safeguards production and client data require."
 type: standard
 status: adopted
-updated: 2026-11-24
+updated: 2026-12-22
 created: 2025-08-26
-edition: "2.7"
+edition: "2.8"
 audience: "Developers"
 order: 5
 consumers: [ai]
@@ -87,10 +87,10 @@ Production and client data decide when safeguards apply, not the version number.
 
 neon1 has one maintainer. On the repositories that deploy to production, main has two rulesets:
 
-- **No force push or deletion**, with no bypass for anyone, including me.
-- **Required checks** must pass before a change lands. As sole maintainer and admin, I can bypass this one, and GitHub warns whenever I do.
+- **No force push or deletion**, with no bypass for anyone, including neon1.
+- **Required checks** must pass before a change lands. As sole maintainer and admin, neon1 can bypass this one, and GitHub warns whenever neon1 does.
 
-That bypass is for when no second reviewer exists, not for skipping checks. I use it for small changes I've reviewed as a full diff with the checks run locally, and for urgent fixes when waiting would cause more harm. I review each bypass once it's live. When a second maintainer joins, review by someone other than the author becomes required.
+That bypass is for when no second reviewer exists, not for skipping checks. neon1 uses it for small changes it has reviewed as a full diff with the checks run locally, and for urgent fixes when waiting would cause more harm. neon1 reviews each bypass once it's live. When a second maintainer joins, review by someone other than the author becomes required.
 
 ## Tags
 

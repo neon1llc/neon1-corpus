@@ -9,12 +9,12 @@ origin: "neon1-site src/app/public/index.html#services"
 status: adopted
 updated: 2026-12-22
 created: 2025-09-07
-edition: "2.17"
+edition: "2.18"
 ---
 
 # Services
 
-neon1 is my independent engineering and technology consulting practice. I assess, design, build, integrate, and improve technology systems for businesses, technical teams, and individuals.
+neon1 is an independent engineering and technology consulting practice. It assesses, designs, builds, integrates, and improves technology systems for businesses, technical teams, and individuals.
 
 ## Seven services
 
@@ -46,7 +46,7 @@ A quick fix, an assessment, advisory work, a scoped project, a project in parts,
 | Security readiness and awareness | Your controls, evidence, and risk decisions |
 | General tech support | Your devices, accounts, passwords, and a note of what changed |
 
-When work calls for a better-suited third party, such as a licensed trade, an auditor, or a penetration tester, I say so, help source and vet the best options, and the proposal defines their role. Where and when I work is on the [contact page](contact.md).
+When work calls for a better-suited third party, such as a licensed trade, an auditor, or a penetration tester, neon1 says so and helps source and vet the best options, and the proposal defines their role. Where and when neon1 works is on the [contact page](contact.md).
 
 ## Past work
 

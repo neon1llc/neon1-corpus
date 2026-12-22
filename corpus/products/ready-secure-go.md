@@ -8,9 +8,9 @@ pdf: false
 stage: "public, first release"
 origin: "neon1-site src/app/public/index.html#products"
 status: adopted
-updated: 2026-12-09
+updated: 2026-12-22
 created: 2026-11-06
-edition: "1.13"
+edition: "1.14"
 row_group: guides
 row_order: 1
 row_repo: ready-secure-go
@@ -44,4 +44,4 @@ Its scope is stable. Updates fix accuracy and sources, with no new modules for n
 
 ## Next step
 
-[Security readiness and awareness](../engagement/index.md) sessions cover the same ground in person, and [a password manager for your family](../guides/password-manager-for-family.md) is a good first step. [Contact me](../engagement/contact.md) about a session.
+[Security readiness and awareness](../engagement/index.md) sessions cover the same ground in person, and [a password manager for your family](../guides/password-manager-for-family.md) is a good first step. [Contact neon1](../engagement/contact.md) about a session.

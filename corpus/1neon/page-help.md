@@ -39,7 +39,7 @@ Your starting point: what needs you, and what changed lately.
 - **Calendar** `coming-up`: Work due, targets, and your events. Choose a day to see or add. Past, Overdue, Upcoming, and Repeated open below.
 - **Projects at a glance** `glance`: Each project's lane, health, progress, late work, and what's next.
 - **Finished per week** `weekly`: Items finished each week for the last eight weeks.
-- **Get to know 1NEON** `get-to-know`: A way to message me, a sample project, a walkthrough, the demo, and the FAQs. Hide it when you're done.
+- **Get to know 1NEON** `get-to-know`: A way to message neon1, a sample project, a walkthrough, the demo, and the FAQs. Hide it when you're done.
 - **Get started** `get-started`: A short setup checklist. It goes away when done.
 - **Activity log** `activity`: What people did lately, newest first, with each edit's changes. Scroll inside it for more.
 
@@ -300,7 +300,7 @@ Page: `contact`
 
 Chat, email, call or text, send a message, or book a call.
 
-- Chat is shared with everyone in your organization. Turn on private to keep a message between you and me.
+- Chat is shared with everyone in your organization. Turn on private to keep a message between you and neon1.
 - Write about a project in that project, so it stays together.
 - Under Neo's and Trin's question box, a line shows what the last answer cost and the AI credit left. Add credit appears there when it runs low and opens **AI credit** on your profile.
 
