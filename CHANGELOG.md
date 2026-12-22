@@ -4,6 +4,9 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ## Unreleased
 
+### Changed
+- Neo and Trin read the same everywhere: the 1NEON overview (edition 1.17) and How neon1.tech works (edition 1.24) describe the Neo that runs in 1NEON today and that the demo includes it; Neo's directives (edition 3.14) send questions about your own work to Trin or neon1; the FAQ (edition 2.32) says Trin leaves flagged projects out; Architecture decisions (edition 1.2) gives the current prompt size.
+
 ### Added
 - 1NEON help, the guide, and page help: a client's decision maker decides requests, parts run side by side, a constraint can block a task, and anyone on a project can report an incident.
 - Bright (edition 1.0), neon1's place to learn and be tutored, in development: free courses, tutoring with sessions, assignments, messages, and levels, and how children and teens join. The glossary (edition 1.12) names it.
