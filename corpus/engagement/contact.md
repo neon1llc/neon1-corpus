@@ -9,7 +9,7 @@ origin: "neon1-site src/app/public/index.html#contact"
 status: adopted
 updated: 2026-12-22
 created: 2025-09-07
-edition: "1.20"
+edition: "1.21"
 related: [company-process, forms-intake]
 landing_fit:
   - "availability: Weekday evenings (6pm to 9pm, Friday to 8pm) \\ Weekends (8am to 8pm) \\ Eastern time \\ By appointment"
@@ -36,7 +36,7 @@ landing_steps:
 
 - **Where:** remote across the US, or on site by arrangement. Outside the US, ask.
 - **When:** Monday to Thursday 6pm to 9pm, Friday 6pm to 8pm, and weekends 8am to 8pm, Eastern time.
-- **Size:** a week or two up to about six weeks for one piece of work. Larger efforts split into parts, each with its own scope, price, and handover, approved before it starts. A few clients at a time.
+- **Size:** from a [quick fix](pricing.md#quick-fixes) of a few hours to about six weeks for one piece of work. Larger efforts split into parts, each with its own scope, price, and handover, approved before it starts. A few clients at a time.
 - **First call:** free, 30 minutes, about your needs. Options come afterward, in writing. [What to bring](#getting-ready-for-a-first-call).
 - **Before the call, if you like:** outline up to three projects in a [1NEON account](../guides/free-accounts.md) and ask for an assessment. I read them before we talk. Neither needs the other first.
 - **After:** a short proposal. Nothing starts until you approve it.

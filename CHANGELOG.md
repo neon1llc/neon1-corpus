@@ -6,6 +6,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- Ways to engage (edition 1.1), Services (edition 2.17), and Contact (edition 1.21): a quick fix is the smallest way to engage, and larger work is a project in parts, the word used everywhere else.
 - How I work with AI (edition 2.6) and the 1NEON FAQ (edition 2.40): adding AI credit opens with Bright; until then Trin waits for the next month's free credit.
 - 1NEON page help (edition 1.11) adds Status report and Closeout record, the bell, archived projects, how Updates folds, who decides a request, constraints, reporting an incident, Report a bug and Feedback, and the AI credit line. 1NEON projects (edition 2.27), page help, and the FAQ (edition 2.40): an invoice taken off its automatic charge is due 15 days after it was issued.
 - Cookie notice (edition 3.1) lists Bright's sign-in cookies and its reading choice.
