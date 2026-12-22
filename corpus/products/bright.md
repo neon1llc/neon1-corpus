@@ -10,7 +10,7 @@ origin: "neon1-bright docs/plan.md"
 status: adopted
 updated: 2026-12-22
 created: 2026-12-21
-edition: "1.3"
+edition: "1.4"
 ---
 
 # Bright
@@ -32,7 +32,7 @@ edition: "1.3"
 - **A supporter**, someone an adult learner chooses, sees only what the learner grants, subject by subject. Nothing is shared by default, and the learner can take a grant back.
 - **A teacher or onlooker** sees only the subjects a guardian or an adult learner picks.
 - **A guardian** of anyone under 18 sees sessions, assignments, messages, recaps, and skill levels until the learner turns 18.
-- **An assistant** answers adults only, from public course content. Names, email addresses, and phone numbers are removed before a tutor's notes go to an AI model for a draft.
+- **An assistant** answers adults only, from public course content. Names, email addresses, and phone numbers are removed before a tutor's notes go to an AI model for a draft. For anyone under 18, those drafts stay off until a parent turns them on, or the teen does.
 
 ## If you stop studying
 
