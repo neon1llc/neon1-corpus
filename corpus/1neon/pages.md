@@ -36,7 +36,7 @@ Home is a grid of cards. It starts with **Needs you**, **Coming up**, and **Proj
   - A free account lists each project with a six-segment meter of outline sections written, a tip for what's missing, and **Continue**. A fully outlined project says "Fully outlined" with **Review**. A client organization sees only what was sent and when.
   - Under the list, a required note of at least 20 characters and a checkbox for each project, up to three. **Request assessment** opens a last look at the projects, the note, and what each could still say. **Submit request** (or **Submit request anyway**) locks the box. **Keep editing** goes back.
   - A saved request goes to neon1 30 minutes after its last change, and never within an hour of the previous email. Until then **Edit** unlocks it and **Withdraw** stops it. After it goes, the card says "Sent" with the date, and an edit sends neon1 "Assessment request updated". The reply comes by email.
-  - In a free account, **Book a 30-minute call** opens the booking page, or **ask me to email you** sends a call request with an optional note, once a week. A client organization sees **Contact neon1**. Neither the call nor the assessment needs the other first.
+  - In a free account, **Book a 30-minute call** opens the booking page, or **ask for an email** sends a call request with an optional note, once a week. A client organization sees **Contact neon1**. Neither the call nor the assessment needs the other first.
 
 How the assessment and outline work is in [how 1NEON accounts work](../guides/free-accounts.md#what-to-write).
 

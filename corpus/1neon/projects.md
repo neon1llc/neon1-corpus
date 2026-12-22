@@ -207,7 +207,7 @@ Issued invoices and payments are permanent. A mistake is fixed with a **credit**
 6. Anyone with open items assigned: "You have {n} open items here".
 7. After an option is approved at or before Decide: "Next, move the project to {next lane}" (**Move to** for neon1, and clients read that neon1 moves it).
 8. neon1 near Decide: "Add options" when none exist, "Share an option" when none is shared.
-9. Otherwise the lane's goal. neon1 reads "To finish {lane}: {done when}" with **Move to {next lane}** (not past Decide without an approval). A client reads who has the work, what it's done when, and that nothing needs them now.
+9. Otherwise the lane's goal. neon1 reads "To finish {lane}: {done when}" with **Move to {next lane}** (not past Decide without an approval). A client reads that nothing needs them now and, in plain words, what neon1 is doing. A free account is asked to fill in the outline and request an assessment from Home.
 
 If nothing applies, it says "Nothing needs doing right now." In neon1's own organization, editors get the move as neon1 does.
 
