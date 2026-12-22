@@ -21,7 +21,7 @@ This notice is part of the [privacy and data policy](https://neon1.tech/1NEON/pr
 
 ## neon1.tech
 
-The website sets no cookie unless you let it count your visit. Until a page asks and you choose **Accept**, or pick counts under **Customize**, nothing is measured. The counts cover public pages: page views, link and search use, time on sections, and scroll depth. They leave out what you type, your account, and full addresses of pages elsewhere, and are not used for advertising. **privacy settings** at the foot of a page changes your choice or turns it off, which also asks neon1 to delete the raw events of that choice. Raw events are kept at most 30 days, and totals at most 395 days.
+The website doesn't count visits yet, so it sets no cookie. Before it starts, a page will ask, and nothing will be measured until you choose **Accept** or pick counts under **Customize**. The counts will cover public pages: page views, link and search use, time on sections, and scroll depth. They will leave out what you type, your account, and full addresses of pages elsewhere, and won't be used for advertising. **privacy settings** at the foot of each page will then change your choice or turn it off, which also asks neon1 to delete the raw events of that choice. Raw events will be kept at most 30 days, and totals at most 395 days.
 
 | Saved item, only where a page asks | What it's for | How long it lasts |
 |---|---|---|
