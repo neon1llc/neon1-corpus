@@ -6,7 +6,7 @@ type: page
 status: adopted
 updated: 2026-12-22
 created: 2025-08-05
-edition: "1.13"
+edition: "1.14"
 consumers: [ai]
 pdf: true
 origin: "neon1's internal glossary, extended with the terms the standards use"
@@ -25,6 +25,7 @@ related: [company-names, standards-reliability-and-recovery, standards-security-
 | **Bright** | neon1's place to learn and be tutored, at neon1.tech/bright, in development. Written "bright" in its logo and the app. See [the names](names.md) |
 | **Neo** | The automated assistant on neon1.tech and 1NEON, answering from neon1's public documents |
 | **Trin** | The project assistant inside 1NEON, answering from one organization's own projects, items, and pages |
+| **AI credit** | What an account's AI use is paid from: $0.75 free each month, then credit added at cost |
 
 ## Working together
 
