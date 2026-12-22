@@ -6,7 +6,7 @@ type: guide
 status: adopted
 updated: 2026-12-22
 created: 2026-11-15
-edition: "1.18"
+edition: "1.19"
 consumers: [chat, knowledge, ai, portal]
 pdf: false
 audience: "Anyone with a project in mind who'd rather write it down first"
@@ -64,7 +64,7 @@ These are made up, for a building-supply yard.
 | Signing the service agreement, approving an option, initials on a change, accepting a handover | Yes, after confirming it's you | Yes |
 | Proposals and invoices | Once we work together | Yes |
 | Message me in the chat | Yes | Yes |
-| Trin, the project assistant | Yes, with a smaller monthly limit | Yes |
+| Trin, the project assistant | Yes, from your free AI credit | Yes |
 | Who sees it | You, the people you invite, and me | Your team and me |
 
 ## How long it lasts

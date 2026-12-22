@@ -6,7 +6,7 @@ type: policy
 status: adopted
 updated: 2026-12-22
 created: 2026-11-09
-edition: "2.3"
+edition: "2.4"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/knowledge/policies/ai-use/"
@@ -41,11 +41,11 @@ Neo, the chat on neon1.tech and in 1NEON, is an automated assistant and says so.
 
 ## Trin
 
-Trin, the project assistant inside 1NEON, answers questions about your organization's own projects, items, and pages, with a link to where it found each answer. It's an automated assistant too: it suggests, can't change anything, and keeps neither your questions nor its answers. What it sends to its model, and for how long its search index lasts, is in the [privacy policy](privacy.md).
+Trin, the project assistant inside 1NEON, answers questions about your organization's own projects, items, and pages, with a link to where it found each answer. It's an automated assistant too: it suggests, can't change anything, and keeps neither your questions nor its answers. Each answer is paid from your [AI credit](#ai-credit) and shows what it cost. What it sends to its model, and for how long its search index lasts, is in the [privacy policy](privacy.md).
 
 ## AI credit
 
-Where an AI tool in Bright asks a model to write something for you, it's paid for from AI credit. Every adult account gets $0.75 of free credit each month, and all free credit together is capped at $15 a month, so free use can't run past neon1's budget. Past that you can add credit: $5, $10, $20 or $50, or any whole dollar from $5 to $500.
+Where an AI tool asks a model to work for you, it's paid for from AI credit: Bright's writing tools, and Trin in 1NEON. One balance covers both, on one account. Every adult account gets $0.75 of free credit each month, and all free credit together is capped at $15 a month, so free use can't run past neon1's budget. Neo on neon1.tech stays free. Past that you can add credit: $5, $10, $20 or $50, or any whole dollar from $5 to $500.
 
 Credit is priced at what the use costs me and nothing more: what Amazon charges for the words the model read and wrote, a fraction of a cent for the servers that run it, and the card or bank fee on what you paid. Adding $10 by bank costs $10.08 and by card $10.61 (the card fee is 2.9% plus 30 cents, the bank fee 0.8%), and your account shows that breakdown before you pay. I make no money from it, because the lessons and sources it works from are public, and I don't think I should charge for what's free. Credit doesn't expire, and I'll refund what you haven't used. Each answer shows what it cost, and your account lists every use. Children's accounts never reach it.
 

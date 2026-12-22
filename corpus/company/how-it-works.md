@@ -6,7 +6,7 @@ type: page
 status: adopted
 updated: 2026-12-22
 created: 2026-11-11
-edition: "1.25"
+edition: "1.26"
 consumers: [ai]
 pdf: true
 audience: "Anyone curious how the site is put together, from clients to engineers"
@@ -93,7 +93,7 @@ Neo is the button at the bottom right of neon1.tech and 1NEON. When you ask some
 - **Privacy.** The conversation lives only in the open page, and the function never logs it. Amazon says Bedrock doesn't train on it, and that some models may keep it for abuse detection.
 - **Staying current.** Every Monday, Neo's repository rebuilds its copy of the corpus and, if anything changed, offers the update for my review. Neo can trail a release by up to a week.
 - **Inside 1NEON.** Signed in, it's the same Neo, answering from the same public documents, next to a tab for messaging neon1.
-- **Trin.** Inside an organization, a second tab holds Trin, the project assistant. It searches that organization's projects, items, and pages, mixing word matches with embeddings kept per organization for up to 120 days, and sends the best ten pieces with the question to the same model. Projects flagged for personal, health, or payment data are left out. Answers cite where each fact came from. Each person gets 40 questions a day, and a monthly cap bounds the cost, with smaller caps for free accounts so they never use up what clients rely on.
+- **Trin.** Inside an organization, a second tab holds Trin, the project assistant. It searches that organization's projects, items, and pages, mixing word matches with embeddings kept per organization for up to 120 days, and sends the best ten pieces with the question to the same model. Projects flagged for personal, health, or payment data are left out. Answers cite where each fact came from. Each person gets 40 questions a day. Each question holds its worst-case cost on the account's AI credit, the ledger Bright uses, and is charged what it really used, free $0.75 a month first, then added credit. All free use is capped together, so it never uses up what clients rely on.
 
 ## The 1NEON portal
 
