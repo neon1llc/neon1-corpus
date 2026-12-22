@@ -6,7 +6,7 @@ type: guide
 status: adopted
 updated: 2026-12-22
 created: 2026-11-10
-edition: "1.17"
+edition: "1.18"
 consumers: [portal, ai]
 audience: "People signed in to 1NEON, and Neo inside it"
 pdf: false
@@ -68,14 +68,16 @@ Signed-in pages live under `https://neon1.tech/1NEON/`. `{org}` is the organizat
 | A project's phase | `/1NEON/o/{org}/projects/{KEY}/needs`, `/execute`, `/observe`, or `/normalize` |
 | Options, files asked for, invoices, one item | `.../{KEY}/needs#options`, `.../needs#files`, `.../execute#billing`, `.../{layer}#item-{itemId}` |
 | Proposal, one invoice | `.../{KEY}/proposal`, `.../{KEY}/invoices/{invoiceId}` |
+| Status report, closeout record | `.../{KEY}/status-report`, `.../{KEY}/closeout` |
 | The service agreement, to sign | `/1NEON/o/{org}/agreement` |
 | Projects in one phase | `/1NEON/o/{org}/projects?layer=needs` (also `execute`, `observe`, `normalize`) |
 | People, Files, Settings | `/1NEON/o/{org}/people`, `/documents`, `/settings` |
 | Home's charts | `/1NEON/o/{org}/workspace#insights` |
 | Your profile | `/1NEON/me` (two-step verification at `/1NEON/me#security`) |
+| Contact neon1 | `/1NEON/contact` |
 | All clients (neon1 only) | `/1NEON/all/workflow` (Projects), `/1NEON/all/clients`, `/1NEON/all/settings` |
 | FAQs, public | `/1NEON/faqs` |
-| Guided walkthrough, public | `/1NEON/live` (whole story: `?play=full`. Short ones: `?play=free`, `invite`, `passkey`, `authenticator`, `texts`, `calendar`. One chapter: `?play=signin`, `profile`, `team`, `start`, `needs`, `listen`, `propose`, `decide`, `pay`, `build`, `change`, `observe`, `handover`, `final`, `care`, client: `&scenario=harborline`, `quillwork`, or `fenwick`) |
+| Guided walkthrough, public | `/1NEON/live` (whole story: `?play=full`. Short ones: `?play=free`, `invite`, `passkey`, `authenticator`, `texts`, `calendar`, `trin`. One chapter: `?play=signin`, `profile`, `team`, `start`, `needs`, `listen`, `propose`, `decide`, `pay`, `build`, `change`, `observe`, `handover`, `final`, `care`, client: `&scenario=harborline`, `quillwork`, or `fenwick`) |
 | Sample project, public | `/1NEON/example` (`?scenario=harborline`, `quillwork`, or `fenwick`) |
 | Interactive demo, public | `/1NEON/demo/` |
 | Privacy, terms, cookies, service agreement | `/1NEON/privacy`, `/1NEON/terms`, `/1NEON/cookies`, `/1NEON/agreement` |
@@ -86,7 +88,7 @@ Older links that say `execution` or `next` still work.
 
 Tours point at named spots, which exist only on the page listed and only while on screen.
 
-- **Every page:** `nav-home`, `nav-projects`, `nav-files`, `nav-me` (menu entries, with the menu open or Mini on), `menu`, `search`, `help`.
+- **Every page:** `nav-home`, `nav-projects`, `nav-files`, `nav-me`, `nav-contact` (menu entries, with the menu open or Mini on), `menu`, `search`, `help`.
 - **Organization pages:** `notifications` (the bell).
 - **Home:** `next-step-ask` (only when Next step shows), `needs-you`, `coming-up` (the calendar), `glance`, `weekly` (Finished per week), `get-to-know`, `get-started`, `activity`.
 - **Projects:** `new-project`, `nav-board` (the Board switch), `project-list`, and in the Board view `board-column`, `board-card`. **All clients:** `board-column`, `board-card`.

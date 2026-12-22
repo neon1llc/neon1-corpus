@@ -6,7 +6,7 @@ type: guide
 status: adopted
 updated: 2026-12-22
 created: 2026-11-10
-edition: "1.22"
+edition: "1.23"
 consumers: [portal, ai]
 audience: "People signed in to 1NEON, and Neo inside it"
 pdf: false
@@ -25,7 +25,7 @@ People join by invitation or by making their own free account. An admin of the o
 
 Each field is checked as it's filled in. The email's domain must take mail and can't be a temporary mailbox, a website must look like a web address (it's never visited), and a US city is spelled properly when it's on the public places list and kept as typed when it isn't.
 
-Either way, people sign in with an 8-digit code sent to their email (valid a few minutes, in the browser that asked), or with a passkey once added. There are no passwords. The first sign-in offers a one-minute welcome tour.
+Either way, people sign in with an 8-digit code sent to their email (valid a few minutes, in the browser that asked), or with a passkey once added. **remember me** keeps you signed in for 30 days. There are no passwords. The first sign-in offers a one-minute welcome tour.
 
 A free account holds:
 
@@ -34,7 +34,7 @@ A free account holds:
 - 10 files, 25 MB each, 50 MB in all.
 - You and up to two more editors, plus up to five viewers.
 
-It has no approvals, proposals, billing, or Neo until neon1 converts it to a client account. A client account takes any file up to 100 MB. The assessment, the call, and deletion timing are in [How 1NEON accounts work](../guides/free-accounts.md). **Keep it 30 more days** (once) and **Download a copy** are on Home's **Your account**.
+A free account can sign the service agreement, approve an option neon1 shares, agree to a purchase, initial a change, and accept a handover. Quotes, proposals, invoices, and payments open once neon1 converts it to a client account. A client account takes any file up to 100 MB. The assessment, the call, and deletion timing are in [How 1NEON accounts work](../guides/free-accounts.md). **Keep it 30 more days** (once) and **Download a copy** are on Home's **Your account**.
 
 An email address can't be changed on the profile. An admin invites the new address and deactivates the old one.
 
@@ -46,7 +46,6 @@ Admin actions need a recent second-step confirmation, so a stolen email account 
 - Changing access or deactivating someone.
 - Changing workflows and lanes.
 - Naming a decision maker.
-- Deleting a project.
 - Deleting someone else's comment or file.
 
 1NEON asks "Confirm it's you" and offers the person's second steps. Once confirmed, it doesn't ask again for 12 hours in that sign-in.
@@ -78,13 +77,15 @@ The bell glows when something new happens. Each person chooses per group on the 
 | Files, People and access, Decisions and options, Agreements, invoices, and payments, Workflow and lanes, Project messages, Assigned to you | Uploads and removals, invites and access changes, options proposed or approved, agreements, invoices, and payments, projects created or moved or trashed, messages in a project's Updates, work someone assigns you (only you hear of it) | Yes |
 | Comments, Updates and items, Sign-ins and file opens | Comments, status updates and other items, someone signing in or opening a file | No |
 
+The service agreement's written notices always come by email. A free account also gets **Outline tips** by email, about 3 and 7 days after the last change.
+
 To turn on texts:
 
 1. Add a mobile number on the profile.
 2. Agree to texts and save.
-3. Type the 6-digit code 1NEON texts you.
+3. Reply YES to the setup text, or choose **Text me a code** and type it.
 
-Each text says what happened, where, and who did it, with a short link that opens the item after sign-in. Amounts, message text, and files never go by text. Test organizations never text neon1. Reply STOP to turn them off, and agree again to turn them back on. Changing the number turns texts and text codes off until the new one is confirmed.
+Each text says what happened, where, and who did it, with a short link that opens the item after sign-in. Amounts, message text, and files never go by text. Test organizations never text neon1. Reply STOP to turn them off. To turn them back on, reply START, then agree again. Changing the number turns texts and text codes off until the new one is confirmed.
 
 ## Your data and urgent problems
 

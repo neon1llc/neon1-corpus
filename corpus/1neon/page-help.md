@@ -6,7 +6,7 @@ type: guide
 status: adopted
 updated: 2026-12-22
 created: 2026-11-10
-edition: "1.7"
+edition: "1.8"
 consumers: [portal]
 audience: "People signed in to 1NEON"
 pdf: false
@@ -76,7 +76,7 @@ One project, seen the way you work. Overview says what it is and where it stands
 - The NEON path under the name shows the phase and lane it's in. Tap a phase to open its work.
 - Pick how to look at it: Overview, Page to write together, Updates to talk it through, Work for what's being done, Plan for deliverables and parts, or NEON for each phase's work. Everyone sees the same work, and your pick is remembered.
 - Updates is the conversation: write to everyone on the project. Each person gets it by email and can reply to that email.
-- Work lists the project's items, as a List, Board, Spreadsheet, Calendar, or Timeline. Filter with Add filter, and group or order under Display. The address keeps your view, so a link opens it. Deliverable and Part filters have a None choice for work with neither. neon1 saves views as tabs. One marked with the people icon is shared with everyone on the project, to open and not to change. Ask for something with Request something. Open an item for its labels, relations, and sub-items. neon1, or your decision maker (your admins when none is named), decides requests under Triage.
+- Work lists the project's items, as a List, Board, Spreadsheet, Calendar, or Timeline. Filter with Add filter, and group or order under Display. The address keeps your view, so a link opens it. Filter by No deliverable or No part for work with neither. neon1 saves views as tabs. One marked with the people icon is shared with everyone on the project, to open and not to change. Ask for something with Request something. Open an item for its labels, relations, and sub-items. neon1, or your decision maker (your admins when none is named), decides requests under Triage.
 - Plan shows what's being delivered and when. A deliverable has a due date and how much of its work is done; a part is a stretch of days with its own progress. Tap an item to open it. Parts can run side by side. neon1 sets them up.
 - Start with Next step, on Overview and in NEON.
 - Once an option is approved, Kickoff lists what's still to settle. Each line opens the place to settle it.
@@ -195,8 +195,8 @@ Page: `newproject`
 Start a project on one screen.
 
 - Only the name is required.
-- Pick what kind of project it is (Blank, or a service), then name it. Every project has every view and opens on Overview.
-- More about it holds what done looks like, an example, the workflow, and measures.
+- Name it, then pick its type: Blank, a service, or Quick fix. Every project has every view and opens on Overview.
+- Type, Workflow, and Target date are menus under the summary.
 - Ask for a quote or a proposal from inside the project.
 
 ### Tour
@@ -255,7 +255,7 @@ Your organization: its details, agreement, data, workflows, and blueprints.
 - See your organization's details. Admins can change where it's based, its website, and its LinkedIn company page.
 - Read the service agreement and see your case study and client list choices.
 - Admins download a copy of everything under Your data.
-- Open Workflows and blueprints. Core, Established, and Full each say when to pick them and list their lanes. Duplicate one to make a workflow of your own, then add, rename, reorder, limit, or hide its lanes.
+- Open Workflows and blueprints. Core, Established, Full, and Quick list each say when to pick them and list their lanes. Duplicate one to make a workflow of your own, then add, rename, reorder, limit, or hide its lanes.
 - Choose the default workflow, and a different one for any project type.
 - Under Blueprints, open a project type to see what each lane asks in the workflow shown. Duplicate a blueprint to change its starters, add people with their roles, and set a target date in days after the start, then link it to a workflow of your own.
 
@@ -280,7 +280,7 @@ Your details, preferences, notifications, security, and sign out.
 - Add your LinkedIn, business page, and website, if you like. People in your organizations see them.
 - Most changes save by themselves. Phone and text settings have their own Save.
 - Choose what reaches you by email or text under Notifications.
-- Add a passkey, authenticator app, or text codes under Security. Admin actions need one.
+- Add a passkey, authenticator app, or text codes under Two-step verification. Admin actions need one.
 - Under Help, replay the tour or bring back Get to know 1NEON. Sign out is below.
 
 ### Tour

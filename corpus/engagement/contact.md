@@ -7,9 +7,9 @@ consumers: [site, chat, knowledge, ai, portal]
 pdf: false
 origin: "neon1-site src/app/public/index.html#contact"
 status: adopted
-updated: 2026-12-18
+updated: 2026-12-22
 created: 2025-09-07
-edition: "1.19"
+edition: "1.20"
 related: [company-process, forms-intake]
 landing_fit:
   - "availability: Weekday evenings (6pm to 9pm, Friday to 8pm) \\ Weekends (8am to 8pm) \\ Eastern time \\ By appointment"
@@ -27,6 +27,7 @@ landing_steps:
 |---|---|
 | **Email** | [hello@neon1.tech](mailto:hello@neon1.tech) |
 | **Call or text** | [(424) 32-neon1](tel:+14243263661), that's (424) 326-3661 |
+| **Message** | [send a message](https://neon1.tech/#contact) |
 | **Book a call** | [calendly.com/book-neon1/initial](https://calendly.com/book-neon1/initial) |
 | **LinkedIn** | [Pradeep](https://www.linkedin.com/in/pradeep-tathineni/) and [neon1](https://www.linkedin.com/company/neon1llc) |
 | **GitHub** | [neon1llc](https://github.com/neon1llc) |
@@ -47,6 +48,8 @@ I work by appointment on weekday evenings and weekends, not around the clock. If
 ## Report a bug
 
 Something broken on neon1.tech, 1NEON, or Neo? [Report a bug](https://neon1.tech/report-bug/) with where and what happened, plus an optional email and screenshots.
+
+A comment, complaint, or concern? [Send feedback](https://neon1.tech/feedback/).
 
 Leave passwords, health details, and payment information out of any message or report.
 
