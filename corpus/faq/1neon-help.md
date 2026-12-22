@@ -159,7 +159,7 @@ A free account holds up to 10 files, 25 MB each and 50 MB in all. A client accou
 ## People and access
 
 ### What can viewers, editors, and admins do?
-Viewers read and comment. Editors also add and change work. Admins also invite people and change access and settings. [Watch it](https://neon1.tech/1NEON/live?play=team).
+Viewers read, comment, add requests, and report incidents. Editors also add and change work. Admins also invite people and change access and settings. [Watch it](https://neon1.tech/1NEON/live?play=team).
 
 ### What do Suspended and Off mean?
 Suspended is read only. Off can't be opened at all. Either can apply to a whole organization or one person, and either can end on a set date or when neon1 lifts it. Nothing is deleted.

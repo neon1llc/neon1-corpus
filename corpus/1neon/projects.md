@@ -76,15 +76,15 @@ An item's title opens its panel: status, owner, due date, details, and comments.
 
 Who may do what:
 
-- Anyone who can read the project, viewers too, may add a **request** and comment. Editors and admins add, edit, tick off, and delete other items. Only neon1 writes, shares, and withdraws **options** and makes **proposal revisions**, **invoices**, and **payments**, and issued ones can't be edited or deleted. A client who wants another option comments or adds a request. An **approved option** and its **decision** can't be edited or deleted. To change course, the decision maker approves a different option.
+- Anyone who can read the project, viewers too, may add a **request**, report an **incident**, and comment. Editors and admins add, edit, tick off, and delete other items. Only neon1 writes, shares, and withdraws **options** and makes **proposal revisions**, **invoices**, and **payments**, and issued ones can't be edited or deleted. A client who wants another option comments or adds a request. An **approved option** and its **decision** can't be edited or deleted. To change course, the decision maker approves a different option.
 
 ## Work and Plan
 
-**Work** shows the project's items as a List, Board, Spreadsheet, Calendar, or Timeline, filtered, grouped, and ordered as you like. neon1 saves views as tabs and can share one with everyone on the project, decides requests under **Triage**, and archives done or cancelled work.
+**Work** shows the project's items as a List, Board, Spreadsheet, Calendar, or Timeline, filtered, grouped, and ordered as you like. neon1 saves views as tabs and can share one with everyone on the project, decides requests under **Triage** (as your decision maker can, or your admins when none is named), and archives done or cancelled work.
 
 An item can have a priority, start and due dates, labels, sub-items, and relations: it blocks another, relates to it, or duplicates it.
 
-**Plan** shows deliverables, each with a due date, and parts, each a stretch of days. Both show how much of their work is done. Work moved on to a later part while still open is counted on the part it left as carried forward, so a slip stays visible. Parts never overlap, and only neon1 sets them up.
+**Plan** shows deliverables, each with a due date, and parts, each a stretch of days. Both show how much of their work is done. Work moved on to a later part while still open is counted on the part it left as carried forward, so a slip stays visible. Parts can run side by side, and only neon1 sets them up. A task can be shown as blocked by another item, a constraint such as a fixed window included.
 
 ## Options and the proposal
 

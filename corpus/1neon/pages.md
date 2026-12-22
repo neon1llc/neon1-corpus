@@ -16,7 +16,7 @@ origin: "neon1-1NEON apps/web/src/pages and components/Help.tsx"
 
 # 1NEON guide: every page, what it shows, and who can do what
 
-Access levels build up. **Viewers** read, comment, add requests, and approve when they're a project's decision maker. **Editors** also add and change work. **Admins** also invite people, change access and settings, and delete projects, files, and others' comments, after a recent "confirm it's you". neon1 acts as an admin everywhere but never approves for a client.
+Access levels build up. **Viewers** read, comment, add requests, report incidents, and approve when they're a project's decision maker. **Editors** also add and change work. **Admins** also invite people, change access and settings, and delete projects, files, and others' comments, after a recent "confirm it's you". neon1 acts as an admin everywhere but never approves for a client.
 
 ## Home
 
