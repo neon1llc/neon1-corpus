@@ -10,7 +10,7 @@ edition: "2.2"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/knowledge/policies/ai-use/"
-related: [standards-ai-quality, standards-development, standards-security-and-data, neo-chat]
+related: [standards-ai-quality, standards-development, standards-security-and-data, neo-chat, guides-ai-at-work]
 ---
 
 # How I work with AI

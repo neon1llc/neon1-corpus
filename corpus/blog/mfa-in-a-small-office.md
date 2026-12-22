@@ -14,7 +14,7 @@ edition: "1.0"
 consumers: [blog, ai]
 pdf: false
 audience: "Owners and office managers of small offices"
-related: [blog-tax-preparers-are-financial-institutions, product-ready-secure-go, guides-backups-you-can-trust]
+related: [blog-tax-preparers-are-financial-institutions, product-ready-secure-go, guides-backups-you-can-trust, guides-security-baseline]
 ---
 
 # Turning on multi-factor authentication in a small office

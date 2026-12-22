@@ -12,7 +12,7 @@ consumers: [knowledge, ai]
 pdf: true
 featured: true
 audience: "Small offices and households"
-related: [standards-reliability-and-recovery, forms-incident-and-restore]
+related: [guides-security-baseline, guides-first-hour, standards-reliability-and-recovery, forms-incident-and-restore]
 ---
 
 # Backups you can trust

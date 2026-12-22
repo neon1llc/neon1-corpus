@@ -4,13 +4,13 @@ title: "Security readiness and awareness"
 summary: "Assessing technical risk, strengthening controls, preparing for a security review or audit, and awareness sessions for teams and families: what I deliver and how I work."
 type: guide
 status: adopted
-updated: 2026-12-15
+updated: 2026-12-22
 created: 2025-09-10
-edition: "1.5"
+edition: "1.6"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 audience: "Organizations facing a security review, a customer requirement, or a risk they want closed"
-related: [services, standards-security-and-data, standards-reliability-and-recovery, product-ready-secure-go, product-soc-it-2-me, guides-do-you-need-a-baa, guides-password-manager-for-family]
+related: [services, guides-security-baseline, guides-first-hour, guides-payment-fraud, standards-security-and-data, standards-reliability-and-recovery, product-ready-secure-go, product-soc-it-2-me, guides-do-you-need-a-baa, guides-password-manager-for-family]
 card_order: 6
 card_key: security
 card_title: "Security readiness and awareness"
@@ -81,4 +81,4 @@ To change controls as well as habits, pair a session with [security readiness](#
 - Recover an account, or know who to call
 - Report something suspicious without feeling foolish
 
-See also [a password manager for your family](password-manager-for-family.md).
+To start on your own, see [a security baseline for a small office](security-baseline.md) and [a password manager for your family](password-manager-for-family.md).
