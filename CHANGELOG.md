@@ -6,6 +6,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- Privacy 6.0 adds Bright: who can use it, children's and teens' information, who sees what, withdrawing consent and erasure, inactive learners, and AI. Bright (edition 1.3) states the six rules: colleague approval for minors, supporter grants, tutoring for an adult by invitation, erasure 30 days after consent is withdrawn, nudge emails with 12-month deletion, and a tutor seeing a teen's practice.
 - docs(bright): graded practice now also covers The invisible world, Robots, and Security.
 - Architecture decisions (edition 1.15): bug-report screenshots are deleted after 90 days.
 - The 1NEON guide, page help, FAQ, free accounts, contact, Bright, How neon1.tech works, Architecture decisions, and Neo's directives match what the products do today: Quick list, approval limits, texts, risks and outside approvals, Next step, Home cards, and how changes ship.
