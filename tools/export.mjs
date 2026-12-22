@@ -19,6 +19,7 @@ import { loadDiagrams } from "./diagrams.mjs"
 
 
 
+// Command-line options: --target picks the consumer, --out the parent folder, --sections narrows the documents
 const args = process.argv.slice(2)
 const option = (name, fallback) => {
   const i = args.indexOf(name)
@@ -32,6 +33,8 @@ if (!TARGETS.includes(target)) {
   process.exit(1)
 }
 const outDir = resolve(root, option("--out", "dist"), target)
+
+// Content digests for the bundle manifest
 const sha = (text) => createHash("sha256").update(text).digest("hex")
 
 

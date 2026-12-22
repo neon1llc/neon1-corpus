@@ -47,6 +47,7 @@ const ids = new Map()
 const seen = new Map()
 const docs = load()
 
+// Per-document checks: front matter, type rules, ids, links, safety patterns and business facts
 for (const doc of docs) {
   const err = (m) => errors.push(`corpus/${doc.path}: ${m}`)
   const d = doc.data
