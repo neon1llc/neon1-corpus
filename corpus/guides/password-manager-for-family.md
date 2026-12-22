@@ -12,7 +12,7 @@ updated: 2026-12-09
 created: 2025-09-10
 edition: "1.9"
 landing_read: 4
-consumers: [knowledge, ai]
+consumers: [chat, knowledge, ai]
 pdf: true
 audience: "Families and households"
 related: [case-cameras-to-grandmas-email, standards-security-and-data, guides-security-baseline]

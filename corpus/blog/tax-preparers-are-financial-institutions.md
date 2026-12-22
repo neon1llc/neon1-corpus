@@ -12,7 +12,7 @@ status: adopted
 updated: 2026-11-20
 created: 2026-11-12
 edition: "1.12"
-consumers: [blog, ai]
+consumers: [chat, blog, ai]
 pdf: false
 audience: "Owners of small tax, bookkeeping, and accounting offices"
 related: [product-you-have-20-seconds-to-comply, product-phish-out-of-water, guides-backups-you-can-trust]

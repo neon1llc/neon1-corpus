@@ -3,7 +3,7 @@ id: product-you-have-20-seconds-to-comply
 title: "Compliance basics for small businesses"
 summary: "Plain-language compliance guides and training for small businesses, from HIPAA and GxP to PCI DSS, privacy, and accessibility."
 type: page
-consumers: [site, ai]
+consumers: [chat, site, ai]
 pdf: false
 stage: "public, first release"
 origin: "neon1-site src/app/public/index.html#products"

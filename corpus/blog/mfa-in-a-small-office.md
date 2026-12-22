@@ -11,7 +11,7 @@ status: adopted
 updated: 2026-12-22
 created: 2026-12-22
 edition: "1.0"
-consumers: [blog, ai]
+consumers: [chat, blog, ai]
 pdf: false
 audience: "Owners and office managers of small offices"
 related: [blog-tax-preparers-are-financial-institutions, product-ready-secure-go, guides-backups-you-can-trust, guides-security-baseline]

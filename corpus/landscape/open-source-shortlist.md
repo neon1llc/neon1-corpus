@@ -8,7 +8,7 @@ updated: 2026-11-20
 created: 2026-11-01
 edition: "1.4"
 reviewed: 2026-11-01
-consumers: [ai]
+consumers: [chat, ai]
 pdf: true
 featured: true
 origin: "neon1's November 2026 research notes, GitHub tooling catalog (96 repositories, public facts only)"

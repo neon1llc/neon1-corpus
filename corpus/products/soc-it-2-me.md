@@ -3,7 +3,7 @@ id: product-soc-it-2-me
 title: "SOC 2 readiness, step by step"
 summary: "Hands-on SOC 2 readiness training for small and growing companies."
 type: page
-consumers: [site, ai]
+consumers: [chat, site, ai]
 pdf: false
 stage: "public, first release"
 origin: "neon1-site src/app/public/index.html#products"

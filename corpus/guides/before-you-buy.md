@@ -8,7 +8,7 @@ updated: 2026-11-20
 created: 2025-09-10
 edition: "1.2"
 landing_read: 2
-consumers: [knowledge, ai]
+consumers: [chat, knowledge, ai]
 pdf: true
 featured: true
 audience: "Owners and office managers"

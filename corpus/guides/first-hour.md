@@ -10,7 +10,7 @@ status: adopted
 updated: 2026-12-22
 created: 2026-12-22
 edition: "1.0"
-consumers: [knowledge, ai]
+consumers: [chat, knowledge, ai]
 pdf: true
 audience: "Owners and office managers, before anything happens"
 related: [guides-security-baseline, guides-payment-fraud, guides-backups-you-can-trust, forms-incident-and-restore, product-there-are-no-incidents]
