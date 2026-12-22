@@ -30,7 +30,7 @@ The code is public in neon1's [GitHub repositories](https://github.com/neon1llc)
 
 One long page of sections:
 
-1. **Landing.** The default Sentinel look says who neon1 is for, with "Describe what you need" and email, booking, and portal links. The optional Matrix look is the neon1 wordmark over the rain, with "1 is glad to be of service." A switch in the bar changes the look, and Settings in the footer sets theme, light or dark, size, and motion.
+1. **Landing.** The default Sentinel look says who neon1 is for, with "Describe what you need" and email, booking, and portal links. The optional Matrix look is the neon1 wordmark over the rain, with "1 is glad to be of service." A switch in the bar changes light or dark, and Settings in the footer sets the theme (Sentinel, Matrix, or one of four more), light or dark, size, and motion.
 2. **Services.** Seven services, each with when it's worth calling and its details, then "Start wherever you are."
 3. **Craft.** Client case study cards with my role, the problem, the work, and the results, a client's own words on one of them, and links to the smaller work.
 4. **Products.** 1NEON's screens from a made-up client, then neon1's public tools, guides, and repositories, each with its version and license. Only the MIT, Apache-2.0, and CC BY-SA ones are open source. The rest are source-available under FSL-1.1, with text under CC BY-ND.
