@@ -4,9 +4,9 @@ title: "1NEON guide: overview, names, and addresses"
 summary: "What 1NEON is, how its frame works, every kind of ID and name it shows, and the address of every page."
 type: guide
 status: adopted
-updated: 2026-12-18
+updated: 2026-12-22
 created: 2026-11-10
-edition: "1.16"
+edition: "1.17"
 consumers: [portal, ai]
 audience: "People signed in to 1NEON, and Neo inside it"
 pdf: false
@@ -50,7 +50,7 @@ Items are shown by title. Their IDs only appear in links (`#item-…`).
 - **Search** (the button, Ctrl K or ⌘K) finds pages, projects, work, people, and files, and starts common actions.
 - **?** (top right) opens help for the page in view, with **Tour this page** (a spotlight tour, where the page has one) and **Full tour**.
 - **The bell** glows when something new happened in the organization and lists what changed and who did it.
-- **Neo** sits at the bottom right. It answers questions, links to pages, runs tours, and with the person's go-ahead does things for them.
+- **Neo** sits at the bottom right. It answers questions from neon1's public pages and links to them. It can't see your organization's work or change anything.
 - **Trin**, the project assistant, is a tab in the same window inside an organization that has it. It answers questions about that organization's projects, items, and pages, leans on the project in view, and links to where it found each answer. It can't change anything, and each person can ask it 40 questions a day.
 
 Themes: Sentinel (**Providence** light, the default, and **Desert of the real** dark) and Matrix (**Awake** light and **Plugged** dark). The menu switches each way.

@@ -4,9 +4,9 @@ title: How neon1.tech works
 summary: "A plain walk through every part of neon1.tech: the page and its sections, the rain, the white rabbit, the Knowledge Center, the blog, the contact form, Neo, the 1NEON portal and its demo, sample, and guided walkthroughs, and how a change goes live."
 type: page
 status: adopted
-updated: 2026-12-21
+updated: 2026-12-22
 created: 2026-11-11
-edition: "1.23"
+edition: "1.24"
 consumers: [ai]
 pdf: true
 audience: "Anyone curious how the site is put together, from clients to engineers"
@@ -81,7 +81,7 @@ Nothing is saved in your browser. If no answer comes back in time, the page says
 
 ## Neo, the chat
 
-Neo is the button at the bottom right of neon1.tech and 1NEON's public pages. When you ask something:
+Neo is the button at the bottom right of neon1.tech and 1NEON. When you ask something:
 
 1. The chat window sends your question and the conversation so far to `neon1.tech/chat/api/chat`.
 2. CloudFront forwards it with a secret header, so the API can't be reached around neon1.tech's limits.
@@ -92,7 +92,7 @@ Neo is the button at the bottom right of neon1.tech and 1NEON's public pages. Wh
 - **Limits.** Six questions a minute and 15 an hour per visitor, and 60 a day for the whole site, after which Neo says to try again tomorrow. Going over earns a cooldown that grows with each strike in a day: 2 minutes, 10, an hour, then a day. Repeating a question three times in ten minutes, or pushing Neo off topic, also counts. Visitors are counted by a salted hash of their network address, and entries expire by themselves.
 - **Privacy.** The conversation lives only in the open page, and the function never logs it. Amazon says Bedrock doesn't train on it, and that some models may keep it for abuse detection.
 - **Staying current.** Every Monday, Neo's repository rebuilds its copy of the corpus and, if anything changed, offers the update for my review. Neo can trail a release by up to a week.
-- **Inside 1NEON.** Signed-in people get a separate Neo that knows the portal's guide and their own data, through the same permission checks as the page. It acts only after "Yes, do it."
+- **Inside 1NEON.** Signed in, it's the same Neo, answering from the same public documents, next to a tab for messaging neon1.
 - **Trin.** Inside an organization, a second tab holds Trin, the project assistant. It searches that organization's projects, items, and pages, mixing word matches with embeddings kept per organization for up to 120 days, and sends the best ten pieces with the question to the same model. Answers cite where each fact came from. Each person gets 40 questions a day, and a monthly cap bounds the cost.
 
 ## The 1NEON portal
@@ -114,7 +114,7 @@ A finished project for each of three fictional clients, for reading: Harborline 
 
 ### The interactive demo at /1NEON/demo
 
-The portal with its API running in your browser. You pick who to be. Changes stay on your device in IndexedDB, and "Start over" wipes them. Trin's answers are scripted, and Neo is left out.
+The portal with its API running in your browser. You pick who to be. Changes stay on your device in IndexedDB, and "Start over" wipes them. Trin's answers there are scripted.
 
 ### The guided walkthrough at /1NEON/live
 
