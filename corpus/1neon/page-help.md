@@ -6,7 +6,7 @@ type: guide
 status: adopted
 updated: 2026-12-22
 created: 2026-11-10
-edition: "1.8"
+edition: "1.9"
 consumers: [portal]
 audience: "People signed in to 1NEON"
 pdf: false
@@ -112,7 +112,7 @@ What's wanted, the options, and the decision.
 
 - Anyone here can add a request and comment.
 - Send a file neon1 asked for with Upload beside it.
-- Compare options, then Read the proposal for the full terms. A quick fix has one quote instead.
+- Compare options, then Read the proposal for the full terms. A quick fix has one quote instead, until neon1 grows it into a project.
 - The decision in force comes first. Earlier ones fold below it.
 - To approve, type your name as your signature. That's for the decision maker, or a client admin if none is named, once your organization signs the service agreement.
 
