@@ -13,6 +13,7 @@
 import { createHash } from "node:crypto"
 
 
+// Escaping for text and attribute values
 const ESC = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }
 export const escape = (text) => text.replace(/[&<>]/g, (c) => ESC[c])
 const attr = (text) => text.replace(/[&<>"]/g, (c) => ESC[c])
@@ -93,6 +94,7 @@ export function inline(text) {
 
 
 
+// Line tests for where a block starts; any of them ends a paragraph
 const isRule = (line) => /^ {0,3}([-*_])( *\1){2,} *$/.test(line)
 const isFence = (line) => /^ {0,3}```/.test(line)
 const isHeading = (line) => /^ {0,3}#{1,6} /.test(line)

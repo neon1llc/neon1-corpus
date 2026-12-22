@@ -104,6 +104,7 @@ function mermaidPath() {
   throw new Error("diagrams: set MERMAID_JS or run npm i --prefix tools/.diagram-deps mermaid@11 playwright")
 }
 
+// Playwright from the local diagram install, else from wherever Node resolves it
 function playwright() {
   const require = createRequire(join(root, "tools/.diagram-deps/"))
   try { return require("playwright") } catch { return createRequire(import.meta.url)("playwright") }
