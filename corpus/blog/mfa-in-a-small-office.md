@@ -5,24 +5,24 @@ summary: "What the FBI's newest numbers on email compromise mean for a small off
 type: post
 topic: questions
 status: draft
-updated: 2026-12-03
+updated: 2026-12-22
 created: 2026-12-03
-edition: "0.1"
+edition: "0.2"
 consumers: [blog, ai]
 pdf: false
 audience: "Owners and office managers of small offices"
-related: [blog-tax-preparers-are-financial-institutions, guides-backups-you-can-trust, product-ready-secure-go]
+related: [blog-tax-preparers-are-financial-institutions, product-ready-secure-go, guides-backups-you-can-trust]
 ---
 
 # Turning on multi-factor authentication in a small office
 
 24,768. That's how many business email compromise complaints the FBI received in 2025, according to its [2025 Internet Crime Report](https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf). Reported losses came to $3,046,598,558.
 
-Divided out, that's about 68 complaints a day, every day, averaging roughly $123,000 each. And those are only the ones that were reported.
+That's about 68 complaints a day, averaging roughly $123,000 each. It counts only the ones someone reported.
 
-A common pattern is simple. Someone gets a password, through a fake sign-in page or a reused password from an old breach, and signs in to a real mailbox. They read for a while. Then a client gets an email from the office's own address with new wiring instructions, and it looks exactly like every other email the office sends.
+Here's how one usually goes. The office manager at a four-person tax office, invented for this example, gets a page that looks exactly like the Microsoft 365 sign-in and types the password. Nothing seems wrong. For three weeks, someone else quietly reads the office mailbox. Then a client gets an email from the office's real address asking them to send their balance to a new bank account. It looks like every other email the office sends, because it came from the same mailbox.
 
-The change that stops most of it is multi-factor authentication, or MFA: a second proof at sign-in, on top of the password. The FBI lists it among its recommendations, especially for webmail and remote access. For tax and accounting offices, the [FTC Safeguards Rule requires it](https://www.ecfr.gov/current/title-16/section-314.4) for anyone who signs in to a system with client information, and with filing season about seven weeks away, now is the time.
+A second proof at sign-in, called multi-factor authentication or MFA, makes a stolen password useless on its own. The strongest kinds would have refused the fake page outright. The FBI recommends MFA for webmail and remote access, and for tax and accounting offices the [FTC Safeguards Rule requires it](https://www.ecfr.gov/current/title-16/section-314.4) for anyone who signs in to a system with client information. Filing season usually opens in the last week of January, so the quiet weeks before it are the time to set this up.
 
 ## Which accounts first
 
@@ -40,7 +40,7 @@ The change that stops most of it is multi-factor authentication, or MFA: a secon
 - **An authenticator app** is good for most staff, especially with number matching, where you type the number shown on the screen. A plain push prompt is a step weaker, because people can be worn down into tapping Approve.
 - **Text message codes** are the last resort. Phone numbers can be hijacked, and [NIST's standard](https://pages.nist.gov/800-63-4/sp800-63b.html) restricts them for that reason.
 
-In a small office, I usually put security keys or passkeys on the owner and admin accounts and an authenticator app with number matching on everyone else.
+My default for a small office is security keys or passkeys on the owner and admin accounts, and an authenticator app with number matching for everyone else.
 
 ## Rolling it out
 
@@ -48,12 +48,14 @@ In a small office, I usually put security keys or passkeys on the owner and admi
 - [ ] Turn it on for yourself and the admin accounts first, and live with it for a few days.
 - [ ] Give every admin account a second way in, like a spare key in a safe, and keep recovery codes offline.
 - [ ] Sit with each person for ten minutes while they set it up. It prevents most of the support calls later.
-- [ ] Turn on the setting that makes MFA required, not optional. In Microsoft 365 that's [security defaults](https://learn.microsoft.com/en-us/entra/fundamentals/security-defaults); in Google Workspace, [enforced 2-Step Verification](https://support.google.com/a/answer/9176657).
+- [ ] Make MFA required, not optional. In Microsoft 365 that's [security defaults](https://learn.microsoft.com/en-us/entra/fundamentals/security-defaults); in Google Workspace, [enforced 2-Step Verification](https://support.google.com/a/answer/9176657).
 - [ ] Write down what to do when someone gets a new phone or loses theirs.
 
-One habit to teach with it: never approve a sign-in you didn't start. A stream of prompts you didn't ask for means someone already has the password. Change it that day, and tell whoever looks after your accounts.
+Teach one habit with it: never approve a sign-in you didn't start. A stream of prompts you didn't ask for means someone already has the password. Change it that day, and tell whoever looks after your accounts.
 
-Sixty-eight a day is a big number. Keeping your office out of it takes mostly an afternoon of setup and a week of getting used to it.
+The setup takes an afternoon, and getting used to it takes about a week.
+
+[Ready, Secure, Go](../products/ready-secure-go.md) is free on GitHub and lists the first five steps for a small office, MFA included. If you'd rather have someone sit with your staff, I do this work for small offices around Queens, and the first [30-minute call](https://calendly.com/1isgladtobeofservice/neon1-consultation) is free.
 
 ## Sources
 
