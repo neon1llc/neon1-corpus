@@ -2,6 +2,20 @@
 
 Every substantive change to the legal pages, newest first, so a lawyer can review it. The terms of use and privacy policy mirror `apps/web/src/legal/` in the 1NEON repo, and the service agreement mirrors `packages/domain/src/agreement.ts`, so a change here is made there too.
 
+## Cookie notice 3.0, privacy 6.1, and terms 1.12, December 22, 2026: opt-out counting and corrections
+
+- **policies/cookies.md, edition 3.0.** Visit counting on neon1.tech is on unless the visitor turns it off (the owner's decision of December 22). The first-visit notice has OK and Settings side by side, Settings and "privacy settings" give Yes or No for each kind of count, and Global Privacy Control means nothing is counted. The notice also lists the `n1_look` cookie and per-product display choices. These changes were made under edition 2.0 during the day. The number now reflects the change of meaning.
+- **policies/privacy.md, edition 6.1.** Saved cards and bank accounts: what 1NEON keeps (brand or bank, last four digits, expiry, who saved it, the authorization). LiveKit joins the provider table, because Bright's live sessions carry audio and video through it with nothing recorded. An edited chat message keeps up to 20 earlier versions, which is what the code keeps. A free account is seen by the people its owner adds as well as its owner and neon1. The AI credit record is described in tokens in both places. The website's second cookie (the chosen look) is named.
+- **policies/terms.md, edition 1.12.** Section 3, "Who sees it", says the people you add see a free account too, matching the editors and viewers the same section allows.
+- For a lawyer: whether LiveKit carrying a child's live audio and video needs its own line in the parent's consent notice under COPPA, and the questions in `lawyer-questions.md` added the same day (the due date after "Pay another way", the same-day quick-fix bank debit, automatic suspension for inactivity, terms for Bright and AI credit, and the age statement at free sign-up). Not yet reviewed by a lawyer.
+
+## Earlier editions not logged at the time
+
+- **Terms 1.10 and 1.11 (December 2026).** A free account can approve an option, initial a change, and accept a handover, and can add up to five viewers beside its two editors.
+- **Privacy 5.3 and 5.4 (December 21 and 22, 2026).** 5.3: a deletion or reset is archived first, 14 days by default, up to 30 for a real organization and 90 for a test one. 5.4: AI credit records (when, which tool, tokens, cost, never the text), kept 7 years as payment records.
+- **AI use 2.3 (December 22, 2026).** AI credit in Bright, at cost: $0.75 of free credit a month for each adult account, $15 a month across all free credit, and top-ups from $5 to $500 that don't expire and are refunded on request.
+- Not yet reviewed by a lawyer.
+
 ## Privacy 6.0, December 22, 2026: Bright
 
 - **policies/privacy.md, edition 6.0.** New section "Bright" (who can use it, children's and teens' information, who sees what, withdrawing consent and erasure, inactive learners, AI), a Bright row in the retention table, and the Children section no longer says neon1 is only for adults and businesses. The owner's six rules of December 22 are all in it: a colleague for a minor waits for a guardian's approval; a supporter sees only what an adult learner grants, subject by subject; tutoring for an adult is an invitation the adult accepts; consent withdrawn for a child under 13 without a request to erase means erasure 30 days later, with a reminder 7 days before; nudge emails per type, with deletion after 12 months and a warning at 11; a tutor sees a teen's practice, with no way to hide it. products/bright.md (edition 1.3) says the same in plain terms. The 1NEON copy (`apps/web/src/legal/privacy-policy.md`) needs the same change.
@@ -25,6 +39,8 @@ Every substantive change to the legal pages, newest first, so a lawyer can revie
 - **policies/security.md, edition 1.6.** New section "Secure in the open" explains that protection never depends on the design staying secret (Kerckhoffs's principle) and lists what stays secret: keys, passwords, sign-in codes, and client information. No reporting step, timing, safe-harbor promise, or scope changed.
 
 ## Cookie notice 2.0 and privacy 5.0, December 21, 2026: opt-in visit counting
+
+Superseded by cookie notice 3.0 (opt-out), above.
 
 - **policies/cookies.md, edition 2.0, and policies/privacy.md, edition 5.0.** neon1.tech can count public page views, link and search use, time on sections, and scroll depth, only after a visitor accepts. The notice lists the saved choice, the `amplify_consent` receipt cookie (180 days), raw events (30 days at most), totals (395 days at most), and how to turn it off. The earlier statements that the site has no analytics and sets no cookies are replaced.
 - The banner offers Accept and Customize; refusing is closing or ignoring it, and turning off is in settings. EU regulators expect a refuse button on the first layer, so this is for a lawyer to check before the site targets EU visitors. Not yet reviewed by a lawyer.
@@ -145,10 +161,6 @@ New terms, not yet reviewed by a lawyer:
 
 The service agreement's clauses, the BAA's clauses, and the care plan's clauses. Each states obligations once already.
 
-
-## Chat with Pradeep (not yet in the policies; for the lawyer list)
-
-The chat is live in 1NEON on dev, and none of the policy pages mention it. Terms of use (conduct) and the privacy policy should say: chat messages are kept with the organization's records and everyone in the organization sees them except one marked private, which only the author and neon1 see; a member can edit their own message and the earlier text is kept for neon1; a network address is hashed and counted for limits only; and neon1 may flag, mute, or ban someone from chat, and mutes automatically after repeated refused messages. The cookie notice lists the browser storage chat uses (a draft, and whether the launcher already showed its label). The portal's own copies of these pages carry the same change.
 
 ## Pricing clauses, November 23, 2026 (for the lawyer list)
 
