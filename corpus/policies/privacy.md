@@ -24,7 +24,7 @@ neon1 LLC ("neon1", "I", "me") runs the website neon1.tech, Neo (the assistant o
 
 ### The website
 
-neon1.tech has no accounts. It counts visits to public pages only if you accept, as the [cookie and browser storage notice](https://neon1.tech/1NEON/cookies) describes. The servers that deliver it (Amazon CloudFront) handle your IP address and browser details to send you the pages, and Amazon may keep them briefly for security and operations. I don't turn on access logs for the website. Your browser saves the rain display settings you pick, on your device only.
+neon1.tech has no accounts. It doesn't count visits yet, and once it does, only if you accept, as the [cookie and browser storage notice](https://neon1.tech/1NEON/cookies) describes. The servers that deliver it (Amazon CloudFront) handle your IP address and browser details to send you the pages, and Amazon may keep them briefly for security and operations. I don't turn on access logs for the website. Your browser saves the rain display settings you pick, on your device only.
 
 ### The contact form and email
 
