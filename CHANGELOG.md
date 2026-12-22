@@ -5,6 +5,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 ## Unreleased
 
 ### Added
+- 1NEON help, the guide, and page help: a client's decision maker decides requests, parts run side by side, a constraint can block a task, and anyone on a project can report an incident.
 - Bright (edition 1.0), neon1's place to learn and be tutored, in development: free courses, tutoring with sessions, assignments, messages, and levels, and how children and teens join. The glossary (edition 1.12) names it.
 - Security disclosure (edition 1.6) adds Secure in the open: Kerckhoffs's principle, why publishing neon1's design is safe, and what stays secret. Security and data (edition 1.8), the FAQ (edition 1.36), the glossary (edition 1.11), and How neon1.tech works (edition 1.23) point to it.
 - Cookie notice 2.0 and privacy 5.0 describe visit counting on neon1.tech, which happens only with consent.
