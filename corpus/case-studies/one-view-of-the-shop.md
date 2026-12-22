@@ -9,27 +9,27 @@ area: workflows
 kind: neon1
 role: "As neon1, my first business client"
 when: "2025"
-updated: 2026-12-18
+updated: 2026-12-22
 created: 2025-09-22
-edition: "2.5"
+edition: "2.6"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 key: business
 order: 3
 service: workflow
-stat_key: "3 systems → 1 view"
+stat_key: "2 systems → 1 view"
 stat: "· from the floor or from home"
 figure_label: "Screens to check the business"
 figure:
-  - "3 systems | sales | orders | inventory"
+  - "2 systems | sales | orders"
   - "1 view | remote-enabled, unified operations"
-short_problem: "Point-of-sale, order tracking, and inventory tagging each lived on their own screen."
+short_problem: "Point-of-sale and order tracking each lived on their own screen."
 short_work: "Tied them together on AWS, shown on wall tablets and a remote view."
 short_results: "The owner can act on problems from anywhere."
 short_after: "I manage it remotely, and computer vision is in progress."
 engagement: "Scoped project, then ongoing care"
 highlights:
-  - "Point-of-sale, order tracking, and inventory tagging joined"
+  - "Point-of-sale and order tracking joined"
   - "Wall tablets and a remote view"
   - "Keeps working if one system stops"
 ---
@@ -38,7 +38,7 @@ highlights:
 
 ## The problem
 
-A small business ran its point-of-sale, order tracking, and inventory tagging as three systems that didn't know about each other. To see whether the business was on track, the owner had to be there, or open each system in turn.
+A small business ran its point-of-sale and order tracking as two systems that didn't know about each other. To see whether the business was on track, the owner had to be there, or open each system in turn.
 
 The ask: see what's happening, from the floor or from home, without one more screen for staff to look after.
 
@@ -46,7 +46,7 @@ The ask: see what's happening, from the floor or from home, without one more scr
 
 I kept each system as the record for what it does best and added only what joins them.
 
-- The three systems moved into one cloud system, joined to small AWS services that tie their events together.
+- Both systems moved to the cloud, joined by small AWS services that tie their events together.
 - Wall tablets show the business's state, and the owner sees the same view remotely after signing in.
 - If one system stops answering, the others keep working and the view says what's out of date.
 
