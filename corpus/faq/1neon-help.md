@@ -66,8 +66,8 @@ A deliverable is something you're getting, with a due date and how much of its w
 ### What are labels, relations, and sub-items?
 Open an item. Labels group work, and one can sit under another. Relations say what an item blocks, what blocks it, what it relates to, or what it repeats. Sub-items are its steps. Editors change them; everyone reads them.
 
-### Can work move to another project?
-Yes. An item's menu has **Move to project**. Its sub-items go with it, and its comments and files stay with it. Its deliverable, part, and relations to work that stays behind are left off, and each project's activity says what moved.
+### Can work move or be copied to another project?
+Yes. An item's menu has **Move to project**. Its sub-items go with it, and its comments and files stay with it. Its deliverable, part, and relations to work that stays behind are left off, and each project's activity says what moved. **Duplicate to project** copies an item and its sub-items into this project or another, as to do with no hours logged. The copy keeps its dates, assignee, and labels, and leaves comments, files, relations, deliverable, and part behind.
 
 ### What happens to a request?
 neon1, or your decision maker (your admins when none is named), accepts it, snoozes it to a day, marks it a duplicate, or declines it with a reason. You see the answer on the request.
