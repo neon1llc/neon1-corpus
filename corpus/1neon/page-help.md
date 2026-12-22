@@ -6,7 +6,7 @@ type: guide
 status: adopted
 updated: 2026-12-22
 created: 2026-11-10
-edition: "1.12"
+edition: "1.13"
 consumers: [portal]
 audience: "People signed in to 1NEON"
 pdf: false
@@ -302,7 +302,7 @@ Chat, email, call or text, send a message, or book a call.
 
 - Chat is shared with everyone in your organization. Turn on private to keep a message between you and me.
 - Write about a project in that project, so it stays together.
-- Under Neo's and Trin's question box, a line shows what the last answer cost and the AI credit left. Add credit appears there when it runs low.
+- Under Neo's and Trin's question box, a line shows what the last answer cost and the AI credit left. Add credit appears there when it runs low and opens **AI credit** on your profile.
 
 ## Projects (All clients)
 
