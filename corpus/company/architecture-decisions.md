@@ -21,7 +21,7 @@ Each record is one choice that shapes how neon1's systems work, numbered in the 
 
 *Accepted 2026-11-08.*
 
-Every question carries the public text Neo answers from, about 190,000 characters. There's no search index to run, and an answer can't be lost to a bad search. A question costs about 0.6 cent at most, computed from the prompt size and November's token prices.
+Every question carries the public text Neo answers from, about 190,000 characters. There's no search index to run, and an answer can't be lost to a bad search. A question costs about 0.7 cent at most, computed from the prompt size and November's token prices.
 
 I'd add search when the text nears the 170,000-character limit.
 
