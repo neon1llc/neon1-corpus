@@ -6,7 +6,7 @@ type: guide
 status: adopted
 updated: 2026-12-22
 created: 2026-11-10
-edition: "1.18"
+edition: "1.19"
 consumers: [portal, ai]
 audience: "People signed in to 1NEON, and Neo inside it"
 pdf: false
@@ -36,7 +36,7 @@ origin: "neon1-1NEON apps/web/src (routes, Shell, Help, Palette) and packages/do
 |---|---|
 | `N1-0001`, `N1-0002` | A **client ID**, numbered in the order clients joined |
 | `acme-dental` | An organization's **slug**, its handle in addresses (`/1NEON/o/acme-dental/...`) |
-| `FLOW-1`, `CLD-2`, `SUP-1`, `PRJ-3` | A **project key**: a prefix from the project's type (`PRJ` Blank, `APP` Custom software, `FLOW` Workflow automation, `CLD` Cloud, DevOps, and AI, `MOD` Modernization, `NET` Networks, connected devices, and IoT, `SEC` Security readiness and awareness, `SUP` General tech support, or `FIX` Quick fix) and a number counted per organization and prefix, so `FLOW-1` in two organizations are two projects. Projects from earlier types keep their key (`MIG`, `AI`, `HOME`) |
+| `FLOW-1`, `CLD-2`, `SUP-1`, `PRJ-3` | A **project key**: a prefix from the project's type (`PRJ` Blank, `APP` Custom software, `FLOW` Workflow automation, `CLD` Cloud, DevOps, and AI, `MOD` Modernization, `NET` Networks, connected devices, and IoT, `SEC` Security readiness and awareness, `SUP` General tech support, or `FIX` Quick fix) and a number counted per organization and prefix, so `FLOW-1` in two organizations are two projects. Projects from earlier types, and a quick fix grown into a project, keep their key (`MIG`, `AI`, `HOME`, `FIX`) |
 | `0039`, `0039-r2` | A **proposal number** and one of its **revisions**. Each project has one proposal, and each change is issued as the next revision |
 | `0039-r2-B` | An **option ID**: the revision and the option's letter. A decision names the ID it approved |
 | `INV-0039-01` | An **invoice number**: the proposal's number (or the project key) and the invoice's place in the project. Card statements show `NEON1* INV003901` |

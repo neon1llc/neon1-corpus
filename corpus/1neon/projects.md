@@ -6,7 +6,7 @@ type: guide
 status: adopted
 updated: 2026-12-22
 created: 2026-11-10
-edition: "2.23"
+edition: "2.24"
 consumers: [portal, ai]
 audience: "People signed in to 1NEON, and Neo inside it"
 pdf: false
@@ -251,7 +251,7 @@ Project types start a project with fitting items:
 - General tech support (`SUP`).
 - Quick fix (`FIX`).
 
-Most start with discovery questions, the systems involved, a requirement, and measures or checks. A quick fix is a job of a few hours: one quote, one signature, and one invoice when it's fixed. Larger types add a handover checklist:
+Most start with discovery questions, the systems involved, a requirement, and measures or checks. A quick fix is a job of a few hours: one quote, one signature, and one invoice when it's fixed. Until the fix is accepted, neon1 can grow it into a project of another type (**Grow into a project**): same key, quote, signature, hours, and history, with no hour cap and the full proposal. The signed quote holds until the client approves the next revision. Larger types add a handover checklist:
 
 - Accounts in the client's name.
 - Admin access transferred.
