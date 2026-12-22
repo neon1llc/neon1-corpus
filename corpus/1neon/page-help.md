@@ -6,7 +6,7 @@ type: guide
 status: adopted
 updated: 2026-12-22
 created: 2026-11-10
-edition: "1.9"
+edition: "1.10"
 consumers: [portal]
 audience: "People signed in to 1NEON"
 pdf: false
@@ -112,7 +112,7 @@ What's wanted, the options, and the decision.
 
 - Anyone here can add a request and comment.
 - Send a file neon1 asked for with Upload beside it.
-- Compare options, then Read the proposal for the full terms. A quick fix has one quote instead, until neon1 grows it into a project.
+- Compare options, then Read the proposal for the full terms. A quick fix has one quote instead, until neon1 grows it into a project. Approving it needs a saved card or bank account, charged only when you accept the fix.
 - The decision in force comes first. Earlier ones fold below it.
 - To approve, type your name as your signature. That's for the decision maker, or a client admin if none is named, once your organization signs the service agreement.
 
@@ -254,6 +254,7 @@ Your organization: its details, agreement, data, workflows, and blueprints.
 
 - See your organization's details. Admins can change where it's based, its website, and its LinkedIn company page.
 - Read the service agreement and see your case study and client list choices.
+- Under Card or bank account, an admin saves one through Stripe to pay invoices, and can replace or remove it.
 - Admins download a copy of everything under Your data.
 - Open Workflows and blueprints. Core, Established, Full, and Quick list each say when to pick them and list their lanes. Duplicate one to make a workflow of your own, then add, rename, reorder, limit, or hide its lanes.
 - Choose the default workflow, and a different one for any project type.
@@ -353,6 +354,7 @@ Page: `invoice`
 What's billed, what's paid, and what's left.
 
 - Pay online by bank transfer or card. 1NEON never sees your card or bank details.
+- With a card or bank account saved, the invoice shows the day it is charged. Choose Pay another way before then to pay differently.
 - For check, Zelle, or wire, put the invoice number in the memo.
 - If a line looks wrong, choose Dispute part of this invoice. The rest stays due on its date.
 - Print or save it as a PDF. Once it's paid in full, it's your receipt.

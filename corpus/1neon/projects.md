@@ -6,7 +6,7 @@ type: guide
 status: adopted
 updated: 2026-12-22
 created: 2026-11-10
-edition: "2.24"
+edition: "2.25"
 consumers: [portal, ai]
 audience: "People signed in to 1NEON, and Neo inside it"
 pdf: false
@@ -197,6 +197,7 @@ An invoice reads as **Draft**, **Open**, **Partly paid**, **Overdue** (past due 
 **Disputing an invoice.** The decision maker, or an admin or editor of your organization, chooses **Dispute part of this invoice**, with the amount and why. neon1 sees it at once and answers on the invoice, with a credit, a corrected invoice, or an explanation, and marks it resolved. The undisputed amount stays due on the original date, and neon1 doesn't pause work only because an amount is genuinely disputed while it's being resolved.
 
 - **Online:** **See and pay**, then **Pay**, opens Stripe Checkout, bank transfer (ACH) first and card too. 1NEON never sees card or bank details. A card payment shows as paid at once. A bank payment shows as **bank payment clearing** until the bank clears it in a few business days. Meanwhile **Pay** is gone and nothing counts it overdue, so nobody pays twice. If the bank refuses it, no money moved, and the invoice reopens with the failed payment listed and **Pay again**. Everyone with those notices on is told when a bank payment starts, clears, or fails.
+- **Saved card or bank account:** a client admin saves one in **Settings** (or on the agreement page after signing), through Stripe Checkout, after reading and ticking the payment authorization. 1NEON keeps the brand or bank, last four digits, who saved it, when, and the authorization's edition and fingerprint. A quick fix's invoice is issued and charged when the fix is accepted. Any other invoice except a deposit is due, and charged, three business days after it's issued, and its page and email say so. **Pay another way** before then turns the charge off for that invoice, which then stays due on that date. A disputed amount isn't charged. A card is charged at once. A bank charge shows as clearing like a bank payment. A failed charge is tried once more three business days later, except when the bank needs the client to confirm, and then the invoice is paid another way. Removing the card or account turns off every charge not yet made. neon1 can also choose **Charge** on an issued invoice.
 - **By check, Zelle, or wire:** neon1 records it with **Record a payment** on arrival: amount, how it arrived, date, and a check number or confirmation.
 - No surcharge for any way of paying.
 
@@ -251,7 +252,7 @@ Project types start a project with fitting items:
 - General tech support (`SUP`).
 - Quick fix (`FIX`).
 
-Most start with discovery questions, the systems involved, a requirement, and measures or checks. A quick fix is a job of a few hours: one quote, one signature, and one invoice when it's fixed. Until the fix is accepted, neon1 can grow it into a project of another type (**Grow into a project**): same key, quote, signature, hours, and history, with no hour cap and the full proposal. The signed quote holds until the client approves the next revision. Larger types add a handover checklist:
+Most start with discovery questions, the systems involved, a requirement, and measures or checks. A quick fix is a job of a few hours: one quote, one signature, and one charge to the saved card or bank account when the fix is accepted. Approving it needs one saved. Until the fix is accepted, neon1 can grow it into a project of another type (**Grow into a project**): same key, quote, signature, hours, and history, with no hour cap and the full proposal. The signed quote holds until the client approves the next revision. Larger types add a handover checklist:
 
 - Accounts in the client's name.
 - Admin access transferred.

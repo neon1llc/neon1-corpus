@@ -4,9 +4,9 @@ title: How I price my work
 summary: "How a neon1 project is priced: a first call, a written estimate for each piece of work, changes agreed first, approval before work starts, and payment."
 type: page
 status: adopted
-updated: 2026-12-10
+updated: 2026-12-22
 created: 2026-11-13
-edition: "1.16"
+edition: "1.17"
 consumers: [knowledge, chat, ai]
 pdf: true
 featured: true
@@ -27,6 +27,10 @@ Every setup is different, so I price each piece of work on its own, in writing, 
 3. **Parts for larger work.** A bigger build or move is split into parts. Each part has its own scope, estimate, and handover, and you approve it before it starts.
 4. **Changes agreed first.** Nothing is added to the estimate until you've agreed to it. [More below](#when-the-price-can-change).
 5. **Your approval to begin.** Work starts after you approve an option and sign.
+
+## Quick fixes
+
+A fix of a few hours gets one quote instead of a proposal: a capped estimate or a fixed price. Nothing is paid up front. You save a card or bank account when you approve it, and the price is charged once you accept the fix.
 
 ## What moves a price
 
@@ -59,7 +63,7 @@ Only with your approval. If the work turns out bigger, or something unforeseen o
 
 ## Paying
 
-A project usually starts with a deposit of 30% of its fixed price or the estimate's low end, due before the work begins. A proposal may set a different amount, or none. After that, I bill the hours worked every two weeks, or a fixed price by its milestones or on delivery. Invoices come through 1NEON, due within 15 days, by bank transfer, card, check, Zelle, or wire, with no surcharge. The [service agreement](service-agreement.md) sets this out.
+A project usually starts with a deposit of 30% of its fixed price or the estimate's low end, due before the work begins. A proposal may set a different amount, or none. After that, I bill the hours worked every two weeks, or a fixed price by its milestones or on delivery. Invoices come through 1NEON, due within 15 days, by bank transfer, card, check, Zelle, or wire, with no surcharge. With a card or bank account saved, an invoice other than a deposit is charged three business days after it's issued, unless you pay it another way first. The [service agreement](service-agreement.md) sets this out.
 
 ## Room to adjust
 
