@@ -6,6 +6,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- Cookie notice (edition 3.1) lists Bright's sign-in cookies and its reading choice.
 - Cookie notice (edition 3.0) carries the opt-out visit counting under a new number. Privacy (edition 6.1) names saved cards and bank accounts, LiveKit for Bright's live sessions, the look cookie, and up to 20 earlier versions of an edited chat message. Terms (edition 1.12) and privacy say the people you add see a free account too. CHANGES-LEGAL lists each edition since 1.10, 5.3, and 2.3.
 - Cookie and browser storage notice, How neon1.tech works, and the 1NEON FAQ: Settings (theme, light or dark, size, motion) replaces the footer theme picker, and the shared `n1_look` choice and **Use here only** are listed.
 - Privacy 6.0 adds Bright: who can use it, children's and teens' information, who sees what, withdrawing consent and erasure, inactive learners, and AI. Bright (edition 1.3) states the six rules: colleague approval for minors, supporter grants, tutoring for an adult by invitation, erasure 30 days after consent is withdrawn, nudge emails with 12-month deletion, and a tutor seeing a teen's practice.

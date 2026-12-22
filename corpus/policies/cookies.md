@@ -6,7 +6,7 @@ type: policy
 status: adopted
 updated: 2026-12-22
 created: 2026-11-06
-edition: "3.0"
+edition: "3.1"
 consumers: [site, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/1NEON/cookies"
@@ -91,5 +91,19 @@ The interactive demo (neon1.tech/1NEON/demo) and the guided walkthrough (neon1.t
 | `1neon.live` (session storage) | Guided walkthrough: the chapter playing, so a reload picks up there (from fresh data) | Until the tab closes |
 | `1neon.liveFrom` (session storage) | Guided walkthrough: the page and answer you opened it from, so Exit takes you back there | Until the tab closes |
 | `1neon.liveSpeed` (local storage) | The walkthrough speed you picked | Until you clear it |
+
+## Bright
+
+Bright uses only the cookies it needs to sign you in:
+
+| Cookie | What it's for | How long it lasts |
+|---|---|---|
+| `__Secure-bright_at` | Keeps you signed in (access token) | Until you close the browser, renewed while you're signed in |
+| `__Secure-bright_rt` | Renews your sign-in without asking again | Up to 30 days, or until you sign out. Without "remember me", until you close the browser |
+| `__Secure-bright_step` | Holds a sign-in in progress between steps | 5 minutes |
+| `__Secure-bright_rm` | Remembers your "remember me" choice during sign-in | 5 minutes |
+| `__Secure-bright_cs` | Keeps a child signed in on a device their parent set up | Up to 30 days, or until the parent signs the device out |
+
+These cookies are strictly necessary and can only be read by Bright's own server. Bright also saves `bright.reading` (local storage) on your device: your text size, motion, and contrast for reading, until you clear it.
 
 Any other optional cookie or storage will be listed here and will ask for your consent first.
