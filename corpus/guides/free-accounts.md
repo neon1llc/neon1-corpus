@@ -61,7 +61,7 @@ These are made up, for a building-supply yard.
 | Open needs and notes in a project | 50 | No set limit |
 | Files | 10 files, 25 MB each, 50 MB total | Up to 100 MB each |
 | People | You and two more editors, plus five viewers | Your whole team |
-| Approving an option, initials on a change, accepting a handover | Yes, after confirming it's you | Yes |
+| Signing the service agreement, approving an option, initials on a change, accepting a handover | Yes, after confirming it's you | Yes |
 | Proposals and invoices | Once we work together | Yes |
 | Message me in the chat | Yes | Yes |
 | Trin, the project assistant | Yes, with a smaller monthly limit | Yes |
