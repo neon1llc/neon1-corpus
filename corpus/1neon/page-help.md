@@ -126,7 +126,7 @@ What's wanted, the options, and the decision.
 What's wanted.
 
 - Add requests and the details behind them. Tap an item's title to comment.
-- Options and approvals open once you're a client.
+- Approving an option asks the decision maker to confirm it's them, free accounts too.
 
 ## Execute
 
