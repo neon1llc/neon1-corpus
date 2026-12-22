@@ -6,6 +6,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- Terms of use (edition 1.15): a Bright section, drafted for legal review: who can use it, teens, AI credit, and refunds.
 - Service agreement (2.6, unreleased), FAQ (2.43), page help (1.12), and projects (2.28): a quick fix's charge at issue is capped at the quote plus what was approved in writing, and tax.
 - Terms of use (edition 1.14) and the FAQ (edition 2.42): the two automatic suspensions, what stays open, and how to ask to recommission.
 - Privacy (edition 6.3): in Bright, AI drafts from a tutor's notes about a child under 13 only when the parent chose it.
