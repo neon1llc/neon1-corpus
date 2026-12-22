@@ -8,9 +8,9 @@ pdf: false
 stage: "local developer preview, not production-supported"
 origin: "neon1-site src/app/public/index.html#products"
 status: adopted
-updated: 2026-12-09
+updated: 2026-12-22
 created: 2026-11-03
-edition: "1.12"
+edition: "1.13"
 row_group: tools
 row_order: 2
 row_repo: deploy-ops
@@ -50,4 +50,4 @@ Commands and settings may change before a stable release.
 
 ## Next step
 
-For production deploy pipelines now, I do that as [cloud, DevOps, and AI](../engagement/index.md) work with the tools you already use. [Contact me](../engagement/contact.md).
+Production deploy pipelines today are [cloud, DevOps, and AI](../engagement/index.md) work with the tools you already use. [Contact neon1](../engagement/contact.md).

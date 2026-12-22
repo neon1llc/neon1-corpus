@@ -1,12 +1,12 @@
 ---
 id: guides-use-case-custom-software
 title: "Custom software"
-summary: "Web apps, portals, internal tools, APIs, and services for needs off-the-shelf software doesn't meet: when to build, what I deliver, what you keep."
+summary: "Web apps, portals, internal tools, APIs, and services for needs off-the-shelf software doesn't meet: when to build, what you get, what you keep."
 type: guide
 status: adopted
-updated: 2026-12-09
+updated: 2026-12-22
 created: 2025-09-10
-edition: "1.0"
+edition: "1.1"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 audience: "Businesses, teams, and individuals who need software that doesn't exist yet, or that has outgrown what they bought"
@@ -36,7 +36,7 @@ card_cta: "Discuss a software project"
 - Several tools could be replaced by one small application that fits how you work.
 - Another system needs an API or service that doesn't exist yet.
 
-## What I do
+## What neon1 does
 
 - **Web applications and portals.** Customer, client, and staff-facing applications with sign-in, roles, and the screens people need, built to work on a phone as well as a desk.
 - **Internal tools.** Admin screens, intake and approval flows, and dashboards that replace spreadsheets and email chains.
@@ -60,6 +60,6 @@ card_cta: "Discuss a software project"
 
 ## Build only what's needed
 
-I check first whether a product, a configuration change, or an [automation](use-case-workflows.md) covers the need, because that usually costs less to own. When building is right, I choose common, well-supported tools, so the code stays maintainable by you or another developer. You own the code, the accounts, and the data.
+A product, a configuration change, or an [automation](use-case-workflows.md) is checked first, because that usually costs less to own. When building is right, neon1 chooses common, well-supported tools, so the code stays maintainable by you or another developer. You own the code, the accounts, and the data.
 
 [Book a call](../engagement/contact.md) with what the software needs to do and who will use it.

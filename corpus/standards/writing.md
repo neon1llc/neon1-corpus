@@ -4,9 +4,9 @@ title: Writing
 summary: "How everything neon1 writes is written, from policies and proposals to READMEs, commit messages, code comments, and interface text."
 type: standard
 status: adopted
-updated: 2026-11-24
+updated: 2026-12-22
 created: 2025-08-05
-edition: "2.6"
+edition: "2.7"
 order: 1
 consumers: [ai]
 pdf: true
@@ -23,7 +23,7 @@ related: [standards-development, standards-documentation, standards-code-style]
 3. **Be concrete.** Name who does what, when, and what happens next.
 4. **Say only what's true and supported.** Keep planned, built, tested, released, and shown to help distinct. Don't invent experience, numbers, quotes, or results. Say when something is unknown.
 5. **Use the fewest words that keep the full meaning.**
-6. **Keep the voices straight.** I'm "I," neon1 is the business, and "you" is the reader.
+6. **Keep the voices straight.** "You" is the reader and comes first. neon1 is the actor for what the business does, promises, and requires. "I" is Pradeep, and it stays in About, the founding story, blog posts, case-study role lines, signed emails, and direct chat.
 7. **Write for people first.** A page is for the person reading it. What AI consumers need lives in structure, such as the consumers list, the short box, and directives, never in prose aimed at a machine.
 
 ## Voice
@@ -53,7 +53,7 @@ Cut by default. People scan a page to find the answer or the next action.
 
 Never cut a cause, a limit, a cost, a consequence, or a legal obligation.
 
-## Habits I edit out
+## Habits to edit out
 
 The [GOV.UK style guide](https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/style-guides/a-to-z-style-guide/) keeps a longer list.
 
@@ -105,7 +105,7 @@ The [GOV.UK style guide](https://guidance.publishing.service.gov.uk/writing-to-g
 |---|---|---|
 | Policy | Tell people what's done with their information and their rights | Short version first, then sections by question. Dated by its Updated field. |
 | Agreement or template | Record obligations exactly | Defined terms, numbered sections, blanks, an "example, not legal advice" note when it is one |
-| Standard | Say how neon1 works and why | What I do, then the reason. Present tense. No claims of certification or results |
+| Standard | Say how neon1 works and why | What neon1 does, then the reason. Present tense. No claims of certification or results |
 | Guide or how-to | Help someone finish a task | Who it's for, what they need, numbered steps, what to do when it goes wrong |
 | Proposal | Help a client decide | Their problem, the result, what's in and out, price, schedule, acceptance, next step |
 | Case study | Show real work honestly | My role and the years, the problem, the work, the results, and after handover, with limits stated |

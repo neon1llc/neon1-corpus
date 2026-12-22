@@ -1,12 +1,12 @@
 ---
 id: guides-use-case-security-readiness
 title: "Security readiness and awareness"
-summary: "Assessing technical risk, strengthening controls, preparing for a security review or audit, and awareness sessions for teams and families: what I deliver and how I work."
+summary: "Assessing technical risk, strengthening controls, preparing for a security review or audit, and awareness sessions for teams and families: what you get and how the work runs."
 type: guide
 status: adopted
 updated: 2026-12-22
 created: 2025-09-10
-edition: "1.6"
+edition: "1.7"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 audience: "Organizations facing a security review, a customer requirement, or a risk they want closed"
@@ -22,7 +22,7 @@ card_when:
   - "Backups exist, but a restore has never been tested."
 card_facts:
   - "You get: Prioritized findings, a remediation plan, the changes made and verified, and evidence of the checks performed."
-  - "Around the review: I get you ready, and an independent auditor gives the opinion. A compliance platform such as Vanta, Drata, or Secureframe can carry ongoing evidence collection, and I help set one up. For a penetration test I bring in a specialist and turn the findings into fixes. I work with your lawyer on legal questions. Work with health information starts once a business associate agreement is signed. I also run practical security awareness sessions for groups."
+  - "Around the review: neon1 gets you ready, and an independent auditor gives the opinion. A compliance platform such as Vanta, Drata, or Secureframe can carry ongoing evidence collection, and neon1 helps set one up. For a penetration test neon1 brings in a specialist and turns the findings into fixes. Legal questions go to your lawyer, with neon1 on the technical side. Work with health information starts once a business associate agreement is signed. neon1 also runs practical security awareness sessions for groups."
 card_related: "[Security awareness sessions](/knowledge/case-studies/security-for-non-security-people/) and the [security guides](/#products)."
 card_cta: "Discuss a security review"
 ---
@@ -38,7 +38,7 @@ card_cta: "Discuss a security review"
 - A cloud account or network has never had an independent configuration review.
 - A new system or vendor is about to handle sensitive data.
 
-## What I do
+## What neon1 does
 
 - **Technical risk assessment.** What's exposed, what matters most, and what to fix first, using the [NIST Cybersecurity Framework](https://www.nist.gov/cyberframework) functions as a shared vocabulary.
 - **Identity and access.** MFA, least privilege, named accounts, access reviews, and offboarding.
@@ -53,7 +53,7 @@ Prioritized findings, a remediation plan, the changes made and verified, and evi
 
 ## Around the review
 
-I get you ready, and an independent auditor, such as a CPA firm for SOC 2, gives the opinion. A compliance platform such as Vanta, Drata, or Secureframe can carry ongoing evidence collection across many controls, and I help set it up. For a penetration test I bring in a specialist and turn the findings into fixes. On a legal question about an obligation, I work with your lawyer on the technical side. Work with health information starts once a [business associate agreement](../templates/business-associate-agreement.md) is signed.
+neon1 gets you ready, and an independent auditor, such as a CPA firm for SOC 2, gives the opinion. A compliance platform such as Vanta, Drata, or Secureframe can carry ongoing evidence collection across many controls, and neon1 helps set it up. For a penetration test neon1 brings in a specialist and turns the findings into fixes. On a legal question about an obligation, neon1 works with your lawyer on the technical side. Work with health information starts once a [business associate agreement](../templates/business-associate-agreement.md) is signed.
 
 ## Security awareness
 
