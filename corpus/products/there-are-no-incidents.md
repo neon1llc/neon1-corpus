@@ -8,9 +8,9 @@ pdf: false
 stage: "public, first release"
 origin: "neon1-site src/app/public/index.html#products"
 status: adopted
-updated: 2026-12-09
+updated: 2026-12-22
 created: 2026-11-12
-edition: "1.8"
+edition: "1.9"
 related: [product-soc-it-2-me, product-phish-out-of-water, product-ready-secure-go, guides-first-hour]
 row_group: guides
 row_order: 3
@@ -39,4 +39,4 @@ Notification rules cover U.S. federal requirements and New York. Other states ar
 
 ## Next step
 
-To have me run a tabletop exercise with your team, [contact me](../engagement/contact.md). For SOC 2 evidence built on the same records, see [SOC 2 readiness, step by step](soc-it-2-me.md).
+For a tabletop exercise run with your team, [contact neon1](../engagement/contact.md). For SOC 2 evidence built on the same records, see [SOC 2 readiness, step by step](soc-it-2-me.md).

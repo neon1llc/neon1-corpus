@@ -1,12 +1,12 @@
 ---
 id: guides-use-case-networks
 title: "Networks, connected devices, and IoT"
-summary: "Designing and integrating networks, devices, and connected spaces: when it's worth doing, what I deliver, and how I work with installers and trades."
+summary: "Designing and integrating networks, devices, and connected spaces: when it's worth doing, what you get, and how installers and trades fit in."
 type: guide
 status: adopted
-updated: 2026-12-09
+updated: 2026-12-22
 created: 2025-09-10
-edition: "1.5"
+edition: "1.6"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 audience: "Businesses with sites, devices, or cameras to connect, and households that want their network built properly"
@@ -21,7 +21,7 @@ card_when:
   - "A home network or lab needs a higher standard, with local storage and private recording."
 card_facts:
   - "You get: A network diagram, an asset inventory, the configuration with ownership and admin access recorded, access boundaries, recovery steps, and a maintenance schedule."
-  - "Who does what: I design and configure. A qualified installer handles cabling and physical installation, and a licensed installer handles electrical or alarm work, arranged per project around my design. A managed service provider pairs well for a help desk or on-call device management."
+  - "Who does what: neon1 designs and configures. A qualified installer handles cabling and physical installation, and a licensed installer handles electrical or alarm work, arranged per project around the design. A managed service provider pairs well for a help desk or on-call device management."
 card_related: "The separate device network in [operations integration and monitoring](/#case-business), and the site-to-site VPN in the [two-site server migration](/#case-migration)."
 card_cta: "Discuss a network project"
 ---
@@ -37,7 +37,7 @@ card_cta: "Discuss a network project"
 - Equipment is about to be bought, and the choice should fit the design and its upkeep.
 - A household wants a properly designed network, a home lab, local storage and backup, private camera recording, or secure remote access.
 
-## What I do
+## What neon1 does
 
 - **Design.** Topology, VLAN and IP plans, wireless coverage and capacity, and a firewall policy that keeps device classes apart.
 - **Secure access.** Site-to-site and remote-access VPNs, named admin accounts, and no device exposed to the internet that doesn't need to be.
@@ -55,6 +55,6 @@ Access to the current equipment and accounts, the ISP details, and a decision on
 
 ## Who does what
 
-I design and configure the network. A qualified installer handles cabling and physical installation, and a licensed installer handles electrical or alarm-system work, arranged per project, with the design and configuration built around their side. For a help desk or on-call device management, a managed service provider pairs well with the design I hand over. On-site work is by arrangement.
+neon1 designs and configures the network. A qualified installer handles cabling and physical installation, and a licensed installer handles electrical or alarm-system work, arranged per project, with the design and configuration built around their side. For a help desk or on-call device management, a managed service provider pairs well with the design handed over. On-site work is by arrangement.
 
 [Book a call](../engagement/contact.md) with the sites, devices, and what has to stay running.

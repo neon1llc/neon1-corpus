@@ -6,7 +6,7 @@ type: page
 status: adopted
 updated: 2026-12-22
 created: 2026-11-11
-edition: "1.27"
+edition: "1.28"
 consumers: [ai]
 pdf: true
 audience: "Anyone curious how the site is put together, from clients to engineers"
@@ -32,10 +32,10 @@ One long page of sections:
 
 1. **Landing.** The default Sentinel look says who neon1 is for, with "Describe what you need" and email, booking, and portal links. The optional Matrix look is the neon1 wordmark over the rain, with "1 is glad to be of service." A switch in the bar changes light or dark, and Settings in the footer sets the theme (Sentinel, Matrix, or one of four more), light or dark, size, and motion.
 2. **Services.** Seven services, each with when it's worth calling and its details, then "Start wherever you are."
-3. **Craft.** Client case study cards with my role, the problem, the work, and the results, a client's own words on one of them, and links to the smaller work.
+3. **Craft.** Client case study cards with neon1's role, the problem, the work, and the results, a client's own words on one of them, and links to the smaller work.
 4. **Products.** 1NEON's screens from a made-up client, then neon1's public tools, guides, and repositories, each with its version and license. Only the MIT, Apache-2.0, and CC BY-SA ones are open source. The rest are source-available under FSL-1.1, with text under CC BY-ND.
 5. **Articles.** Five to start with from the blog and the Knowledge Center's guides.
-6. **Contact.** The three steps from a first call to work in 1NEON, where and when I work, a booking link, email, phone, the contact form, and links to how a project runs and to common questions.
+6. **Contact.** The three steps from a first call to work in 1NEON, where and when neon1 works, a booking link, email, phone, the contact form, and links to how a project runs and to common questions.
 
 The footer links to [About neon1](about.md), the Knowledge Center, the blog, GitHub, What's new, the saga, and the policies.
 
@@ -91,13 +91,13 @@ Neo is the button at the bottom right of neon1.tech and 1NEON. When you ask some
 
 - **Limits.** Six questions a minute and 15 an hour per visitor, and 60 a day for the whole site, after which Neo says to try again tomorrow. Going over earns a cooldown that grows with each strike in a day: 2 minutes, 10, an hour, then a day. Repeating a question three times in ten minutes, or pushing Neo off topic, also counts. Visitors are counted by a salted hash of their network address, and entries expire by themselves.
 - **Privacy.** The conversation lives only in the open page, and the function never logs it. Amazon says Bedrock doesn't train on it, and that some models may keep it for abuse detection.
-- **Staying current.** Every Monday, Neo's repository rebuilds its copy of the corpus and, if anything changed, offers the update for my review. Neo can trail a release by up to a week.
+- **Staying current.** Every Monday, Neo's repository rebuilds its copy of the corpus and, if anything changed, offers the update for review. Neo can trail a release by up to a week.
 - **Inside 1NEON.** Signed in, it's the same Neo, answering from the same public documents, next to tabs for Trin and for messaging neon1.
 - **Trin.** Inside an organization, a second tab holds Trin, the project assistant. It searches that organization's projects, items, and pages, mixing word matches with embeddings kept per organization for up to 120 days, and sends the best ten pieces with the question to the same model. The 1NEON guide and FAQ are searched the same way, up to three of the ten, with embeddings made once for everyone, so Trin also answers how to do things in 1NEON. Projects flagged for personal, health, or payment data are left out. Answers cite where each fact came from. Each person gets 40 questions a day. Each question holds its worst-case cost on the account's AI credit, the ledger Bright uses, and is charged what it really used, free $0.75 a month first, then added credit. All free use is capped together, so it never uses up what clients rely on.
 
 ## The 1NEON portal
 
-[neon1.tech/1NEON](https://neon1.tech/1NEON/) is where a client and I run a project. Every project moves through Needs, Execute, Observe, and Normalize, which spell N E O N.
+[neon1.tech/1NEON](https://neon1.tech/1NEON/) is where a client and neon1 run a project. Every project moves through Needs, Execute, Observe, and Normalize, which spell N E O N.
 
 - **Signing in.** There are no passwords. An eight-digit code arrives by email from notify.neon1.tech. You can then add a passkey, an authenticator app, or text codes, which admin actions ask for. People join by invitation or make a free account of their own. Sign-in runs on Amazon Cognito, with the session in cookies page scripts can't read.
 - **Projects.** Each has an Overview, a shared Page, Updates, Work (a list, board, spreadsheet, calendar, or timeline), a Plan of deliverables and parts, and a tab per phase. Needs holds the request and the options, each with cost, quality, and effort. The client's decision maker approves one, kept as a record that can't be edited.
@@ -124,7 +124,7 @@ The bare `/1NEON/live` address plays a three-minute preview. `?play=full` plays 
 
 ## How it runs
 
-Work starts on its own branch, with checks on every push, and I review each batch, and nothing reaches neon1.tech until it passes. The website, 1NEON, Neo, and the corpus then deploy themselves when the change merges to main, and every deploy stops if a check fails. A deploy never mixes old and new files: everything goes up together as one release, and rollback is one write back to an earlier release in seconds. A release takes minutes. 1NEON takes longer when its browser walkthroughs have to run.
+Work starts on its own branch, with checks on every push and a review of each batch, and nothing reaches neon1.tech until it passes. The website, 1NEON, Neo, and the corpus then deploy themselves when the change merges to main, and every deploy stops if a check fails. A deploy never mixes old and new files: everything goes up together as one release, and rollback is one write back to an earlier release in seconds. A release takes minutes. 1NEON takes longer when its browser walkthroughs have to run.
 
 It all runs in one AWS account in us-east-1, sized to what it serves today and scaled by use. Mail runs on Google Workspace. [How neon1 is built](architecture.md) has the diagrams, the AWS services, and what data each part keeps.
 

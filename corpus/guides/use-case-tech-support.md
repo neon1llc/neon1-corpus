@@ -1,12 +1,12 @@
 ---
 id: guides-use-case-tech-support
 title: "General tech support"
-summary: "Help with the computers, phones, accounts, Wi-Fi, and smart-home devices a person, family, or small office runs on: what I help with and what you keep."
+summary: "Help with the computers, phones, accounts, Wi-Fi, and smart-home devices a person, family, or small office runs on: what's covered and what you keep."
 type: guide
 status: adopted
-updated: 2026-12-09
+updated: 2026-12-22
 created: 2026-12-08
-edition: "1.0"
+edition: "1.1"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 audience: "People, families, and small offices with technology that needs setting up, fixing, or explaining"
@@ -20,7 +20,7 @@ card_when:
   - "An account or password is locked, lost, or shared in a way that worries you."
   - "A family member or colleague needs patient help with their own devices."
 card_facts:
-  - "You get: The fix or the setup, recovery details and backups checked, and a short note of what changed. When you can do it yourself, I show you how."
+  - "You get: The fix or the setup, recovery details and backups checked, and a short note of what changed. When you can do it yourself, you're shown how."
   - "Where: Remote by default, or on site by arrangement. Bigger needs, such as a new network or cameras, become a networks project."
 card_related: "[Home technology and account security](/knowledge/case-studies/cameras-to-grandmas-email/) and the [household tech handbook](/#products)."
 card_cta: "Ask for help"
@@ -36,7 +36,7 @@ card_cta: "Ask for help"
 - A family member or colleague needs patient help with their own devices.
 - You have a question and nobody nearby can answer it.
 
-## What I help with
+## What neon1 helps with
 
 - **Devices.** Computers, phones, tablets, printers, and smart-home devices: set up, updated, cleaned up, and moved to new hardware.
 - **Accounts.** Email, cloud storage, and app accounts, with recovery details, two-step sign-in, and a [password manager](password-manager-for-family.md).
@@ -46,7 +46,7 @@ card_cta: "Ask for help"
 
 ## How it works
 
-Remote by default, or on site by arrangement. When you can do it yourself, I show you how. Bigger needs, such as a new network or cameras, become a [networks project](use-case-networks.md).
+Remote by default, or on site by arrangement. When you can do it yourself, you're shown how. Bigger needs, such as a new network or cameras, become a [networks project](use-case-networks.md).
 
 ## What you keep
 
