@@ -6,7 +6,7 @@ type: policy
 status: adopted
 updated: 2026-12-22
 created: 2026-11-06
-edition: "2.0"
+edition: "3.0"
 consumers: [site, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/1NEON/cookies"
