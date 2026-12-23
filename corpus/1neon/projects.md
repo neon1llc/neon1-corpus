@@ -4,9 +4,9 @@ title: "1NEON guide: projects, phases, lanes, and work"
 summary: "How projects move through phases and lanes, how work is planned, and how options, approvals, hours, purchases, handover, invoices, and payments work."
 type: guide
 status: adopted
-updated: 2026-12-22
+updated: 2026-12-23
 created: 2026-11-10
-edition: "2.28"
+edition: "2.29"
 consumers: [portal, ai]
 audience: "People signed in to 1NEON, and Trin inside it"
 pdf: false
@@ -30,7 +30,7 @@ A project is one piece of work for one organization. It has:
 
 Every change records who and when. Every edit carries the version last seen, so two people can't silently overwrite each other. The later save is shown what changed and asked to choose.
 
-Editors and admins can **Archive** a project (kept, read only, off the main lists), and **Restore from archive** brings it back.
+Editors and admins can **Archive** a project before the work starts or after it closes (kept, read only, off the main lists), and **Restore from archive** brings it back. neon1 archives a project while work is under way.
 
 ## Phases, lanes, and the Projects board
 
@@ -263,7 +263,7 @@ Most start with discovery questions, the systems involved, a requirement, and me
 
 ## The Overview tab
 
-Overview shows due dates, latest updates, the summary and outcome, any decision, and a **Kickoff** checklist until it's settled. Beside them are **Status** (health, target date, workflow, **Post an update**, **Status report**, and sensitive-data flags), care hours, people, measures with progress, project files, and **Archive**. **People on this project** have roles: engineer, sponsor, decision maker, tech contact, stakeholder, and observer. Roles describe work and never grant access, except that a decision maker may approve.
+Overview shows due dates, latest updates, the summary and outcome, any decision, and a **Kickoff** checklist until it's settled or the first hours are logged. Beside them are **Status** (health, target date, workflow, **Post an update**, **Status report**, and sensitive-data flags), care hours, people, measures with progress, project files, and **Archive**. **People on this project** have roles: engineer, sponsor, decision maker, tech contact, stakeholder, and observer. Roles describe work and never grant access, except that a decision maker may approve.
 
 ### Ready for Execute
 
