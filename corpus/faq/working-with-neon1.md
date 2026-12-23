@@ -7,9 +7,9 @@ consumers: [site, chat, knowledge, ai, portal]
 pdf: true
 origin: "neon1-site src/app/public/index.html#faq"
 status: adopted
-updated: 2026-12-22
+updated: 2026-12-23
 created: 2026-11-07
-edition: "1.38"
+edition: "1.39"
 home:
   - "Can I start without a call?"
   - "How do you treat our data and accounts?"
@@ -54,6 +54,10 @@ neon1 works in planned appointments, and a care plan sets response times in writ
 
 For anything your business can't go a day without, someone on your side runs it day to day.
 
+## What if Pradeep is unavailable partway through?
+
+neon1 is one person, so what protects you is what you hold. Every account stays in your name, vendors bill you directly, and each handover includes a runbook. If either of us ends a project, you get 14 days' written notice, your access and credentials back, the work done so far with its records, and any unearned balance refunded within 15 days of the final reconciliation.
+
 ## How is the cost worked out?
 
 After the first call, you get a short proposal: one recommendation, or options when there's a real choice, each with what it covers, its upkeep, and an estimate. Discovery sets the estimate. A fix of a few hours gets one quote instead: a capped estimate or a fixed price. Unforeseen work or purchases are agreed with you before they're added.
@@ -69,6 +73,10 @@ Yes, informational awareness sessions for groups, from parents and teachers to e
 When work calls for a better-suited third party, such as a licensed installer, an independent auditor, or a penetration tester, neon1 says so and helps source and vet the best options. Their role goes into the proposal.
 
 neon1 covers custom software, workflow automation, cloud, DevOps, and AI, modernization, networks, connected devices, and IoT, security readiness and awareness, and general tech support. neon1 gets you ready for a review, and the reviewer makes the call. neon1 works with your lawyer, accountant, or auditor on the technical side, and takes on personal or health data once the right agreements and insurance are in place. What neon1 publishes is general information, and a professional decides what applies to you.
+
+## Do you earn anything from what you recommend?
+
+Only if you're told first. neon1 discloses any referral fee or benefit before you decide, doesn't recommend tools for affiliate programs, and recommends free or built-in options when they fit. Anything neon1 buys for you is billed at the receipt's price, with no markup. [Partners](../standards/partners.md) has the rules.
 
 ## Publishing client work
 
