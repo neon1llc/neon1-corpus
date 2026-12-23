@@ -50,7 +50,7 @@ Yes. It helps with research, polish, review, and building, under Pradeep's direc
 
 ## Do you tutor?
 
-Yes, through [Bright](../products/bright.md), which isn't open yet. Pradeep tutors math, physics, electricity and magnetism, coding, and computer logic, one-on-one or in a small group, for any age. Children under 13 join through a parent's account. To ask about tutoring now, [book a first call](../engagement/contact.md).
+Yes, with [Bright](../products/bright.md) for the sessions and lessons. Pradeep tutors math, physics, electricity and magnetism, coding, and computer logic, one-on-one or in a small group, for any age. Children under 13 join through a parent's account. To ask about tutoring, [book a first call](../engagement/contact.md).
 
 ## What if something urgent comes up?
 
