@@ -4,9 +4,9 @@ title: "1NEON page help: the words behind ? on every page"
 summary: "The help 1NEON shows from ? on each signed-in page: what the page is for, how to use it, its tour, and what differs on a free account."
 type: guide
 status: adopted
-updated: 2026-12-22
+updated: 2026-12-23
 created: 2026-11-10
-edition: "1.13"
+edition: "1.14"
 consumers: [portal]
 audience: "People signed in to 1NEON"
 pdf: false
@@ -59,7 +59,7 @@ Every project, as a list, a board, or a timeline.
 - Switch between List, Board, and Timeline.
 - Search, filter by phase or health, or sort the list. The filter stays in the address, so you can share it. Worst first puts off track, at risk, and late projects on top.
 - On the Board, choose Phases or Lanes. In Lanes, editors and admins hold a card, or move it from its More menu (•••). Moving past Decide without an approved option asks for a reason.
-- Editors and admins start a New project, and archive or restore one from its row menu.
+- Editors and admins start a New project, and archive or restore one from its row menu. neon1 archives a project while work is under way.
 - Archived shows the projects put away. One can't be changed or take new files until it's restored, and nothing in it is deleted.
 
 ### Tour
