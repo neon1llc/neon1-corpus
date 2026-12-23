@@ -15,7 +15,7 @@ related: [standards-design-and-accessibility, policy-security]
 
 # Accessibility statement
 
-neon1.tech, the 1NEON portal, Bright, and the Knowledge Center documents should work for people who use a screen reader, a keyboard, magnification, voice control, or reduced motion.
+neon1.tech, the 1NEON portal, bright, and the Knowledge Center documents should work for people who use a screen reader, a keyboard, magnification, voice control, or reduced motion.
 
 ## The goal
 
