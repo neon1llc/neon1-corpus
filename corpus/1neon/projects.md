@@ -223,7 +223,7 @@ If nothing applies, it says "Nothing needs doing right now." In neon1's own orga
 
 Health has four states:
 
-- **Not assessed** (the start).
+- **Not assessed** (the start). A client sees no health until neon1 sets one.
 - **On track**.
 - **At risk**.
 - **Off track**.
