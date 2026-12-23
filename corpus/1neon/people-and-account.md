@@ -77,6 +77,8 @@ The bell glows when something new happens. Each person chooses per group on the 
 | Files, People and access, Decisions and options, Agreements, invoices, and payments, Workflow and lanes, Project messages, Assigned to you | Uploads and removals, invites and access changes, options proposed or approved, agreements, invoices, and payments, projects created or moved or trashed, messages in a project's Updates, work someone assigns you (only you hear of it) | Yes |
 | Comments, Updates and items, Sign-ins and file opens | Comments, status updates and other items, someone signing in or opening a file | No |
 
+A client's bell keeps to what they act on or want on record: becoming a client and signing the agreement show as one welcome, a run of lane moves as the latest, and an invoice since paid as its payment. Option edits before a proposal and neon1's logged time stay on the project. When a delivered project closes, the client's people get a closing email with what was delivered and a link to review neon1 on Google, in place of the move's notice.
+
 The service agreement's written notices always come by email. A free account also gets **Outline tips** by email, about 3 and 7 days after the last change.
 
 To turn on texts:

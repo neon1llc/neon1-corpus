@@ -205,7 +205,7 @@ Issued invoices and payments are permanent. A mistake is fixed with a **credit**
 
 ## Next step
 
-**Next step**, on a project's Overview and NEON view, shows the one thing to do now and who it waits on. A closed project shows **Handed over** or **Closed**, with **Reopen** for editors. The first that applies wins:
+**Next step**, on a project's Overview and NEON view, shows the one thing to do now and who it waits on. A closed project shows **Handed over** or **Closed**, with a quiet **Reopen** for editors. The first that applies wins:
 
 1. Client members: an invoice to pay ("Invoice INV-0039-01 is ready", **overdue**, or "didn't go through"), with **See and pay**. An invoice covered by a clearing bank payment isn't listed.
 2. neon1: invoice drafts to check (**Check invoices**), records ahead of the board (**Move to {lane}**, also shown to editors in neon1's own organization), a quick fix to quote (**Quote and issue**), then shared options not yet in an issued revision (**Issue the proposal** or **Issue r2**).
