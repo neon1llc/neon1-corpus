@@ -46,7 +46,11 @@ No. Security here rests on what stays secret: keys, passwords, sign-in codes, an
 
 ## Do you use AI?
 
-Yes. It helps with research, polish, review, and building, under Pradeep's direction. He makes the decisions and approves every release. Where Bright's AI tools write something for you, you get a small free amount each month, and past it you pay what it costs neon1, nothing more. [How neon1 uses AI](../policies/ai-use.md) has the detail.
+Yes. It helps with research, polish, review, and building, under Pradeep's direction. He makes the decisions and approves every release. Once Bright opens, where its AI tools write something for you, you will get a small free amount each month, and past it you pay what it costs neon1, nothing more. [How neon1 uses AI](../policies/ai-use.md) has the detail.
+
+## Do you tutor?
+
+Yes, through [Bright](../products/bright.md), which isn't open yet. Pradeep tutors math, physics, electricity and magnetism, coding, and computer logic, one-on-one or in a small group, for any age. Children under 13 join through a parent's account. To ask about tutoring now, [book a first call](../engagement/contact.md).
 
 ## What if something urgent comes up?
 
