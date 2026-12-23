@@ -6,6 +6,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- Privacy (edition 6.5), Terms (1.16), and Bright (1.5): from 13 a parent can move a child to their own account, and a teen with one is the one who deletes their data.
 - Neo (edition 3.19): asked about privacy or cookies, Neo links the two policies and never guesses at what they say.
 - Less first person across 60 documents: "you" first, neon1 as the actor, and "I" only in About, the founding story, blog posts, and case-study role lines. "How I price my work" is now "How neon1 prices its work", "How I work with AI" is "How neon1 uses AI", "Where I learn from" is "Where neon1 learns from", and "Open-source tools on my shortlist" is "on neon1's shortlist". Addresses are unchanged. The writing standard states the rule. The service agreement, privacy policy, terms, and cookie notice keep their wording for legal review.
 - 1NEON pages and page help, the FAQ, and How neon1 uses AI: adding AI credit is on your 1NEON profile, under **AI credit**, by bank or card at cost, the same prices as Bright.
