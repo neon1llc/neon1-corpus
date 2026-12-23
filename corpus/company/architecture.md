@@ -261,7 +261,7 @@ flowchart TB
 | **Knowledge Center and blog** | Built with every site deploy, and republished within about 15 minutes of a new corpus release. | Built from the newest corpus release or a corpus branch. PDFs are copied, not printed. |
 | **1NEON** | neon1.tech/1NEON, with its own API, table, buckets, and sign-in pool. Malware scanning and seven-year record protection are on. | dev.neon1.tech/1NEON, with generated test data only. Only neon1's accounts can sign in, mail goes only to neon1, and texts go only to test numbers, and malware scan is off. |
 | **Neo** | neon1.tech/chat/api, from the corpus copy it was last released with. | No dev copy. Dev uses the live Neo. |
-| **Bright** | Not open yet. It will live at neon1.tech/bright and use the same neon1 account as 1NEON. | dev.neon1.tech/bright, where it is built and tried first. |
+| **bright** | Not open yet. It will live at neon1.tech/bright and use the same neon1 account as 1NEON. | dev.neon1.tech/bright, where it is built and tried first. |
 
 ## What data each part keeps
 
@@ -292,7 +292,7 @@ flowchart LR
 | **Bug reports** | The report is emailed to neon1. Screenshots are kept, private, in the documents bucket. | Screenshots 90 days. |
 | **Neo** | No question or answer text. A one-way fingerprint of each question to spot repeats, and visitor counts by one-way code. Logs hold timing, length, and errors. Bedrock logging is off. | Fingerprints ten minutes. Logs two weeks. |
 | **1NEON projects** | Accounts, projects, decisions, comments, and activity in DynamoDB, and files in the documents bucket, each organization kept separate. | Deleted when an organization asks, after an archive of up to 30 days. Signed and billed records stay seven years. Database backups roll off after 35 days, earlier file copies after 90. |
-| **Bright** | Learner accounts, progress and skill levels, notebooks, tutoring sessions, assignments, and messages, and for a child under 13, the parent's consent. Each learner's data is kept apart, and a parent sees a child's. | Deleted after 12 months without study, with a warning at 11. A parent can ask for a child's data to be deleted at any time. |
+| **bright** | Learner accounts, progress and skill levels, notebooks, tutoring sessions, assignments, and messages, and for a child under 13, the parent's consent. Each learner's data is kept apart, and a parent sees a child's. | Deleted after 12 months without study, with a warning at 11. A parent can ask for a child's data to be deleted at any time. |
 | **Trin** | No question or answer text. Embeddings of each organization's project text, kept in that organization's partition, to find what fits a question, and of the public 1NEON guide and FAQ, kept once for everyone. Logs hold counts, timing, and cost. | Embeddings up to 120 days, and deleted with the organization. |
 | **1NEON records** | A copy of every signature, issued invoice, and payment under S3 Object Lock, kept for seven years as a business practice. | Write-protected for seven years. |
 | **1NEON system records** | The audit log of sign-ins and changes, and email and text delivery records. | Audit log up to three years, delivery records 30 days, API logs 90 days. |
