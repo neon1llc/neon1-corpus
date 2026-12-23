@@ -14,6 +14,7 @@ Every substantive change to the legal pages, newest first, so a lawyer can revie
 - **policies/privacy.md, edition 6.1.** Saved cards and bank accounts: what 1NEON keeps (brand or bank, last four digits, expiry, who saved it, the authorization). LiveKit joins the provider table, because Bright's live sessions carry audio and video through it with nothing recorded. An edited chat message keeps up to 20 earlier versions, which is what the code keeps. A free account is seen by the people its owner adds as well as its owner and neon1. The AI credit record is described in tokens in both places. The website's second cookie (the chosen look) is named.
 - **policies/terms.md, edition 1.12.** Section 3, "Who sees it", says the people you add see a free account too, matching the editors and viewers the same section allows.
 - For a lawyer: whether LiveKit carrying a child's live audio and video needs its own line in the parent's consent notice under COPPA, and the questions in `lawyer-questions.md` added the same day (the due date after "Pay another way", the same-day quick-fix bank debit, automatic suspension for inactivity, terms for Bright and AI credit, and the age statement at free sign-up). Not yet reviewed by a lawyer.
+- `lawyer-questions.md` and the full lawyer packet are kept privately in the neon1-admin repository, at `docs/legal/lawyer-questions.md` and `docs/legal/lawyer-packet-2026-12-22.md`.
 
 ## Earlier editions not logged at the time
 
