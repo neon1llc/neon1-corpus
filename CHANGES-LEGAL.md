@@ -4,10 +4,10 @@ Every substantive change to the legal pages, newest first, so a lawyer can revie
 
 ## Privacy 6.7, terms 1.17, and cookie notice 3.4, December 24, 2026: a parent's yes for teens, cards, PINs, and parent codes
 
-- **policies/privacy.md, edition 6.7.** AI drafts about a learner aged 13 to 17 now need a linked parent's yes, and the teen can stop them (the owner's decision of December 23). Before, the teen could turn them on alone. bright enforces it: with no parent's yes on record, drafts are off. A child without an email can sign in with a printed card or a PIN, for a day at a time. A one-use parent code lets an adult ask to be linked, and the parent or teen who made it approves. A colleague given only some subjects sees only those, and none of the messages.
+- **policies/privacy.md, edition 6.7.** AI drafts about a learner aged 13 to 17 now need a linked parent's yes, and the teen can stop them (the owner's decision of December 23). Before, the teen could turn them on alone. bright enforces it: with no parent's yes on record, drafts are off. A child without an email can sign in with a printed card or a PIN, for a day at a time. A one-use parent code lets an adult ask to be linked, and a linked parent approves, or the teen for their own account. A colleague given only some subjects sees only those, and none of the messages.
 - **policies/terms.md, edition 1.17.** Section 8 says the same about AI drafts, parent codes, and keeping a card or PIN safe.
-- **policies/cookies.md, edition 3.4.** The child sign-in cookie lasts a day with a card or PIN.
-- For a lawyer: whether a parent's yes is enough for a teen under New York's Child Data Protection Act, or the teen must also agree. Whether approval by the person who made the code is enough proof of who a parent is, when a teen makes it. Whether a child under 13 may sign in with a card or PIN with no parent present. How long to keep the record of a parent's AI choice after a teen's data is erased. Not yet reviewed by a lawyer.
+- **policies/cookies.md, edition 3.4.** The child sign-in cookie lasts a day with a card or PIN. The cookie that remembers an under-13 birth month for a day is now listed.
+- For a lawyer: whether a parent's yes is enough for a teen under New York's Child Data Protection Act, or the teen must also agree. Whether that approval is enough proof of who a parent is, when a teen makes it. Whether a child under 13 may sign in with a card or PIN with no parent present. How long to keep the record of a parent's AI choice after a teen's data is erased. Not yet reviewed by a lawyer.
 
 ## Privacy 6.7, December 24, 2026: billing details
 

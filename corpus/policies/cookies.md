@@ -102,6 +102,7 @@ bright uses only the cookies it needs to sign you in:
 | `__Secure-bright_rt` | Renews your sign-in without asking again | Up to 30 days, or until you sign out. Without "remember me", until you close the browser |
 | `__Secure-bright_step` | Holds a sign-in in progress between steps | 5 minutes |
 | `__Secure-bright_rm` | Remembers your "remember me" choice during sign-in | 5 minutes |
+| `__Secure-bright_age` | Remembers that a birth month under 13 was entered at sign-up, so it can't be changed to get past | A day |
 | `__Secure-bright_cs` | Keeps a child signed in on a device | Up to 30 days with a parent's code, or a day with a card or PIN. Ends when a parent signs the device out |
 
 These cookies are strictly necessary and can only be read by bright's own server. bright also saves these in your browser:
