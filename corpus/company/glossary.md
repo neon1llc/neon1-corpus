@@ -4,7 +4,7 @@ title: Glossary
 summary: "The names and technical terms used across neon1's documents, each in a sentence or two."
 type: page
 status: adopted
-updated: 2026-12-22
+updated: 2026-12-24
 created: 2025-08-05
 edition: "1.16"
 consumers: [ai]
@@ -20,7 +20,7 @@ related: [company-names, standards-reliability-and-recovery, standards-security-
 | Term | Meaning |
 |---|---|
 | **neon1** | The name neon1 LLC does business under. See [the names](names.md) |
-| **N1 Supply LLC** | A separate company for product experiments, with the same owner |
+| **N1 Supply LLC** | A company owned by neon1 LLC, for product experiments |
 | **1NEON** | neon1's client portal at neon1.tech/1NEON, where projects, decisions, files, and invoices live |
 | **bright** | neon1's place to learn and be tutored, at neon1.tech/bright, in development. Always written lowercase, like neon1. See [the names](names.md) |
 | **Neo** | The automated assistant on neon1.tech, answering about neon1 from its public documents |
