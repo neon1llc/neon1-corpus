@@ -9,9 +9,9 @@ area: workflows
 kind: neon1
 role: "As neon1, my first business client"
 when: "2025"
-updated: 2026-12-22
+updated: 2026-12-23
 created: 2025-09-22
-edition: "2.6"
+edition: "2.7"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 key: business
@@ -26,7 +26,7 @@ figure:
 short_problem: "Point-of-sale and order tracking each lived on their own screen."
 short_work: "Tied them together on AWS, shown on wall tablets and a remote view."
 short_results: "The owner can act on problems from anywhere."
-short_after: "I manage it remotely, and computer vision is in progress."
+short_after: "neon1 manages it remotely, and computer vision is in progress."
 engagement: "Scoped project, then ongoing care"
 highlights:
   - "Point-of-sale and order tracking joined"
@@ -56,4 +56,4 @@ The owner can see and act on problems without being on site.
 
 ## After handover
 
-I manage the setup remotely, and the owner and staff use it day to day. Computer vision is in progress, and it gets tested before anyone relies on it.
+neon1 manages the setup remotely, and the owner and staff use it day to day. Computer vision is in progress, and it gets tested before anyone relies on it.

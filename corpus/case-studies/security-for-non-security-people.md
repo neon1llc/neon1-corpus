@@ -9,9 +9,9 @@ area: security
 kind: community
 role: "Community education"
 when: "2025"
-updated: 2026-11-27
+updated: 2026-12-23
 created: 2025-09-22
-edition: "2.0"
+edition: "2.1"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 key: security
@@ -47,4 +47,4 @@ These are educational sessions, not certified training or a formal security asse
 
 ## After handover
 
-Controls and audit preparation are [security readiness](../guides/use-case-security-readiness.md) work. [Contact me](../engagement/contact.md) about a session for your group.
+Controls and audit preparation are [security readiness](../guides/use-case-security-readiness.md) work. [Contact neon1](../engagement/contact.md) about a session for your group.
