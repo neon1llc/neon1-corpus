@@ -6,7 +6,7 @@ type: guide
 status: adopted
 updated: 2026-12-24
 created: 2026-11-10
-edition: "1.16"
+edition: "1.17"
 consumers: [portal]
 audience: "People signed in to 1NEON"
 pdf: false
@@ -278,6 +278,7 @@ Your details, preferences, notifications, security, and sign out.
 
 - Add your LinkedIn, business page, and website, if you like. People in your organizations see them.
 - Most changes save by themselves. Phone and text settings have their own Save.
+- **AI credit** shows what's left and your history, and takes more by bank or card.
 - Choose what reaches you by email or text under Notifications.
 - Add a passkey, authenticator app, or text codes under Two-step verification. Admin actions need one.
 - Under Help, replay the tour or bring back Get to know 1NEON. Sign out is below.

@@ -201,7 +201,7 @@ An invoice reads as **Draft**, **Open**, **Partly paid**, **Overdue** (past due 
 - **By check, Zelle, or wire:** neon1 records it with **Record a payment** on arrival: amount, how it arrived, date, and a check number or confirmation.
 - No surcharge for any way of paying.
 
-Issued invoices and payments are permanent. A mistake is fixed with a **credit** or by voiding with a reason (**Void**), both kept on record. An invoice with payments, or one clearing, is credited rather than voided. One whose only payment failed can be voided. A saved card or account isn't charged while a Stripe page is still open for the invoice. When neon1 voids it, records a payment, or credits it, that page is closed too, as long as Stripe can be reached. Every signature, issued invoice, and payment is also kept write-protected for seven years.
+Issued invoices and payments are permanent. A mistake is fixed with a **credit** or by voiding with a reason (**Void**), both kept on record. An invoice with payments, or one clearing, is credited rather than voided. One whose only payment failed can be voided. A saved card or account isn't charged while a Stripe page is still open for the invoice. When neon1 voids it, records a payment, or credits it, that page is closed too, as long as Stripe can be reached. If the client has just paid there, neon1's change waits until that payment is recorded. An invoice reading that a charge isn't confirmed is being checked with Stripe before anything is charged again. Every signature, issued invoice, and payment is also kept write-protected for seven years.
 
 ## Next step
 
