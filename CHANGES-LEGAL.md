@@ -2,6 +2,11 @@
 
 Every substantive change to the legal pages, newest first, so a lawyer can review it. The terms of use and privacy policy mirror `apps/web/src/legal/` in the 1NEON repo, and the service agreement mirrors `packages/domain/src/agreement.ts`, so a change here is made there too.
 
+## Privacy 6.10, December 24, 2026: profile links
+
+- **policies/privacy.md, edition 6.10.** Account details now name all three optional profile links: your LinkedIn profile, your business's LinkedIn page, and your website. The policy had left out the business page. People in your organizations see them. Checked against the code. No new collection.
+- For a lawyer: whether showing these links to everyone in an organization needs its own notice where they're entered. Not yet reviewed by a lawyer.
+
 ## Privacy 6.9 and cookie notice 3.5, December 24, 2026: facts corrected
 
 - **policies/privacy.md, edition 6.9.** A payables address that belongs to a member gets that member's usual notices, not a second copy. The policy had said the address always gets one. Checked against the code. No new collection.
