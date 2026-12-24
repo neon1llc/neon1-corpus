@@ -6,6 +6,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- Cookie notice (3.6): the saved chat draft includes who it's for.
 - 1NEON help (FAQ 2.50, page help 1.19, projects 2.32): a credited amount isn't billed again, and a change already in a revised quick-fix quote doesn't raise what's charged the same day.
 - 1NEON help (FAQ 2.49, page help 1.18, projects 2.31, pages 1.32): the final invoice comes at handover, and someone with an approval limit can also initial a purchase neon1 makes.
 - Release only, not on content-clean: the privacy policy and cookie notice say neon1.tech doesn't count visits yet.

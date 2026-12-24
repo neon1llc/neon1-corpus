@@ -2,6 +2,11 @@
 
 Every substantive change to the legal pages, newest first, so a lawyer can review it. The terms of use and privacy policy mirror `apps/web/src/legal/` in the 1NEON repo, and the service agreement mirrors `packages/domain/src/agreement.ts`, so a change here is made there too.
 
+## Cookie notice 3.6, December 24, 2026: who a chat draft is for
+
+- **policies/cookies.md, edition 3.6.** The saved chat draft row now says it also keeps who the message is for. The notice had named only the message. Checked against the code. No new collection.
+- For a lawyer: none.
+
 ## Privacy 6.11, December 24, 2026: release only, AI credit and Neo's Project tab not open yet
 
 - **policies/privacy.md, edition 6.11** (the prod release only; content-clean and dev keep 6.10). The **Neo inside 1NEON** and **AI credit** paragraphs open with "This isn't open yet", because prod has neither. What they describe is unchanged. No new collection.
