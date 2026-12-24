@@ -1648,13 +1648,6 @@
     {
       "repo": "neon1-1NEON",
       "path": "apps/web/src/help/faqs.md",
-      "sentence": "Open the round button at the bottom right, choose **Trin**, and ask about your organization's work: what's stuck, what was decided, what to do next.",
-      "corpusFile": "faq-1neon-help.md",
-      "reason": "Existing public FAQ copy; render or generate it from the current corpus FAQ, as listed in REPORT.md."
-    },
-    {
-      "repo": "neon1-1NEON",
-      "path": "apps/web/src/help/faqs.md",
       "sentence": "It answers from your projects, their items, and your pages, leans on the project you have open, and links each answer to where it found it.",
       "corpusFile": "faq-1neon-help.md",
       "reason": "Existing public FAQ copy; render or generate it from the current corpus FAQ, as listed in REPORT.md."
@@ -1684,13 +1677,6 @@
       "repo": "neon1-1NEON",
       "path": "apps/web/src/help/faqs.md",
       "sentence": "1NEON doesn't store either, and Amazon says Bedrock doesn't train on them.",
-      "corpusFile": "faq-1neon-help.md",
-      "reason": "Existing public FAQ copy; render or generate it from the current corpus FAQ, as listed in REPORT.md."
-    },
-    {
-      "repo": "neon1-1NEON",
-      "path": "apps/web/src/help/faqs.md",
-      "sentence": "To search quickly, Trin keeps a numeric index of your organization's text for up to 120 days, deleted with your organization's data.",
       "corpusFile": "faq-1neon-help.md",
       "reason": "Existing public FAQ copy; render or generate it from the current corpus FAQ, as listed in REPORT.md."
     },
