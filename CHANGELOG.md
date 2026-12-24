@@ -6,6 +6,8 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- Privacy (edition 6.6): the bug report and feedback forms, replies by email, the list of inquiries, and records of who opened what, with how long each is kept.
+- 1NEON help (edition 2.45): **Download everything** includes the chat.
 - Case studies (One view of the shop 2.7, Security awareness sessions 2.1, Where neon1 started 2.1): neon1, not "I", manages the setup and takes the contact.
 - Cookie notice (edition 3.3) lists everything Bright saves in your browser, with how long each lasts.
 - Cookie notice (edition 3.2): Bright keeps an invitation you open before signing in for up to an hour.

@@ -2,6 +2,11 @@
 
 Every substantive change to the legal pages, newest first, so a lawyer can review it. The terms of use and privacy policy mirror `apps/web/src/legal/` in the 1NEON repo, and the service agreement mirrors `packages/domain/src/agreement.ts`, so a change here is made there too.
 
+## Privacy 6.6, December 23, 2026: forms, email replies, and the record of views
+
+- **policies/privacy.md, edition 6.6.** Facts the policy left out, each checked against the code. No new collection. The bug report and feedback forms: what they send, up to three screenshots, scanned, deleted after 90 days (the emailed copy stays as correspondence). Replies by email to a 1NEON notice: added to the conversation, and the email itself deleted after 7 days. neon1's own list of inquiries and booked calls: name, email address, subject, dates, status, and notes, with no fixed end. Records of who opened what: 90 days for projects and items, up to 3 years for invoices, files, the service agreement, sensitive projects, and anything neon1 opens in a client's organization. **Download everything** now holds the chat, without other people's private messages.
+- For a lawyer: whether the list of inquiries needs a fixed period, and whether an administrator should be told that a colleague's private chat messages exist and are left out of the export (the export's README says so). Not yet reviewed by a lawyer.
+
 ## Cookie notice 3.0, privacy 6.1, and terms 1.12, December 22, 2026: opt-out counting and corrections
 
 - **policies/privacy.md, edition 6.4.** AI in Bright: a tutor's AI drafts about a teen 13 to 17 happen only once the teen or a guardian turns them on in Account (the owner's decision of December 22). Bright enforces it. For a lawyer: whether a teen's own choice is enough, or a guardian's should be required.
