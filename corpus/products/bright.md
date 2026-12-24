@@ -8,7 +8,7 @@ pdf: false
 stage: "in development, not open yet"
 origin: "neon1-bright docs/plan.md"
 status: adopted
-updated: 2026-12-23
+updated: 2026-12-24
 created: 2026-12-21
 edition: "1.6"
 ---
@@ -29,7 +29,7 @@ edition: "1.6"
 
 ## Who sees what
 
-- **A colleague** who helps with a learner under 18 sees nothing until that learner's guardian approves. For adults nothing changes.
+- **A colleague** who helps with a learner under 18 sees nothing until that learner's guardian approves. One given only some subjects sees only those, and none of the messages.
 - **A supporter**, someone an adult learner chooses, sees only what the learner grants, subject by subject. Nothing is shared by default, and the learner can take a grant back.
 - **A teacher or onlooker** sees only the subjects a guardian or an adult learner picks.
 - **A guardian** of anyone under 18 sees sessions, assignments, messages, recaps, and skill levels until the learner turns 18. A guardian can download a teen's data, but a teen with their own account is the one who can delete it.

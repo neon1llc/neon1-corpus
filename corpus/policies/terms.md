@@ -4,7 +4,7 @@ title: Terms of use
 summary: The terms for using neon1.tech, the 1NEON portal, and bright.
 type: policy
 status: adopted
-updated: 2026-12-23
+updated: 2026-12-24
 created: 2026-11-06
 edition: "1.17"
 consumers: [site, chat, knowledge, ai]

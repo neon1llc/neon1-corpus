@@ -123,7 +123,7 @@ For a learner, bright holds a name, a birth month and year (to set the age group
 - **Guardians.** A guardian of a learner under 18 sees the sessions, assignments, messages, recaps, and skill levels, and can get a weekly email of what moved. A guardian can't change a teen's work or read what the teen keeps private. A guardian's access ends automatically when the learner turns 18.
 - **Tutor.** Pradeep Tathineni teaches in bright. He sees the sessions, assignments, messages, and levels of the learners he teaches. For a teen he teaches, he also sees the teen's own practice: lesson progress, self-checks, skill levels, and practice history. A teen can't hide it. A teen's notebook and pages stay private. For an adult, solo study stays private.
 - **Tutoring for an adult.** A tutor can't turn tutoring on for an adult alone. It becomes an invitation the adult accepts.
-- **A colleague who helps with a learner under 18** sees nothing until the learner's guardian approves. A colleague for an adult sees only the subjects the adult's tutoring grants.
+- **A colleague who helps with a learner under 18** sees nothing until the learner's guardian approves. A colleague given only some subjects sees only those, and none of the messages. They see a page the learner has shared only if the tutor opens it to them.
 - **Supporters** are adults an adult learner chooses, such as a family member. A supporter sees only what the learner grants, subject by subject, and nothing by default. The learner can take a grant back at any time.
 - **Teachers and onlookers** are adults a guardian or an adult learner invites. Each sees only the subjects chosen for them.
 
