@@ -6,7 +6,7 @@ type: page
 status: adopted
 updated: 2026-12-24
 created: 2026-11-11
-edition: "1.28.1"
+edition: "1.29"
 consumers: [ai]
 pdf: true
 audience: "Anyone curious how the site is put together, from clients to engineers"
