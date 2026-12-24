@@ -6,7 +6,7 @@ type: policy
 status: adopted
 updated: 2026-12-24
 created: 2026-11-06
-edition: "6.11"
+edition: "6.12"
 consumers: [site, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/1NEON/privacy"
@@ -16,7 +16,7 @@ related: [policy-cookies, policy-ai-use, policy-terms, policy-service-agreement,
 
 # Privacy and data policy
 
-This edition describes visit counting on neon1.tech, which isn't on yet and will be on unless you turn it off, and saved cards and bank accounts for automatic charges. It also says a parent, not the teen, allows AI drafts about a learner aged 13 to 17, and describes sign-in cards, PINs, and parent codes. The one before it named the billing details an organization can give for its invoices. An earlier edition described the report and feedback forms, replying to 1NEON by email, my list of inquiries, and the record of who opened what, and how long each is kept. An earlier edition said how a child who turns 13 gets their own bright account, and who downloads and deletes a teen's data, that a parent can invite the other parent, and how a parent leaves. Another named saved cards and bank accounts, and the provider that carries bright's live sessions. Another added [bright](#bright), neon1's place to learn and be tutored: who can use it, how children's and teens' information is handled, who sees what, when consent withdrawn means erasure, and how long an inactive account is kept. Another added that neon1.tech counts visits to its public pages unless you turn it off, that texts say what happened and where, and that a deletion or reset is archived for up to 30 days first.
+This edition describes how some email addresses are refused at sign-up, and how to ask for a review. It also describes visit counting on neon1.tech, which isn't on yet and will be on unless you turn it off, and saved cards and bank accounts for automatic charges. And it says a parent, not the teen, allows AI drafts about a learner aged 13 to 17, and describes sign-in cards, PINs, and parent codes. The one before it named the billing details an organization can give for its invoices. An earlier edition described the report and feedback forms, replying to 1NEON by email, my list of inquiries, and the record of who opened what, and how long each is kept. An earlier edition said how a child who turns 13 gets their own bright account, and who downloads and deletes a teen's data, that a parent can invite the other parent, and how a parent leaves. Another named saved cards and bank accounts, and the provider that carries bright's live sessions. Another added [bright](#bright), neon1's place to learn and be tutored: who can use it, how children's and teens' information is handled, who sees what, when consent withdrawn means erasure, and how long an inactive account is kept. Another added that neon1.tech counts visits to its public pages unless you turn it off, that texts say what happened and where, and that a deletion or reset is archived for up to 30 days first.
 
 neon1 LLC ("neon1", "I", "me") runs the website neon1.tech, Neo (the assistant on the website), and the 1NEON client portal at neon1.tech/1NEON, and does technology work for clients. This policy covers all of them. The [cookie and browser storage notice](https://neon1.tech/1NEON/cookies) is part of it. [How neon1 is built](https://neon1.tech/knowledge/company/architecture/) describes the systems.
 
@@ -81,7 +81,8 @@ Please don't put passwords, keys, or other secrets in the portal.
 You can make your own 1NEON account from neon1.tech to describe your projects' needs before we work together. When you sign up, I collect:
 
 - **What you type:** your email address, your name, which describes you best (an individual, a business by size, a technical team, a nonprofit, a school or public agency, or your own words), your organization's name (not asked of an individual, and optional if you describe yourself in your own words), and that you accepted the terms of use (with the date of the edition you saw). Optional: a link to your website or a public page, where you're based (a city and state, a state alone, or a place outside the US), and how you found neon1 (in your own words if you choose "Somewhere else").
-- **Checks on what you type:** the portal looks up your email address's domain in public DNS to see that it takes mail, and compares it with a public list of temporary-mailbox services; it never contacts your mailbox. A link is checked only for its form; neon1's server never visits it. A US city is matched against a public list of US places (GeoNames) to spell it properly, and kept as you typed it if it isn't listed. None of these results are stored.
+- **Checks on what you type:** the portal looks up your email address's domain in public DNS to see that it takes mail, and checks the address against neon1's blocked list and public lists of temporary-mailbox and malicious domains; it never contacts your mailbox. A link is checked only for its form; neon1's server never visits it. A US city is matched against a public list of US places (GeoNames) to spell it properly, and kept as you typed it if it isn't listed. None of these results are stored.
+- **Refused addresses:** an address is refused if neon1 blocked it or its domain is on one of those lists. neon1 keeps each blocked address, with when, why, and who blocked it. If you ask for a review, on the form or at [security@neon1.tech](mailto:security@neon1.tech), your name, email address, and anything you add are kept for one year. The same checks apply to bright accounts and to invitations.
 - **A bot check:** the sign-up form runs Cloudflare Turnstile, which looks at your browser and connection to tell a person from an automated script. Cloudflare receives your IP address and browser details for that check only. Turnstile runs only on the sign-up form. Cloudflare's [Turnstile Privacy Addendum](https://www.cloudflare.com/turnstile-privacy-policy/) says how Cloudflare handles that data.
 - **A one-way fingerprint of your IP address,** used to limit how many sign-ups come from one place, and kept with your account's sign-up record. The address itself isn't stored.
 - **What you add:** the projects, needs, comments, and files you put in the account, as in any portal account, and any assessment or call you ask for from it, which reaches me by email.
@@ -205,6 +206,8 @@ Clients' projects and files are never deleted on a schedule, and I never sell, r
 | What a request to delete or reset clears | Archived, closed to everyone and restorable, then deleted within 30 days of the request |
 | A record that a deletion happened: when, how much was removed, and who asked | Kept |
 | An unconfirmed sign-up, and sign-up counters (one-way fingerprints of addresses and emails) | One day, and two days |
+| Blocked email addresses, and the record of changes to the list | Until you ask to have them removed and I agree, or they're no longer needed |
+| Review requests after a refused sign-up | One year |
 | Neo's question fingerprints | Ten minutes |
 | An unfinished authenticator app setup | 10 minutes |
 | Emails, contact form messages, bug reports, and feedback | As correspondence, while useful for our work or required by law, or until you ask me to delete them |
