@@ -2,6 +2,11 @@
 
 Every substantive change to the legal pages, newest first, so a lawyer can review it. The terms of use and privacy policy mirror `apps/web/src/legal/` in the 1NEON repo, and the service agreement mirrors `packages/domain/src/agreement.ts`, so a change here is made there too.
 
+## Privacy 6.7, December 24, 2026: billing details
+
+- **policies/privacy.md, edition 6.7.** Facts the policy left out, checked against the code. No new collection. An admin can give a PO number, an accounts-payable email address, and a tax ID. New invoices carry the first two, the address gets a copy of each invoice and of any voiding, and only the organization's admins and neon1 see the tax ID. **Download everything** now holds all three. They stay until an admin changes them or the organization is deleted; the PO number and address on an issued invoice are kept with the invoice.
+- For a lawyer: whether a tax ID that is a sole proprietor's Social Security number needs its own handling or a warning. Not yet reviewed by a lawyer.
+
 ## Privacy 6.6, December 23, 2026: forms, email replies, and the record of views
 
 - **policies/privacy.md, edition 6.6.** Facts the policy left out, each checked against the code. No new collection. The bug report and feedback forms: what they send, up to three screenshots, scanned, deleted after 90 days (the emailed copy stays as correspondence). Replies by email to a 1NEON notice: added to the conversation, and the email itself deleted after 7 days. neon1's own list of inquiries and booked calls: name, email address, subject, dates, status, and notes, with no fixed end. Records of who opened what: 90 days for projects and items, up to 3 years for invoices, files, the service agreement, sensitive projects, and anything neon1 opens in a client's organization. **Download everything** now holds the chat, without other people's private messages.

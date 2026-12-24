@@ -6,6 +6,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- Privacy (edition 6.7) and 1NEON help (edition 2.47): the billing details an organization can give for its invoices, and that **Download everything** includes them.
 - 1NEON help (FAQ 2.46, page help 1.15): billing details for payables teams: PO number, invoice copy address, tax ID.
 - Privacy (edition 6.6): the bug report and feedback forms, replies by email, the list of inquiries, and records of who opened what, with how long each is kept.
 - 1NEON help (edition 2.45): **Download everything** includes the chat.
