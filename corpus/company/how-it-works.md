@@ -92,8 +92,8 @@ Neo is the button at the bottom right of neon1.tech and 1NEON. When you ask some
 - **Limits.** Six questions a minute and 15 an hour per visitor, and 60 a day for the whole site, after which Neo says to try again tomorrow. Going over earns a cooldown that grows with each strike in a day: 2 minutes, 10, an hour, then a day. Repeating a question three times in ten minutes, or pushing Neo off topic, also counts. Visitors are counted by a salted hash of their network address, and entries expire by themselves.
 - **Privacy.** The conversation lives only in the open page, and the function never logs it. Amazon says Bedrock doesn't train on it, and that some models may keep it for abuse detection.
 - **Staying current.** Every Monday, Neo's repository rebuilds its copy of the corpus and, if anything changed, offers the update for review. Neo can trail a release by up to a week.
-- **Inside 1NEON.** Signed in, it's the same Neo, answering from the same public documents, next to tabs for Trin and for messaging neon1.
-- **Trin.** Inside an organization, a second tab holds Trin, the project assistant. It searches that organization's projects, items, and pages, mixing word matches with embeddings kept per organization for up to 120 days, and sends the best ten pieces with the question to the same model. The 1NEON guide and FAQ are searched the same way, up to three of the ten, with embeddings made once for everyone, so Trin also answers how to do things in 1NEON. Projects flagged for personal, health, or payment data are left out. Answers cite where each fact came from. Each person gets 40 questions a day. Each question holds its worst-case cost on the account's AI credit, the ledger Bright uses, and is charged what it really used, free $0.75 a month first, then added credit. All free use is capped together, so it never uses up what clients rely on.
+- **Inside 1NEON.** Signed in, it's the same Neo, answering from the same public documents, next to tabs for Project and for messaging neon1.
+- **Project tab.** Inside an organization, a second tab holds Neo's answers from that organization's work. It searches that organization's projects, items, and pages, mixing word matches with embeddings kept per organization for up to 120 days, and sends the best ten pieces with the question to the same model. The 1NEON guide and FAQ are searched the same way, up to three of the ten, with embeddings made once for everyone, so it also answers how to do things in 1NEON. Projects flagged for personal, health, or payment data are left out. Answers cite where each fact came from. Each person gets 40 questions a day. Each question holds its worst-case cost on the account's AI credit, the ledger bright uses, and is charged what it really used, free $0.75 a month first, then added credit. All free use is capped together, so it never uses up what clients rely on.
 
 ## The 1NEON portal
 
@@ -114,13 +114,13 @@ A finished project for each of three fictional clients, for reading: Harborline 
 
 ### The interactive demo at /1NEON/demo
 
-The portal with its API running in your browser. You pick who to be. Changes stay on your device in IndexedDB, and "Start over" wipes them. Trin's answers there are scripted.
+The portal with its API running in your browser. You pick who to be. Changes stay on your device in IndexedDB, and "Start over" wipes them. Neo's answers there are scripted.
 
 ### The guided walkthrough at /1NEON/live
 
 A cursor plays through the real portal as one of the same three clients. `?scenario=harborline`, `quillwork`, or `fenwick` picks one, and Harborline plays when none is named. It saves nothing and has pause, speed, Back, and Next.
 
-The bare `/1NEON/live` address plays a three-minute preview. `?play=full` plays the whole engagement in about 20 minutes, from sign-in to ongoing care. `?play=free` follows Noor Haddad, who runs Calder Building Supply, from a free account to client. Short demos cover joining from an invitation, adding a passkey, adding an authenticator app, text codes, the calendar, and Trin. Passkey requests go to a pretend prompt, so nothing on your device is touched.
+The bare `/1NEON/live` address plays a three-minute preview. `?play=full` plays the whole engagement in about 20 minutes, from sign-in to ongoing care. `?play=free` follows Noor Haddad, who runs Calder Building Supply, from a free account to client. Short demos cover joining from an invitation, adding a passkey, adding an authenticator app, text codes, the calendar, and Neo's Project tab. Passkey requests go to a pretend prompt, so nothing on your device is touched.
 
 ## How it runs
 
@@ -130,4 +130,4 @@ It all runs in one AWS account in us-east-1, sized to what it serves today and s
 
 ## One source for the words
 
-neon1-corpus holds neon1's public words as Markdown, checked by a linter for headers, links, and anything that looks private. Each tagged release exports a bundle per reader: **site**, **blog**, **knowledge**, **chat** (for Neo), and **portal** (for Trin inside 1NEON). The site rebuilds within about 15 minutes of a new release, and Neo's refresh runs every Monday.
+neon1-corpus holds neon1's public words as Markdown, checked by a linter for headers, links, and anything that looks private. Each tagged release exports a bundle per reader: **site**, **blog**, **knowledge**, **chat** (for Neo), and **portal** (for Neo inside 1NEON). The site rebuilds within about 15 minutes of a new release, and Neo's refresh runs every Monday.

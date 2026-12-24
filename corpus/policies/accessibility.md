@@ -6,7 +6,7 @@ type: policy
 status: adopted
 updated: 2026-12-22
 created: 2026-11-09
-edition: "1.3"
+edition: "1.4"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/knowledge/policies/accessibility/"
@@ -15,7 +15,7 @@ related: [standards-design-and-accessibility, policy-security]
 
 # Accessibility statement
 
-neon1.tech, the 1NEON portal, and the Knowledge Center documents should work for people who use a screen reader, a keyboard, magnification, voice control, or reduced motion.
+neon1.tech, the 1NEON portal, bright, and the Knowledge Center documents should work for people who use a screen reader, a keyboard, magnification, voice control, or reduced motion.
 
 ## The goal
 
@@ -23,9 +23,9 @@ neon1.tech aims to meet the [Web Content Accessibility Guidelines (WCAG) 2.2](ht
 
 ## What's in place
 
-- A "skip to content" link and semantic headings on every page.
+- A "skip to content" link and semantic headings on the site and portal pages. The not-found page and the guided walkthrough have no skip link yet.
 - Navigation and controls built from standard links and buttons, so they work with a keyboard.
-- A pause control for the animated rain. The rain stops when the tab is hidden and becomes a still image when your device asks for reduced motion.
+- A pause control for the animated rain. The rain stops when the tab is hidden and becomes a still image when your device asks for reduced motion. The site's own Motion setting, in its settings, does the same for the rain and the rotating headline.
 - The terminal and the white rabbit are optional. Every page and service is reachable without them.
 - Every Knowledge Center PDF has a web page with the same text, and the PDFs are tagged for screen readers.
 
