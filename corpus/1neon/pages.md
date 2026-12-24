@@ -4,9 +4,9 @@ title: "1NEON guide: every page, what it shows, and who can do what"
 summary: "Each signed-in 1NEON page: what it's for, what's on it, its states, and the actions on it with the access each one needs."
 type: guide
 status: adopted
-updated: 2026-12-22
+updated: 2026-12-24
 created: 2026-11-10
-edition: "1.30"
+edition: "1.31"
 consumers: [portal, ai]
 audience: "People signed in to 1NEON, and Neo inside it"
 pdf: false
@@ -59,7 +59,7 @@ How the assessment and outline work is in [how 1NEON accounts work](../guides/fr
 | Add, edit, tick off, or delete other items. Edit name, summary, outcome, target date. Set health, post a status update, move a project to another lane, archive. Change people (not the decision maker) | Editors and admins |
 | Name or change the decision maker | Client admins, after confirming it's them (in N1-0001 also neon1) |
 | Approve an option, with a typed signature, ask neon1 to refresh a revision past its price check, initial a purchase neon1 buys, check and accept a handover step | The named decision maker, or with none named, a client admin. A sponsor, stakeholder, or tech contact can also approve a change or purchase up to their limit, unless they set its amount. Approving only from an issued revision, within its price check, once the service agreement is signed |
-| Add, share, or withdraw options, issue the proposal or its next revision. Draft, issue, void, or credit an invoice, record a check, Zelle, or wire payment | neon1 only |
+| Add, share, or withdraw options, issue the proposal or its next revision. Draft, delete a draft, issue, void, or credit an invoice, record a check, Zelle, or wire payment | neon1 only |
 | Add a purchase, attach a receipt, mark it bought, installed, or returned | Editors and admins (neon1 marks its own purchases bought only after the decision maker's initials) |
 | Read issued invoices, pay one online | Everyone in the client organization |
 
@@ -80,7 +80,7 @@ How the assessment and outline work is in [how 1NEON accounts work](../guides/fr
 - **People** (`/1NEON/o/{org}/people`) shows who's in the organization, with title, access, and when they were last seen or how their invitation is doing. Admins **Invite people** (up to 50 emails at once, with an access level and optional names and titles), see whether each invitation went out (queued, sent, or failed), **Resend** (rate limited), change access, or **Deactivate** someone until reactivated. neon1's row shows **super**. Once every project is closed or archived, an admin can **Remove neon1's access** and give it back.
 - **Files** (`/1NEON/o/{org}/documents`) lists every file. Anyone, viewers too, can **Upload** at Organization level, under a project, or in one of its phases, up to 100 MB each (a free account holds 10 files, 25 MB each and 50 MB in all). **Move** refiles one. Issued invoices, unpaid first, and issued proposals are listed too. The filter reads **All**, **Organization**, **Projects**, then the four phases. Files move through **Receiving**, **Checking** (virus and size), **Ready**, **Rejected** (a threat found), or **Failed**. PDFs, pictures, and text open in a tab, and others download. Uploaders and admins can delete.
 - **Settings** (`/1NEON/o/{org}/settings`) has **Where**: the organization's website, LinkedIn company page, and where it's based, checked as on sign-up. Any admin can **Change** it without confirming. It's optional. It also shows the agreement's signer and edition (or "not signed yet") with **Read and sign**, the case study and client list choices, **Download everything** under Your data, **Report a bug**, and **Workflows and blueprints**: Core, Established, Full, and Quick list, read-only, to duplicate into a workflow of your own (each lane's name, phase, "Done when", optional limit, and order), the default workflow and one per project type, and a blueprint per project type. **Save workflows** saves all (admins, after confirming it's them).
-- **Your profile** (`/1NEON/me`) has name, title, LinkedIn, your business on LinkedIn, website, phone (only you see it), time zone, motion, menu (Default or Mini), **AI credit** at `#credits` (what is left, adding more by bank or card with the fee shown before you pay, and recent use), and **Notifications** by group (email, text, or neither). Most changes save by themselves. Also here: texts, **Two-step verification** at `#security`, **Replay the tour**, and **Sign out** (also at the top of the open menu, in two taps). Two-step changes and signing out take effect at once.
+- **Your profile** (`/1NEON/me`) has name, title, LinkedIn, your business on LinkedIn, website, phone (only you see it), time zone, motion, menu (Default or Mini), **AI credit** at `#credits` (what is left, adding more by bank or card with the fee shown before you pay, and **History** with a running balance), and **Notifications** by group (email, text, or neither). Most changes save by themselves. Also here: texts, **Two-step verification** at `#security`, **Replay the tour**, and **Sign out** (also at the top of the open menu, in two taps). Two-step changes and signing out take effect at once.
 - **Contact** (`/1NEON/contact`), in the menu for every account, has **Chat**, email hello@neon1.tech, call or text (424) 32-neon1, **Write it out**, a 30-minute call, and neon1's hours. Anything about a project is best written in that project.
 
 ## Public pages
