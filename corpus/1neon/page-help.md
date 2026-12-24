@@ -4,9 +4,9 @@ title: "1NEON page help: the words behind ? on every page"
 summary: "The help 1NEON shows from ? on each signed-in page: what the page is for, how to use it, its tour, and what differs on a free account."
 type: guide
 status: adopted
-updated: 2026-12-23
+updated: 2026-12-24
 created: 2026-11-10
-edition: "1.15"
+edition: "1.16"
 consumers: [portal]
 audience: "People signed in to 1NEON"
 pdf: false
@@ -295,7 +295,7 @@ Chat, email, call or text, send a message, or book a call.
 
 - Chat is shared with everyone in your organization. Turn on private to keep a message between you and neon1.
 - Write about a project in that project, so it stays together.
-- Under Neo's question box, a line shows what the last answer cost and the AI credit left. Add credit appears there when it runs low and opens **AI credit** on your profile.
+- Under Neo's question box, a line shows about what a question costs, then what the last answer cost, and the AI credit left. Add credit appears there when it runs low and opens **AI credit** on your profile.
 
 ## Projects (All clients)
 
