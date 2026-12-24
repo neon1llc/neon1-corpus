@@ -6,6 +6,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- 1NEON help (FAQ 2.50, page help 1.19, projects 2.32): a credited amount isn't billed again, and a change already in a revised quick-fix quote doesn't raise what's charged the same day.
 - 1NEON help (FAQ 2.49, page help 1.18, projects 2.31, pages 1.32): the final invoice comes at handover, and someone with an approval limit can also initial a purchase neon1 makes.
 - Privacy (6.10): Account details name the business LinkedIn page alongside your LinkedIn profile and website.
 - Privacy (6.9) and cookie notice (3.5): facts corrected on payables copies, the form's **Start over** button, and the one-column choice.
