@@ -2,6 +2,12 @@
 
 Every substantive change to the legal pages, newest first, so a lawyer can review it. The terms of use and privacy policy mirror `apps/web/src/legal/` in the 1NEON repo, and the service agreement mirrors `packages/domain/src/agreement.ts`, so a change here is made there too.
 
+## Privacy 6.9 and cookie notice 3.5, December 24, 2026: facts corrected
+
+- **policies/privacy.md, edition 6.9.** A payables address that belongs to a member gets that member's usual notices, not a second copy. The policy had said the address always gets one. Checked against the code. No new collection.
+- **policies/cookies.md, edition 3.5.** Writing in a Knowledge Center form stays until **Start over** (the notice named a **Clear** button that doesn't exist), and the one-column choice (`neon1.fill.view`) is now listed.
+- For a lawyer: whether an accounts-payable address that is a member's own, with invoice notices off, should still get the copy. Not yet reviewed by a lawyer.
+
 ## Privacy 6.8, terms 1.17, and cookie notice 3.4, December 24, 2026: a parent's yes for teens, cards, PINs, and parent codes
 
 - **policies/privacy.md, edition 6.8.** AI drafts about a learner aged 13 to 17 now need a linked parent's yes, and the teen can stop them (the owner's decision of December 23). Before, the teen could turn them on alone. bright enforces it: with no parent's yes on record, drafts are off. A child without an email can sign in with a printed card or a PIN, for a day at a time. A one-use parent code lets an adult ask to be linked, and a linked parent approves, or the teen for their own account. A colleague given only some subjects sees only those, and none of the messages.
