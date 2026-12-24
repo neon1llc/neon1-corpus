@@ -6,7 +6,7 @@ type: guide
 status: adopted
 updated: 2026-12-24
 created: 2026-11-10
-edition: "1.17"
+edition: "1.17.1"
 consumers: [portal]
 audience: "People signed in to 1NEON"
 pdf: false
@@ -278,7 +278,6 @@ Your details, preferences, notifications, security, and sign out.
 
 - Add your LinkedIn, business page, and website, if you like. People in your organizations see them.
 - Most changes save by themselves. Phone and text settings have their own Save.
-- **AI credit** shows what's left and your history, and takes more by bank or card.
 - Choose what reaches you by email or text under Notifications.
 - Add a passkey, authenticator app, or text codes under Two-step verification. Admin actions need one.
 - Under Help, replay the tour or bring back Get to know 1NEON. Sign out is below.
@@ -296,7 +295,6 @@ Chat, email, call or text, send a message, or book a call.
 
 - Chat is shared with everyone in your organization. Turn on private to keep a message between you and neon1.
 - Write about a project in that project, so it stays together.
-- Under Neo's question box, a line shows about what a question costs, then what the last answer cost, and the AI credit left. Add credit appears there when it runs low and opens **AI credit** on your profile.
 
 ## Projects (All clients)
 

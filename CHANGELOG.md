@@ -6,6 +6,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- Release only, not on content-clean: AI credit and Neo's Project tab are described as not open yet, since prod has neither. Privacy (6.9.1), AI use (2.7.1), 1NEON help (2.48.1), page help (1.17.1), pages (1.31.1), overview (1.21.1), free accounts (1.20.1), how it works (1.28.1), glossary (1.16.1).
 - Privacy (6.9) and cookie notice (3.5): facts corrected on payables copies, the form's **Start over** button, and the one-column choice.
 - 1NEON guide (projects 2.30): neon1 can delete a draft invoice, and an open Stripe page closes before the amount changes. bright (1.7): no day streaks, since practice now shows runs of right answers. 1NEON help (FAQ 2.48, pages 1.31, page help 1.17): payables copies, closed payment pages, where Neo sends you, and AI credit's limits and history.
 - Privacy (edition 6.8), Terms (1.17), Cookie notice (3.4), and bright (1.6): a parent, not the teen, allows AI drafts about a learner aged 13 to 17, and the teen can stop them. A child can sign in with a printed card or a PIN, and a parent code links another parent once a linked parent approves.

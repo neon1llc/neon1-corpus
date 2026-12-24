@@ -4,9 +4,9 @@ title: "How 1NEON accounts work"
 summary: "Start before we talk: make a 1NEON account, outline up to three projects, then ask for an assessment. The 30-minute call is the other way in."
 type: guide
 status: adopted
-updated: 2026-12-22
+updated: 2026-12-24
 created: 2026-11-15
-edition: "1.20"
+edition: "1.20.1"
 consumers: [chat, knowledge, ai, portal]
 pdf: false
 audience: "Anyone with a project in mind who'd rather write it down first"
@@ -64,7 +64,7 @@ These are made up, for a building-supply yard.
 | Signing the service agreement, approving an option, initials on a change, accepting a handover | Yes, after confirming it's you | Yes |
 | Proposals and invoices | Once we work together | Yes |
 | Message neon1 in the chat | Yes | Yes |
-| Neo's Project tab in 1NEON | Yes, from your free AI credit | Yes |
+| Neo's Project tab in 1NEON | Not open yet | Not open yet |
 | Who sees it | You, the people you invite, and neon1 | Your team and neon1 |
 
 ## How long it lasts

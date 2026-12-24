@@ -4,9 +4,9 @@ title: "1NEON guide: overview, names, and addresses"
 summary: "What 1NEON is, how its frame works, every kind of ID and name it shows, and the address of every page."
 type: guide
 status: adopted
-updated: 2026-12-22
+updated: 2026-12-24
 created: 2026-11-10
-edition: "1.21"
+edition: "1.21.1"
 consumers: [portal, ai]
 audience: "People signed in to 1NEON, and Neo inside it"
 pdf: false
@@ -51,7 +51,7 @@ Items are shown by title. Their IDs only appear in links (`#item-…`).
 - **?** (top right) opens help for the page in view, with **Tour this page** (a spotlight tour, where the page has one) and **Full tour**.
 - **The bell** glows when something new happened in the organization and lists what changed and who did it.
 - **Neo** sits at the bottom right, the same everywhere. It answers about neon1 from neon1's public pages and links to them. It can't see your organization's work or change anything.
-- **Neo's Project tab** is in the same window inside an organization that has it, and the one to ask while you work in 1NEON. It answers questions about that organization's projects, items, and pages, and how to do things in 1NEON from this guide and the FAQ. It leans on the project in view, and links to where it found each answer. It can't change anything. Neo and its Project tab are marked AI in the window, so the neon1 tab is the one a person answers. Each person can ask it 40 questions a day, paid from their AI credit.
+- **Neo's Project tab** (not open yet) is in the same window inside an organization that has it, and the one to ask while you work in 1NEON. It answers questions about that organization's projects, items, and pages, and how to do things in 1NEON from this guide and the FAQ. It leans on the project in view, and links to where it found each answer. It can't change anything. Neo and its Project tab are marked AI in the window, so the neon1 tab is the one a person answers. Each person can ask it 40 questions a day, paid from their AI credit.
 
 Themes: Sentinel (**Providence** light, the default, and **Desert of the real** dark) and Matrix (**Awake** light and **Plugged** dark). The menu switches each way.
 

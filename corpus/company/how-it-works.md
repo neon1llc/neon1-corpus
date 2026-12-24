@@ -4,9 +4,9 @@ title: How neon1.tech works
 summary: "A plain walk through every part of neon1.tech: the page and its sections, the rain, the white rabbit, the Knowledge Center, the blog, the contact form, Neo, the 1NEON portal and its demo, sample, and guided walkthroughs, and how a change goes live."
 type: page
 status: adopted
-updated: 2026-12-22
+updated: 2026-12-24
 created: 2026-11-11
-edition: "1.28"
+edition: "1.28.1"
 consumers: [ai]
 pdf: true
 audience: "Anyone curious how the site is put together, from clients to engineers"
@@ -93,7 +93,7 @@ Neo is the button at the bottom right of neon1.tech and 1NEON. When you ask some
 - **Privacy.** The conversation lives only in the open page, and the function never logs it. Amazon says Bedrock doesn't train on it, and that some models may keep it for abuse detection.
 - **Staying current.** Every Monday, Neo's repository rebuilds its copy of the corpus and, if anything changed, offers the update for review. Neo can trail a release by up to a week.
 - **Inside 1NEON.** Signed in, it's the same Neo, answering from the same public documents, next to tabs for Project and for messaging neon1.
-- **Project tab.** Inside an organization, a second tab holds Neo's answers from that organization's work. It searches that organization's projects, items, and pages, mixing word matches with embeddings kept per organization for up to 120 days, and sends the best ten pieces with the question to the same model. The 1NEON guide and FAQ are searched the same way, up to three of the ten, with embeddings made once for everyone, so it also answers how to do things in 1NEON. Projects flagged for personal, health, or payment data are left out. Answers cite where each fact came from. Each person gets 40 questions a day. Each question holds its worst-case cost on the account's AI credit, the ledger bright uses, and is charged what it really used, free $0.75 a month first, then added credit. All free use is capped together, so it never uses up what clients rely on.
+- **Project tab.** Not open yet. Inside an organization, a second tab holds Neo's answers from that organization's work. It searches that organization's projects, items, and pages, mixing word matches with embeddings kept per organization for up to 120 days, and sends the best ten pieces with the question to the same model. The 1NEON guide and FAQ are searched the same way, up to three of the ten, with embeddings made once for everyone, so it also answers how to do things in 1NEON. Projects flagged for personal, health, or payment data are left out. Answers cite where each fact came from. Each person gets 40 questions a day. Each question holds its worst-case cost on the account's AI credit, the ledger bright uses, and is charged what it really used, free $0.75 a month first, then added credit. All free use is capped together, so it never uses up what clients rely on.
 
 ## The 1NEON portal
 
