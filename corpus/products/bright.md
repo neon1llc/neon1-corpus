@@ -10,7 +10,7 @@ origin: "neon1-bright docs/plan.md"
 status: adopted
 updated: 2026-12-24
 created: 2026-12-21
-edition: "1.6"
+edition: "1.7"
 ---
 
 # bright
@@ -19,7 +19,7 @@ edition: "1.6"
 
 **A place to learn and be tutored, for any age.** bright will live at neon1.tech/bright and uses the same neon1 account as [1NEON](1neon.md).
 
-- **Learning, free.** Anyone 13 and up signs up; children under 13 join through a parent's account. Every course, with guided lessons, a notebook for trying ideas, and self-checks. Nothing is timed, and there are no streaks, points, or leaderboards.
+- **Learning, free.** Anyone 13 and up signs up; children under 13 join through a parent's account. Every course, with guided lessons, a notebook for trying ideas, and self-checks. Nothing is timed, and there are no day streaks, points, or leaderboards.
 - **Tutoring for any age, with Pradeep Tathineni.** Children, teens, adults, and older learners, one-on-one or in a small group, such as a family or a team. Your tutor plans each session and closes it with a short recap, what you did on your own, and one next step. Assignments link to a lesson when there is one, and your tutor answers each one with feedback. Tutoring turns on for an adult only when the adult accepts an invitation.
 - **Practice that counts.** In Math, Electromagnetism, The invisible world, Robots, and Security, each skill has a skill level, one of five: Not started, Attempted, Familiar, Proficient, and Mastered, as you practice and pass quizzes and unit tests. For anyone under 18, a parent sees these skill levels and can get a weekly email of what moved, with or without tutoring.
 - **Messages and progress in one place.** You, your tutor, and for anyone under 18, your parent see the same messages, sessions, and assignments. Each goal shows your tutor's level, with the reason, beside your own rating.

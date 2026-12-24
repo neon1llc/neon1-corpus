@@ -4,9 +4,9 @@ title: "1NEON guide: projects, phases, lanes, and work"
 summary: "How projects move through phases and lanes, how work is planned, and how options, approvals, hours, purchases, handover, invoices, and payments work."
 type: guide
 status: adopted
-updated: 2026-12-23
+updated: 2026-12-24
 created: 2026-11-10
-edition: "2.29"
+edition: "2.30"
 consumers: [portal, ai]
 audience: "People signed in to 1NEON, and Neo inside it"
 pdf: false
@@ -81,7 +81,7 @@ An item's title opens its panel: status, owner, due date, details, and comments.
 
 Who may do what:
 
-- Anyone who can read the project, viewers too, may add a **request**, report an **incident**, and comment. Editors and admins add, edit, tick off, and delete other items. Only neon1 writes, shares, and withdraws **options** and makes **proposal revisions**, **invoices**, and **payments**, and issued ones can't be edited or deleted. A client who wants another option comments or adds a request. An **approved option** and its **decision** can't be edited or deleted. To change course, the decision maker approves a different option.
+- Anyone who can read the project, viewers too, may add a **request**, report an **incident**, and comment. Editors and admins add, edit, tick off, and delete other items. Only neon1 writes, shares, and withdraws **options** and makes **proposal revisions**, **invoices**, and **payments**, and issued ones can't be edited or deleted. neon1 can delete an invoice while it's still a draft. A client who wants another option comments or adds a request. An **approved option** and its **decision** can't be edited or deleted. To change course, the decision maker approves a different option.
 
 ## Work and Plan
 
@@ -201,7 +201,7 @@ An invoice reads as **Draft**, **Open**, **Partly paid**, **Overdue** (past due 
 - **By check, Zelle, or wire:** neon1 records it with **Record a payment** on arrival: amount, how it arrived, date, and a check number or confirmation.
 - No surcharge for any way of paying.
 
-Issued invoices and payments are permanent. A mistake is fixed with a **credit** or by voiding with a reason (**Void**), both kept on record. An invoice with payments, or one clearing, is credited rather than voided. One whose only payment failed can be voided. Every signature, issued invoice, and payment is also kept write-protected for seven years.
+Issued invoices and payments are permanent. A mistake is fixed with a **credit** or by voiding with a reason (**Void**), both kept on record. An invoice with payments, or one clearing, is credited rather than voided. One whose only payment failed can be voided. A Stripe page still open for an invoice is closed before a saved card or account is charged, or before neon1 voids it, records a payment, or credits it, so nobody pays the old amount. Every signature, issued invoice, and payment is also kept write-protected for seven years.
 
 ## Next step
 
