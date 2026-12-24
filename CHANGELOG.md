@@ -6,6 +6,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- Privacy (edition 6.7), Terms (1.17), Cookie notice (3.4), and bright (1.6): a parent, not the teen, allows AI drafts about a learner aged 13 to 17, and the teen can stop them. A child can sign in with a printed card or a PIN, and a parent code links another parent once a linked parent approves.
 - Privacy (edition 6.7) and 1NEON help (edition 2.47): the billing details an organization can give for its invoices, and that **Download everything** includes them.
 - 1NEON help (FAQ 2.46, page help 1.15): billing details for payables teams: PO number, invoice copy address, tax ID.
 - Privacy (edition 6.6): the bug report and feedback forms, replies by email, the list of inquiries, and records of who opened what, with how long each is kept.
