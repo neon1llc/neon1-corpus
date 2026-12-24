@@ -6,7 +6,7 @@ type: guide
 status: adopted
 updated: 2026-12-24
 created: 2026-11-10
-edition: "2.30"
+edition: "2.31"
 consumers: [portal, ai]
 audience: "People signed in to 1NEON, and Neo inside it"
 pdf: false
@@ -165,7 +165,7 @@ Accepting a handover can carry a few words about the work. neon1 quotes them, wi
 **Purchases**, in Execute, start from the approved option's expected purchases. Each shows its estimate, the actual cost and where, who buys it, and its receipt. A bought item without a receipt is flagged.
 
 - **The client buys it,** in the organization's name, and attaches the receipt (**Attach the receipt**).
-- **neon1 buys it** only after the decision maker initials that neon1 buys it and is paid back at cost, in the signed approval or later on the purchase. Until then it says "Waiting on the decision maker's initials before neon1 buys it." neon1 attaches the receipt and bills exactly that amount, with no markup.
+- **neon1 buys it** only after the decision maker, or someone whose limit covers it, initials that neon1 buys it and is paid back at cost, in the signed approval or later on the purchase. Until then it says "Waiting on the decision maker's initials before neon1 buys it." neon1 attaches the receipt and bills exactly that amount, with no markup.
 
 **Hours** (Execute, `#hours`) are logged by neon1 with date, quarter hours, and what they went to, and the client reads them only. On an estimate, the section shows hours against the range and a bar to the high end. Hours past the high end are listed, not billed. Hours logged at **no charge** (a defect fix, warranty, or goodwill) are on record and count toward neither the bill nor the high end. On a fixed price, hours are a record, not a bill. Issuing an invoice marks the hours it bills ("billed on INV-0039-02"), and a mistake is corrected with a credit. Voiding an invoice frees its hours for the next one.
 

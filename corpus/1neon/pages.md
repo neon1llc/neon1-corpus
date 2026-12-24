@@ -6,7 +6,7 @@ type: guide
 status: adopted
 updated: 2026-12-24
 created: 2026-11-10
-edition: "1.31"
+edition: "1.32"
 consumers: [portal, ai]
 audience: "People signed in to 1NEON, and Neo inside it"
 pdf: false
@@ -60,7 +60,7 @@ How the assessment and outline work is in [how 1NEON accounts work](../guides/fr
 | Name or change the decision maker | Client admins, after confirming it's them (in N1-0001 also neon1) |
 | Approve an option, with a typed signature, ask neon1 to refresh a revision past its price check, initial a purchase neon1 buys, check and accept a handover step | The named decision maker, or with none named, a client admin. A sponsor, stakeholder, or tech contact can also approve a change or purchase up to their limit, unless they set its amount. Approving only from an issued revision, within its price check, once the service agreement is signed |
 | Add, share, or withdraw options, issue the proposal or its next revision. Draft, delete a draft, issue, void, or credit an invoice, record a check, Zelle, or wire payment | neon1 only |
-| Add a purchase, attach a receipt, mark it bought, installed, or returned | Editors and admins (neon1 marks its own purchases bought only after the decision maker's initials) |
+| Add a purchase, attach a receipt, mark it bought, installed, or returned | Editors and admins (neon1 marks its own purchases bought only after initials from the decision maker, or someone whose limit covers it) |
 | Read issued invoices, pay one online | Everyone in the client organization |
 
 ## The proposal, an invoice, and the agreement

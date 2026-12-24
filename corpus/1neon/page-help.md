@@ -6,7 +6,7 @@ type: guide
 status: adopted
 updated: 2026-12-24
 created: 2026-11-10
-edition: "1.17"
+edition: "1.18"
 consumers: [portal]
 audience: "People signed in to 1NEON"
 pdf: false
@@ -131,7 +131,7 @@ Page: `execute`
 The work's records: purchases, hours, changes, risks, and invoices. Tasks live in Work; Execute counts them and links there.
 
 - Tap an item's title for its owner, due date, details, and comments.
-- You buy listed purchases in your organization's name and attach the receipt. neon1 buys one only after the decision maker initials it, and bills it at cost.
+- You buy listed purchases in your organization's name and attach the receipt. neon1 buys one only after the decision maker, or someone whose limit covers it, initials it, and bills it at cost.
 - neon1 logs hours. On an estimate, they're shown against its range.
 - Open an invoice to read, print, or pay it, or to dispute part of it.
 - A change that moves the agreed time or cost waits for the decision maker's initials, or someone with a limit if its dollar amount is inside their limit.
