@@ -6,6 +6,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- Cookie notice (3.6): the saved chat draft includes who it's for.
 - 1NEON pages 1.33: what a client can still do while suspended or paused, and when nothing is charged automatically.
 - 1NEON projects 2.34: a quick fix is charged the day of issue only once accepted, and how credits carry over.
 - 1NEON projects 2.33: what neon1's **Charge** does on an invoice with no charge day, and after a failed retry.
