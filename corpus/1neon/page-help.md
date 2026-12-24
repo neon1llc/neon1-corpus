@@ -75,20 +75,12 @@ Page: `project`
 
 One project, seen the way you work. Overview says what it is and where it stands.
 
-- The NEON path under the name shows the phase and lane it's in. Tap a phase to open its work.
-- Pick how to look at it: Overview, Page to write together, Updates to talk it through, Work for what's being done, Plan for deliverables and parts, or NEON for each phase's work. Everyone sees the same work, and your pick is remembered.
-- Updates is the conversation: write to everyone on the project. Each person gets it by email and can reply to that email. What people wrote, decisions, and risks come first, and routine changes fold into one line that says what changed.
-- Work lists the project's items, as a List, Board, Spreadsheet, Calendar, or Timeline. Filter with Add filter, and group or order under Display. The address keeps your view, so a link opens it. Filter by No deliverable or No part for work with neither. neon1 saves views as tabs. One marked with the people icon is shared with everyone on the project, to open and not to change. Ask for something with Request something. Open an item for its labels, relations, and sub-items. neon1, or your decision maker (your admins when none is named), decides requests under Triage.
-- Plan shows what's being delivered and when. A deliverable has a due date and how much of its work is done; a part is a stretch of days with its own progress. Tap an item to open it. Parts can run side by side. neon1 sets them up.
-- Start with Next step, on Overview and in NEON.
-- Once an option is approved, Kickoff lists what's still to settle. Each line opens the place to settle it.
-- Each NEON phase has its own help. Tap an item's title for its status, owner, due date, details, and comments. A blocked item says what it waits on.
-- On Page, select words or put the cursor on a line and press Make a to-do. It becomes a task on the project and shows in the page with its status.
-- Add call notes starts a call's notes. Type # to name one of the project's items.
-- Until a decision, Ready for Execute shows what's left to outline. Everything in it is optional.
-- Editors and admins post a status update under Updates, with the project's health.
-- Status report, on Overview, puts where the project stands on one page to print or pass on.
-- A client admin names the decision maker under People. The decision maker can let someone on the project (a sponsor, stakeholder, or tech contact) approve changes and purchases up to a dollar amount.
+- Start with Next step on Overview: it says what has to happen now and who it's waiting on.
+- Switch views along the top: Overview, Page, Updates, Work, Plan, or NEON. Everyone sees the same work.
+- Updates is the conversation. Each person gets a post by email and can reply to it. Editors and admins post a status update there, with the project's health.
+- Work lists items as a List, Board, Spreadsheet, Calendar, or Timeline. Filter with Add filter, group under Display, and ask for something with Request something. Open an item for its status, owner, due date, and comments.
+- Plan shows deliverables and parts with due dates and progress. Status report, on Overview, puts where the project stands on one page to print or pass on.
+- A client admin names the decision maker under People. The decision maker can let someone on the project approve changes and purchases up to a dollar amount.
 
 ### Tour
 
@@ -302,7 +294,7 @@ Chat, email, call or text, send a message, or book a call.
 
 - Chat is shared with everyone in your organization. Turn on private to keep a message between you and neon1.
 - Write about a project in that project, so it stays together.
-- Under Neo's and Trin's question box, a line shows what the last answer cost and the AI credit left. Add credit appears there when it runs low and opens **AI credit** on your profile.
+- Under Neo's question box, a line shows what the last answer cost and the AI credit left. Add credit appears there when it runs low and opens **AI credit** on your profile.
 
 ## Projects (All clients)
 

@@ -8,7 +8,7 @@ updated: 2026-12-22
 created: 2026-11-10
 edition: "1.30"
 consumers: [portal, ai]
-audience: "People signed in to 1NEON, and Trin inside it"
+audience: "People signed in to 1NEON, and Neo inside it"
 pdf: false
 order: 3
 origin: "neon1-1NEON apps/web/src/pages and components/Help.tsx"
