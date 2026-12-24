@@ -8,6 +8,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 - 1NEON help (FAQ 2.50, page help 1.19, projects 2.32): a credited amount isn't billed again, and a change already in a revised quick-fix quote doesn't raise what's charged the same day.
 - 1NEON help (FAQ 2.49, page help 1.18, projects 2.31, pages 1.32): the final invoice comes at handover, and someone with an approval limit can also initial a purchase neon1 makes.
+- Release only, not on content-clean: the privacy policy and cookie notice say neon1.tech doesn't count visits yet.
 - Release only, not on content-clean: AI credit and Neo's Project tab are described as not open yet, since prod has neither. Privacy (6.11, with 6.10's profile links), AI use (2.8), 1NEON help (2.50), page help (1.19), pages (1.32), overview (1.22), free accounts (1.21), how it works (1.29), glossary (1.17).
 - Privacy (6.10): Account details name the business LinkedIn page alongside your LinkedIn profile and website.
 - Privacy (6.9) and cookie notice (3.5): facts corrected on payables copies, the form's **Start over** button, and the one-column choice.
