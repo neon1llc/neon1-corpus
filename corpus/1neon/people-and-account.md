@@ -4,9 +4,9 @@ title: "1NEON guide: sign-in, confirming it's you, notifications, and texts"
 summary: "How people get into 1NEON, why admin actions ask to confirm it's you, the three second steps, notifications, texts, and what to do when something is lost."
 type: guide
 status: adopted
-updated: 2026-12-22
+updated: 2026-12-24
 created: 2026-11-10
-edition: "1.24"
+edition: "1.25"
 consumers: [portal, ai]
 audience: "People signed in to 1NEON, and Neo inside it"
 pdf: false
@@ -23,7 +23,7 @@ People join by invitation or by making their own free account. An admin of the o
 - An email, their name (one name is fine), which describes them best, and their organization's name (not asked of an individual, optional for **Something else**).
 - Optionally, a website or public page, a city and state (a state alone, or a place outside the US), and how they found neon1.
 
-Each field is checked as it's filled in. The email's domain must take mail and can't be a temporary mailbox, a website must look like a web address (it's never visited), and a US city is spelled properly when it's on the public places list and kept as typed when it isn't.
+Each field is checked as it's filled in. The email's domain must take mail and the address can't be blocked, temporary, or on a list of malicious domains (the form says which, and offers a review), a website must look like a web address (it's never visited), and a US city is spelled properly when it's on the public places list and kept as typed when it isn't.
 
 Either way, people sign in with an 8-digit code sent to their email (valid a few minutes, in the browser that asked), or with a passkey once added. **remember me** keeps you signed in for 30 days. There are no passwords. The first sign-in offers a one-minute welcome tour.
 
