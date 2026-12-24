@@ -2,6 +2,13 @@
 
 Every substantive change to the legal pages, newest first, so a lawyer can review it. The terms of use and privacy policy mirror `apps/web/src/legal/` in the 1NEON repo, and the service agreement mirrors `packages/domain/src/agreement.ts`, so a change here is made there too.
 
+## Privacy 6.7, terms 1.17, and cookie notice 3.4, December 24, 2026: a parent's yes for teens, cards, PINs, and parent codes
+
+- **policies/privacy.md, edition 6.7.** AI drafts about a learner aged 13 to 17 now need a linked parent's yes, and the teen can stop them (the owner's decision of December 23). Before, the teen could turn them on alone. bright enforces it: with no parent's yes on record, drafts are off. A child without an email can sign in with a printed card or a PIN, for a day at a time. A one-use parent code lets an adult ask to be linked, and the parent or teen who made it approves. A colleague given only some subjects sees only those, and none of the messages.
+- **policies/terms.md, edition 1.17.** Section 8 says the same about AI drafts, parent codes, and keeping a card or PIN safe.
+- **policies/cookies.md, edition 3.4.** The child sign-in cookie lasts a day with a card or PIN.
+- For a lawyer: whether a parent's yes is enough for a teen under New York's Child Data Protection Act, or the teen must also agree. Whether approval by the person who made the code is enough proof of who a parent is, when a teen makes it. Whether a child under 13 may sign in with a card or PIN with no parent present. How long to keep the record of a parent's AI choice after a teen's data is erased. Not yet reviewed by a lawyer.
+
 ## Privacy 6.7, December 24, 2026: billing details
 
 - **policies/privacy.md, edition 6.7.** Facts the policy left out, checked against the code. No new collection. An admin can give a PO number, an accounts-payable email address, and a tax ID. New invoices carry the first two, the address gets a copy of each invoice and of any voiding, and only the organization's admins and neon1 see the tax ID. **Download everything** now holds all three. They stay until an admin changes them or the organization is deleted; the PO number and address on an issued invoice are kept with the invoice.
