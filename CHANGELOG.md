@@ -6,6 +6,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- 1NEON pages 1.33: what a client can still do while suspended or paused, and when nothing is charged automatically.
 - 1NEON projects 2.34: a quick fix is charged the day of issue only once accepted, and how credits carry over.
 - 1NEON projects 2.33: what neon1's **Charge** does on an invoice with no charge day, and after a failed retry.
 - 1NEON help (FAQ 2.50, page help 1.19, projects 2.32): a credited amount isn't billed again, and a change already in a revised quick-fix quote doesn't raise what's charged the same day.
