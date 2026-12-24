@@ -14,11 +14,12 @@ From [neon1](https://neon1.tech). *1 is glad to be of service.*
 | [`corpus/case-studies/`](corpus/case-studies) | Past projects, each told as Needs, Execute, Observe, Normalize |
 | [`corpus/products/`](corpus/products) | 1NEON, AWS CLIP, DeployOps, Ready, Secure, Go |
 | [`corpus/standards/`](corpus/standards) | How neon1 works: operating principles, discovery and delivery, security, AI quality, technology decisions, reliability, measurement, writing and client trust |
+| [`corpus/guides/`](corpus/guides) | How-tos and typical engagements, for owners, teams, and families |
 | [`corpus/landscape/`](corpus/landscape) | Where else to get help, and when another provider would serve you better |
 | [`corpus/templates/`](corpus/templates) | Blank proposal, decision review, partner responsibilities, business associate agreement and its request questionnaire |
 | [`corpus/forms/`](corpus/forms) | Blank intake, discovery, change request, handover, service profile, tool decision, incident, metric and publication records |
 | [`corpus/examples/`](corpus/examples) | Templates and forms filled in for a fictional client |
-| [`corpus/policies/`](corpus/policies) | Privacy policy, terms of use, cookie notice |
+| [`corpus/policies/`](corpus/policies) | Privacy policy, terms of use, cookie notice, accessibility statement, security disclosure, how I work with AI |
 | [`corpus/neo/`](corpus/neo) | Neo, the chat: its character and directives (`chat.md`) |
 | [`corpus/1neon/`](corpus/1neon) | The 1NEON guide: every page, state, ID, and action in the portal, for Neo inside 1NEON (the `portal` bundle) |
 | [`corpus/blog/`](corpus/blog) | Posts for [neon1.tech/blog](https://neon1.tech/blog/) (the `blog` bundle): local clients' questions, the whats and whys of neon1, and lessons from its public repositories. Unpublished posts stay drafts |
@@ -32,7 +33,7 @@ Everything here is public. Nothing private belongs here, even as a draft.
 id: services
 title: Services
 summary: Four kinds of help, from automating a small business to SOC 2 readiness.
-type: page            # page, standard, guide, policy, template, form, example, faq, case-study, comparison or directive
+type: page            # page, standard, guide, policy, template, form, example, faq, case-study, comparison, directive or post
 status: adopted       # draft, adopted or retired. Only adopted documents are exported
 updated: 2026-11-09   # when it last changed in substance
 created: 2025-09-07   # when the content was first published, from its real source

@@ -6,7 +6,7 @@ type: faq
 status: adopted
 updated: 2026-12-24
 created: 2026-11-07
-edition: "2.49"
+edition: "2.50"
 consumers: [site, chat, knowledge, ai, portal]
 pdf: false
 published: "https://neon1.tech/1NEON/"
@@ -128,7 +128,7 @@ On **Needs**, compare the options and choose **Approve this option**. Add any co
 Comment on an option, or mark up the Word download and upload it to **Files**. When 1NEON asks "Is this an edited copy of Proposal 0039-r1?", choose **Yes, compare it**. neon1 answers with the next revision. [Watch it](https://neon1.tech/1NEON/live?play=decide).
 
 ### Who buys equipment or software for a project?
-You do, in your organization's name, unless you agree neon1 does. Expected purchases appear under **Purchases** in Execute once you approve. Mark each bought and **Attach the receipt**. neon1 buys only with the decision maker's signature or initials, and is paid back at cost, with the receipt. [Watch it](https://neon1.tech/1NEON/live?play=build).
+You do, in your organization's name, unless you agree neon1 does. Expected purchases appear under **Purchases** in Execute once you approve. Mark each bought and **Attach the receipt**. neon1 buys only with initials from the decision maker, or someone whose limit covers it, and is paid back at cost, with the receipt. [Watch it](https://neon1.tech/1NEON/live?play=build).
 
 ### What if we need something new after approving?
 Add it as a request. If it changes the agreed scope, it waits for the next revision with its own price, so no work or cost is added without a written change.
@@ -143,7 +143,7 @@ Yes, until you accept the handover. The decision maker uses **Choose this instea
 That your organization agreed to the option as shown: its scope, cost, timeline, and conditions. Both sides can rely on it, alongside your signed agreement with neon1, which governs the paid work.
 
 ### How do I accept a handover step?
-On **Normalize**, steps are ticked as they're done. Once all are, the decision maker chooses **Accept the handover** and signs with their typed name. One signature accepts every step. **Check it and accept** accepts one step early. Accepted steps can't be edited, and acceptance prompts the final invoice. Watch [the handover](https://neon1.tech/1NEON/live?play=handover) and [the final invoice](https://neon1.tech/1NEON/live?play=final). Work is accepted only when someone records it. While a decision waits on you, email reminds you after 3 and 7 business days.
+On **Normalize**, steps are ticked as they're done. Once all are, the decision maker chooses **Accept the handover** and signs with their typed name. One signature accepts every step. **Check it and accept** accepts one step early. Accepted steps can't be edited, and the final invoice comes at handover. Watch [the handover](https://neon1.tech/1NEON/live?play=handover) and [the final invoice](https://neon1.tech/1NEON/live?play=final). Work is accepted only when someone records it. While a decision waits on you, email reminds you after 3 and 7 business days.
 
 ### What do Cost, Quality, and Effort mean?
 neon1's 1 to 5 rating of each option, where more dots is always better. **Cost** is the total cost, **Quality** how fully it meets your requirements, and **Effort** your team's effort to adopt and run it. **How this adds up** shows the hours and when you'd pay. Demo and walkthrough figures are illustrative. [Watch it](https://neon1.tech/1NEON/live?play=propose).
@@ -210,7 +210,7 @@ The high end is the most you pay for the approved work. Hours past it are listed
 **Files** lists every issued invoice, unpaid first, with its amount and project. A project's **Invoices**, under Execute, shows what's paid and left on each. Each opens on neon1's letterhead with its number, lines, due date, and how to pay, ready to print or save as a PDF. [Watch it](https://neon1.tech/1NEON/live?play=pay).
 
 ### Can we save a card or bank account?
-Yes. An admin saves one under **Settings**, through Stripe, and can replace or remove it there. A quick fix needs one: accepting it holds the price on the card, and the reviewed invoice is charged when neon1 issues it, up to the quote plus what you approved in writing. Other invoices, except deposits, are charged three business days after they're issued. The invoice and its email show the day, and **Pay another way** before then lets you pay it differently, and it's then due 15 days after it was issued. A disputed amount isn't charged. If a charge fails, it's tried once more three business days later, and then you pay the invoice another way. 1NEON never sees your card or bank details. If a payment page closes, open the invoice again to see what's owed.
+Yes. An admin saves one under **Settings**, through Stripe, and can replace or remove it there. A quick fix needs one: accepting it holds the price on the card, and the reviewed invoice is charged when neon1 issues it, up to the quote plus extras you approved in writing. Other invoices, except deposits, are charged three business days after they're issued. The invoice and its email show the day, and **Pay another way** before then lets you pay it differently, and it's then due 15 days after it was issued. A disputed amount isn't charged. If a charge fails, it's tried once more three business days later, and then you pay the invoice another way. 1NEON never sees your card or bank details. If a payment page closes, open the invoice again to see what's owed.
 
 ### Can invoices go to our accounts-payable team, with a PO number?
 Yes. An admin fills in **Billing details** under **Settings**. New invoices show the PO number, and the address you give gets a copy of each invoice and of any voiding, saying when a saved card or account is charged. A member's address gets their usual notices instead. A tax ID you add shows on invoices only to your admins and neon1.

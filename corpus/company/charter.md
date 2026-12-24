@@ -4,11 +4,11 @@ title: Charter
 summary: What neon1 is for, who it works with, the values it works by, and what it leaves to others.
 type: page
 status: adopted
-updated: 2026-12-22
+updated: 2026-12-24
 created: 2025-07-28
 consumers: [ai]
 pdf: true
-edition: "2.7"
+edition: "2.8"
 origin: "neon1's internal handbook, charter (public parts)"
 related: [company-mission, standards-operating-principles, company-about, company-names, services]
 ---
@@ -64,4 +64,4 @@ neon1 also builds public tools and publishes teaching material, each with its ow
 
 ## Related companies
 
-N1 Supply LLC is a separate company for product experiments. It shares an owner with neon1 LLC but not its money, contracts, or intellectual property, unless a written agreement says otherwise.
+neon1 LLC owns N1 Supply LLC, a separate company for product experiments. The two don't share money, contracts, or intellectual property unless a written agreement says otherwise.
