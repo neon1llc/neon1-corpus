@@ -2,10 +2,15 @@
 
 Every substantive change to the legal pages, newest first, so a lawyer can review it. The terms of use and privacy policy mirror `apps/web/src/legal/` in the 1NEON repo, and the service agreement mirrors `packages/domain/src/agreement.ts`, so a change here is made there too.
 
-## Privacy 6.11, December 24, 2026: refused addresses
+## Privacy 6.12, December 24, 2026: refused addresses
 
-- **policies/privacy.md, edition 6.11.** Sign-up checks an address against neon1's blocked list and public lists of temporary and malicious domains; says what is kept about a blocked address and a review request, and for how long.
+- **policies/privacy.md, edition 6.12.** Sign-up checks an address against neon1's blocked list and public lists of temporary and malicious domains; says what is kept about a blocked address and a review request, and for how long. Edition 6.11 is the prod release's own.
 - For a lawyer: whether keeping a blocked address without a fixed end needs a stated review period. Not yet reviewed by a lawyer.
+
+## Cookie notice 3.6, December 24, 2026: who a chat draft is for
+
+- **policies/cookies.md, edition 3.6.** The saved chat draft row now says it also keeps who the message is for. The notice had named only the message. Checked against the code. No new collection.
+- For a lawyer: none.
 
 ## Privacy 6.10, December 24, 2026: profile links
 

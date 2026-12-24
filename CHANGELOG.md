@@ -6,11 +6,13 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- Cookie notice (3.6): the saved chat draft includes who it's for.
+- 1NEON pages 1.33: what a client can still do while suspended or paused, and when nothing is charged automatically.
 - 1NEON projects 2.34: a quick fix is charged the day of issue only once accepted, and how credits carry over.
 - 1NEON projects 2.33: what neon1's **Charge** does on an invoice with no charge day, and after a failed retry.
 - 1NEON help (FAQ 2.50, page help 1.19, projects 2.32): a credited amount isn't billed again, and a change already in a revised quick-fix quote doesn't raise what's charged the same day.
 - 1NEON help (FAQ 2.49, page help 1.18, projects 2.31, pages 1.32): the final invoice comes at handover, and someone with an approval limit can also initial a purchase neon1 makes.
-- Privacy (6.11) and people and accounts (1.25): refused email addresses at sign-up, what is kept, and how to ask for a review.
+- Privacy (6.12) and people and accounts (1.25): refused email addresses at sign-up, what is kept, and how to ask for a review.
 - Privacy (6.10): Account details name the business LinkedIn page alongside your LinkedIn profile and website.
 - Privacy (6.9) and cookie notice (3.5): facts corrected on payables copies, the form's **Start over** button, and the one-column choice.
 - 1NEON guide (projects 2.30): neon1 can delete a draft invoice, and an open Stripe page closes before the amount changes. bright (1.7): no day streaks, since practice now shows runs of right answers. 1NEON help (FAQ 2.48, pages 1.31, page help 1.17): payables copies, closed payment pages, where Neo sends you, and AI credit's limits and history.
