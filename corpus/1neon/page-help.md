@@ -6,7 +6,7 @@ type: guide
 status: adopted
 updated: 2026-12-23
 created: 2026-11-10
-edition: "1.14"
+edition: "1.15"
 consumers: [portal]
 audience: "People signed in to 1NEON"
 pdf: false
@@ -252,6 +252,7 @@ Your organization: its details, agreement, data, workflows, and blueprints.
 - See your organization's details. Admins can change where it's based, its website, and its LinkedIn company page.
 - Read the service agreement and see your case study and client list choices.
 - Under Card or bank account, an admin saves one through Stripe to pay invoices, and can replace or remove it.
+- Under Billing details, an admin adds what your payables team needs: a PO number, an address that also gets each invoice, and your tax ID. Only admins and neon1 see the tax ID.
 - Admins download a copy of everything under Your data.
 - Open Workflows and blueprints. Core, Established, Full, and Quick list each say when to pick them and list their lanes. Duplicate one to make a workflow of your own, then add, rename, reorder, limit, or hide its lanes.
 - Choose the default workflow, and a different one for any project type.
