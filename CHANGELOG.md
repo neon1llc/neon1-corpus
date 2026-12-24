@@ -6,6 +6,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- Case studies (One view of the shop 2.7, Security awareness sessions 2.1, Where neon1 started 2.1): neon1, not "I", manages the setup and takes the contact.
 - Cookie notice (edition 3.3) lists everything Bright saves in your browser, with how long each lasts.
 - Cookie notice (edition 3.2): Bright keeps an invitation you open before signing in for up to an hour.
 - Privacy (edition 6.5), Terms (1.16), and Bright (1.5): from 13 a parent can move a child to their own account, and a teen with one is the one who deletes their data. A parent can invite the child's other parent, and can leave while another parent is linked.
