@@ -4,9 +4,9 @@ title: 1NEON help
 summary: Short answers about using the 1NEON client portal.
 type: faq
 status: adopted
-updated: 2026-12-24
+updated: 2026-12-25
 created: 2026-11-07
-edition: "2.52"
+edition: "2.53"
 consumers: [site, chat, knowledge, ai, portal]
 pdf: false
 published: "https://neon1.tech/1NEON/"
@@ -23,7 +23,7 @@ Signed in? Tap **?** at the top right of any page for help with that page.
 The portal where we run your projects together: what you need, the work, the results, and the handover. [Watch it](https://neon1.tech/1NEON/live).
 
 ### What if 1NEON is paused?
-It's read only for everyone until it ends. The site and the sign-in screen say so, with the end time when there is one. Nothing is lost.
+It's read only for everyone until it ends. The site and the sign-in screen say so, with the end time when there is one. Nothing is lost: no account is deleted or suspended meanwhile, and those dates move back by the length of the pause. An automatic charge that came due waits for neon1, then shows a new day with the usual notice.
 
 ### Can I try it first?
 Yes, without signing in. The [guided walkthrough](https://neon1.tech/1NEON/live) plays a made-up project on the real portal in about three minutes, and the full story takes about 20 minutes. The [sample project](https://neon1.tech/1NEON/example) is a made-up project to read. The [interactive demo](https://neon1.tech/1NEON/demo/) is a working copy where you pick who to be, and changes stay in your browser until **Start over**. [From sign-up to client](https://neon1.tech/1NEON/live?play=free) follows one account from sign-up to client. Short walkthroughs cover [joining from an invitation](https://neon1.tech/1NEON/live?play=invite), [adding a passkey](https://neon1.tech/1NEON/live?play=passkey), [adding an authenticator app](https://neon1.tech/1NEON/live?play=authenticator), [texts and text codes](https://neon1.tech/1NEON/live?play=texts), the [calendar](https://neon1.tech/1NEON/live?play=calendar), and [Neo's Project tab](https://neon1.tech/1NEON/live?play=trin).
