@@ -188,7 +188,7 @@ Invoices are in Execute (`#billing`), and every issued one is also listed on Fil
 | Final | Drafted when neon1 records the handover, or at acceptance if none exists: what's left on a fixed price, or the hours worked (never past the high end) less earlier invoices |
 | Purchases at cost | Reimbursement for what neon1 bought, from the receipts |
 | Care plan | The monthly fee for ongoing care |
-| Credit | Reduces an issued invoice it names. The credited amount isn't billed again, even if that invoice is voided. neon1 can mark a credit as goodwill, so it doesn't reduce a refund owed |
+| Credit | Reduces an issued invoice it names. The credited amount isn't billed again, even if that invoice is voided. Unless it's marked as a refund, it's a discount: you pay for the work less your discounts. A refund gives back what was asked above that, with its sales tax |
 
 **Issue** numbers an invoice (**INV-0039-01**: the proposal's number, or the project key, and its place in the project), sets a due date (15 days by default), addresses it to the decision maker or a client admin, fixes its contents with a SHA-256 fingerprint, and tells the client by bell and email. Each invoice has its own page (`/1NEON/o/{org}/projects/{KEY}/invoices/{id}`) with lines, sales tax, total, credits, payments, balance due, terms, and how to pay, ready to print or save as a PDF. If the work comes to less than a deposit paid, neon1 refunds the difference as a credit.
 
