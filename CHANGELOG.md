@@ -6,6 +6,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- Privacy (6.13) and bright (1.8): courses for adults and teams, what a team leader sees, and how long a live session and solo answers are kept.
 - Cookie notice (3.6): the saved chat draft includes who it's for.
 - Privacy (6.12) and people and accounts (1.25): refused email addresses at sign-up, what is kept, and how to ask for a review.
 - 1NEON pages 1.33: what a client can still do while suspended or paused, and when nothing is charged automatically.

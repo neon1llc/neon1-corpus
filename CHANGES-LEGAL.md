@@ -2,6 +2,10 @@
 
 Every substantive change to the legal pages, newest first, so a lawyer can review it. The terms of use and privacy policy mirror `apps/web/src/legal/` in the 1NEON repo, and the service agreement mirrors `packages/domain/src/agreement.ts`, so a change here is made there too.
 
+## Privacy 6.13, December 24, 2026: bright team sessions
+
+- **policies/privacy.md, edition 6.13.** New in bright: courses an adult takes alone or a leader runs live for a team. The leader sees first names, how many answered, and answers as totals. Session names and answers are deleted 30 days after the session opens. Solo answers are kept with the learner's bright data. For the release after the December 26 one.
+
 ## Privacy 6.12, December 24, 2026: refused addresses
 
 - **policies/privacy.md, edition 6.12.** Sign-up checks an address against neon1's blocked list and public lists of temporary and malicious domains; says what is kept about a blocked address and a review request, and for how long. Edition 6.11 is the prod release's own.
