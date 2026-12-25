@@ -4,9 +4,9 @@ title: "1NEON guide: every page, what it shows, and who can do what"
 summary: "Each signed-in 1NEON page: what it's for, what's on it, its states, and the actions on it with the access each one needs."
 type: guide
 status: adopted
-updated: 2026-12-24
+updated: 2026-12-25
 created: 2026-11-10
-edition: "1.33"
+edition: "1.34"
 consumers: [portal, ai]
 audience: "People signed in to 1NEON, and Neo inside it"
 pdf: false
@@ -72,7 +72,7 @@ How the assessment and outline work is in [how 1NEON accounts work](../guides/fr
 ## All clients: Clients and Settings
 
 - **Clients** (`/1NEON/all/clients`, neon1 only): every organization with alerts (red off track or late, amber at risk, green recommission requests), people, access, age, and last activity. Filter by kind, access, or tag, or search inside them all. Tick several to tag, suspend, turn off, or open them, optionally until a date. A row opens to its dates and people. **New organization** is here. Potentials' old address opens it filtered to Free. A row's menu also promotes a free account, keeps it, makes a client potential again, or resets or deletes an organization. Reset and Delete archive first, and **Archived** restores.
-- **Suspended** is read only; **Off** can't be opened. Either fits an organization or one person. While suspended or paused, a client can still pay, choose **Pay another way**, dispute an invoice, or remove the saved card. No automatic charge is made while an organization is off or 1NEON is paused.
+- **Suspended** is read only; **Off** can't be opened. Either fits an organization or one person. While suspended or paused, a client can still pay, choose **Pay another way**, dispute an invoice, or remove the saved card. No automatic charge is made while an organization is off or 1NEON is paused. A charge whose day passed then waits for neon1, which sets a new day with notice.
 - **Settings** (`/1NEON/all/settings`): **Pause 1NEON** (read only for all but neon1, with a notice on sign-in and the site), **Free sign-up**, and **Timers**.
 
 ## People, files, and settings
