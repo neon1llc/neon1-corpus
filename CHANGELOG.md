@@ -6,6 +6,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- 1NEON help 2.53 and projects 2.37: every credit not marked a refund is a discount, and what a pause holds.
 - Cookie notice (3.6): the saved chat draft includes who it's for.
 - Privacy (6.12) and people and accounts (1.25): refused email addresses at sign-up, what is kept, and how to ask for a review.
 - 1NEON pages 1.33: what a client can still do while suspended or paused, and when nothing is charged automatically.
