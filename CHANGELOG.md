@@ -6,6 +6,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- 1NEON pages 1.34: a charge whose day passed while an organization was off waits for neon1, as after a pause.
 - 1NEON help 2.53 and projects 2.37: every credit not marked a refund is a discount, and what a pause holds.
 - Cookie notice (3.6): the saved chat draft includes who it's for.
 - 1NEON pages 1.33: what a client can still do while suspended or paused, and when nothing is charged automatically.
