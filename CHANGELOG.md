@@ -137,6 +137,10 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 - On-site work reads "on site by arrangement" everywhere, and no page names a place beyond the public registered address. The early school case no longer names the school.
 - Search descriptions run 50 to 160 characters, and the tax preparers post has a shorter title.
 - A diagram that scrolls sideways can be reached and scrolled from the keyboard.
+
+## v0.54.2 - 2026-12-25
+
+### Fixed
 - Booking links go to calendly.com/book-neon1/initial. The old link stopped working.
 
 ## v0.54.1 - 2026-11-25
