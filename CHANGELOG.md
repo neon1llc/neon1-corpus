@@ -8,6 +8,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 - Privacy (6.13): when a free account is kept longer, and that drafts aren't shown or included until shared.
 - 1NEON pages 1.34: a charge whose day passed while an organization was off waits for neon1, as after a pause.
+- 1NEON help 2.54: shorter answers, and a deposit is never charged automatically.
 - 1NEON help 2.53 and projects 2.37: every credit not marked a refund is a discount, and what a pause holds.
 - Cookie notice (3.6): the saved chat draft includes who it's for.
 - Privacy (6.12) and people and accounts (1.25): refused email addresses at sign-up, what is kept, and how to ask for a review.
