@@ -4,7 +4,7 @@ title: Privacy and data policy
 summary: "What neon1 collects on neon1.tech, in Neo, in the 1NEON portal, and in client work, where it goes, how long it's kept, and what you can do about it."
 type: policy
 status: adopted
-updated: 2026-12-25
+updated: 2026-12-26
 created: 2026-11-06
 edition: "4.0"
 consumers: [site, knowledge, ai]
@@ -20,11 +20,13 @@ This edition adds monitoring of the public website (device, connection, approxim
 
 neon1 LLC ("neon1", "I", "me") runs the website neon1.tech, Neo (the assistant on the website), and the 1NEON client portal at neon1.tech/1NEON, and does technology work for clients. This policy covers all of them. The [cookie and browser storage notice](https://neon1.tech/1NEON/cookies) is part of it. [How neon1 is built](https://neon1.tech/knowledge/company/architecture/) describes the systems.
 
+Turn website monitoring on or off in your [privacy settings](https://neon1.tech/#privacy-settings).
+
 ## What I collect, and why
 
 ### The website
 
-There are no accounts on neon1.tech. For security, at a time when anyone can point AI at a website, and to see who visits and what they do there, neon1 monitors its public pages. It records:
+There are no accounts on neon1.tech. To protect users, keep its systems secure, improve your experience, and see who visits and what they do there, neon1 monitors its public pages. It records:
 
 - **Your device and browser:** the browser and operating system, language, time zone, screen and window size, and similar details, with a random ID saved in your browser so a return visit is recognized.
 - **Your connection:** your IP address, network, connection details, and approximate location (country, region, and city) worked out from them.
@@ -33,7 +35,7 @@ There are no accounts on neon1.tech. For security, at a time when anyone can poi
 
 It never records passwords, sign-in codes, payment details, or what you type, and it doesn't run inside 1NEON, its demo, or its walkthrough.
 
-Monitoring is on unless you turn it off: choose **cookies: manage** at the foot of a page. In the EU, the EEA, the UK, and Switzerland it stays off unless you allow it. A Global Privacy Control signal from your browser keeps it off.
+Monitoring is on unless you turn it off. Under **cookies: manage** at the foot of a page you can turn off all of it, or just session recordings, device and location details, or recognizing return visits. In the EU, the EEA, the UK, and Switzerland it stays off unless you allow it. neon1 doesn't change what it monitors when your browser sends a Global Privacy Control or Do Not Track signal; use **cookies: manage** instead.
 
 Whatever you choose, the servers that deliver neon1.tech and 1NEON (Amazon CloudFront) keep an access log of each request for security: your IP address, browser, country and network, the page or file asked for, the page you came from, and the response. Query strings and cookies are left out.
 
@@ -185,7 +187,7 @@ Your organization's administrator controls who can access its workspace. If a re
 
 ## Cookies and browser storage
 
-The website sets no cookies. Its monitoring saves a few items in your browser, and you can turn it off (above). The portal uses only the cookies it needs to sign you in. The [cookie and browser storage notice](https://neon1.tech/1NEON/cookies) lists each cookie and saved item and how long it lasts.
+The website's monitoring saves a few items in your browser, one of them a cookie for your choices, and you can turn it off (above). The portal uses only the cookies it needs to sign you in. The [cookie and browser storage notice](https://neon1.tech/1NEON/cookies) lists each cookie and saved item and how long it lasts.
 
 ## Children
 

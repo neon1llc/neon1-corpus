@@ -4,7 +4,7 @@ title: Cookie and browser storage notice
 summary: "The only cookies and browser storage neon1.tech and 1NEON use, and why."
 type: policy
 status: adopted
-updated: 2026-12-25
+updated: 2026-12-26
 created: 2026-11-06
 edition: "2.0"
 consumers: [site, knowledge, ai]
@@ -21,13 +21,15 @@ This notice is part of the [privacy and data policy](https://neon1.tech/1NEON/pr
 
 ## neon1.tech
 
-The website sets no cookies. Your browser keeps preferences on your device only. The shared theme and mode choices are listed with the portal storage below.
+The website's one cookie keeps your monitoring choices. Your browser keeps preferences on your device only. The shared theme and mode choices are listed with the portal storage below.
 
 | Saved item | What it's for | How long it lasts |
 |---|---|---|
 | `neon1.visitor` (local storage) | A random ID so website monitoring recognizes a return visit | Until you turn monitoring off or clear it |
 | `neon1.visit` and `neon1.visit.seq` (session storage) | A random ID for one visit, and the order of its recording | Until the tab closes |
-| `neon1.privacy` and `neon1.privacy.seen` (local storage) | Your choice about monitoring, and that you've closed the notice | Until you clear it |
+| `neon1.privacy` and `neon1.privacy.seen` (local storage) | Your choice about monitoring, and when you closed the notice. The notice shows again after 6 months | Until you clear it |
+| `neon1.privacy.skip` (local storage) | The parts of monitoring you turned off | Until you change it or clear it |
+| `neon1_privacy` (cookie) | The same choices, so your browser doesn't drop them after a week away | 400 days after your last visit, or until you clear it |
 | `neon1.rain` (local storage) | The rain settings you pick: grid or free, the characters, and pause | Until you clear it |
 | `n1.entries` (session storage) | How far down you had scrolled on each page in this tab's history, so Back, Forward, and reload land where you were | Until the tab closes |
 | `neon1.theme.shared` (local storage) | That you picked a look in this browser, so neon1.tech and 1NEON both follow it | Until you clear it |
