@@ -44,31 +44,33 @@ neon1 records and reviews activity across its website and related services to pr
 
 | Review | Why |
 |---|---|
-| Visits, and links between visits that share a return ID or a connection | See how the site is used and improve it |
+| Visits, and links between visits that share a return ID, a connection, or a device setup | See how the site is used and improve it |
 | Common paths, return visits, and unusual visits | Find what's confusing or broken |
 | Whether a connection is a hosting service, VPN, Tor, or automated | Tell people from bots |
 | Which organization a business network belongs to | Know who's interested |
 | Request logs, for signs of attack | Protect the site and its users |
-| Daily totals that name no address or visitor, kept longer than the records | Follow trends |
+| Daily totals that name no address or visitor | Follow trends |
+
+Daily totals, facts about networks and organizations, and links between a device setup and its network are kept longer than the records above.
 
 ## What is never recorded
 
-- What you type. Recording stops for the rest of the visit in that tab when you start typing or searching.
+- What you type, in session recordings and activity records. Recording stops for the rest of the visit in that tab when you start typing or searching.
 - Passwords, sign-in codes, and payment details.
 - Client, learner, and chat content. This monitoring doesn't run inside 1NEON or bright, and leaves out Neo's panel.
 - Coordinates or postal codes. Location stops at the city.
 
-Form fields and menu choices are masked, editable areas are left out, and page addresses are recorded without anything after a "?". Boxes you tick can show, in recordings and in the record of clicks.
+Form fields and menu choices are masked, editable areas are left out, and page addresses are recorded without anything after a "?", apart from campaign tags (utm_). Boxes you tick can show, in recordings and in the record of clicks. Security logs keep the address of the page you came from, which after a Knowledge Center search can include the search words.
 
 ## The promises
 
 | Promise | How it's kept |
 |---|---|
-| What you type is never part of a recording | Recording stops at your first keystroke, paste, or dropped file, inputs are masked, and the server drops recording pieces that show a search or an editable area |
-| Where neon1 asks first, nothing optional is recorded until you allow it | Your browser sends nothing before then, and the server refuses it |
-| What you turn off stays off | Your choice is saved in your browser and in a cookie |
+| What you type is never part of a recording | Recording stops at your first keystroke, paste, or dropped file, and inputs are masked |
+| Where neon1 asks first, nothing optional is recorded until you allow it | Your browser sends no activity before then, and the server refuses it |
+| What you turn off stays off in that browser | Your choice is saved there, and in a cookie, until you clear them |
 | Your IP address isn't sent to another company automatically | Organization lookups send only a network number or an organization's name |
-| Records expire | They're deleted automatically after the periods above |
+| Visit records, recordings, and security logs expire | They're deleted automatically after the periods above |
 
 ## Your choices
 
@@ -92,7 +94,7 @@ A business's own network can show which organization a visit came from. A home, 
 
 ## Who sees it, and security evidence
 
-neon1 runs this on its own AWS account in the United States, with no analytics or advertising tool from another company. Only Pradeep, neon1's owner, sees the records. They aren't sold or used for advertising.
+neon1 runs this on its own AWS account in the United States, with no analytics or advertising tool from another company. Only neon1's owner has access to the records. They aren't sold or used for advertising.
 
 If requests look like an attack, neon1 may keep that incident's times, addresses, and requests for up to a year, and report them to the network they came from. Nothing is reported automatically.
 
