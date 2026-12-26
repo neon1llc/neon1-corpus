@@ -6,7 +6,7 @@ type: policy
 status: adopted
 updated: 2026-12-26
 created: 2026-11-06
-edition: "7.6"
+edition: "7.7"
 consumers: [site, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/1NEON/privacy"
@@ -33,9 +33,9 @@ There are no accounts on neon1.tech. To protect users, keep its systems secure, 
 
 It never records passwords, sign-in codes, payment details, or what you type, and it doesn't run inside 1NEON, its demo, or its walkthrough.
 
-Monitoring is on unless you turn it off. Under **cookies: manage** at the foot of a page you can turn off all of it, or just session recordings, device and location details, or recognizing return visits. In the EU, the EEA, the UK, and Switzerland it stays off unless you allow it. neon1 doesn't change what it monitors when your browser sends a Global Privacy Control or Do Not Track signal; use **cookies: manage** instead.
+Monitoring is on unless you turn it off. Under **cookies: manage** at the foot of a page you can turn off all of it, or just session recordings, device and location details, or recognizing return visits. In the EU, the EEA, the UK, Switzerland, and countries that can't be told, it stays off unless you allow it. In California, or where the region can't be told, session recordings and finer detail (pointer rests, repeated or unanswered clicks, field use, copying, pasting, time away, and idle time) wait until you press **OK**. Closing the notice isn't agreement. neon1 doesn't change what it monitors when your browser sends a Global Privacy Control or Do Not Track signal; use **cookies: manage** instead.
 
-Whatever you choose, the servers that deliver neon1.tech and 1NEON (Amazon CloudFront) keep an access log of each request for security: your IP address, browser, country and network, the page or file asked for, the page you came from, and the response. Query strings and cookies are left out.
+Whatever you choose, the servers that deliver neon1.tech and 1NEON (Amazon CloudFront) keep an access log of each request for security: your IP address, browser, country and network, the page or file asked for, the page you came from, and the response. Cookies and the query string of the page or file asked for are left out. The page you came from can include a campaign or page tag, never what you typed in a search.
 
 Monitoring records are kept 90 days, session recordings 30 days, and access logs 90 days, in my AWS account in the United States. Daily totals that name no address or visitor are kept longer. If requests look like an attack, I may keep that incident's times, addresses, and requests for up to a year, and report them to the network they came from. Only I see them. I don't sell them or use them for advertising. To protect the site, I may look up an IP address with public network and security services, such as IPinfo, ARIN, and AbuseIPDB, which then receive that address. I may also work out which organization a visit's network belongs to, checking the network's number and name, never your IP address, against public registries such as Wikidata and GLEIF. A home, mobile, VPN, or hosting network leads only to its provider, never to a person. To stop floods, a one-way code made from your IP address and the date is kept for about seven days, whatever you turn off. Your browser also saves the rain display settings you pick, on your device only.
 

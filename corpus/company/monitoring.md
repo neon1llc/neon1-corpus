@@ -51,32 +51,38 @@ neon1 monitors and records activity across its website and related services to p
 | Request logs, for signs of attack | Protect the site and its users |
 | Daily totals that name no address or visitor | Follow trends |
 
-Daily totals, facts about networks and organizations, and links between a device setup and its network are kept longer than the records above.
+Daily totals and facts about networks and organizations are kept longer than the records above.
 
 ## What is never recorded
 
-- What you type, in session recordings and activity records. Recording stops for the rest of the visit in that tab when you start typing or searching.
+- What you type. Recording stops for the rest of the visit in that tab when you start typing or searching.
 - Passwords, sign-in codes, and payment details.
 - Client, learner, and chat content. This monitoring doesn't run inside 1NEON or bright, and leaves out Neo's panel.
 - Coordinates or postal codes. Location stops at the city.
 
-Form fields and menu choices are masked, editable areas are left out, and page addresses are recorded without anything after a "?", apart from campaign tags (utm_). Boxes you tick can show, in recordings and in the record of clicks. Security logs keep the address of the page you came from, which after a Knowledge Center search can include the search words.
+Form fields and menu choices are masked, editable areas are left out, and page addresses are recorded without anything after a "?", apart from campaign tags (utm_). Boxes you tick can show, in recordings and in the record of clicks. In security logs, the page you came from can include a campaign or page tag, never what you typed in a search.
 
 ## The promises
 
+Each has an automated test, and a release fails if one breaks.
+
 | Promise | How it's kept |
 |---|---|
-| What you type is never part of a recording | Recording stops at your first keystroke, paste, or dropped file, and inputs are masked |
-| Where neon1 asks first, nothing optional is recorded until you allow it | Your browser sends no activity before then, and the server refuses it |
-| What you turn off stays off in that browser | Your choice is saved there, and in a cookie, until you clear them |
-| Your IP address isn't sent to another company automatically | Organization lookups send only a network number or an organization's name |
-| Visit records, recordings, and security logs expire | They're deleted automatically after the periods above |
+| What you type is never recorded | Recording stops at your first keystroke, paste, or dropped file, and no field's contents are sent |
+| With Return visits off, a visit is never linked to another | No shared ID or connection is used to join it |
+| In the EU, EEA, UK, Switzerland, and unknown countries, nothing is kept before a yes | Your browser sends no activity, and the server refuses it. Security logs and the flood counter are separate |
+| In California and unknown regions, no recording or finer detail before a yes | Both wait until you press OK. Page views and clicks are on |
+| Closing the notice is not agreement | Only OK, Allow, or turning an item on counts |
+| Turned off means nothing is sent | Your choice is saved in your browser and in a cookie until you clear them |
+| A visitor's IP address is never sent to another service automatically | Organization lookups send only a network number or an organization's name |
+| Visits 90 days, recordings 30, links that name a setup expire with it | They're deleted automatically |
 
 ## Your choices
 
 | Where you are | Starts |
 |---|---|
 | The EU, the rest of the EEA, the UK, Switzerland, or a country that can't be told | Off until you allow it |
+| California, or a US region that can't be told | Page views and clicks are on. Session recordings and finer detail wait until you press OK |
 | Elsewhere | On until you turn it off |
 
 Open [your privacy settings](https://neon1.tech/#privacy-settings), also linked from the foot of a page. You can turn off:
