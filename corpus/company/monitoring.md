@@ -8,7 +8,7 @@ type: page
 status: adopted
 updated: 2026-12-26
 created: 2026-12-26
-edition: "2.5"
+edition: "2.6"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 origin: "neon1-site, neon1-amplify, and neon1-aws-core source code"
@@ -37,7 +37,7 @@ neon1 monitors and records activity across its website and related services to p
 | Device | Browser, operating system, language, time zone, screen and window size, the site or campaign that brought you, and similar details | 90 days |
 | Network and location | IP address, network, connection details including a technical signature of your browser's connection, and country, region, and city | 90 days |
 | Returns | A random ID saved in your browser | In your browser until 90 days after your last visit, or until you turn this off or clear it, and with each visit for 90 days |
-| Security logs | For each file requested: IP address, browser, country, network, the page or file, the page you came from, and the response | 90 days, or up to a year if they show an attack |
+| Security logs | For each file requested: IP address, browser, country, network, the page or file, and the response | 90 days, or up to a year if they show an attack |
 | Flood counter | A one-way code made from your IP address and the date | About 7 days |
 
 ## What is monitored
