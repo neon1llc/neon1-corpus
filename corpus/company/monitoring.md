@@ -66,16 +66,16 @@ Form fields and menu choices are masked, editable areas are left out, and page a
 
 Each has an automated test, and a release fails if one breaks.
 
-| Promise | How it's kept |
-|---|---|
-| What you type is never recorded | Recording stops at your first keystroke, paste, or dropped file, and no field's contents are sent |
-| With Return visits off, a visit is never linked to another | No shared ID or connection is used to join it |
-| In the EU, EEA, UK, Switzerland, and unknown countries, nothing is kept before a yes | Your browser sends no activity, and the server refuses it. Security logs and the flood counter are separate |
-| In California and unknown regions, no recording or finer detail before a yes | Both wait until you press OK. Page views and clicks are on |
-| Closing the notice is not agreement | Only OK, Allow, or turning an item on counts |
-| Turned off means nothing is sent | Your choice is saved in your browser and in a cookie until you clear them |
-| A visitor's IP address is never sent to another service automatically | Organization lookups send only a network number or an organization's name |
-| Visits 90 days, recordings 30, links that name a setup expire with it | They're deleted automatically |
+| Promise | How it's kept | How it's tested |
+|---|---|---|
+| What you type is never recorded | Recording stops at your first keystroke, paste, or dropped file, and no field's contents are sent | Typing on a page is checked to send none of it, and the server drops a piece showing a search |
+| With Return visits off, a visit is never linked to another | No shared ID or connection is used to join it | An opted-out visit is checked to carry no ID and to make nothing another visit could share |
+| In the EU, EEA, UK, Switzerland, and unknown countries, nothing is kept before a yes | Your browser sends no activity, and the server refuses it. Security logs and the flood counter are separate | The page is checked to send nothing before Allow, and the server to store nothing |
+| In California and unknown regions, no recording or finer detail before a yes | Both wait until you press OK. Page views and clicks are on | Nothing is recorded before OK, on the page or the server, while page views still arrive |
+| Closing the notice is not agreement | Only OK, Allow, or turning an item on counts | The page is closed and reloaded, and must not record |
+| Turned off means nothing is sent | Your choice is saved in your browser and in a cookie until you clear them | With monitoring off, the page must send nothing |
+| A visitor's IP address is never sent to another service automatically | Organization lookups send only a network number or an organization's name | Outside lookups are checked for the visitor's address |
+| Visits 90 days, recordings 30, links that name a setup expire with it | They're deleted automatically | Expiry times on stored visits, recordings, links, and analyses are checked |
 
 ## Your choices
 
