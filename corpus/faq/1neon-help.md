@@ -4,7 +4,7 @@ title: 1NEON help
 summary: Short answers about using the 1NEON client portal.
 type: faq
 status: adopted
-updated: 2026-12-25
+updated: 2026-12-26
 created: 2026-11-07
 edition: "2.54"
 consumers: [site, chat, knowledge, ai, portal]
@@ -41,7 +41,7 @@ Outline up to three projects, then ask for an assessment under **Next step** on 
 What you write about a project before neon1 assesses it, in six parts: what it is, how it works today, what done looks like, who and what it touches, a measure, and timing and limits. Every part is optional. **Next step** on Home and the project's **Overview** show what's written, with a tip for each missing part. [What to write](https://neon1.tech/knowledge/guides/free-accounts/#what-to-write) has examples.
 
 ### What is Ready for Execute?
-The percent on a project's **Overview**, before the work starts. Each outline section is 10, the assessment 10, options 10, and an approved option 20, so 100% needs a decision. The outline then carries into the work, its measure into **Observe** and what done looks like into the checks. [Watch it](https://neon1.tech/1NEON/live?play=free).
+The meter on a project's **Overview**, before the work starts. A free account first sees only its six outline sections, all optional; the percent follows once you ask for an assessment. Each outline section is 10, the assessment 10, options 10, and an approved option 20, so 100% needs a decision. The outline then carries into the work, its measure into **Observe** and what done looks like into the checks. [Watch it](https://neon1.tech/1NEON/live?play=free).
 
 ### How do I ask for an assessment?
 Under **Next step** on Home, write the note (required, a sentence or two), choose one to three projects, and choose **Request assessment**, then **Submit request**. neon1 gets it 30 minutes after your last change, so you can **Edit** or **Withdraw** it until then. An edit after that goes out as an update. neon1 replies by email.
@@ -72,7 +72,7 @@ neon1, or your decision maker (your admins when none is named), accepts it, snoo
 Projects, work items such as tasks and risks by title or details, people, and files in your organization, and any page of 1NEON. Choose search in the top bar, or press **Ctrl K** or **⌘K**, and type two letters or more.
 
 ### Where is a status report?
-On a project's **Overview**, under Status. It's one page you can print or download as Word: where the project stands, what was done, what's next, and what's needed from you.
+On a project's **Overview**, under Status. It's one page you can print or download as Word: where the project stands, what was done, what's past due, what's next, and what's needed from you.
 
 ### What should I do first on a project?
 Read **Next step** at the top. It says what has to happen now and who it's waiting on. On a new project, **Ready for Execute** says what to write next. [Watch it](https://neon1.tech/1NEON/live?play=propose).
