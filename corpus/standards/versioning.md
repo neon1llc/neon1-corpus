@@ -4,9 +4,9 @@ title: Versioning and releases
 summary: "How neon1 numbers releases of code (vX.Y.Z) and editions of documents (X.Y), when each number goes up, and how tags, changelogs, and package files stay in agreement."
 type: standard
 status: adopted
-updated: 2026-11-29
+updated: 2026-12-26
 created: 2025-08-26
-edition: "1.10"
+edition: "1.11"
 audience: "Developers"
 order: 6
 consumers: [ai]
@@ -24,8 +24,8 @@ Software follows [Semantic Versioning 2.0.0](https://semver.org/): `MAJOR.MINOR.
 | Number | Goes up when | Example |
 |---|---|---|
 | **Major** (X) | Something that worked stops working, or people must change how they use it | Removing a command, renaming a setting |
-| **Minor** (Y) | New capability is added and everything that worked still works | A new page, command, or option |
-| **Patch** (Z) | Something is corrected or refined and nothing new is added | A bug fix, a wrong fact, a security fix, reworded copy, layout or styling polish |
+| **Minor** (Y) | A client or visitor can newly do something, and everything that worked still works | A new tool, command, or option they can use |
+| **Patch** (Z) | Something is corrected or refined, with nothing newly possible. It gets a changelog line | A bug fix, a wrong fact, a security fix, reworded copy, layout or styling polish |
 
 Numbers to the right of a bump reset to zero: `v1.4.2` then `v1.5.0`.
 

@@ -10,6 +10,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- Versioning (1.11): a minor release is only for something a client or visitor can newly do.
 - 1NEON FAQ, People and account, and Privacy: the emails about a scheduled or failed charge and money sent back.
 - 1NEON FAQ and People and account: someone with a passkey uses it for approvals, signatures, and payment changes.
 - Privacy and the 1NEON FAQ: what waits after "This wasn't me", and who is told.
