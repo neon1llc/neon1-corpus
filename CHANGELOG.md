@@ -10,6 +10,9 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- Privacy (7.3) and How neon1 monitors its website (1.2): pointer, click, tab, copy, paste, form field, and search activity.
+- Privacy (7.2) and How neon1 monitors its website (1.1): IP addresses may be looked up with public network and security services.
+- 1NEON FAQ 2.55 and page help 1.20: match the portal's help on refunds, the outline meter, All clients, and past due work.
 - 1NEON pages and help: the All clients needs-attention list and alert counts, uploads counted apart on Files, a free account's outline meter, and past due work on the status report.
 - Privacy (7.2) and How neon1 monitors its website (1.1): IP addresses may be looked up with public network and security services.
 - Privacy (6.13): when a free account is kept longer, and that drafts aren't shown or included until shared.
