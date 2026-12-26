@@ -6,7 +6,7 @@ type: policy
 status: adopted
 updated: 2026-12-26
 created: 2026-11-06
-edition: "7.15"
+edition: "7.16"
 consumers: [site, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/1NEON/privacy"
@@ -26,9 +26,9 @@ Turn website monitoring on or off in your [privacy settings](https://neon1.tech/
 
 There are no accounts on neon1.tech. To protect users, keep its systems secure, improve your experience, and see who visits and what they do there, neon1 monitors its public pages. It records:
 
-- **Your device and browser:** the browser and operating system, language, time zone, screen and window size, and similar details, with a random ID saved in your browser so a return visit is recognized.
+- **Your device and browser:** the browser and operating system, language, time zone, screen and window size, and similar details, with a random ID saved in your browser so a return visit is recognized. The ID expires 90 days after your last visit.
 - **Your connection:** your IP address, network, connection details, and approximate location (country, region, and city) worked out from them.
-- **Visits:** the pages you view and how you reached them, clicks, scrolling, time on a page, loading speed and errors, where your pointer moves and rests, repeated or unanswered clicks, time away from the tab, that you copied or pasted (not the words), which form fields you use, for how long, and whether you filled them in (not what you enter), how long you're idle, that a form was sent, and how much text you copy.- **Session recordings:** a replay of the pages as you see and use them. What you type is masked, Neo's panel is left out, and forms in the Knowledge Center aren't recorded.
+- **Visits:** the pages you view and how you reached them, clicks, scrolling, time on a page, loading speed and errors, where your pointer moves and rests, repeated or unanswered clicks, time away from the tab, that you copied or pasted (not the words), which form fields you use, for how long, and whether you filled them in (not what you enter), how long you're idle, that a form was sent, and how much text you copy.- **Session recordings:** a replay of the pages as you see and use them. What you type is masked, Neo's panel is left out, and forms in the Knowledge Center aren't recorded. They're used to find what's confusing, improve the site, and spot abuse.
 
 It never records passwords, sign-in codes, payment details, or what you type, and it doesn't run inside 1NEON, its demo, or its walkthrough.
 
@@ -206,6 +206,7 @@ Clients' projects and files are never deleted on a schedule, and I never sell, r
 | Website monitoring records | 90 days |
 | Daily website totals that name no address or visitor | Kept |
 | Session recordings from the website | 30 days |
+| The return ID saved in your browser | Until 90 days after your last visit |
 | Website and portal access logs | 90 days |
 | Projects, items, comments, uploaded files, and projects moved to the trash | Until your organization asks me to delete them, including after our work ends. Trashed projects are hidden from everyone but kept |
 | Files you delete | Removed right away, and earlier copies of deleted or replaced files are erased after 90 days |
