@@ -48,10 +48,10 @@ neon1 works remotely across the US, and on site by arrangement. Outside the US, 
 ## How long it lasts
 
 ```mermaid
-%% alt: Timeline of a free account. The clock starts at your last change. Reminders come on days 7 and 14, a final notice on day 21, and the account is deleted on day 30. Keep it 30 more days, pressed once, moves deletion 30 days later.
+%% alt: Timeline of a free account. The clock starts at your last change. Reminders come on days 7 and 14, a final notice on day 21, and the account is deleted on day 30. Keep it 30 more days, pressed once, adds 30 days to the deletion date shown.
 flowchart TD
   s["Your last<br/>change"]:::keep --> r["Days 7 and 14<br/>reminders"]:::step --> f["Day 21<br/>final notice"]:::warn --> d["Day 30<br/>deleted"]:::gone
-  f -.->|"Keep it 30 more days"| k["Deleted on<br/>day 60 instead"]:::keep
+  f -.->|"Keep it 30 more days"| k["Deletion date<br/>moves 30 days"]:::keep
 
   classDef step fill:#e8f5ea,stroke:#246f38,color:#123d1b
   classDef warn fill:#fff1e3,stroke:#e07b14,color:#4a2700
@@ -59,7 +59,7 @@ flowchart TD
   classDef keep fill:#ffffff,stroke:#246f38,stroke-dasharray:4 3,color:#123d1b
 ```
 
-- **Any change** starts the clock again. Home shows the date your account is kept until, with **Keep it 30 more days** (once). **Download a copy** any time.
+- **Any change** starts the clock again. Home shows the date your account is kept until, with **Keep it 30 more days** (once), which adds 30 days to that date. **Download a copy** any time.
 - **Outline tips** come by email about 3 and 7 days after your last change, while an outline is unfinished and nothing is waiting on neon1. Turn them off under Outline tips in your profile's Notifications.
 
 ## What to write
