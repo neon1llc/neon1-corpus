@@ -8,7 +8,7 @@ type: page
 status: adopted
 updated: 2026-12-26
 created: 2026-12-26
-edition: "1.2"
+edition: "1.3"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 origin: "neon1-site, neon1-amplify, and neon1-aws-core source code"
@@ -25,11 +25,12 @@ Session recordings are kept about 30 days, and the other records about 90.
 
 | Category | What it includes | Kept for |
 |---|---|---|
-| Pages and actions | Pages viewed, clicks, scrolling, time on a page, load speed, errors, pointer movement, repeated or unanswered clicks, time away from the tab, that something was copied or pasted, which form fields were used and for how long, that a form was sent, and how much text was copied. Submitted searches are counted apart from visits | about 90 days |
+| Pages and actions | Pages viewed, clicks, scrolling, time on a page, load speed, errors, pointer movement, repeated or unanswered clicks, time away from the tab, that something was copied or pasted, which form fields were used, for how long, and whether they were filled in, idle time, that a form was sent, and how much text was copied | about 90 days |
 | Session recordings | A replay of the pages as you use them | about 30 days |
 | Device | Browser, operating system, language, time zone, screen and window size, the site or campaign that brought you, and similar details | about 90 days |
 | Network and location | IP address, network, connection details including a technical signature of your browser's connection, and country, region, and city | about 90 days |
 | Return visits | A random ID saved in your browser | In your browser until you turn this off or clear it, and with each visit for about 90 days |
+| Daily totals | Counts that name no address or visitor, such as visits by country, network, and page | longer |
 | Security logs | For each file requested: IP address, browser, country, network, the page or file, the page you came from, and the response | about 90 days |
 
 To prevent abuse, neon1 keeps a one-way code made from your IP address for about seven days, whatever you turn off.
