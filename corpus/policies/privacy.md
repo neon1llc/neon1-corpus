@@ -6,7 +6,7 @@ type: policy
 status: adopted
 updated: 2026-12-26
 created: 2026-11-06
-edition: "7.12"
+edition: "7.13"
 consumers: [site, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/1NEON/privacy"
@@ -41,6 +41,10 @@ Monitoring records are kept 90 days, session recordings 30 days, and access logs
 ### Stopping abuse
 
 To stop abuse of the forms and sign-up, I may ask you to complete a short puzzle or enter a code I email you. Your browser may send counts of key presses, pointer moves, and touches, and whether it's automated, which are checked and not stored. With monitoring off, none are sent. I keep short-lived security records, listed under **How long I keep it**, and deleting them can lag by a few days. Addresses and networks are kept as one-way codes, except where I block one, log that, or receive your review request. These records are used only for security. If you were refused by mistake, email [security@neon1.tech](mailto:security@neon1.tech).
+
+### Verify device
+
+**Verify device** in the privacy settings is for neon1's own devices for now: a code is sent only to neon1's owner. A browser verified that way has its visits marked with the device name given to it and left out of the website's totals. The name and date are kept for up to 400 days, until **Turn off**. Verifying also counts as confirming that email for the human check.
 
 ### The contact form and email
 
@@ -105,7 +109,6 @@ You can make your own 1NEON account from neon1.tech to describe your projects' n
 - **What you add:** the projects, needs, comments, and files you put in the account, as in any portal account, and any assessment or call you ask for from it, which reaches me by email.
 
 Only you, the people you add, and I see a free account. I use it to understand your needs, advise you, suggest options, and offer to talk. I don't add you to a mailing list. The portal emails you your sign-in codes and, if nothing in the account changes, check-ins and a final notice on the schedule below.
-
 
 ### Work on your own systems
 
@@ -229,6 +232,7 @@ Clients' projects and files are never deleted on a schedule, and I never sell, r
 | An automatic block | 30 days |
 | A block neon1 sets, which keeps the address itself | 180 days |
 | Block logs and review requests | One year |
+| A verified device's name and date | Up to 400 days, or until turned off |
 | Bug report screenshots | 90 days. A copy attached to the report's email is kept as correspondence |
 | My list of inquiries and booked calls | While useful for following up, or until you ask me to delete your entry |
 | Free accounts (everything in them, including files, trashed projects too) | Deleted 30 days after the last change anyone in the account made, unless we're working together or I've told you I'm keeping it. Home shows the date, and **Keep it** adds 30 days to it, once. A suspended account waits for my review instead. An account that is turned off, suspended, or on legal hold is kept while that lasts, and gets a new notice with time to act before anything is deleted. You can ask me to delete one sooner. Check-ins come after 7 and 14 days and a final notice after 21 |
