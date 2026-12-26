@@ -10,6 +10,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- Privacy and the 1NEON FAQ: what waits after "This wasn't me", and who is told.
 - Privacy, the Cookie notice, and the 1NEON FAQ: your list of signed-in browsers, new-browser emails, and how long they're kept.
 - Privacy (7.7), the Cookie notice (4.2), and How neon1 monitors and records activity: recordings and finer detail wait for OK in California, and what a referring page address can hold.
 - How neon1 monitors and records activity (2.0): the monitoring page under a new title, with where it runs, what is reviewed, what is never recorded, the promises, and the outside services.
