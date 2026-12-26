@@ -106,5 +106,6 @@ If requests look like an attack, neon1 may keep that incident's times, addresses
 | Wikidata and GLEIF | A network number or an organization's name | To work out an organization |
 | IPinfo, ARIN, AbuseIPDB, and similar | An IP address | When neon1 looks one up to protect the site |
 | The network an attack came from | The times, addresses, and requests involved | When neon1 reports it |
+| Cloudflare Turnstile | Your IP address and browser details, to tell a person from a script | While you fill in the 1NEON sign-up form |
 
 neon1 can set up monitoring like this on a client's site, with a notice and choices to match.
