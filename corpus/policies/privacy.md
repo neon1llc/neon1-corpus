@@ -16,8 +16,6 @@ related: [policy-cookies, policy-ai-use, policy-terms, policy-service-agreement,
 
 # Privacy and data policy
 
-This edition replaces visit counting with monitoring of the public website (device, connection, approximate location, actions, and session recordings), with a way to turn it off, and security access logs.
-
 neon1 LLC ("neon1", "I", "me") runs the website neon1.tech, Neo (the assistant on the website), and the 1NEON client portal at neon1.tech/1NEON, and does technology work for clients. This policy covers all of them. The [cookie and browser storage notice](https://neon1.tech/1NEON/cookies) is part of it. [How neon1 is built](https://neon1.tech/knowledge/company/architecture/) describes the systems.
 
 ## What I collect, and why
@@ -271,7 +269,9 @@ neon1's services are for adults and businesses, except [bright](#bright), which 
 
 ## Changes
 
-When I change this policy, I update the date and say what changed at the top. If a change matters, such as a new use of your information or a new provider, I'll tell portal users by email before it takes effect.
+This edition replaces visit counting with monitoring of the public website (device, connection, approximate location, actions, and session recordings), with a way to turn it off, and security access logs.
+
+When I change this policy, I update the date and say what changed here. If a change matters, such as a new use of your information or a new provider, I'll tell portal users by email before it takes effect.
 
 ## Contact
 
