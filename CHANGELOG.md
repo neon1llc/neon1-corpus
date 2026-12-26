@@ -6,6 +6,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- Architecture (1.18): Neo has no dev copy, so dev uses the live one.
 - Privacy (6.13): when a free account is kept longer, and that drafts aren't shown or included until shared.
 - 1NEON pages 1.34: a charge whose day passed while an organization was off waits for neon1, as after a pause.
 - 1NEON help 2.54: shorter answers, and a deposit is never charged automatically.

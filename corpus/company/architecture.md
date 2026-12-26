@@ -7,9 +7,9 @@ consumers: [site, knowledge, ai]
 pdf: false
 origin: "neon1-aws-core, neon1-site, neon1-1NEON, neon1-chat, and neon1-corpus"
 status: adopted
-updated: 2026-12-22
+updated: 2026-12-25
 created: 2026-11-11
-edition: "1.17"
+edition: "1.18"
 repo_rows:
   - "tools | 3 | refmark | refmark | MIT | Flags changed sources your documents cite, for review."
   - "site | 1 | neon1-aws-core | neon1-aws-core | FSL-1.1 code, CC BY-ND 4.0 text | Terraform for neon1.tech on AWS."
@@ -216,7 +216,7 @@ sequenceDiagram
 
 ## Production and dev, part by part
 
-Production serves clients and visitors. Dev is a private copy for trying changes, with its own buckets, distribution, release store, backend, sign-in pool, and permissions, so it can't reach production or client data.
+Production serves clients and visitors. Dev is a private copy for trying changes, with its own buckets, distribution, release store, backend, sign-in pool, and permissions, so it can't reach production or client data. Neo has no dev copy, so dev uses the live one.
 
 ```mermaid
 %% alt: Diagram of production, at neon1.tech, open to everyone. CloudFront serves the website's releases and Knowledge Center, 1NEON with its own API, table, buckets, and sign-in pool holding real client data, and Neo, the chat.
