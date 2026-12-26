@@ -29,6 +29,6 @@ export function shape(doc) {
   if (longest > RUN) notes.push(`${longest} words with no heading, list, table, or figure`)
   if (!EXEMPT.has(doc.data.type) && words > LONG && !doc.data.short) notes.push(`${words} words and no summary box (short)`)
   const top = lines.filter((l) => l.startsWith("## ")).length
-  if (top > SECTIONS) notes.push(`${top} top sections; group them under fewer`)
+  if (top > SECTIONS && doc.data.type !== "faq") notes.push(`${top} top sections; group them under fewer`)
   return notes
 }
