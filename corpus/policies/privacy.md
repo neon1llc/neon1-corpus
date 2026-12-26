@@ -6,7 +6,7 @@ type: policy
 status: adopted
 updated: 2026-12-26
 created: 2026-11-06
-edition: "7.18"
+edition: "7.19"
 consumers: [site, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/1NEON/privacy"
@@ -29,18 +29,26 @@ This policy covers neon1 LLC ("neon1", "I", "me"): neon1.tech, Neo (the website'
 
 ## Visiting neon1.tech
 
-### The website
+There are no accounts on neon1.tech. neon1 monitors its public pages to protect users, keep its systems secure, improve your experience, and see who visits and what they do. These are the items in your [privacy choices](https://neon1.tech/#privacy-settings), also under **preferences** at the foot of a page (**cookies: manage** on a few pages).
 
-There are no accounts on neon1.tech. neon1 monitors its public pages to protect users, keep its systems secure, improve your experience, and see who visits and what they do. It doesn't run inside 1NEON, its demo, or its walkthrough. [How neon1 monitors and records activity](https://neon1.tech/knowledge/company/monitoring/) explains it.
+| Item | What it covers | Kept |
+|---|---|---|
+| **security** (always on) | Logs of each request: IP address, browser, country, network, the page or file, the page you came from, and the response | 90 days |
+| **privacy** (always on) | Your privacy choices | Until you clear them |
+| **sessions** (always on) | Staying signed in to 1NEON | Up to 30 days |
+| **preferences** (always on) | Your display settings | Until you clear them |
+| **visits** (you can turn off) | Pages viewed and how you reached them, clicks, scrolling, time on a page, loading speed, errors, pointer moves and rests, repeated or unanswered clicks, time away from the tab, idle time, form fields used, for how long, and whether filled in (not what you enter), that a form was sent, that you copied or pasted (not the words), and how much you copied | 90 days |
+| **activity** (you can turn off) | Session recordings: a replay of pages as you see and use them, to find what's confusing, improve the site, and spot abuse | 30 days |
+| **sources** (you can turn off) | The site or campaign you came from, device and browser (operating system, language, time zone, screen and window size, and similar details), IP address, network, connection details, and approximate location (country, region, city) | 90 days |
+| **returns** (you can turn off) | A random ID in your browser, so a return visit is recognized | 90 days after your last visit |
 
-| What | Includes |
-|---|---|
-| **Device and browser** | Browser, operating system, language, time zone, screen and window size, and similar details, plus a random return ID in your browser |
-| **Connection** | IP address, network, connection details, and approximate location (country, region, city) worked out from them |
-| **Visits** | Pages viewed and how you reached them, clicks, scrolling, time on a page, loading speed, errors, pointer moves and rests, repeated or unanswered clicks, time away from the tab, idle time, form fields used, for how long, and whether filled in (not what you enter), that a form was sent, that you copied or pasted (not the words), and how much you copied |
-| **Session recordings** | A replay of pages as you see and use them, to find what's confusing, improve the site, and spot abuse |
+- The four switches work on their own. With visits off and activity on, a visit is recorded but not counted, and the recording still shows pages and clicks.
+- With visits and activity both off, the page sends nothing about your visit.
+- If you turned off "pages and actions" before, all four stay off.
+- It never records passwords, sign-in codes, payment details, or what you type or paste. Recordings mask typing and leave out Neo's panel and Knowledge Center forms.
+- It doesn't run inside 1NEON, its demo, or its walkthrough.
 
-It never records passwords, sign-in codes, payment details, or what you type or paste. Recordings mask typing and leave out Neo's panel and Knowledge Center forms.
+[How neon1 monitors and records activity](https://neon1.tech/knowledge/company/monitoring/) explains it.
 
 ### Your choices on the website
 
@@ -53,56 +61,20 @@ Monitoring is on unless you turn it off, with these exceptions:
 
 Closing the notice isn't agreement. neon1 doesn't change what it monitors for a Global Privacy Control or Do Not Track signal; use the switches instead.
 
-Open **preferences** at the foot of a page (**cookies: manage** on a few pages), or your [privacy choices](https://neon1.tech/#privacy-settings).
+### Logs, abuse, and forms
 
-| Optional switch | Covers |
-|---|---|
-| **visits** | Visit statistics |
-| **activity** | Session recordings |
-| **sources** | The site or campaign you came from, device and browser (including language, time zone, and screen), IP address, and rough area |
-| **returns** | Recognizing a return visit |
-
-- Each works on its own. With visits off and activity on, a visit is recorded but not counted, and the recording still shows pages and clicks.
-- With visits and activity both off, the page sends nothing about your visit.
-- If you turned off "pages and actions" before, all four stay off.
-
-| Always on | Keeps | For |
-|---|---|---|
-| **security** | Security logs | 90 days |
-| **privacy** | Your privacy choices | Until you clear them |
-| **sessions** | Your 1NEON sign-in | Up to 30 days |
-| **preferences** | Your display settings | Until you clear them |
-
-### Security logs and lookups
-
-Whatever you choose, the servers that deliver neon1.tech and 1NEON (Amazon CloudFront) log each request: IP address, browser, country, network, the page or file asked for, the page you came from, and the response. Cookies and the requested address's query string are left out. The page you came from can include a campaign or page tag, never your search words.
-
-- To stop floods, a one-way code of your IP address and the date is kept about seven days, whatever you turn off.
+- Security logs come from the servers that deliver neon1.tech and 1NEON (Amazon CloudFront), whatever you choose. Cookies and the requested address's query string are left out. The page you came from can include a campaign or page tag, never your search words.
+- Website records are stored in my AWS account in the United States. Daily totals that name no address or visitor are kept indefinitely. Only I see the logs.
+- If requests look like an attack, I may keep their times, addresses, and requests up to a year and report them to the network they came from.
 - To protect the site, I may look up an IP address with services such as IPinfo, ARIN, and AbuseIPDB, which then receive it.
 - I may work out which organization a visit's network belongs to from the network's number and name, never your IP address, using public registries such as Wikidata and GLEIF. A home, mobile, VPN, or hosting network leads only to its provider, never to a person.
-- If requests look like an attack, I may keep their times, addresses, and requests up to a year and report them to the network they came from.
-- Only I see these records.
+- Forms and sign-up may ask you to complete a short puzzle or enter an emailed code. Your browser may send counts of key presses, pointer moves, and touches, and whether it's automated; they're checked, not stored, and not sent with monitoring off.
+- Addresses and networks are kept as one-way codes, except where I block one, log that, or receive your review request. Security records are used only for security. If you were refused by mistake, email [security@neon1.tech](mailto:security@neon1.tech).
 - Your browser also saves the rain display preferences you pick, on your device only.
-
-### How long website data is kept
-
-It's stored in my AWS account in the United States.
-
-| Information | Kept |
-|---|---|
-| Monitoring records | 90 days |
-| Session recordings | 30 days |
-| Return ID in your browser | Until 90 days after your last visit |
-| Website and portal access logs | 90 days |
-| Daily totals that name no address or visitor | Indefinitely |
-| A verified device's name and date | Up to 400 days, or until turned off |
-
-### Stopping abuse
-
-Forms and sign-up may ask you to complete a short puzzle or enter an emailed code. Your browser may send counts of key presses, pointer moves, and touches, and whether it's automated; they're checked, not stored, and not sent with monitoring off. Security records are used only for security. Addresses and networks are kept as one-way codes, except where I block one, log that, or receive your review request. If you were refused by mistake, email [security@neon1.tech](mailto:security@neon1.tech).
 
 | Security record | Kept |
 |---|---|
+| Flood counter: a one-way code of your IP address and the date, whatever you turn off | About seven days |
 | Contact, bug report, and feedback form counters | A day after the first count |
 | Emailed security codes and one-time checks | About 10 minutes |
 | When a code was last sent to an address | A day |
@@ -114,10 +86,6 @@ Forms and sign-up may ask you to complete a short puzzle or enter an emailed cod
 | Block logs and review requests | One year |
 
 Deletion can lag by a few days.
-
-### Verify device
-
-**Verify device** is for neon1's own devices for now: a code goes only to neon1's owner. A verified browser's visits are marked with its device name and left out of totals, until **Turn off** or for up to 400 days. Verifying also confirms that email for the human check.
 
 ### The contact form and email
 
@@ -266,65 +234,7 @@ Anything an actual or reasonably expected dispute, investigation, or legal oblig
 
 ## bright
 
-bright (neon1.tech/bright) is neon1's place to learn and be tutored. It's in development, not yet open. It uses your neon1 account, so everything above about accounts, sign-in, providers, storage, and security applies.
-
-### Who can use it
-
-| Who | How |
-|---|---|
-| **Adults** | Learn alone or with a tutor |
-| **Teens 13 to 17** | Learn alone; tutoring only with a linked parent or guardian |
-| **Children under 13** | Only through a parent's or guardian's verified account |
-
-**A child's sign-in** needs no email or password:
-
-- A single-use code (that device, up to 30 days), a printed card (works up to a year), or a sign-in name and PIN (until changed). Card and PIN sign in for a day. Each opens only that child's account.
-- A parent can replace, turn off, or sign out any time. Card and PIN are kept scrambled, irreversibly, with last use. Scanning uses the camera; no picture leaves the device.
-- From 13, a parent can give the child their own account with the child's email; the record moves unchanged and codes, card, and PIN stop. From 18 the learner can too. The parent is emailed at 13 and the month before 18.
-
-**Linking a second parent**
-
-- Invite by email or a one-use parent code (24 hours); a teen with their own account makes their own. A code user sees nothing until a linked parent or the teen approves them by name and email; unanswered requests go after 7 days.
-- Added parents have the same access and choices, including consent and deletion. Each is emailed when the other joins, changes or withdraws consent, or asks to delete.
-- A parent can end their own link unless they're the only parent of a child under 13, or of a teen who is tutored or uses a parent's code. Consent ends with that parent's link, pausing bright until another linked parent consents. Only neon1 removes another parent, on [request](mailto:privacy@neon1.tech).
-
-### Children's and teens' information
-
-- For each learner: name, birth month and year (for age group), signed-in devices, lesson progress, self-checks, practice answers, skill levels, notebook, messages, sessions, assignments, and recaps.
-- Under 13: the parent agrees to each use separately, gets an email confirming it with a withdrawal link, and can withdraw anytime. Each consent is recorded.
-- No ads, third-party analytics, or selling. Shared only with the providers below.
-- Live sessions (LiveKit) are never recorded. Guardians see every tutor message to a learner under 18; there's no private channel.
-
-### Who sees what
-
-| Who | Sees |
-|---|---|
-| **You** | Your notebook and pages are private; only what you share is shared |
-| **Guardians** (learner under 18) | Sessions, assignments, messages, recaps, skill levels, and an optional weekly email. They can't change a teen's work or read what the teen keeps private. Access ends at 18 |
-| **Tutor** (Pradeep Tathineni) | Sessions, assignments, messages, and levels of those taught; for a teen, also their own practice (progress, self-checks, levels, history), which a teen can't hide. Never a teen's notebook or pages, or an adult's solo study |
-| **A tutor's colleague** (learner under 18) | Nothing until the guardian approves; then only given subjects, no messages, and shared pages only if the tutor opens them |
-| **Supporters** an adult chooses | Only what's granted, by subject; revocable |
-| **Teachers and onlookers** a guardian or adult invites | Only chosen subjects |
-
-A tutor can't turn tutoring on for an adult; the adult must accept an invitation.
-
-### Withdrawing consent and erasure
-
-- If a parent withdraws consent for a child under 13 without asking to erase, data is erased 30 days later, with an email 7 days before and a download meanwhile. Consenting again cancels it.
-- Erasure and download requests have 14 days' grace, cancellable.
-- Erasure removes records, files, device sign-ins, and invitations. The consent record, a note of the erasure, and the security log (sign-ins and changes, no lessons, messages, or notes) stay.
-- A teen with their own account downloads and deletes their data; their guardian can download what they can see, can't delete, and is emailed if the teen asks to. For a child or teen on a parent's code, the parent does both. Parents can also write to [privacy@neon1.tech](mailto:privacy@neon1.tech).
-
-### Inactive learners
-
-- Nudges after 7, 21, and 45 days without study, switchable per person and kind. A minor's guardians get copies, and their choices apply to the teen's.
-- After 12 months without study, learner data is deleted, with a warning at 11 months to learner and guardians and a copy offered. Studying cancels it. Tutored accounts are kept while tutoring continues. The shared neon1 account is never deleted by this.
-
-### AI in bright
-
-- A tutor can have AI draft a recap or message from their notes, with names, emails, and phone numbers removed first, using an Anthropic model on Amazon Bedrock in the United States.
-- Under 13: only if the parent chose it when consenting. Teens: only once a linked parent or guardian allows it in **Family**. The parent can stop it anytime; so can the teen in **Account**, and it stays off until they lift it, even past 18. A parent's choice ends if they leave.
-- bright's assistant is for adults only and answers from public course content. Amazon says Bedrock doesn't train on prompts or answers, and neither do I on bright information.
+bright (neon1.tech/bright) is neon1's place to learn and be tutored. It's in development, not yet open. [Privacy in bright](https://neon1.tech/knowledge/policies/privacy-bright/) is part of this policy.
 
 ## Talking to Neo
 
@@ -370,19 +280,6 @@ Every change is tried on a private test copy (dev.neon1.tech) only I can reach, 
 
 View and update your profile anytime. You can ask me to give you a copy of your information or your organization's, correct or delete it, or stop non-essential emails and texts. Your organization's administrator controls access to its workspace, and I may involve them for project content. I respond within 30 days. Laws such as the GDPR or state privacy laws may give you more rights, and you can complain to your data protection authority.
 
-### How long I keep it
-
-| For | See |
-|---|---|
-| The website and security records | [Website data](#how-long-website-data-is-kept) and [Stopping abuse](#stopping-abuse) |
-| 1NEON | [1NEON data](#how-long-1neon-data-is-kept) |
-| A deleted account's sign-in details, security and audit records, queued notices, unsent requests | Removed with the account; delivery records, logs, and backups follow their own periods |
-| A protected identifier from a deleted account's confirmed mobile number | 30 days, to block immediate reuse; it can't send messages |
-| What a delete or reset request clears | Archived, closed, and restorable, then deleted within 30 days |
-| A record that a deletion happened (when, how much, who asked) | Indefinitely |
-| Emails and form messages | While useful or required by law, or until you ask |
-| bright | [Erasure](#withdrawing-consent-and-erasure) and [Inactive learners](#inactive-learners) |
-
 ### Getting a copy of your data
 
 An organization administrator can get everything from Settings with **Download everything**: billing details and the chat with neon1 included, but not private messages between someone else and me (each person can ask for theirs), nor drafts of options and invoices, or what I wrote on them, before I share them. You can also ask me for a copy in a common format.
@@ -394,6 +291,13 @@ An organization administrator can get everything from Settings with **Download e
 - I remove it from active use, except records kept for the reasons and periods above. Backups, earlier file copies, delivery records, and reserved mobile identifiers expire on schedule.
 - Signatures, issued invoices, and payment records stay seven years; other information only for a stated purpose, a dispute, or a legal obligation.
 - I'll explain what was deleted, what remains, why, and until when.
+
+| After a deletion | Kept |
+|---|---|
+| What a delete or reset request clears | Archived, closed, and restorable, then deleted within 30 days |
+| A deleted account's sign-in details, security and audit records, queued notices, unsent requests | Removed with the account; delivery records, logs, and backups follow their own periods |
+| A protected identifier from a deleted account's confirmed mobile number | 30 days, to block immediate reuse; it can't send messages |
+| A record that a deletion happened (when, how much, who asked) | Indefinitely |
 
 ### If something goes wrong
 
@@ -409,7 +313,7 @@ neon1's services are for adults and businesses, except [bright](#bright). Outsid
 
 ### Changes
 
-This edition reorganizes and shortens the policy. It also replaces visit counting with monitoring of the public website (device, connection, approximate location, actions, and session recordings), with a way to turn it off, and security access logs.
+This edition reorganizes and shortens the policy and gives bright its own page. It also replaces visit counting with monitoring of the public website (device, connection, approximate location, actions, and session recordings), with a way to turn it off, and security access logs.
 
 When I change this policy, I update the date and say what changed here. For a change that matters, such as a new use or provider, I'll email portal users before it takes effect.
 

@@ -6,6 +6,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Added
 
+- Privacy in bright (1.0): bright's part of the Privacy Policy, on its own page.
 - How neon1 monitors its website (1.0): what's recorded, how long it's kept, who sees it, and how to turn it off. Privacy (7.1) and the Cookie notice (4.1) link to it.
 
 ### Changed
