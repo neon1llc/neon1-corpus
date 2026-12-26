@@ -10,6 +10,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- Privacy and the monitoring page: essential is security, sessions, and settings.
 - Privacy, the Cookie notice, and the monitoring page: the return ID expires 90 days after your last visit, and recordings are also used to spot abuse.
 - Privacy, the Cookie notice, and the monitoring page: "essential" and "optional" groups, with independent switches named visits, activity, sources, and returns.
 - Versioning (1.11): a minor release is only for something a client or visitor can newly do.
