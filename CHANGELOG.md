@@ -134,6 +134,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 - Versioning and releases (edition 1.10): reworded copy and layout or styling polish are patches, and a minor release before v1.0.0 needs new capability, not just a new batch of work.
 
 ### Fixed
+- Architecture (edition 1.18): Neo has its own dev copy; the page said dev used the live one.
 - On-site work reads "on site by arrangement" everywhere, and no page names a place beyond the public registered address. The early school case no longer names the school.
 - Search descriptions run 50 to 160 characters, and the tax preparers post has a shorter title.
 - A diagram that scrolls sideways can be reached and scrolled from the keyboard.
