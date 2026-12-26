@@ -8,7 +8,7 @@ type: page
 status: adopted
 updated: 2026-12-26
 created: 2026-12-26
-edition: "2.1"
+edition: "2.2"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 origin: "neon1-site, neon1-amplify, and neon1-aws-core source code"
@@ -96,7 +96,7 @@ Turning something off stops new records. Earlier ones expire on the schedule abo
 
 ## Verify device
 
-The privacy settings can mark a browser as a known device. For now it's for neon1's own devices: a 6-digit code, good for 10 minutes, is sent only to neon1's owner. Entering it marks that browser's visits with a device name and leaves them out of neon1's totals. The name and date are kept for up to 400 days. **Turn off** deletes them, and past visits can no longer be matched to the device.
+neon1 can mark a browser as a known device. For now that's only neon1's own devices: a 6-digit code, good for 10 minutes, is sent only to neon1's owner. Entering it marks that browser's visits with a device name and leaves them out of neon1's totals. The name and date are kept for up to 400 days. **Turn off** deletes them, and past visits can no longer be matched to the device.
 
 ## Organizations and people
 
