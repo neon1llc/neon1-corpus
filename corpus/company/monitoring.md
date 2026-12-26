@@ -8,7 +8,7 @@ type: page
 status: adopted
 updated: 2026-12-26
 created: 2026-12-26
-edition: "1.0"
+edition: "1.1"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 origin: "neon1-site, neon1-amplify, and neon1-aws-core source code"
@@ -41,6 +41,8 @@ What you type is never part of a recording. Recording stops for the rest of the 
 ## Where it goes and who sees it
 
 neon1 runs the monitoring on its own AWS account in the United States. No other company's analytics or advertising tool is used. Only Pradeep, neon1's owner, sees the records.
+
+To protect the site, neon1 may look up an IP address with public network and security services, such as IPinfo, ARIN, and AbuseIPDB, which then receive that address.
 
 ## How to turn it off
 
