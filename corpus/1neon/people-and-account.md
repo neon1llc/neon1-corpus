@@ -4,9 +4,9 @@ title: "1NEON guide: sign-in, confirming it's you, notifications, and texts"
 summary: "How people get into 1NEON, why admin actions ask to confirm it's you, the three second steps, notifications, texts, and what to do when something is lost."
 type: guide
 status: adopted
-updated: 2026-12-24
+updated: 2026-12-26
 created: 2026-11-10
-edition: "1.25"
+edition: "1.26"
 consumers: [portal, ai]
 audience: "People signed in to 1NEON, and Neo inside it"
 pdf: false
@@ -50,7 +50,7 @@ Admin actions need a recent second-step confirmation, so a stolen email account 
 
 1NEON asks "Confirm it's you" and offers the person's second steps. Once confirmed, it doesn't ask again for 12 hours in that sign-in.
 
-Approvals and signing the agreement need a confirmation from the last 10 minutes, and an emailed code works for them. So does a free account's invite.
+Approvals, signing the agreement, and payment changes need a confirmation from the last 10 minutes: your passkey, or an emailed code if you have none. So does a free account's invite.
 
 neon1 keeps access while work is under way. Once every project is closed or archived, an admin can remove it from neon1's row in People, and give it back.
 
