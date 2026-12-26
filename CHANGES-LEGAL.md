@@ -2,6 +2,11 @@
 
 Every substantive change to the legal pages, newest first, so a lawyer can review it. The terms of use and privacy policy mirror `apps/web/src/legal/` in the 1NEON repo, and the service agreement mirrors `packages/domain/src/agreement.ts`, so a change here is made there too.
 
+## Privacy 7.17 and cookie notice 4.9, December 26, 2026: privacy choices renamed and split
+
+- **policies/privacy.md and policies/cookies.md.** The panel lists essential items (security, privacy, sessions, preferences) and four optional switches that work on their own (visits, activity, sources, returns). An earlier opt-out of everything stays. The return ID now expires 90 days after the last visit, and recordings are also used to spot abuse. The footer's display settings are called preferences. Built on dev, not yet on the live site.
+- For a lawyer: whether an added purpose for recordings needs notice to earlier visitors. Not yet reviewed by a lawyer.
+
 ## Privacy 7.6, December 26, 2026: keeping evidence of an attack
 
 - **policies/privacy.md, edition 7.6.** If requests look like an attack, the incident's times, addresses, and requests may be kept up to a year and reported to the network they came from. Built on dev, not yet on the live site.
