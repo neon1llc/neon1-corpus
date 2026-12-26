@@ -1,7 +1,7 @@
 ---
 id: guides-free-accounts
 title: "How 1NEON accounts work"
-summary: "Start before we talk: make a 1NEON account, outline up to three projects, then ask for an assessment. The 30-minute call is the other way in."
+summary: "Free, with no payment card: outline up to three projects and ask for an assessment. An account nobody changes is deleted after 30 days, with reminders first."
 type: guide
 status: adopted
 updated: 2026-12-26
@@ -11,10 +11,6 @@ consumers: [chat, knowledge, ai, portal]
 pdf: false
 audience: "Anyone with a project in mind who'd rather write it down first"
 related: [product-1neon, faq-working-with-neon1, policy-terms, policy-privacy]
-short:
-  - "Free, with no payment card: outline up to three projects and ask for an assessment."
-  - "neon1 replies by email with a likely approach and first questions."
-  - "An account nobody changes is [deleted after 30 days](#how-long-it-lasts), with reminders first."
 ---
 
 # How 1NEON accounts work
@@ -55,7 +51,7 @@ neon1 works remotely across the US, and on site by arrangement. Outside the US, 
 
 ```mermaid
 %% alt: Timeline of a free account that nobody changes. A reminder at 7 days, another at 14, a final notice at 21, and deletion at 30 days, unless you keep it 30 more days from Home.
-flowchart LR
+flowchart TD
   r["7 and 14 days<br/>reminders"]:::step --> f["21 days<br/>final notice"]:::warn --> d["30 days<br/>deleted"]:::gone
   f -.->|"Keep it 30 more days"| k["Kept 30<br/>more days"]:::keep
 

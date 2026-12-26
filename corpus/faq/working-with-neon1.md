@@ -1,7 +1,7 @@
 ---
 id: faq-working-with-neon1
 title: Working with neon1
-summary: "Short answers on where, when, how long, cost, and how data is handled."
+summary: "Start without a call, get the price in writing before work begins, and work with neon1 remotely across the US, evenings and weekends Eastern."
 type: faq
 consumers: [site, chat, knowledge, ai, portal]
 pdf: true
@@ -16,10 +16,6 @@ home:
   - "What if something urgent comes up?"
   - "How is the cost worked out?"
   - "What if a project needs a specialist?"
-short:
-  - "No call needed: [start with a 1NEON account](#can-i-start-without-a-call)."
-  - "Every job is [priced in writing](#how-is-the-cost-worked-out) before it starts."
-  - "Remote across the US, [evenings and weekends](#when-do-you-work) Eastern. [Urgent outages](#what-if-something-urgent-comes-up) need an emergency provider first."
 ---
 
 # Working with neon1

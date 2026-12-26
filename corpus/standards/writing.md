@@ -90,7 +90,7 @@ The [GOV.UK style guide](https://guidance.publishing.service.gov.uk/writing-to-g
 - **A line** is one fact, step, or instruction, with the word the reader looks for first. In a list scanned by label, the label is bold and ends with a period.
 - **A group** has grammatically alike items, two to seven. A longer group usually hides two.
 - **A section** answers one question, under a heading in the reader's words. Past about eight top sections, group them.
-- **A document** opens with what to do or know first, then exceptions, then background. A long one also gets a summary box of up to three lines: the answer, and any condition, cost, or limit that would change a decision. It ends with sources and where to go next. The [documentation standard](documentation.md) covers the Knowledge Center's documents.
+- **A document** opens with what to do or know first, then exceptions, then background. The blurb under its title is its only summary: the answer, and on a long page any condition, cost, or limit that would change a decision. It ends with sources and where to go next. The [documentation standard](documentation.md) covers the Knowledge Center's documents.
 - **A table** is read on a phone as one card per row, so the first column names the row and cells hold a phrase.
 - **A diagram** shows a sequence, a branch, or how parts connect. Nothing decorative.
 
