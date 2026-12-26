@@ -26,7 +26,7 @@ Session recordings are kept about 30 days, and the other records about 90.
 | Category | What it includes | Kept for |
 |---|---|---|
 | Pages and actions | Pages viewed, clicks, scrolling, time on a page, load speed, errors, that a form was sent, and how much text was copied | about 90 days |
-| Session recordings | A replay of the pages as you use them, with their full addresses | about 30 days |
+| Session recordings | A replay of the pages as you use them | about 30 days |
 | Device | Browser, operating system, language, time zone, screen and window size, the site or campaign that brought you, and similar details | about 90 days |
 | Network and location | IP address, network, connection details including a technical signature of your browser's connection, and country, region, and city | about 90 days |
 | Return visits | A random ID saved in your browser | In your browser until you turn this off or clear it, and with each visit for about 90 days |
@@ -36,7 +36,7 @@ To prevent abuse, neon1 keeps a one-way code made from your IP address for about
 
 ## What a recording leaves out
 
-Text you type into form fields and menu choices are masked. Boxes you tick can show, in recordings and in the record of clicks. Neo's panel is left out. Knowledge Center forms are left out of recordings, but page views and clicks there are still recorded.
+Recording stops for the rest of the visit in that tab when you start typing or searching. Form fields and menu choices are masked, editable areas are left out, and page addresses are recorded without anything after a "?". Boxes you tick can show, in recordings and in the record of clicks. Neo's panel is left out. Knowledge Center forms are left out of recordings, but page views and clicks there are still recorded.
 
 ## Where it goes and who sees it
 
