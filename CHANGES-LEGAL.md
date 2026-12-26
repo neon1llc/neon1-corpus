@@ -2,6 +2,11 @@
 
 Every substantive change to the legal pages, newest first, so a lawyer can review it. The terms of use and privacy policy mirror `apps/web/src/legal/` in the 1NEON repo, and the service agreement mirrors `packages/domain/src/agreement.ts`, so a change here is made there too.
 
+## Privacy 7.6, December 26, 2026: keeping evidence of an attack
+
+- **policies/privacy.md, edition 7.6.** If requests look like an attack, the incident's times, addresses, and requests may be kept up to a year and reported to the network they came from. Built on dev, not yet on the live site.
+- For a lawyer: whether a year is proportionate. Not yet reviewed by a lawyer.
+
 ## Privacy 7.5, December 26, 2026: the organization behind a network
 
 - **policies/privacy.md, edition 7.5.** neon1 may work out which organization a visit's network belongs to from the network's number and name, using public registries such as Wikidata and GLEIF. The IP address isn't sent. A home, mobile, VPN, or hosting network leads only to its provider. Built on dev, not yet on the live site.
