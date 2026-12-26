@@ -2,6 +2,11 @@
 
 Every substantive change to the legal pages, newest first, so a lawyer can review it. The terms of use and privacy policy mirror `apps/web/src/legal/` in the 1NEON repo, and the service agreement mirrors `packages/domain/src/agreement.ts`, so a change here is made there too.
 
+## Privacy 7.5, December 26, 2026: the organization behind a network
+
+- **policies/privacy.md, edition 7.5.** neon1 may work out which organization a visit's network belongs to from the network's number and name, using public registries such as Wikidata and GLEIF. The IP address isn't sent. A home, mobile, VPN, or hosting network leads only to its provider. Built on dev, not yet on the live site.
+- For a lawyer: whether inferring a visiting organization needs its own notice or objection route. Not yet reviewed by a lawyer.
+
 ## Privacy 6.12, December 24, 2026: refused addresses
 
 - **policies/privacy.md, edition 6.12.** Sign-up checks an address against neon1's blocked list and public lists of temporary and malicious domains; says what is kept about a blocked address and a review request, and for how long. Edition 6.11 is the prod release's own.
