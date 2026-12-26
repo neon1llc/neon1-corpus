@@ -32,7 +32,7 @@ neon1 monitors and records activity across its website and related services to p
 
 | Category | What it includes | Kept for |
 |---|---|---|
-| Visit statistics | Pages viewed, clicks, scrolling, time on a page, load speed, errors, pointer movement, repeated or unanswered clicks, time away from the tab, idle time, that something was copied or pasted and how much was copied, which form fields were used, for how long, and whether they were filled in, and that a form was sent | 90 days |
+| Visits | Pages viewed, clicks, scrolling, time on a page, load speed, errors, pointer movement, repeated or unanswered clicks, time away from the tab, idle time, that something was copied or pasted and how much was copied, which form fields were used, for how long, and whether they were filled in, and that a form was sent | 90 days |
 | Session recordings | A replay of the pages as you use them | 30 days |
 | Device | Browser, operating system, language, time zone, screen and window size, the site or campaign that brought you, and similar details | 90 days |
 | Network and location | IP address, network, connection details including a technical signature of your browser's connection, and country, region, and city | 90 days |
@@ -69,11 +69,11 @@ Each has an automated test, and a release fails if one breaks.
 | Promise | How it's kept | How it's tested |
 |---|---|---|
 | What you type is never recorded | Recording stops at your first keystroke, paste, or dropped file, and no field's contents are sent | Typing on a page is checked to send none of it, and the server drops a piece showing a search |
-| With Return visits off, a visit is never linked to another | No shared ID or connection is used to join it | An opted-out visit is checked to carry no ID and to make nothing another visit could share |
+| With returns off, a visit is never linked to another | No shared ID or connection is used to join it | An opted-out visit is checked to carry no ID and to make nothing another visit could share |
 | In the EU, EEA, UK, Switzerland, and unknown countries, nothing is kept before a yes | Your browser sends no activity, and the server refuses it. Security logs and the flood counter are separate | The page is checked to send nothing before Allow, and the server to store nothing |
 | In California and unknown regions, no recording or finer detail before a yes | Both wait until you press OK. Visit statistics are on | Nothing is recorded before OK, on the page or the server, while page views still arrive |
 | Closing the notice is not agreement | Only OK, Allow, or turning an item on counts | The page is closed and reloaded, and must not record |
-| With statistics and recordings off, the page sends nothing about the visit | Your choice is saved in your browser and in a cookie until you clear them | With both off, the page must send nothing |
+| With visits and recordings off, the page sends nothing about the visit | Your choice is saved in your browser and in a cookie until you clear them | With both off, the page must send nothing |
 | A visitor's IP address is never sent to another service automatically | Organization lookups send only a network number or an organization's name | Outside lookups are checked for the visitor's address |
 | Visits 90 days, recordings 30, links that name a setup expire with it | They're deleted automatically | Expiry times on stored visits, recordings, links, and analyses are checked |
 
@@ -85,14 +85,14 @@ Each has an automated test, and a release fails if one breaks.
 | California, or a US region that can't be told | Visit statistics are on. Session recordings and finer detail wait until you press OK |
 | Elsewhere | On until you turn it off |
 
-Open [your privacy settings](https://neon1.tech/#privacy-settings), also linked from the foot of a page. **Required** covers security logs and the settings you save there. Each **optional** switch works on its own:
+Open [your privacy settings](https://neon1.tech/#privacy-settings), also linked from the foot of a page. The **essential** parts stay on: **security** (security logs) and **memory** (settings saved in your browser). Each **optional** switch works on its own:
 
-- **Visit statistics**, which counts your visit. With it off and recordings on, the visit is recorded but not counted.
-- **Session recordings**, which still show pages and clicks, with typing masked.
-- **Device and location**, which keeps your IP address, location, browser details, and the site or campaign that brought you out of visit records. A recording still shows your window size.
-- **Return visits**, which removes the random ID. Pages in one tab are still grouped as one visit.
+- **Visits**, the visit statistics. With it off and recordings on, the visit is recorded but not counted.
+- **Recordings**, the session recordings, which still show pages and clicks, with typing masked.
+- **Location**, which covers your browser, device, IP address, location, and the site or campaign that brought you. Off keeps them out of visit records. A recording still shows your window size.
+- **Returns**, which recognizes a return visit. Off removes the random ID. Pages in one tab are still grouped as one visit.
 
-With statistics and recordings both off, the page sends nothing about your visit. If you turned off pages and actions before, all four stay off. Turning something off stops new records. Earlier ones expire on the schedule above. Security logs and the flood counter stay on. Your choices are saved for up to 400 days. neon1 doesn't change them for a Global Privacy Control or Do Not Track signal.
+With visits and recordings both off, the page sends nothing about your visit. If you turned off pages and actions before, all four optional switches stay off. Turning something off stops new records. Earlier ones expire on the schedule above. Security logs and the flood counter stay on. Your choices are saved for up to 400 days. neon1 doesn't change them for a Global Privacy Control or Do Not Track signal.
 
 ## Verify device
 
