@@ -21,6 +21,8 @@ neon1 monitors its public pages to protect visitors, keep its systems secure, im
 
 ## What is recorded
 
+Session recordings are kept about 30 days, and the other records about 90.
+
 | Category | What it includes | Kept for |
 |---|---|---|
 | Pages and actions | Pages viewed, clicks, scrolling, time on a page, load speed, errors, that a form was sent, and how much text was copied | about 90 days |
