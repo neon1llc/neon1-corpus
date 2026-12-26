@@ -85,11 +85,11 @@ Each has an automated test, and a release fails if one breaks.
 | California, or a US region that can't be told | Visit statistics are on. Session recordings and finer detail wait until you press OK |
 | Elsewhere | On until you turn it off |
 
-Open [your privacy settings](https://neon1.tech/#privacy-settings), also linked from the foot of a page. The **essential** parts stay on: **security** (security logs) and **sessions** (settings saved in your browser). Each **optional** switch works on its own:
+Open [your privacy settings](https://neon1.tech/#privacy-settings), also linked from the foot of a page. The **essential** parts stay on: **security** (security logs) and **sessions** (keeping you signed in and saving your theme and choices). Each **optional** switch works on its own:
 
 - **Visits**, the visit statistics. With it off and activity on, the visit is recorded but not counted.
 - **Activity**, the session recordings, which still show pages and clicks, with typing masked.
-- **Location**, which covers your browser, device, IP address, location, and the site or campaign that brought you. Off keeps them out of visit records. A recording still shows your window size.
+- **Sources**, which covers the site or campaign you came from, your device and browser, IP address, and rough area. Off keeps them out of visit records. A recording still shows your window size.
 - **Returns**, which recognizes a return visit. Off removes the random ID. Pages in one tab are still grouped as one visit.
 
 With visits and activity both off, the page sends nothing about your visit. If you turned off pages and actions before, all four optional switches stay off. Turning something off stops new records. Earlier ones expire on the schedule above. Security logs and the flood counter stay on. Your choices are saved for up to 400 days. neon1 doesn't change them for a Global Privacy Control or Do Not Track signal.
