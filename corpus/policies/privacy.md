@@ -18,7 +18,7 @@ related: [policy-cookies, policy-ai-use, policy-terms, policy-service-agreement,
 
 neon1 LLC ("neon1", "I", "me") runs the website neon1.tech, Neo (the assistant on the website), and the 1NEON client portal at neon1.tech/1NEON, and does technology work for clients. This policy covers all of them. The [cookie and browser storage notice](https://neon1.tech/1NEON/cookies) is part of it. [How neon1 is built](https://neon1.tech/knowledge/company/architecture/) describes the systems.
 
-Turn website monitoring on or off in your [privacy settings](https://neon1.tech/#privacy-settings). [How neon1 monitors its website](https://neon1.tech/knowledge/company/monitoring/) walks through it on one page.
+Turn website monitoring on or off in your [privacy settings](https://neon1.tech/#privacy-settings). [How neon1 records and reviews activity](https://neon1.tech/knowledge/company/monitoring/) explains it on one page.
 
 ## What I collect, and why
 
