@@ -1,7 +1,7 @@
 ---
 id: faq-working-with-neon1
 title: Working with neon1
-summary: "Start without a call, get the price in writing before work begins, and work with neon1 remotely across the US, evenings and weekends Eastern."
+summary: "No call needed to start, the price comes in writing first, and work is remote, evenings and weekends Eastern."
 type: faq
 consumers: [site, chat, knowledge, ai, portal]
 pdf: true
@@ -24,15 +24,13 @@ home:
 
 Yes. [Start a 1NEON account](https://neon1.tech/1NEON/?signup=1), outline up to three projects on your own time, then ask for an assessment of any or all of them. neon1 reads them and replies by email, and you can message neon1 in the chat from your account.
 
-Neither the call nor the assessment needs the other first. [Book a call](https://calendly.com/book-neon1/initial) whenever you'd rather talk. [How 1NEON accounts work](https://neon1.tech/knowledge/guides/free-accounts/) has the details.
+Rather talk? [Book a call](https://calendly.com/book-neon1/initial). Neither needs the other first. [How 1NEON accounts work](https://neon1.tech/knowledge/guides/free-accounts/).
 
 ## How is the cost worked out?
 
 After the first call, you get a short proposal: one recommendation, or options when there's a real choice, each with what it covers, its upkeep, and an estimate. A fix of a few hours gets one quote instead: a capped estimate or a fixed price.
 
-- **The estimate** comes from discovery. Unforeseen work or purchases are agreed with you before they're added.
-- **Every option** has the same security baseline. A smaller option does less, not worse.
-- **The proposal** also gives the schedule. Larger projects split into parts, each with its own scope and price, approved before it starts.
+Discovery sets the estimate, and unforeseen work or purchases are agreed with you first. Every option has the same security baseline: a smaller one does less, not worse. You also get the schedule, and larger projects split into parts, each priced and approved before it starts.
 
 [Pricing](../engagement/pricing.md) covers how a price is set, invoices, and payment methods.
 
@@ -46,9 +44,7 @@ About 10 to 20 project hours a week, Eastern:
 | Friday | 6pm to 8pm |
 | Saturday and Sunday | 8am to 8pm |
 
-- **Meetings** with your team fit those windows. The booking calendar shows what's open.
-- **Changes to a live system,** like a cutover, are planned with your team ahead of time, with a rollback ready.
-- **Waiting on a vendor or your staff** during the day? The work follows the written plan and picks up as soon as it clears.
+Meetings with your team fit those windows, and the booking calendar shows what's open. A change to a live system, like a cutover, is planned with your team ahead of time, with a rollback ready. A step waiting on a vendor or your staff by day follows the written plan and picks up once it clears.
 
 ## Do you come on site?
 
@@ -78,14 +74,7 @@ No. Security here rests on what stays secret: keys, passwords, sign-in codes, an
 
 When work calls for a better-suited third party, such as a licensed installer, an independent auditor, or a penetration tester, neon1 says so and helps source and vet the best options. Their role goes into the proposal.
 
-neon1 covers:
-
-- Custom software and workflow automation
-- Cloud, DevOps, and AI
-- Modernization
-- Networks, connected devices, and IoT
-- Security readiness and awareness
-- General tech support
+neon1 covers custom software, workflow automation, cloud, DevOps, and AI, modernization, networks, connected devices, and IoT, security readiness and awareness, and general tech support.
 
 neon1 gets you ready for a review, and the reviewer makes the call. neon1 works with your lawyer, accountant, or auditor on the technical side, and takes on personal or health data once the right agreements and insurance are in place. What neon1 publishes is general information, and a professional decides what applies to you.
 
