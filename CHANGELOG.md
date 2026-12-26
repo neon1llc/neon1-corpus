@@ -4,6 +4,10 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ## Unreleased
 
+### Added
+
+- How neon1 monitors its website (1.0): what's recorded, how long it's kept, who sees it, and how to turn it off. Privacy (7.1) and the Cookie notice (4.1) link to it.
+
 ### Changed
 
 - Privacy (6.13): when a free account is kept longer, and that drafts aren't shown or included until shared.
