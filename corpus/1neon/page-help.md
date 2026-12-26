@@ -4,9 +4,9 @@ title: "1NEON page help: the words behind ? on every page"
 summary: "The help 1NEON shows from ? on each signed-in page: what the page is for, how to use it, its tour, and what differs on a free account."
 type: guide
 status: adopted
-updated: 2026-12-24
+updated: 2026-12-26
 created: 2026-11-10
-edition: "1.19"
+edition: "1.20"
 consumers: [portal]
 audience: "People signed in to 1NEON"
 pdf: false
@@ -86,7 +86,7 @@ One project, seen the way you work. Overview says what it is and where it stands
 
 - **Ways to look at it** `lenses`: Overview, Page, Updates, Work, Plan, or NEON. Same work, your choice.
 - **Next step** `next-step`: What has to happen now, and who it's waiting on.
-- **Ready for Execute** `readiness`: 0 to 100% before work starts: six outline sections, the assessment, options, and a decision.
+- **Ready for Execute** `readiness`: Before work starts: six outline sections, the assessment, options, and a decision.
 - **The NEON path** `layers`: Needs: what's wanted. Execute: the work. Observe: the results. Normalize: making it the normal way you work. The filled phase is where the project is.
 
 ### On a free account
@@ -304,7 +304,7 @@ Page: `all`
 
 Every client's projects in one read-only view.
 
-- Switch between List and Board. The list puts off track, at risk, and late projects first under each client, and says whether each waits on neon1 or the client.
+- Switch between List and Board. The list puts off track, at risk, and late projects first under each client, and says whether each waits on neon1 or the client. Needs attention puts every client's open projects in one list, longest past target first.
 - On the Board, choose Phases or neon1's Lanes. A card notes the client's own lane where its name differs.
 - Open a client or a project to make changes. Archived projects are left out, and test organizations show with Show test.
 
@@ -321,7 +321,7 @@ Every organization: its alerts, people, access, age, and last activity, with rec
 - Filter by kind (Client or Free), access (Open, Suspended, or Off), or tag. Search looks inside every organization, its people, projects, work, pages, files, and activity, and shows where it matched.
 - Tick organizations, or Select all shown after filtering, to add or remove a tag, suspend, turn off, or open them at once. A message and an end date are optional.
 - Open a row for its dates and people. Each person's menu shows their activity and suspends or turns off that one account.
-- Red dots count projects off track or late, amber at risk, and green the open recommission requests.
+- Each client's alerts count projects behind (off track or past target), at risk, and asking neon1. A count opens that client's projects or home.
 - New organization opens one with neon1 as its only person. Nobody is emailed until you invite them from its People page.
 - Free accounts also have Promote and Keep. Clients have Make potential and Keep off the inactivity clock.
 - Reset and Delete archive first for the days you pick: up to 30 for a real organization, 90 for a test one. Archived lists each with its purge date and Restore. Reset can keep people, settings and workflows, or shared files.
@@ -367,7 +367,7 @@ Page: `statusreport`
 Where the project stands, on one page to print or pass on.
 
 - The figures on top give its health, phase, target date, and how much is waiting on you.
-- Needed from you comes next, then the latest update and what's done, next, and blocked.
+- Needed from you comes next, then the latest update and what's done, past due, next, and blocked.
 - Risks, open changes, measures, and hours against the approved price follow. A part with nothing to say is left out.
 - Word downloads it. Print or PDF prints it or saves a PDF.
 
