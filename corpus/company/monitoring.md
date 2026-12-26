@@ -37,7 +37,7 @@ neon1 monitors and records activity across its website and related services to p
 | Device | Browser, operating system, language, time zone, screen and window size, the site or campaign that brought you, and similar details | 90 days |
 | Network and location | IP address, network, connection details including a technical signature of your browser's connection, and country, region, and city | 90 days |
 | Return visits | A random ID saved in your browser | In your browser until you turn this off or clear it, and with each visit for 90 days |
-| Security logs | For each file requested: IP address, browser, country, network, the page or file, the page you came from, and the response | 90 days |
+| Security logs | For each file requested: IP address, browser, country, network, the page or file, the page you came from, and the response | 90 days, or up to a year if they show an attack |
 | Flood counter | A one-way code made from your IP address and the date | About 7 days |
 
 ## What is monitored
@@ -89,7 +89,7 @@ Open [your privacy settings](https://neon1.tech/#privacy-settings), also linked 
 
 - **Visits**, the visit statistics. With it off and activity on, the visit is recorded but not counted.
 - **Activity**, the session recordings, which still show pages and clicks, with typing masked.
-- **Sources**, which covers the site or campaign you came from, your device and browser, IP address, and rough area. Off keeps them out of visit records. A recording still shows your window size.
+- **Sources**, which covers the site or campaign you came from, your device and browser, including language, time zone, and screen, your IP address, and rough area. Off keeps them out of visit records. A recording still shows your window size.
 - **Returns**, which recognizes a return visit. Off removes the random ID. Pages in one tab are still grouped as one visit.
 
 With visits and activity both off, the page sends nothing about your visit. If you turned off pages and actions before, all four optional switches stay off. Turning something off stops new records. Earlier ones expire on the schedule above. Security logs and the flood counter stay on. Your choices are saved for up to 400 days. neon1 doesn't change them for a Global Privacy Control or Do Not Track signal.
