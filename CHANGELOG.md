@@ -11,6 +11,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- Writing standard (2.8): one summary blurb under each title, grouped sections, phone tables, and diagrams. `node tools/lint.mjs` notes pages that are hard to scan, without failing.
 - Privacy and data policy: shorter, grouped by what you're doing, with tables and lists.
 - Privacy and the monitoring page: essential is security, privacy, sessions, and preferences.
 - The footer's display settings are called preferences.
