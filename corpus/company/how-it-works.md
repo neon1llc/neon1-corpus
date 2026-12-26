@@ -4,7 +4,7 @@ title: How neon1.tech works
 summary: "A plain walk through every part of neon1.tech: the page and its sections, the rain, the white rabbit, the Knowledge Center, the blog, the contact form, Neo, the 1NEON portal and its demo, sample, and guided walkthroughs, and how a change goes live."
 type: page
 status: adopted
-updated: 2026-12-24
+updated: 2026-12-26
 created: 2026-11-11
 edition: "1.29"
 consumers: [ai]
@@ -20,7 +20,7 @@ The code is public in neon1's [GitHub repositories](https://github.com/neon1llc)
 
 ## The short version
 
-- **The website** is plain HTML, CSS, and JavaScript. There's no framework, no tracking, and no ads.
+- **The website** is plain HTML, CSS, and JavaScript. There's no framework, no outside tracker, and no ads. neon1's own monitoring of visits can be turned off at the foot of a page.
 - **Its words** come from neon1-corpus, a set of Markdown documents. The page, the Knowledge Center, the blog, and Neo all read from it, and a new release reaches the site within about 15 minutes.
 - **1NEON** is the client portal at neon1.tech/1NEON. It's a React app with its own API, and it has three public ways to look around without an account.
 - **Neo** is the chat in the corner. It answers about neon1 from neon1's public documents, and answers general technology questions as general information.

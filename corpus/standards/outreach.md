@@ -4,7 +4,7 @@ title: Outreach and claims
 summary: "How neon1 finds clients and talks about its work, and the sales tactics it doesn't use."
 type: standard
 status: adopted
-updated: 2026-12-22
+updated: 2026-12-25
 created: 2025-08-12
 consumers: [ai]
 pdf: true
@@ -32,7 +32,7 @@ related: [standards-customers, landscape-where-else-to-get-help]
 - Fabricated reviews, logos, client lists, or numbers.
 - Guilt-trip exit messages or hard-to-cancel subscriptions.
 - Cold email lists bought from someone else. Contact comes from people who asked, referrals, and Pradeep's own network.
-- Tracking you around the internet. The website has no ads, analytics, or trackers.
+- Tracking you around the internet. The website has no ads or outside trackers, and its own monitoring stays on neon1.tech.
 
 ## Common questions
 

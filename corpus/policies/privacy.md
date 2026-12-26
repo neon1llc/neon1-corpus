@@ -4,7 +4,7 @@ title: Privacy and data policy
 summary: "What neon1 collects on neon1.tech, in Neo, in the 1NEON portal, and in client work, where it goes, how long it's kept, and what you can do about it."
 type: policy
 status: adopted
-updated: 2026-12-25
+updated: 2026-12-26
 created: 2026-11-06
 edition: "7.0"
 consumers: [site, knowledge, ai]
@@ -196,6 +196,9 @@ Clients' projects and files are never deleted on a schedule, and I never sell, r
 
 | Information | How long it's kept |
 |---|---|
+| Website monitoring records | 90 days |
+| Session recordings from the website | 30 days |
+| Website and portal access logs | 90 days |
 | Projects, items, comments, uploaded files, and projects moved to the trash | Until your organization asks me to delete them, including after our work ends. Trashed projects are hidden from everyone but kept |
 | Files you delete | Removed right away, and earlier copies of deleted or replaced files are erased after 90 days |
 | Website monitoring records | 90 days |
