@@ -1,7 +1,7 @@
 ---
 id: faq-working-with-neon1
 title: Working with neon1
-summary: "No call needed to start, the price comes in writing first, and work is remote, evenings and weekends Eastern."
+summary: "No call needed to start, and the price comes in writing before work does."
 type: faq
 consumers: [site, chat, knowledge, ai, portal]
 pdf: true
@@ -74,9 +74,7 @@ No. Security here rests on what stays secret: keys, passwords, sign-in codes, an
 
 When work calls for a better-suited third party, such as a licensed installer, an independent auditor, or a penetration tester, neon1 says so and helps source and vet the best options. Their role goes into the proposal.
 
-neon1 covers custom software, workflow automation, cloud, DevOps, and AI, modernization, networks, connected devices, and IoT, security readiness and awareness, and general tech support.
-
-neon1 gets you ready for a review, and the reviewer makes the call. neon1 works with your lawyer, accountant, or auditor on the technical side, and takes on personal or health data once the right agreements and insurance are in place. What neon1 publishes is general information, and a professional decides what applies to you.
+[What neon1 covers](../engagement/capabilities.md) has the full list. neon1 gets you ready for a review, and the reviewer makes the call. neon1 works with your lawyer, accountant, or auditor on the technical side, and takes on personal or health data once the right agreements and insurance are in place. What neon1 publishes is general information, and a professional decides what applies to you.
 
 ## Do you tutor?
 
