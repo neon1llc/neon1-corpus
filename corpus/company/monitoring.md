@@ -85,7 +85,7 @@ Each has an automated test, and a release fails if one breaks.
 | California, or a US region that can't be told | Visit statistics are on. Session recordings and finer detail wait until you press OK |
 | Elsewhere | On until you turn it off |
 
-Open [your privacy settings](https://neon1.tech/#privacy-settings), also linked from the foot of a page. The **essential** parts stay on: **security** (security logs) and **sessions** (keeping you signed in and saving your theme and choices). Each **optional** switch works on its own:
+Open [your privacy settings](https://neon1.tech/#privacy-settings), also linked from the foot of a page. The **essential** parts stay on: **security** (security logs), **sessions** (staying signed in to 1NEON, up to 30 days), and **settings** (your display settings and privacy choices, kept until you clear them). Each **optional** switch works on its own:
 
 - **Visits**, the visit statistics. With it off and activity on, the visit is recorded but not counted.
 - **Activity**, the session recordings, which still show pages and clicks, with typing masked.
