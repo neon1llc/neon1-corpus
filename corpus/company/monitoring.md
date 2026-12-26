@@ -1,9 +1,9 @@
 ---
 id: company-monitoring
-title: How neon1 records and reviews activity
-summary: "What neon1 records on its website, what it reviews, what it never records, and how to turn it off."
+title: How neon1 monitors and records activity
+summary: "What neon1 monitors and records on its website, what it never records, and how to turn it off."
 short:
-  - "neon1.tech records visits to its public pages, and reviews them, with its own code. You can turn it off in your privacy settings, linked from the foot of a page."
+  - "neon1.tech monitors and records visits to its public pages, with its own code. You can turn it off in your privacy settings, linked from the foot of a page."
 type: page
 status: adopted
 updated: 2026-12-26
@@ -15,15 +15,15 @@ origin: "neon1-site, neon1-amplify, and neon1-aws-core source code"
 related: [policy-privacy, policy-cookies, policy-security]
 ---
 
-# How neon1 records and reviews activity
+# How neon1 monitors and records activity
 
-neon1 records and reviews activity across its website and related services to protect users, maintain the security and integrity of our systems, and improve your experience. This page explains it. The [Privacy Policy](https://neon1.tech/1NEON/privacy) is the full statement.
+neon1 monitors and records activity across its website and related services to protect users, maintain the security and integrity of our systems, and improve your experience. This page explains it. The [Privacy Policy](https://neon1.tech/1NEON/privacy) is the full statement.
 
 ## Where it happens
 
 | Where | What happens |
 |---|---|
-| neon1.tech public pages, including the Knowledge Center | Recording and review, as below. Knowledge Center forms are left out of session recordings |
+| neon1.tech public pages, including the Knowledge Center | Monitoring and recording, as below. Knowledge Center forms are left out of session recordings |
 | 1NEON, its demo, and its walkthrough | None of this monitoring. Servers keep security logs, and the portal keeps the records the Privacy Policy lists |
 | bright | Its pages don't run this monitoring |
 | Neo | Its panel is left out of recordings and clicks. The Privacy Policy covers what Neo keeps |
@@ -40,9 +40,9 @@ neon1 records and reviews activity across its website and related services to pr
 | Security logs | For each file requested: IP address, browser, country, network, the page or file, the page you came from, and the response | 90 days |
 | Flood counter | A one-way code made from your IP address and the date | About 7 days |
 
-## What is reviewed
+## What is monitored
 
-| Review | Why |
+| What | Why |
 |---|---|
 | Visits, and links between visits that share a return ID, a connection, or a device setup | See how the site is used and improve it |
 | Common paths, return visits, and unusual visits | Find what's confusing or broken |

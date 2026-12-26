@@ -21,7 +21,7 @@ This notice is part of the [privacy and data policy](https://neon1.tech/1NEON/pr
 
 ## neon1.tech
 
-neon1.tech monitors its public pages for security and to see how they're used, as the [privacy policy](https://neon1.tech/1NEON/privacy) says. A notice on your first visit says so, and **cookies: manage** at the foot of a page turns it off. In the EU, the EEA, the UK, and Switzerland it stays off unless you allow it. A Global Privacy Control or Do Not Track signal from your browser doesn't change this. [How neon1 records and reviews activity](https://neon1.tech/knowledge/company/monitoring/) explains it.
+neon1.tech monitors its public pages for security and to see how they're used, as the [privacy policy](https://neon1.tech/1NEON/privacy) says. A notice on your first visit says so, and **cookies: manage** at the foot of a page turns it off. In the EU, the EEA, the UK, and Switzerland it stays off unless you allow it. A Global Privacy Control or Do Not Track signal from your browser doesn't change this. [How neon1 monitors and records activity](https://neon1.tech/knowledge/company/monitoring/) explains it.
 
 | Saved item, on monitored pages | What it's for | How long it lasts |
 |---|---|---|
