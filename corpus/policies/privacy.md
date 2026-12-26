@@ -1,16 +1,12 @@
 ---
 id: policy-privacy
 title: Privacy and data policy
-summary: "What neon1 collects on neon1.tech, in Neo, in the 1NEON portal, and in client work, where it goes, how long it's kept, and what you can do about it."
-short:
-  - "neon1 doesn't sell your information or use it for ads or AI training, and Neo doesn't store your questions."
-  - "Website visits are monitored and recorded with typing masked, [in some places only after your yes](#visiting-neon1-tech), and you can turn that off."
-  - "Ask for a copy, correction, or deletion at [privacy@neon1.tech](mailto:privacy@neon1.tech)."
+summary: "neon1 monitors and records website visits with typing masked, which you can turn off, and keeps 1NEON work until you ask to delete it. It never sells your information or uses it for ads or AI training."
 type: policy
 status: adopted
 updated: 2026-12-26
 created: 2026-11-06
-edition: "7.21"
+edition: "7.22"
 consumers: [site, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/1NEON/privacy"
