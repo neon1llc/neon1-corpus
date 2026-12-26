@@ -4,6 +4,10 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ## Unreleased
 
+### Added
+
+- How neon1 monitors its website (1.0): what's recorded, how long it's kept, who sees it, and how to turn it off. Privacy (7.1) and the Cookie notice (4.1) link to it.
+
 ### Changed
 
 - 1NEON pages and help: the All clients needs-attention list and alert counts, uploads counted apart on Files, a free account's outline meter, and past due work on the status report.
