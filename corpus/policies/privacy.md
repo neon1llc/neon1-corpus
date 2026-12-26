@@ -201,9 +201,6 @@ Clients' projects and files are never deleted on a schedule, and I never sell, r
 | Website and portal access logs | 90 days |
 | Projects, items, comments, uploaded files, and projects moved to the trash | Until your organization asks me to delete them, including after our work ends. Trashed projects are hidden from everyone but kept |
 | Files you delete | Removed right away, and earlier copies of deleted or replaced files are erased after 90 days |
-| Website monitoring records | 90 days |
-| Session recordings from the website | 30 days |
-| Website and portal access logs | 90 days |
 | Database backups | 35 days |
 | Signatures, issued invoices, and payments | Write-protected for seven years from the day they're made, as my business practice, subject to applicable obligations and legal holds. Only an administrator with a special permission can shorten that |
 | Audit records of sign-ins and changes | Up to 3 years, then deleted. Removed sooner when the account or organization is deleted |
