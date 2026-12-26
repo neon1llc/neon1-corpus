@@ -57,6 +57,7 @@ The portal uses only the cookies it needs to sign you in and keep you signed in:
 | `__Secure-1neon_step` | Holds a sign-in in progress between steps | 5 minutes |
 | `__Secure-1neon_rm` | Remembers your "remember me" choice during sign-in | 5 minutes |
 | `__Secure-1neon_flow` | Protects sign-in with Google, which is turned off today, so it isn't set | 10 minutes |
+| `__Secure-1neon_dv` | Recognizes a browser you've signed in on, for alerts and your device list | 180 days |
 | Sign-in service cookies on auth.neon1.tech | Protect the sign-in step (Amazon Cognito) | Your sign-in session |
 
 These cookies are strictly necessary, can only be read by the portal's own server, and are never used for advertising or analytics or shared, so the portal shows no cookie consent banner. If you block them, you can't sign in.
