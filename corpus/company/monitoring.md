@@ -3,7 +3,7 @@ id: company-monitoring
 title: How neon1 monitors its website
 summary: "What neon1.tech records about a visit, why, who sees it, how long it's kept, and how to turn it off."
 short:
-  - "neon1.tech records visits to its public pages, with its own code. You can turn it off under **cookies: manage** at the foot of a page."
+  - "neon1.tech records visits to its public pages, with its own code. You can turn it off in your privacy settings, linked from the foot of a page."
 type: page
 status: adopted
 updated: 2026-12-26
@@ -23,43 +23,43 @@ neon1 monitors its public pages to protect visitors, keep its systems secure, im
 
 | Category | What it includes | Kept for |
 |---|---|---|
-| Pages and actions | Pages viewed, the site or campaign that brought you, clicks, scrolling, time on a page, load speed, errors, that a form was sent, and how much text was copied | 90 days |
-| Session recordings | A replay of the pages as you use them | 30 days |
-| Device | Browser, operating system, language, time zone, screen and window size, and similar details | 90 days |
-| Network and location | IP address, network, connection details, and country, region, and city | 90 days |
-| Return visits | A random ID saved in your browser | Stored with each visit for 90 days |
-| Security logs | For each file requested: IP address, browser, country, network, the page or file, the page you came from, and the response | 90 days |
+| Pages and actions | Pages viewed, clicks, scrolling, time on a page, load speed, errors, that a form was sent, and how much text was copied | about 90 days |
+| Session recordings | A replay of the pages as you use them, with their full addresses | about 30 days |
+| Device | Browser, operating system, language, time zone, screen and window size, the site or campaign that brought you, and similar details | about 90 days |
+| Network and location | IP address, network, connection details including a technical signature of your browser's connection, and country, region, and city | about 90 days |
+| Return visits | A random ID saved in your browser | In your browser until you turn this off or clear it, and with each visit for about 90 days |
+| Security logs | For each file requested: IP address, browser, country, network, the page or file, the page you came from, and the response | about 90 days |
 
-To stop floods, neon1 also counts each day's monitoring messages by a code made from your IP address, and keeps that count for seven days.
+To prevent abuse, neon1 keeps a one-way code made from your IP address for about seven days, whatever you turn off.
 
 ## What a recording leaves out
 
-Form fields are masked, and Neo's panel is left out. Forms in the Knowledge Center aren't recorded. The record of your clicks and form submissions holds no field values.
+Text you type into form fields and menu choices are masked. Boxes you tick can show, in recordings and in the record of clicks. Neo's panel is left out. Knowledge Center forms are left out of recordings, but page views and clicks there are still recorded.
 
 ## Where it goes and who sees it
 
-neon1 runs the monitoring on its own AWS account in the United States. No other company's analytics or advertising tool is used. Pradeep, neon1's owner, is the one who looks at the records.
+neon1 runs the monitoring on its own AWS account in the United States. No other company's analytics or advertising tool is used. Only Pradeep, neon1's owner, sees the records.
 
 ## How to turn it off
 
-Open [your privacy settings](https://neon1.tech/#privacy-settings), or **cookies: manage** at the foot of a page. You can turn off:
+Open [your privacy settings](https://neon1.tech/#privacy-settings), also linked from the foot of a page. You can turn off:
 
 - **Pages and actions**, which turns off all of it.
 - **Session recordings**.
-- **Device and location**, which keeps your IP address, location, and browser details out of visit records. A recording still shows your window size.
-- **Return visits**, which removes the random ID.
+- **Device and location**, which keeps your IP address, location, browser details, and the site or campaign that brought you out of visit records. A recording still shows your window size.
+- **Return visits**, which removes the random ID. Pages in one tab are still grouped as one visit.
 
 Turning something off stops new records. Earlier ones expire on the schedule above.
 
-Security logs stay on. So does saving the settings you pick.
+Security logs stay on. Your choices are saved in your browser and in a cookie for up to 400 days.
 
 ## Where you start
 
-In the EU, the rest of the EEA, the UK, and Switzerland, monitoring is off until you allow it. Elsewhere it's on until you turn it off. neon1 doesn't change it for a Global Privacy Control or Do Not Track signal.
+If your connection appears to be in the EU, the rest of the EEA, the UK, or Switzerland, monitoring is off until you allow it. Elsewhere it's on until you turn it off. neon1 doesn't change it for a Global Privacy Control or Do Not Track signal.
 
 ## Limits
 
-- Monitoring doesn't run inside 1NEON, its demo, or its walkthrough.
+- Monitoring doesn't run inside 1NEON, its demo, or its walkthrough. Security logs still cover them.
 - Location stops at the city. No coordinates or postal code are recorded.
 
 neon1 can set up monitoring like this on a client's site, with a notice and choices to match.
