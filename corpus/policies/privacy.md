@@ -2,11 +2,15 @@
 id: policy-privacy
 title: Privacy and data policy
 summary: "What neon1 collects on neon1.tech, in Neo, in the 1NEON portal, and in client work, where it goes, how long it's kept, and what you can do about it."
+short:
+  - "neon1 doesn't sell your information or use it for ads or AI training, and Neo doesn't store your questions."
+  - "Website visits are monitored and recorded with typing masked, [in some places only after your yes](#your-choices-on-the-website), and you can turn that off."
+  - "Ask for a copy, correction, or deletion at [privacy@neon1.tech](mailto:privacy@neon1.tech)."
 type: policy
 status: adopted
 updated: 2026-12-26
 created: 2026-11-06
-edition: "7.20"
+edition: "7.21"
 consumers: [site, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/1NEON/privacy"
@@ -15,15 +19,6 @@ related: [policy-cookies, policy-ai-use, policy-terms, policy-service-agreement,
 ---
 
 # Privacy and data policy
-
-## In short
-
-- neon1 never sells your information or uses it for ads or to train AI.
-- **On neon1.tech:** neon1 monitors visits and records them with typing masked. Turn that off under **preferences** at the foot of a page. In some places it [waits for your yes](#your-choices-on-the-website).
-- **In 1NEON:** your organization's projects and files stay until you ask for deletion. [Free accounts](#free-accounts) expire.
-- **Neo:** doesn't store the text of questions or answers.
-- **Sharing:** only with the [providers listed](#who-else-handles-it), when the law requires it, or to protect people's rights and safety.
-- **Your rights:** ask for a copy, a correction, or deletion at [privacy@neon1.tech](mailto:privacy@neon1.tech). I answer within 30 days.
 
 This policy covers neon1 LLC ("neon1", "I", "me"): neon1.tech, Neo (the website's assistant), the 1NEON client portal at neon1.tech/1NEON, and technology work for clients. The [cookie and browser storage notice](https://neon1.tech/1NEON/cookies) is part of it. See also [how neon1 is built](https://neon1.tech/knowledge/company/architecture/).
 
