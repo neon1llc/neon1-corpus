@@ -6,7 +6,7 @@ type: policy
 status: adopted
 updated: 2026-12-26
 created: 2026-11-06
-edition: "7.16"
+edition: "7.17"
 consumers: [site, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/1NEON/privacy"
@@ -18,7 +18,7 @@ related: [policy-cookies, policy-ai-use, policy-terms, policy-service-agreement,
 
 neon1 LLC ("neon1", "I", "me") runs the website neon1.tech, Neo (the assistant on the website), and the 1NEON client portal at neon1.tech/1NEON, and does technology work for clients. This policy covers all of them. The [cookie and browser storage notice](https://neon1.tech/1NEON/cookies) is part of it. [How neon1 is built](https://neon1.tech/knowledge/company/architecture/) describes the systems.
 
-Turn website monitoring on or off in your [privacy settings](https://neon1.tech/#privacy-settings). [How neon1 monitors and records activity](https://neon1.tech/knowledge/company/monitoring/) explains it on one page.
+Turn website monitoring on or off in your [privacy choices](https://neon1.tech/#privacy-settings). [How neon1 monitors and records activity](https://neon1.tech/knowledge/company/monitoring/) explains it on one page.
 
 ## What I collect, and why
 
@@ -36,7 +36,7 @@ Monitoring is on unless you turn it off. Under **preferences** at the foot of a 
 
 Whatever you choose, the servers that deliver neon1.tech and 1NEON (Amazon CloudFront) keep an access log of each request for security: your IP address, browser, country and network, the page or file asked for, the page you came from, and the response. Cookies and the query string of the page or file asked for are left out. The page you came from can include a campaign or page tag, never what you typed in a search.
 
-Monitoring records are kept 90 days, session recordings 30 days, and access logs 90 days, in my AWS account in the United States. Daily totals that name no address or visitor are kept longer. If requests look like an attack, I may keep that incident's times, addresses, and requests for up to a year, and report them to the network they came from. Only I see them. I don't sell them or use them for advertising. To protect the site, I may look up an IP address with public network and security services, such as IPinfo, ARIN, and AbuseIPDB, which then receive that address. I may also work out which organization a visit's network belongs to, checking the network's number and name, never your IP address, against public registries such as Wikidata and GLEIF. A home, mobile, VPN, or hosting network leads only to its provider, never to a person. To stop floods, a one-way code made from your IP address and the date is kept for about seven days, whatever you turn off. Your browser also saves the rain display settings you pick, on your device only.
+Monitoring records are kept 90 days, session recordings 30 days, and access logs 90 days, in my AWS account in the United States. Daily totals that name no address or visitor are kept longer. If requests look like an attack, I may keep that incident's times, addresses, and requests for up to a year, and report them to the network they came from. Only I see them. I don't sell them or use them for advertising. To protect the site, I may look up an IP address with public network and security services, such as IPinfo, ARIN, and AbuseIPDB, which then receive that address. I may also work out which organization a visit's network belongs to, checking the network's number and name, never your IP address, against public registries such as Wikidata and GLEIF. A home, mobile, VPN, or hosting network leads only to its provider, never to a person. To stop floods, a one-way code made from your IP address and the date is kept for about seven days, whatever you turn off. Your browser also saves the rain display preferences you pick, on your device only.
 
 ### Stopping abuse
 

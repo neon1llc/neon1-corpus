@@ -6,7 +6,7 @@ type: policy
 status: adopted
 updated: 2026-12-26
 created: 2026-11-06
-edition: "4.8"
+edition: "4.9"
 consumers: [site, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/1NEON/cookies"
@@ -25,7 +25,7 @@ neon1.tech monitors its public pages for security and to see how they're used, a
 
 | Saved item, on monitored pages | What it's for | How long it lasts |
 |---|---|---|
-| `neon1.visitor` (local storage) | A random ID so website monitoring recognizes a return visit | 90 days after your last visit, or until you turn **returns** off or clear it |
+| `neon1.visitor` and `neon1.visitor.at` (local storage) | A random ID so website monitoring recognizes a return visit, and when it was last used | 90 days after your last visit, or until you turn **returns** off or clear it |
 | `neon1.visit` and `neon1.visit.seq` (session storage) | A random ID for one visit, and the order of its recording | Until the tab closes |
 | `neon1.privacy` and `neon1.privacy.seen` (local storage) | Your choice about monitoring, and when you closed the notice. The notice shows again after 6 months | Until you clear it |
 | `neon1.privacy.ok` (local storage) | That you pressed OK or Allow | Until you turn monitoring off or clear it |
@@ -38,7 +38,7 @@ Your browser keeps preferences on your device only. The shared appearance choice
 
 | Saved item | What it's for | How long it lasts |
 |---|---|---|
-| `neon1.rain` (local storage) | The rain settings you pick: grid or free, the characters, and pause | Until you clear it |
+| `neon1.rain` (local storage) | The rain preferences you pick: grid or free, the characters, and pause | Until you clear it |
 | `n1.entries` (session storage) | How far down you had scrolled on each page in this tab's history, so Back, Forward, and reload land where you were | Until the tab closes |
 | `n1_look` (cookie, on neon1.tech and its subdomains) | Your theme, light, dark or system, size, and motion, so the website and every portal follow one choice. It holds nothing else and is never sent anywhere but to neon1's own pages | Up to 400 days, or until you clear it |
 | `neon1.prefs` (local storage) | The same choice, for browsers that don't send the cookie | Until you clear it |
