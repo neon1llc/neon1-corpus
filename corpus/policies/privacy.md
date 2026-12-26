@@ -6,7 +6,7 @@ type: policy
 status: adopted
 updated: 2026-12-26
 created: 2026-11-06
-edition: "7.8"
+edition: "7.7"
 consumers: [site, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/1NEON/privacy"
@@ -28,7 +28,8 @@ There are no accounts on neon1.tech. To protect users, keep its systems secure, 
 
 - **Your device and browser:** the browser and operating system, language, time zone, screen and window size, and similar details, with a random ID saved in your browser so a return visit is recognized.
 - **Your connection:** your IP address, network, connection details, and approximate location (country, region, and city) worked out from them.
-- **What you do:** the pages you view and how you reached them, clicks, scrolling, time on a page, loading speed and errors, where your pointer moves and rests, repeated or unanswered clicks, time away from the tab, that you copied or pasted (not the words), which form fields you use, for how long, and whether you filled them in (not what you enter), how long you're idle, that a form was sent, and how much text you copy.- **Session recordings:** a replay of the pages as you see and use them. What you type is masked, Neo's panel is left out, and forms in the Knowledge Center aren't recorded.
+- **What you do:** the pages you view and how you reached them, clicks, scrolling, time on a page, loading speed and errors, where your pointer moves and rests, repeated or unanswered clicks, time away from the tab, that you copied or pasted (not the words), which form fields you use, for how long, and whether you filled them in (not what you enter), how long you're idle, that a form was sent, and how much text you copy. Searches you submit are counted apart from your visit, with anything that looks like an email address or a number removed.
+- **Session recordings:** a replay of the pages as you see and use them. What you type is masked, Neo's panel is left out, and forms in the Knowledge Center aren't recorded.
 
 It never records passwords, sign-in codes, payment details, or what you type, and it doesn't run inside 1NEON, its demo, or its walkthrough.
 
