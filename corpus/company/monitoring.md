@@ -3,12 +3,12 @@ id: company-monitoring
 title: How neon1 monitors and records activity
 summary: "What neon1 monitors and records on its website, what it never records, and how to turn it off."
 short:
-  - "neon1.tech monitors and records visits to its public pages, with its own code. You can turn it off in your privacy settings, linked from the foot of a page."
+  - "neon1.tech monitors and records visits to its public pages, with its own code. You can turn it off in your privacy choices, linked from the foot of a page."
 type: page
 status: adopted
 updated: 2026-12-26
 created: 2026-12-26
-edition: "2.3"
+edition: "2.5"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 origin: "neon1-site, neon1-amplify, and neon1-aws-core source code"
@@ -33,10 +33,10 @@ neon1 monitors and records activity across its website and related services to p
 | Category | What it includes | Kept for |
 |---|---|---|
 | Visits | Pages viewed, clicks, scrolling, time on a page, load speed, errors, pointer movement, repeated or unanswered clicks, time away from the tab, idle time, that something was copied or pasted and how much was copied, which form fields were used, for how long, and whether they were filled in, and that a form was sent | 90 days |
-| Session recordings | A replay of the pages as you use them | 30 days |
+| Activity (session recordings) | A replay of the pages as you use them, to find what's confusing, improve the site, and spot abuse | 30 days |
 | Device | Browser, operating system, language, time zone, screen and window size, the site or campaign that brought you, and similar details | 90 days |
 | Network and location | IP address, network, connection details including a technical signature of your browser's connection, and country, region, and city | 90 days |
-| Return visits | A random ID saved in your browser | In your browser until you turn this off or clear it, and with each visit for 90 days |
+| Returns | A random ID saved in your browser | In your browser until 90 days after your last visit, or until you turn this off or clear it, and with each visit for 90 days |
 | Security logs | For each file requested: IP address, browser, country, network, the page or file, the page you came from, and the response | 90 days, or up to a year if they show an attack |
 | Flood counter | A one-way code made from your IP address and the date | About 7 days |
 
@@ -85,7 +85,7 @@ Each has an automated test, and a release fails if one breaks.
 | California, or a US region that can't be told | Visit statistics are on. Session recordings and finer detail wait until you press OK |
 | Elsewhere | On until you turn it off |
 
-Open [your privacy settings](https://neon1.tech/#privacy-settings), also linked from the foot of a page. The **essential** parts stay on: **security** (security logs) and **sessions** (keeping you signed in and saving your theme and choices). Each **optional** switch works on its own:
+Open [your privacy choices](https://neon1.tech/#privacy-settings), also linked from the foot of a page. The **essential** parts stay on: **security** (security logs), **privacy** (your privacy choices, kept until you clear them), **sessions** (staying signed in to 1NEON, up to 30 days), and **preferences** (your display settings, kept until you clear them). Each **optional** switch works on its own:
 
 - **Visits**, the visit statistics. With it off and activity on, the visit is recorded but not counted.
 - **Activity**, the session recordings, which still show pages and clicks, with typing masked.
