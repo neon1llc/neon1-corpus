@@ -6,7 +6,7 @@ type: policy
 status: adopted
 updated: 2026-12-26
 created: 2026-11-06
-edition: "4.1"
+edition: "4.2"
 consumers: [site, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/1NEON/cookies"
@@ -21,13 +21,14 @@ This notice is part of the [privacy and data policy](https://neon1.tech/1NEON/pr
 
 ## neon1.tech
 
-neon1.tech monitors its public pages for security and to see how they're used, as the [privacy policy](https://neon1.tech/1NEON/privacy) says. A notice on your first visit says so, and **cookies: manage** at the foot of a page turns it off. In the EU, the EEA, the UK, and Switzerland it stays off unless you allow it. A Global Privacy Control or Do Not Track signal from your browser doesn't change this. [How neon1 monitors and records activity](https://neon1.tech/knowledge/company/monitoring/) explains it.
+neon1.tech monitors its public pages for security and to see how they're used, as the [privacy policy](https://neon1.tech/1NEON/privacy) says. A notice on your first visit says so, and **cookies: manage** at the foot of a page turns it off. In the EU, the EEA, the UK, Switzerland, and countries that can't be told, it stays off unless you allow it. In California, or where the region can't be told, session recordings and finer detail wait until you press **OK**. A Global Privacy Control or Do Not Track signal from your browser doesn't change this. [How neon1 monitors and records activity](https://neon1.tech/knowledge/company/monitoring/) explains it.
 
 | Saved item, on monitored pages | What it's for | How long it lasts |
 |---|---|---|
 | `neon1.visitor` (local storage) | A random ID so website monitoring recognizes a return visit | Until you turn monitoring off or clear it |
 | `neon1.visit` and `neon1.visit.seq` (session storage) | A random ID for one visit, and the order of its recording | Until the tab closes |
 | `neon1.privacy` and `neon1.privacy.seen` (local storage) | Your choice about monitoring, and when you closed the notice. The notice shows again after 6 months | Until you clear it |
+| `neon1.privacy.ok` (local storage) | That you pressed OK or Allow | Until you turn monitoring off or clear it |
 | `neon1.privacy.skip` (local storage) | The parts of monitoring you turned off | Until you change it or clear it |
 | `neon1_privacy` (cookie) | The same choices, so your browser doesn't drop them after a week away | 400 days after your last visit, or until you clear it |
 
