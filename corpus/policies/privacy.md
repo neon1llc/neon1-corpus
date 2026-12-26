@@ -370,7 +370,7 @@ Every change is tried on a private test copy (dev.neon1.tech) only I can reach, 
 
 View and update your profile anytime. You can ask me to give you a copy of your information or your organization's, correct or delete it, or stop non-essential emails and texts. Your organization's administrator controls access to its workspace, and I may involve them for project content. I respond within 30 days. Laws such as the GDPR or state privacy laws may give you more rights, and you can complain to your data protection authority.
 
-## How long I keep it
+### How long I keep it
 
 | For | See |
 |---|---|
