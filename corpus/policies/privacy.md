@@ -6,7 +6,7 @@ type: policy
 status: adopted
 updated: 2026-12-26
 created: 2026-11-06
-edition: "7.23"
+edition: "7.24"
 consumers: [site, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/1NEON/privacy"
@@ -61,29 +61,26 @@ Closing the notice isn't agreement. neon1 doesn't change what it monitors for a 
 
 ### Logs, abuse, and forms
 
-- Security logs come from the servers that deliver neon1.tech and 1NEON (Amazon CloudFront), whatever you choose. Cookies, the requested address's query string, and the page you came from are left out.
-- Website records are stored in my AWS account in the United States. Daily totals that name no address or visitor are kept indefinitely. Only I see the logs.
-- If requests look like an attack, I may keep their times, addresses, and requests up to a year and report them to the network they came from.
+- Security logs come from the servers that deliver neon1.tech and 1NEON (Amazon CloudFront), whatever you choose, and leave out cookies, query strings, and the page you came from. Only I see them.
+- Website records are in my AWS account in the United States. Daily totals that name no address or visitor are kept indefinitely.
+- If requests look like an attack, I may keep their times, addresses, and requests up to a year and report them to their network.
 - To protect the site, I may look up an IP address with services such as IPinfo, ARIN, and AbuseIPDB, which then receive it.
-- I may work out which organization a visit's network belongs to from the network's number and name, never your IP address, using public registries such as Wikidata and GLEIF. A home, mobile, VPN, or hosting network leads only to its provider, never to a person.
-- Forms and sign-up may ask you to complete a short puzzle or enter an emailed code. Your browser may send counts of key presses, pointer moves, and touches, and whether it's automated; they're checked, not stored, and not sent with monitoring off.
-- Addresses and networks are kept as one-way codes, except where I block one, log that, or receive your review request. Security records are used only for security. If you were refused by mistake, email [security@neon1.tech](mailto:security@neon1.tech).
-- Your browser also saves the rain display preferences you pick, on your device only.
+- I may name the organization behind a visit's network from public registries such as Wikidata and GLEIF, using the network's number and name, never your IP address. A home, mobile, VPN, or hosting network leads only to its provider, never to a person.
+- A form may ask for a short puzzle or an emailed code. Counts of key presses, pointer moves, and touches, and whether your browser is automated, are checked, not stored, and not sent with monitoring off.
+- Security records are used only for security, and keep addresses and networks as one-way codes unless I block one, log that, or get your review request. Refused by mistake? Email [security@neon1.tech](mailto:security@neon1.tech).
+- Rain display preferences stay on your device.
 
-| Security record | Kept |
+| Security record (deletion can lag a few days) | Kept |
 |---|---|
-| Flood counter: a one-way code of your IP address and the date, whatever you turn off | About seven days |
-| Contact, bug report, and feedback form counters | A day after the first count |
-| Emailed security codes and one-time checks | About 10 minutes |
-| When a code was last sent to an address | A day |
+| Emailed codes and one-time checks | About 10 minutes |
+| Form counters, and when a code was last sent | A day |
 | Abuse counters for an address or network | One to two days |
-| A flag on a network, or a passed security check | 24 hours |
-| A confirmed browser, so you aren't asked again | 90 days |
-| An automatic block | 30 days |
-| A block neon1 sets, which keeps the address itself | 180 days |
+| A network flag or passed security check | 24 hours |
+| Flood counter (a one-way code of IP and date, whatever you turn off) | About seven days |
+| Automatic block | 30 days |
+| Confirmed browser, so you aren't asked again | 90 days |
+| A block neon1 sets, with the address | 180 days |
 | Block logs and review requests | One year |
-
-Deletion can lag by a few days.
 
 ### The contact form and email
 
@@ -104,63 +101,43 @@ Deletion can lag by a few days.
 
 ### The 1NEON portal
 
-For people invited by me or their organization's administrator, and anyone who makes a [free account](#free-accounts). Please don't put passwords, keys, or other secrets in it.
+For people I or an organization's admin invite, and [free accounts](#free-accounts). Don't put passwords, keys, or other secrets in it.
 
 | What it holds | Includes |
 |---|---|
-| **Account** | Email address; optionally name, job title, phone, photo, and LinkedIn, business LinkedIn page, or website links, which people in your organizations can see |
-| **Organization** | Name, and if added, location, website or public page (Google, Yelp), and LinkedIn page, so I see who I'm working with |
-| **Sign-in** | Sign-in methods (emailed code or passkey, optional authenticator app; no password) and security events: times, IP address, browser, and changes to methods. Amazon Cognito handles passkeys and email codes |
-| **Your browsers** | Name, rough location, first and last use, and a random ID, to warn you about a new one and let you sign it out. For security only, never linked to website monitoring |
-| **Authenticator key** | The app's secret, encrypted, to check your codes. Only the server reads it, you see it once, and removing the app deletes it |
-| **Project content** | Requirements, decisions, tasks, metrics, comments, and files. Every upload is scanned for malware (Amazon GuardDuty) before anyone can download it; a failed file is blocked |
-| **Signatures** | For the service agreement (with case-study and naming choices and later changes), option approvals, and handovers (with your words and whether I may quote them): name, email, time, IP address, browser, and a fingerprint of what you signed |
-| **Invoices and payments** | See [below](#invoices-and-payments) |
-| **Activity** | Who changed what and when (including handovers, reviews, disputes, reminders, pauses, and endings), and who opened a project, item, invoice, file, or the service agreement. Administrators see it in **Download everything** |
-| **Chat** | See [below](#chat-emails-and-texts) |
+| **Account** | Email; optionally name, job title, phone, photo, and LinkedIn or website links, which people in your organizations see |
+| **Organization** | Name; optionally location, website or public page (Google, Yelp), and LinkedIn page, so I know who I'm working with |
+| **Sign-in** | Emailed code or passkey (Amazon Cognito), optional authenticator app, no password, and security events: times, IP address, browser, method changes. The authenticator secret is encrypted, shown once, and deleted with the app |
+| **Your browsers** | Name, rough location, first and last use, random ID: to warn of a new one and sign it out, never linked to website monitoring |
+| **Project content** | Requirements, decisions, tasks, metrics, comments, files. Uploads are malware-scanned (Amazon GuardDuty) before download, and a failed file is blocked |
+| **Signatures** | Agreement (with case-study and naming choices and later changes), option approvals, handovers (with your words and whether I may quote them): name, email, time, IP address, browser, fingerprint of what you signed |
+| **Activity** | Who changed or opened what, and when, including handovers, reviews, disputes, reminders, pauses, and endings. Admins get it in **Download everything** |
 
-If you report a sign-in with **This wasn't me**, your organization's admins and I are told.
+**This wasn't me** on a sign-in tells your admins and me.
 
 ### Invoices and payments
 
-- Invoices name your organization and the person billed.
-- Admins can add a PO number, accounts-payable email, and tax ID. New invoices carry the PO number and that email, which also gets a copy of each invoice and voiding, and word when a charge is scheduled or fails. If it belongs to someone in your organization, they get their usual notices instead.
-- Only your organization's admins and I see the tax ID.
-- Online, you enter card or bank details on Stripe's page; I never see or store them. Stripe gets the amount, invoice number, a short description naming your organization and project, and your email, and tells the portal whether it succeeded.
-- An admin can save a card or US bank account with Stripe for automatic charges. 1NEON keeps brand or bank, last four digits, expiry, who saved it, and the authorization, kept like a signature.
+- Invoices name your organization and the person billed. Admins can add a PO number, accounts-payable email (which gets copies and payment notices), and tax ID (seen only by admins and me).
+- You pay on Stripe's page; I never see or store card or bank details. Stripe gets the amount, invoice number, a description naming your organization and project, and your email, and reports whether it succeeded.
+- For automatic charges, an admin saves a method with Stripe. 1NEON keeps brand or bank, last four digits, expiry, who saved it, and the authorization, kept like a signature.
 - Checks and transfers are recorded by hand.
 
 ### Chat, emails, and texts
 
-**Chat with neon1**
-
-- Everyone in your organization reads ordinary messages. A private message is read only by its author and me, though not encrypted end to end. I can read every message in your organization's chat.
-- Edits keep up to 20 earlier versions.
-- Messages are project records, kept and deleted like them.
-- Limits count messages per person and per network address (as a one-way code). I may flag, mute, or ban; repeated refused messages mute someone for a day.
-- Unsent drafts stay in your browser.
-- A reply to a message notice by email joins the conversation; the email is kept briefly to be checked, then deleted.
-
-**Emails:** the portal sends what you need (invitations, codes, security notices, invoices) and notices about changes you choose, each of which you can turn off in your profile.
-
-**Texts**, if you add a number and agree:
-
-- A 6-digit code confirms the number (only a one-way code of it is stored; it expires in 10 minutes). A new number must be confirmed before texts resume.
-- Texts say what happened, your organization, project, who did it, sometimes an item's title, and a link that needs sign-in. Never amounts, message text, or files.
-- Up to 10 a day, varying with your projects. Message and data rates may apply.
-- Reply STOP to opt out (recorded; turning back on needs a new code) or HELP for help, or turn them off in your profile.
-- Your number and consent are used only to send these, manage opt-outs, and prevent misuse. They're never sold or shared for others' marketing.
+- **Chat.** Your organization reads ordinary messages; a private one only its author and me, not encrypted end to end. I can read all of them. Edits keep up to 20 versions. Messages are project records, kept and deleted like them.
+- **Chat limits.** Counted per person and network address (one-way code). I may flag, mute, or ban; repeated refusals mute for a day. Drafts stay in your browser. A reply by email joins the conversation.
+- **Email.** What you need (invitations, codes, security notices, invoices) and change notices you can turn off.
+- **Texts**, only if you add a number and agree: up to 10 a day with organization, project, who, what happened, sometimes an item's title, and a sign-in link. Never amounts, message text, or files. A 6-digit code (stored only as a one-way code, expiring in 10 minutes) confirms each number. Rates may apply. Reply HELP for help or STOP to opt out, which is recorded and needs a new code to undo, or turn them off in your profile. Your number and consent are used only to send these, manage opt-outs, and prevent misuse, and are never sold or shared for others' marketing.
 
 ### Neo inside 1NEON
 
-Where your organization has it, Neo's Project tab answers from your organization's own work.
+Where turned on, Neo's Project tab answers from your organization's work.
 
-- It sends your question, recent turns, and the best-matching parts of your projects, items, pages, and 1NEON's guide and FAQ to a model (Qwen3 Next 80B) Amazon runs in Bedrock in the United States.
-- To find them, an Amazon embedding model turns your text into lists of numbers, kept by organization up to 120 days and deleted with your data. The public guide and FAQ are numbered once for everyone.
-- It doesn't read files, comments, chat, proposals, or invoices, sends nothing about other organizations, and can't change anything.
-- The portal doesn't store your questions or its answers; logs hold counts, timing, and cost. Bedrock logging is off, and Amazon says Bedrock doesn't use prompts or answers to train models.
-
-**AI credit:** bright's AI tools and Neo draw on one balance on your neon1 account. It records each use (when, tool, tokens, cost) and payment, never the text. You add credit on Stripe's page.
+- Your question, recent turns, and matching parts of your projects, items, pages, and 1NEON's guide and FAQ go to a model (Qwen3 Next 80B) in Amazon Bedrock in the United States.
+- An Amazon model turns text into numbers to find matches, kept per organization up to 120 days and deleted with your data.
+- It reads no files, comments, chat, proposals, or invoices, sees no other organization, and changes nothing.
+- Questions and answers aren't stored; logs hold counts, timing, and cost. Bedrock logging is off, and Amazon says it doesn't train on them.
+- **AI credit:** each use of Neo or bright's AI tools (time, tool, tokens, cost) and each payment on Stripe's page are recorded, never the text.
 
 ### Free accounts
 
@@ -168,12 +145,12 @@ Make one from neon1.tech to describe your projects' needs before we work togethe
 
 | At sign-up | What happens |
 |---|---|
-| **You type** | Email, name, who you are, organization name (not asked of individuals; optional with your own description), and acceptance of the terms (with edition date). Optional: website or public page, where you're based, and how you found neon1 |
-| **Checks** | Your email domain is looked up in public DNS and, with the address, checked against neon1's blocked list and public lists of temporary and malicious domains; your mailbox is never contacted. A link is checked for form only, never visited. A US city is matched against GeoNames for spelling, else kept as typed. Results aren't stored |
-| **Refused addresses** | neon1 keeps each blocked address with when, why, and who. Review requests (the form or security@neon1.tech) keep your name, email, and additions for one year. bright accounts and invitations are checked the same way |
-| **Bot check** | Cloudflare Turnstile, on the sign-up form only, gets your IP address and browser details to tell people from scripts, under its [Privacy Addendum](https://www.cloudflare.com/turnstile-privacy-policy/) |
-| **IP fingerprint** | A one-way code limits sign-ups from one place and stays with your sign-up record; the address isn't stored |
-| **What you add** | Projects, needs, comments, files, and any assessment or call you request, which reaches me by email |
+| **You type** | Email, name, who you are, organization (optional for individuals), acceptance of the terms (with edition date). Optional: website, location, how you found neon1 |
+| **Checks** | Your email domain is looked up in public DNS and, with the address, checked against neon1's blocked list and public lists of temporary and malicious domains; your mailbox is never contacted. Links are checked for form only, never visited; a US city is matched against GeoNames. Results aren't stored |
+| **Refused addresses** | Kept with when, why, and who. Review requests keep your name, email, and additions a year. bright and invitations are checked the same way |
+| **Bot check** | Cloudflare Turnstile, on the sign-up form only, gets your IP address and browser details to tell people from scripts ([Privacy Addendum](https://www.cloudflare.com/turnstile-privacy-policy/)) |
+| **IP fingerprint** | A one-way code, kept with your sign-up, limits sign-ups; the address isn't stored |
+| **What you add** | Projects, needs, comments, files, and assessment or call requests, which reach me by email |
 
 Only you, people you add, and I see a free account. I use it to understand your needs, advise, suggest options, and offer to talk. No mailing list. You get sign-in codes and, if nothing changes, check-ins and a final notice.
 
@@ -197,7 +174,7 @@ The portal and standard services aren't designed for health records, payment car
 - To stay secure: detecting misuse, investigating problems, keeping an audit trail.
 - To meet legal, tax, and accounting obligations.
 
-No marketing or advertising, except anonymized case studies a client has allowed. No identifiable or confidential client information goes public without separate permission. No AI training, and no automated decisions that affect you.
+No marketing or advertising (except anonymized case studies you've allowed), no identifiable or confidential client information made public without separate permission, no AI training, and no automated decisions that affect you.
 
 ### How long 1NEON data is kept
 
@@ -236,18 +213,15 @@ bright (neon1.tech/bright) is neon1's place to learn and be tutored. It's in dev
 
 ## Talking to Neo
 
-### Neo, the assistant on the website
+Neo, the website's assistant, answers from neon1's public pages with a model (Qwen3 Next 80B) in Amazon Bedrock, US East (N. Virginia). Don't type anything sensitive.
 
-Neo answers from neon1's public pages, using a model (Qwen3 Next 80B) Amazon runs in Bedrock in US East (N. Virginia). Please don't type anything sensitive into it.
-
-- It doesn't store the text of questions or answers. Logs hold timing, length, and errors, for 14 days.
-- Bedrock's own logging is off in my AWS account.
-- A one-way fingerprint spots repeated questions (kept ten minutes). Question limits use a one-way code, not your IP address.
-- Amazon says Bedrock doesn't train on prompts or answers, and may keep them for abuse detection depending on model and settings ([Amazon's documentation](https://docs.aws.amazon.com/bedrock/latest/userguide/data-retention.html)).
+- Questions and answers aren't stored. Logs hold timing, length, and errors for 14 days, and Bedrock logging is off.
+- A one-way fingerprint spots repeats (kept ten minutes), and question limits use a one-way code, not your IP address.
+- Amazon says Bedrock doesn't train on them, and may keep them for abuse detection depending on model and settings ([Amazon's documentation](https://docs.aws.amazon.com/bedrock/latest/userguide/data-retention.html)).
 
 ## Who else handles it
 
-A few providers, all based in the United States, each only for the purpose listed:
+All in the United States, each only for the purpose listed. I disclose only to them, when the law requires, or to protect people's rights and safety, and I'll list a new one before it receives anything.
 
 | Provider | Does | Receives |
 |---|---|---|
@@ -258,8 +232,6 @@ A few providers, all based in the United States, each only for the purpose liste
 | Calendly | Website call booking | What you enter |
 | Cloudflare (Turnstile) | Bot check on 1NEON sign-up | IP address and browser details on that form |
 | LiveKit | Live audio and video in bright, nothing recorded | Audio, video, shared screens, display names |
-
-I disclose information only to these, when the law requires it, or to protect the rights and safety of people using neon1. I'll list a new provider here before it receives anything.
 
 ### Where it's stored and how it's protected
 
@@ -272,7 +244,7 @@ I take reasonable measures, but no system can guarantee absolute security.
 
 ### Tests use made-up data
 
-Every change is tried on a private test copy (dev.neon1.tech) only I can reach, with fictional data, never real client information. Its mail goes only to neon1. The same applies on my computer. The public [demo](https://neon1.tech/1NEON/demo) and [walkthrough](https://neon1.tech/1NEON/live) use fictional data and run in your browser.
+Changes are tried on a private copy (dev.neon1.tech) only I can reach, and on my computer with fictional data, never real client information, with mail only to neon1. The public [demo](https://neon1.tech/1NEON/demo) and [walkthrough](https://neon1.tech/1NEON/live) use fictional data in your browser.
 
 ## Your choices and rights
 
