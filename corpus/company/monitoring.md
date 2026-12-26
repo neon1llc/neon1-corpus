@@ -36,7 +36,7 @@ To prevent abuse, neon1 keeps a one-way code made from your IP address for about
 
 ## What a recording leaves out
 
-Recording stops for the rest of the visit in that tab when you start typing or searching. Form fields and menu choices are masked, editable areas are left out, and page addresses are recorded without anything after a "?". Boxes you tick can show, in recordings and in the record of clicks. Neo's panel is left out. Knowledge Center forms are left out of recordings, but page views and clicks there are still recorded.
+What you type is never part of a recording. Recording stops for the rest of the visit in that tab when you start typing or searching. Form fields and menu choices are masked, editable areas are left out, and page addresses are recorded without anything after a "?". Boxes you tick can show, in recordings and in the record of clicks. Neo's panel is left out. Knowledge Center forms are left out of recordings, but page views and clicks there are still recorded.
 
 ## Where it goes and who sees it
 
