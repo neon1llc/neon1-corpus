@@ -37,7 +37,7 @@ There are no accounts on neon1.tech. neon1 monitors its public pages to protect 
 |---|---|
 | **Device and browser** | Browser, operating system, language, time zone, screen and window size, and similar details, plus a random return ID in your browser |
 | **Connection** | IP address, network, connection details, and approximate location (country, region, city) worked out from them |
-| **Visits** | Pages viewed and how you reached them, clicks, scrolling, time on a page, loading speed, errors, pointer moves and rests, repeated or unanswered clicks, time away from the tab, idle time, form fields used, for how long, and whether filled in, that a form was sent, that you copied or pasted, and how much you copied |
+| **Visits** | Pages viewed and how you reached them, clicks, scrolling, time on a page, loading speed, errors, pointer moves and rests, repeated or unanswered clicks, time away from the tab, idle time, form fields used, for how long, and whether filled in (not what you enter), that a form was sent, that you copied or pasted (not the words), and how much you copied |
 | **Session recordings** | A replay of pages as you see and use them, to find what's confusing, improve the site, and spot abuse |
 
 It never records passwords, sign-in codes, payment details, or what you type or paste. Recordings mask typing and leave out Neo's panel and Knowledge Center forms.
