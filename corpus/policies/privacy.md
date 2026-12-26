@@ -6,7 +6,7 @@ type: policy
 status: adopted
 updated: 2026-12-25
 created: 2026-11-06
-edition: "6.13"
+edition: "7.0"
 consumers: [site, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/1NEON/privacy"
@@ -16,15 +16,28 @@ related: [policy-cookies, policy-ai-use, policy-terms, policy-service-agreement,
 
 # Privacy and data policy
 
-This edition says that a turned-off, suspended, or held free account is kept longer and gets a new notice, and that drafts aren't shown or included until they're shared. The one before it described how some email addresses are refused at sign-up, and how to ask for a review. It also described visit counting on neon1.tech, which isn't on yet and will be on unless you turn it off, and saved cards and bank accounts for automatic charges. And it said a parent, not the teen, allows AI drafts about a learner aged 13 to 17, and describes sign-in cards, PINs, and parent codes. An earlier one named the billing details an organization can give for its invoices. An earlier edition described the report and feedback forms, replying to 1NEON by email, my list of inquiries, and the record of who opened what, and how long each is kept. An earlier edition said how a child who turns 13 gets their own bright account, and who downloads and deletes a teen's data, that a parent can invite the other parent, and how a parent leaves. Another named saved cards and bank accounts, and the provider that carries bright's live sessions. Another added [bright](#bright), neon1's place to learn and be tutored: who can use it, how children's and teens' information is handled, who sees what, when consent withdrawn means erasure, and how long an inactive account is kept. Another added that neon1.tech counts visits to its public pages unless you turn it off, that texts say what happened and where, and that a deletion or reset is archived for up to 30 days first.
-
 neon1 LLC ("neon1", "I", "me") runs the website neon1.tech, Neo (the assistant on the website), and the 1NEON client portal at neon1.tech/1NEON, and does technology work for clients. This policy covers all of them. The [cookie and browser storage notice](https://neon1.tech/1NEON/cookies) is part of it. [How neon1 is built](https://neon1.tech/knowledge/company/architecture/) describes the systems.
+
+Turn website monitoring on or off in your [privacy settings](https://neon1.tech/#privacy-settings).
 
 ## What I collect, and why
 
 ### The website
 
-neon1.tech has no accounts. It doesn't count visits yet. Once it does, it will count visits to public pages unless you turn that off or your browser sends Global Privacy Control, as the [cookie and browser storage notice](https://neon1.tech/1NEON/cookies) describes. The servers that deliver it (Amazon CloudFront) handle your IP address and browser details to send you the pages, and Amazon may keep them briefly for security and operations. I don't turn on access logs for the website. Your browser saves the rain display settings you pick, on your device only.
+There are no accounts on neon1.tech. To protect users, keep its systems secure, improve your experience, and see who visits and what they do there, neon1 monitors its public pages. It records:
+
+- **Your device and browser:** the browser and operating system, language, time zone, screen and window size, and similar details, with a random ID saved in your browser so a return visit is recognized.
+- **Your connection:** your IP address, network, connection details, and approximate location (country, region, and city) worked out from them.
+- **What you do:** the pages you view and how you reached them, clicks, scrolling, time on a page, loading speed and errors, that a form was sent, and how much text you copy.
+- **Session recordings:** a replay of the pages as you see and use them. What you type is masked, Neo's panel is left out, and forms in the Knowledge Center aren't recorded.
+
+It never records passwords, sign-in codes, payment details, or what you type, and it doesn't run inside 1NEON, its demo, or its walkthrough.
+
+Monitoring is on unless you turn it off. Under **cookies: manage** at the foot of a page you can turn off all of it, or just session recordings, device and location details, or recognizing return visits. In the EU, the EEA, the UK, and Switzerland it stays off unless you allow it. neon1 doesn't change what it monitors when your browser sends a Global Privacy Control or Do Not Track signal; use **cookies: manage** instead.
+
+Whatever you choose, the servers that deliver neon1.tech and 1NEON (Amazon CloudFront) keep an access log of each request for security: your IP address, browser, country and network, the page or file asked for, the page you came from, and the response. Query strings and cookies are left out.
+
+Monitoring records are kept 90 days, session recordings 30 days, and access logs 90 days, in my AWS account in the United States. Only I see them. I don't sell them or use them for advertising. Your browser also saves the rain display settings you pick, on your device only.
 
 ### The contact form and email
 
@@ -185,6 +198,9 @@ Clients' projects and files are never deleted on a schedule, and I never sell, r
 |---|---|
 | Projects, items, comments, uploaded files, and projects moved to the trash | Until your organization asks me to delete them, including after our work ends. Trashed projects are hidden from everyone but kept |
 | Files you delete | Removed right away, and earlier copies of deleted or replaced files are erased after 90 days |
+| Website monitoring records | 90 days |
+| Session recordings from the website | 30 days |
+| Website and portal access logs | 90 days |
 | Database backups | 35 days |
 | Signatures, issued invoices, and payments | Write-protected for seven years from the day they're made, as my business practice, subject to applicable obligations and legal holds. Only an administrator with a special permission can shorten that |
 | Audit records of sign-ins and changes | Up to 3 years, then deleted. Removed sooner when the account or organization is deleted |
@@ -247,7 +263,7 @@ Your organization's administrator controls who can access its workspace. If a re
 
 ## Cookies and browser storage
 
-The website sets one cookie that remembers the look you pick. Once it counts visits, it will set one more for that, unless you turn counting off. The portal uses only the cookies it needs to sign you in, so it shows no consent banner. The [cookie and browser storage notice](https://neon1.tech/1NEON/cookies) lists each one and how long it lasts. Any other optional cookie or storage will ask for your consent first.
+The website's monitoring saves a few items in your browser, and you can turn it off (above); one cookie remembers the look you pick. The portal uses only the cookies it needs to sign you in. The [cookie and browser storage notice](https://neon1.tech/1NEON/cookies) lists each one and how long it lasts.
 
 ## Children
 
@@ -255,7 +271,9 @@ neon1's services are for adults and businesses, except [bright](#bright), which 
 
 ## Changes
 
-When I change this policy, I update the date and say what changed at the top. If a change matters, such as a new use of your information or a new provider, I'll tell portal users by email before it takes effect.
+This edition replaces visit counting with monitoring of the public website (device, connection, approximate location, actions, and session recordings), with a way to turn it off, and security access logs.
+
+When I change this policy, I update the date and say what changed here. If a change matters, such as a new use of your information or a new provider, I'll tell portal users by email before it takes effect.
 
 ## Contact
 
