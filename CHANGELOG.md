@@ -10,6 +10,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- Writing standard (2.8): summary boxes on long pages, grouped sections, phone tables, and diagrams. `node tools/lint.mjs` notes pages that are hard to scan, without failing.
 - Privacy, the Cookie notice, and the monitoring page: "essential" and "optional" groups, with independent switches named visits, activity, sources, and returns.
 - Versioning (1.11): a minor release is only for something a client or visitor can newly do.
 - 1NEON FAQ, People and account, and Privacy: the emails about a scheduled or failed charge and money sent back.

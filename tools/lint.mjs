@@ -10,6 +10,7 @@ import { join, dirname, resolve } from "node:path"
 import { root, load, SECTIONS } from "./corpus.mjs"
 import { sections, safeHref } from "./markdown.mjs"
 import { checkText, checkRequired } from "./facts.mjs"
+import { shape } from "./shape.mjs"
 
 
 
@@ -185,4 +186,8 @@ if (errors.length) {
   console.error(`\n${errors.length} problem(s) in ${docs.length} document(s).`)
   process.exit(1)
 }
+// Scannability notes never fail the run
+const hard = docs.flatMap((doc) => shape(doc).map((note) => `corpus/${doc.path}: ${note}`))
+if (hard.length) console.warn(`${hard.join("\n")}\n${hard.length} readability note(s), not failures.\n`)
+
 console.log(`${docs.length} document(s) look good.`)
