@@ -38,6 +38,10 @@ Whatever you choose, the servers that deliver neon1.tech and 1NEON (Amazon Cloud
 
 Monitoring records are kept 90 days, session recordings 30 days, and access logs 90 days, in my AWS account in the United States. Daily totals that name no address or visitor are kept longer. If requests look like an attack, I may keep that incident's times, addresses, and requests for up to a year, and report them to the network they came from. Only I see them. I don't sell them or use them for advertising. To protect the site, I may look up an IP address with public network and security services, such as IPinfo, ARIN, and AbuseIPDB, which then receive that address. I may also work out which organization a visit's network belongs to, checking the network's number and name, never your IP address, against public registries such as Wikidata and GLEIF. A home, mobile, VPN, or hosting network leads only to its provider, never to a person. To stop floods, a one-way code made from your IP address and the date is kept for about seven days, whatever you turn off. Your browser also saves the rain display settings you pick, on your device only.
 
+### Verify device
+
+If you choose **Verify device** in the privacy settings, I email you a code, then mark that browser's visits with the device name you give it. I keep the name and date for up to 400 days, until you choose **Turn off**.
+
 ### The contact form and email
 
 When you send the contact form, your name, email address, organization, message, and, if you pick one, how you found neon1 (in your own words if you choose "Somewhere else") are emailed to my inbox (hello@neon1.tech) through Amazon's email service, with your address set as the one I reply to. The form doesn't save your message anywhere else. To stop floods, it counts messages per sender with a one-way code made from the IP address, not the address itself. Before sending, the form checks your email address the same way sign-up does (below).
