@@ -94,6 +94,10 @@ Open [your privacy settings](https://neon1.tech/#privacy-settings), also linked 
 
 Turning something off stops new records. Earlier ones expire on the schedule above. Security logs and the flood counter stay on. Your choices are saved for up to 400 days. neon1 doesn't change them for a Global Privacy Control or Do Not Track signal.
 
+## Verify device
+
+In your privacy settings you can mark a browser as yours. neon1 emails you a 6-digit code, which works for 10 minutes. Once you enter it, that browser's visits are marked with the device name you chose, and neon1 keeps the name and the date for up to 400 days. **Turn off** deletes them, and past visits can no longer be matched to the device.
+
 ## Organizations and people
 
 A business's own network can show which organization a visit came from. A home, mobile, VPN, or hosting network leads only to its provider. Neither leads to a person.
