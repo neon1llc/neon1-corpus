@@ -6,7 +6,7 @@ type: policy
 status: adopted
 updated: 2026-12-26
 created: 2026-11-06
-edition: "7.19"
+edition: "7.20"
 consumers: [site, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/1NEON/privacy"
@@ -31,16 +31,23 @@ This policy covers neon1 LLC ("neon1", "I", "me"): neon1.tech, Neo (the website'
 
 There are no accounts on neon1.tech. neon1 monitors its public pages to protect users, keep its systems secure, improve your experience, and see who visits and what they do. These are the items in your [privacy choices](https://neon1.tech/#privacy-settings), also under **preferences** at the foot of a page (**cookies: manage** on a few pages).
 
+**Essential** (always on)
+
 | Item | What it covers | Kept |
 |---|---|---|
-| **security** (always on) | Logs of each request: IP address, browser, country, network, the page or file, the page you came from, and the response | 90 days |
-| **privacy** (always on) | Your privacy choices | Until you clear them |
-| **sessions** (always on) | Staying signed in to 1NEON | Up to 30 days |
-| **preferences** (always on) | Your display settings | Until you clear them |
-| **visits** (you can turn off) | Pages viewed and how you reached them, clicks, scrolling, time on a page, loading speed, errors, pointer moves and rests, repeated or unanswered clicks, time away from the tab, idle time, form fields used, for how long, and whether filled in (not what you enter), that a form was sent, that you copied or pasted (not the words), and how much you copied | 90 days |
-| **activity** (you can turn off) | Session recordings: a replay of pages as you see and use them, to find what's confusing, improve the site, and spot abuse | 30 days |
-| **sources** (you can turn off) | The site or campaign you came from, device and browser (operating system, language, time zone, screen and window size, and similar details), IP address, network, connection details, and approximate location (country, region, city) | 90 days |
-| **returns** (you can turn off) | A random ID in your browser, so a return visit is recognized | 90 days after your last visit |
+| **security** | Logs of each request: IP address, browser, country, network, the page or file, the page you came from, and the response. A passed human check is also remembered 90 days, and a browser you've signed in to 1NEON on 180 days, to warn you of new ones | 90 days, or up to a year after an attack |
+| **privacy** | Your privacy choices | Until you clear them |
+| **sessions** | Staying signed in to 1NEON | Up to 30 days |
+| **preferences** | Your display settings | Until you clear them |
+
+**Optional** (you can turn each off)
+
+| Item | What it covers | Kept |
+|---|---|---|
+| **visits** | Pages viewed and how you reached them, clicks, scrolling, time on a page, loading speed, errors, pointer moves and rests, repeated or unanswered clicks, time away from the tab, idle time, form fields used, for how long, and whether filled in (not what you enter), that a form was sent, that you copied or pasted (not the words), and how much you copied | 90 days |
+| **activity** | Session recordings: a replay of pages as you see and use them, to find what's confusing, improve the site, and spot abuse | 30 days |
+| **sources** | The site or campaign you came from, device and browser (operating system, language, time zone, screen and window size, and similar details), IP address, network, connection details, and approximate location (country, region, city) | 90 days |
+| **returns** | A random ID in your browser, so a return visit is recognized | 90 days after your last visit |
 
 - The four switches work on their own. With visits off and activity on, a visit is recorded but not counted, and the recording still shows pages and clicks.
 - With visits and activity both off, the page sends nothing about your visit.
