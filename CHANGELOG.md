@@ -137,6 +137,12 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 - Search descriptions run 50 to 160 characters, and the tax preparers post has a shorter title.
 - A diagram that scrolls sideways can be reached and scrolled from the keyboard.
 
+## v0.54.3 - 2026-12-26
+
+### Changed
+- Privacy (edition 4.0) and cookie notice (edition 2.0): neon1 monitors its public website and keeps access logs; what's recorded, how long it's kept, how to turn all or parts of it off, and the cookie that keeps your choices.
+- How neon1 is built, how it works, and outreach: match the new privacy policy.
+
 ## v0.54.2 - 2026-12-25
 
 ### Fixed

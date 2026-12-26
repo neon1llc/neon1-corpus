@@ -49,7 +49,7 @@ flowchart TB
   classDef external fill:#f1f3f5,stroke:#7b8794,color:#1f2933
 ```
 
-- **Website.** Plain HTML, CSS, and JavaScript, with no framework and no tracking. Its security policy blocks every outside file.
+- **Website.** Plain HTML, CSS, and JavaScript, with no framework and no outside trackers. Its security policy blocks every outside file.
 - **1NEON.** A single-page app with its own API. Sign-in is an emailed code or a passkey through Cognito, with no passwords. Files go from the browser to a private bucket and are scanned for malware. Invoices are paid on Stripe's checkout page, so card and bank details never reach neon1.
 - **Neo.** A function that answers from neon1's public documents with a model on Amazon Bedrock. Per-visitor limits keep it fair and cheap.
 - **Watching it.** Alarms and monthly budgets email Pradeep when something fails or costs more than expected.
@@ -288,7 +288,7 @@ flowchart LR
 
 | Part | What it keeps | How long |
 |---|---|---|
-| **Website** | No accounts or ad trackers. One cookie keeps the look you pick. Contact form messages are emailed to hello@neon1.tech, not stored. Form limits count senders by a one-way code of their address. | CloudFront handles IP addresses and browser details to deliver pages, and AWS may keep them briefly. Form counters expire a day after the first count. |
+| **Website** | No accounts, cookies, or outside trackers. neon1's own monitoring records visits to public pages, and you can turn it off. Contact form messages are emailed to hello@neon1.tech, not stored. Form limits count senders by a one-way code of their address. | Monitoring records and access logs 90 days, session recordings 30 days. Form counters expire a day after the first count. |
 | **Bug reports** | The report is emailed to neon1. Screenshots are kept, private, in the documents bucket. | Screenshots 90 days. |
 | **Neo** | No question or answer text. A one-way fingerprint of each question to spot repeats, and visitor counts by one-way code. Logs hold timing, length, and errors. Bedrock logging is off. | Fingerprints ten minutes. Logs two weeks. |
 | **1NEON projects** | Accounts, projects, decisions, comments, and activity in DynamoDB, and files in the documents bucket, each organization kept separate. | Deleted when an organization asks, after an archive of up to 30 days. Signed and billed records stay seven years. Database backups roll off after 35 days, earlier file copies after 90. |
