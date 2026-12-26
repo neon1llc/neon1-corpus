@@ -10,6 +10,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- 1NEON FAQ and People and account: someone with a passkey uses it for approvals, signatures, and payment changes.
 - Privacy and the 1NEON FAQ: what waits after "This wasn't me", and who is told.
 - Privacy, the Cookie notice, and the 1NEON FAQ: your list of signed-in browsers, new-browser emails, and how long they're kept.
 - Privacy (7.7), the Cookie notice (4.2), and How neon1 monitors and records activity: recordings and finer detail wait for OK in California, and what a referring page address can hold.
