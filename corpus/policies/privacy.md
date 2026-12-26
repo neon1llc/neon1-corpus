@@ -72,6 +72,7 @@ The portal is available to people invited by me or by an administrator of their 
 - **Account details:** your email address, and optionally your name, job title, phone number, profile photo, and links to your LinkedIn profile, your business's LinkedIn page, or your website. People in the organizations you belong to can see those links.
 - **Organization details:** your organization's name, and, if you add them, where it's based, a link to its website or a public page (Google, Yelp), and its LinkedIn page. I use these to see who I'm working with.
 - **Sign-in data:** your sign-in methods (an emailed code or a passkey, with an authenticator app as an optional second step; there's no password) and security events, such as sign-in times, the IP address and browser used, and when a sign-in method was added or removed. Passkeys and email codes are handled by Amazon Cognito.
+- **Your browsers:** when you sign in, I keep a list of your browsers (name, rough location, first and last use) to warn you about a new one and let you sign it out. A random ID in your browser identifies it. This is for security only, never linked to website monitoring.
 - **Authenticator app key:** if you set up an authenticator app, the portal creates the app's secret key and keeps it, encrypted, so it can check your 6-digit codes. Only the portal's server reads it, you see it once during setup, and it's deleted when you remove the app. 
 - **Project content:** what you and your colleagues add, such as requirements, decisions, tasks, metrics, comments, and files. Every uploaded file is scanned for malware (Amazon GuardDuty) before anyone can download it, and a file that fails the scan is blocked.
 - **Signatures:** when you sign the service agreement (with your case-study and naming choices, and any later change to them), approve an option, or accept a handover (including any words you leave about the work and whether I may quote them), the portal records your name, email address, the time, your IP address and browser, and a fingerprint of exactly what you signed, so either of us can later show what was agreed.
@@ -204,6 +205,9 @@ Clients' projects and files are never deleted on a schedule, and I never sell, r
 | Database backups | 35 days |
 | Signatures, issued invoices, and payments | Write-protected for seven years from the day they're made, as my business practice, subject to applicable obligations and legal holds. Only an administrator with a special permission can shorten that |
 | Audit records of sign-ins and changes | Up to 3 years, then deleted. Removed sooner when the account or organization is deleted |
+| The list of browsers you've signed in on | 180 days after last use |
+| Sign-in and sign-out activity | 90 days |
+| "This wasn't me" links | 7 days |
 | Records of who opened a project or an item | 90 days |
 | Records of who opened an invoice, a file, the service agreement, or a project marked as holding sensitive data, and of anything I open in your organization | Up to 3 years, with the audit records above |
 | The email behind a reply you send to a 1NEON notice | 7 days. The reply itself stays in the conversation |
