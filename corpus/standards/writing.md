@@ -4,9 +4,9 @@ title: Writing
 summary: "How everything neon1 writes is written, from policies and proposals to READMEs, commit messages, code comments, and interface text."
 type: standard
 status: adopted
-updated: 2026-12-26
+updated: 2026-12-22
 created: 2025-08-05
-edition: "2.8"
+edition: "2.7"
 order: 1
 consumers: [ai]
 pdf: true
@@ -86,8 +86,6 @@ The [GOV.UK style guide](https://guidance.publishing.service.gov.uk/writing-to-g
 | Steps in order | A numbered list |
 | Compared on two or more facts | A table, with at least two columns of facts and three rows |
 | An argument, cause, or tradeoff | A paragraph |
-
-Three or more facts that repeat a pattern go in a list or table, not a paragraph. No paragraph runs past 90 words; the corpus check fails on a new one.
 
 - **A line** is one fact, step, or instruction, with the word the reader looks for first. In a list scanned by label, the label is bold and ends with a period.
 - **A group** has grammatically alike items, two to seven. A longer group usually hides two.

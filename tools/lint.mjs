@@ -10,7 +10,6 @@ import { join, dirname, resolve } from "node:path"
 import { root, load, SECTIONS } from "./corpus.mjs"
 import { sections, safeHref } from "./markdown.mjs"
 import { checkText, checkRequired } from "./facts.mjs"
-import { walls, allowed, LIMIT } from "./walls.mjs"
 
 
 
@@ -175,12 +174,6 @@ for (const doc of docs) {
     if (!blank) err(`example_of ${d.example_of} isn't a document`)
     else if (!["template", "form"].includes(blank.data.type)) err(`example_of ${d.example_of} is a ${blank.data.type}, not a template or form`)
   }
-}
-
-// Walls of text: a new one fails, and older ones may only shrink
-for (const doc of docs) {
-  const found = walls(readFileSync(join(root, "corpus", doc.path), "utf8"))
-  if (found > (allowed[doc.path] ?? 0)) errors.push(`corpus/${doc.path}: ${found} paragraph(s) over ${LIMIT} words (${allowed[doc.path] ?? 0} allowed). Use a list, a table, or shorter paragraphs`)
 }
 
 // Documents that must state a business fact in so many words

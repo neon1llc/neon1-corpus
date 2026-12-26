@@ -11,7 +11,6 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 ### Changed
 
 - Privacy and data policy: shorter, grouped by what you're doing, with tables and lists.
-- Writing standard: no paragraph over 90 words, and the corpus check fails on a new one.
 - Privacy and the monitoring page: essential is security, privacy, sessions, and preferences.
 - The footer's display settings are called preferences.
 - Privacy, the Cookie notice, and the monitoring page: the return ID expires 90 days after your last visit, and recordings are also used to spot abuse.
