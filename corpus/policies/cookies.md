@@ -6,7 +6,7 @@ type: policy
 status: adopted
 updated: 2026-12-26
 created: 2026-11-06
-edition: "4.10"
+edition: "4.11"
 consumers: [site, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/1NEON/cookies"
@@ -50,7 +50,7 @@ Your browser keeps preferences on your device only. The shared appearance choice
 | `neon1.fill.view` (local storage) | That you chose one column for forms and templates on a phone | Until you switch back, or clear it |
 | `neon1.reload:` and a page's path (session storage) | That a page whose styles failed to load was already reloaded once, so it can't loop | Until the page loads cleanly or the tab closes |
 
-With **preferences** off, the look and display items below aren't saved in your browser (they last only in that tab) and `n1_look` is removed. With **sessions** off, sign-in and browser cookies end when you close the browser, the check cookies below are removed, and `1neon.email` and `1neon.last` are cleared. With both off, **returns** is off and its ID removed.
+With **preferences** off, the look and display items below aren't saved in your browser (they last only in that tab) and `n1_look` is removed. With **sessions** off, sign-in and browser cookies end when you close the browser, the check cookies below are removed, and `1neon.email` and `1neon.last` are cleared.
 
 ## Forms and sign-in
 
