@@ -1,7 +1,11 @@
 ---
 id: policy-terms
 title: Terms of use
-summary: "These terms cover neon1.tech, 1NEON, and bright. Paid work has a separate agreement or signed proposal. Free accounts, portal availability, suspension, liability, and bright credit have limits."
+summary: "The rules for using neon1.tech, 1NEON, and bright."
+short:
+  - "Paid work runs under a separate agreement or signed proposal."
+  - "I can suspend an account that breaks these terms or puts others at risk."
+  - "For the portal, neon1's liability is capped at the fees your organization paid in the 12 months before a claim."
 type: policy
 status: adopted
 updated: 2026-12-24

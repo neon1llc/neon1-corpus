@@ -1,7 +1,11 @@
 ---
 id: policy-service-agreement
 title: Service agreement
-summary: "One agreement covers each project until ended on 14 days' written notice. Approved options set scope, price, and timeline. Deposits precede work, other invoices are due within 15 days or charged to a saved card, you review the work, own paid work, and choose about case studies."
+summary: "How work is agreed, paid for, accepted, and ended."
+short:
+  - "One agreement covers every project, and each option you approve sets its scope, price, and timeline."
+  - "A deposit is due before work begins; others in 15 days or charged to a saved card. Paying never depends on, or counts as, accepting the work."
+  - "You review and accept the work yourself; silence never counts, and you choose about case studies."
 type: policy
 status: adopted
 updated: 2026-12-22

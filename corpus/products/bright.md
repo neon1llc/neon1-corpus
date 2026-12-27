@@ -1,16 +1,20 @@
 ---
 id: product-bright
 title: bright
-summary: "neon1's place to learn and be tutored, for any age: free courses, and tutoring with sessions, assignments, messages, and progress in one place."
+summary: "neon1's place to learn and be tutored, for any age."
+short:
+  - "In development, not open yet."
+  - "Courses are free; tutoring is arranged and priced before it starts."
+  - "It uses the same neon1 account as 1NEON."
 type: page
 consumers: [site, chat, knowledge, ai]
 pdf: false
 stage: "in development, not open yet"
 origin: "neon1-bright docs/plan.md"
 status: adopted
-updated: 2026-12-24
+updated: 2026-12-27
 created: 2026-12-21
-edition: "1.7"
+edition: "1.8"
 ---
 
 # bright
