@@ -1,7 +1,7 @@
 ---
 id: company-architecture
 title: How neon1 is built
-summary: "Diagrams of the website, Knowledge Center, 1NEON, Neo, and the infrastructure: how each runs, what data it keeps, and how a change reaches it."
+summary: "neon1's site, 1NEON, and Neo run on AWS, while public writing is shared through neon1-corpus."
 type: page
 consumers: [site, knowledge, ai]
 pdf: false
@@ -22,7 +22,9 @@ repo_rows:
 
 neon1 runs on a few AWS services, sized to what it serves today and scaled by use. Everything is defined in code in public [GitHub](https://github.com/neon1llc) repositories.
 
-## The whole picture
+## Overview
+
+### The whole picture
 
 One CloudFront distribution serves neon1.tech and routes each address to the website, the 1NEON portal and its API, or Neo's API. Buckets are private, and every visit uses HTTPS with strict security headers.
 
@@ -54,7 +56,7 @@ flowchart TB
 - **Neo.** A function that answers from neon1's public documents with a model on Amazon Bedrock. Per-visitor limits keep it fair and cheap.
 - **Watching it.** Alarms and monthly budgets email Pradeep when something fails or costs more than expected.
 
-### Inside 1NEON
+#### Inside 1NEON
 
 ```mermaid
 %% alt: Diagram of how 1NEON serves its app and data. CloudFront serves the 1NEON app from a private S3 bucket and sends /1NEON/api to API Gateway and the 1NEON API Lambda function. The API reads and writes DynamoDB and the S3 documents bucket, and writes write-protected copies of signatures, invoices, and payments to an S3 records bucket under Object Lock.
@@ -95,35 +97,9 @@ flowchart LR
 
 Signed approvals, handover acceptances, agreement signatures, issued invoices, and payments are also copied to a records bucket under S3 Object Lock in governance mode, which write-protects each copy for seven years. Stripe's restricted key and webhook secret are SecureString parameters under `/1neon/prod/stripe/`. Terraform creates them with placeholders and never sees the real values. Until they're set, online payment stays off.
 
-## Paying an invoice
+## Using neon1
 
-Card and bank details go only to Stripe. 1NEON learns of a payment only from Stripe's signed webhook and records each payment once.
-
-```mermaid
-%% alt: Sequence diagram of paying an invoice. The client chooses Pay on an issued invoice in the 1NEON app. The app asks the 1NEON API for a checkout. The API reads the restricted Stripe key from SSM Parameter Store, works out what is still owed from DynamoDB, and asks Stripe for a Checkout session for that amount, offering bank transfer first and card. The browser goes to Stripe Checkout, where the client pays. Stripe sends a signed webhook to /1NEON/api/billing/stripe. The API checks the signature with the webhook secret, refuses anything older than five minutes, and records the payment once in DynamoDB, marking the invoice paid when nothing is left. It writes a locked copy to the records bucket and notifies the organization. A bank payment completes days later as its own event, handled the same way.
-sequenceDiagram
-  autonumber
-  participant C as Client's browser
-  participant X as 1NEON API
-  participant P as SSM Parameter Store
-  participant D as DynamoDB
-  participant S as Stripe
-  participant R as S3 records
-  C->>X: Pay invoice INV-0039-01
-  X->>P: read the restricted key
-  X->>D: what's still owed
-  X->>S: open a Checkout session (bank, then card)
-  S-->>C: Stripe's payment page
-  C->>S: pays
-  S->>X: signed webhook, /1NEON/api/billing/stripe
-  X->>X: check signature, age
-  X->>D: record payment once, mark paid if nothing is left
-  X->>R: write-protected copy
-  X-->>C: bell and email to the organization
-  Note over S,X: A bank (ACH) payment clears days later and arrives as its own signed event
-```
-
-## Visiting neon1.tech
+### Visiting neon1.tech
 
 Each deploy uploads a whole new site folder, and one release store tells CloudFront which folder is live. Every file in a visit comes from the same release.
 
@@ -157,7 +133,7 @@ sequenceDiagram
   Note over B: the page draws
 ```
 
-## Asking Neo
+### Asking Neo
 
 Each question goes through CloudFront, which adds a secret header so the API answers only through neon1.tech, and through a limits check before the model sees it.
 
@@ -185,7 +161,7 @@ sequenceDiagram
   end
 ```
 
-## Signing in to 1NEON
+### Signing in to 1NEON
 
 The email-code sign-in. A passkey replaces the code with the device's own check, and an authenticator app adds a 6-digit second step.
 
@@ -214,7 +190,67 @@ sequenceDiagram
   A-->>P: signed in
 ```
 
-## Production and dev, part by part
+### A project in 1NEON
+
+Every project moves through the same four layers.
+
+```mermaid
+%% alt: State diagram of a 1NEON project. It starts in Needs, where Pradeep listens, proposes options, and the client's decision maker decides. An approved option moves the project to Execute, where the work is built and shown as it lands. Then Observe, where results are measured against what was agreed. Then Normalize, where the work is handed over and becomes part of normal operations. From Normalize, a new need starts the cycle again.
+stateDiagram-v2
+  direction TB
+  [*] --> Needs
+  state Needs {
+    direction LR
+    Listen --> Propose
+    Propose --> Decide
+  }
+  Needs --> Execute: an option is approved
+  state Execute {
+    Build
+  }
+  Execute --> Observe: work lands
+  state Observe {
+    Measure
+  }
+  Observe --> Normalize: results hold
+  state Normalize {
+    HandOver: Hand over
+  }
+  Normalize --> Needs: a new need
+  Normalize --> [*]
+```
+
+### Paying an invoice
+
+Card and bank details go only to Stripe. 1NEON learns of a payment only from Stripe's signed webhook and records each payment once.
+
+```mermaid
+%% alt: Sequence diagram of paying an invoice. The client chooses Pay on an issued invoice in the 1NEON app. The app asks the 1NEON API for a checkout. The API reads the restricted Stripe key from SSM Parameter Store, works out what is still owed from DynamoDB, and asks Stripe for a Checkout session for that amount, offering bank transfer first and card. The browser goes to Stripe Checkout, where the client pays. Stripe sends a signed webhook to /1NEON/api/billing/stripe. The API checks the signature with the webhook secret, refuses anything older than five minutes, and records the payment once in DynamoDB, marking the invoice paid when nothing is left. It writes a locked copy to the records bucket and notifies the organization. A bank payment completes days later as its own event, handled the same way.
+sequenceDiagram
+  autonumber
+  participant C as Client's browser
+  participant X as 1NEON API
+  participant P as SSM Parameter Store
+  participant D as DynamoDB
+  participant S as Stripe
+  participant R as S3 records
+  C->>X: Pay invoice INV-0039-01
+  X->>P: read the restricted key
+  X->>D: what's still owed
+  X->>S: open a Checkout session (bank, then card)
+  S-->>C: Stripe's payment page
+  C->>S: pays
+  S->>X: signed webhook, /1NEON/api/billing/stripe
+  X->>X: check signature, age
+  X->>D: record payment once, mark paid if nothing is left
+  X->>R: write-protected copy
+  X-->>C: bell and email to the organization
+  Note over S,X: A bank (ACH) payment clears days later and arrives as its own signed event
+```
+
+## Data and environments
+
+### Production and dev, part by part
 
 Production serves clients and visitors. Dev is a private copy for trying changes, with its own buckets, distribution, release store, backend, sign-in pool, and permissions, so it can't reach production or client data.
 
@@ -263,7 +299,7 @@ flowchart TB
 | **Neo** | neon1.tech/chat/api, from the corpus copy it was last released with. | dev.neon1.tech/chat/api, its own copy, with no budget or alarms. |
 | **bright** | Not open yet. It will live at neon1.tech/bright and use the same neon1 account as 1NEON. | dev.neon1.tech/bright, where it is built and tried first. |
 
-## What data each part keeps
+### What data each part keeps
 
 One AWS account in us-east-1, encrypted in transit and at rest. Production holds real client data.
 
@@ -299,7 +335,77 @@ flowchart LR
 
 The [privacy and data policy](../policies/privacy.md) is the full statement and wins if anything here differs.
 
-## How a change ships
+## How changes reach people
+
+### One source for every word
+
+The website, the Knowledge Center, 1NEON's guide, and Neo all read from neon1-corpus, a repository of Markdown documents. Each tagged release publishes a bundle for each reader, so one correction reaches all of them.
+
+```mermaid
+%% alt: Flowchart of the corpus. Markdown documents in neon1-corpus are checked by a linter for front matter, links, and anything private. A tagged release exports a bundle for each reader. The site bundle feeds the case studies and questions on neon1.tech. The knowledge bundle feeds the Knowledge Center and its PDFs. The chat bundle feeds Neo, refreshed weekly. The portal bundle feeds the 1NEON guide that Neo searches inside 1NEON.
+flowchart TB
+  md["neon1-corpus<br/>Markdown documents"]:::source --> lint["Lint checks<br/>front matter, links,<br/>nothing private"]:::check
+  lint --> tag["Tagged release<br/>vX.Y.Z"]:::step
+  tag -->|site bundle| site["neon1.tech<br/>case studies,<br/>questions"]:::reader
+  tag -->|knowledge bundle| kc["Knowledge Center<br/>pages and PDFs"]:::reader
+  tag -->|chat bundle| neo["Neo<br/>refreshed weekly"]:::reader
+  tag -->|portal bundle| guide["1NEON guide<br/>for Neo<br/>in the portal"]:::reader
+
+  classDef source fill:#e8f5ea,stroke:#3b8f4a,color:#123d1b
+  classDef check fill:#fff8e6,stroke:#d9b44a,color:#3d2f05
+  classDef step fill:#efe9fb,stroke:#7a4fd0,color:#2b1a52
+  classDef reader fill:#fff1e3,stroke:#e07b14,color:#4a2700
+```
+
+### Trying a change on dev first
+
+Pushing any branch puts it on dev.neon1.tech, a private copy of the site and 1NEON, in about 30 seconds, because dev runs only the quick checks.
+
+```mermaid
+%% alt: Flowchart of the dev to production workflow. A push to any feature branch builds a private preview of that branch on dev.neon1.tech in about 30 seconds. The dev branch, which follows main, is the dev release at dev.neon1.tech. When a batch looks right and has been reviewed, the work is merged to main. Main runs the full checks, deploys to neon1.tech, and tags vX.Y.Z. After every push to main, main is merged back into the dev branch, so dev always starts from what is live.
+flowchart TD
+  branch["Push a feature branch"]:::step --> preview["Private preview<br/>dev.neon1.tech, about 30 seconds"]:::dev
+  dev["dev branch<br/>follows main"]:::step --> devrel["Dev release<br/>dev.neon1.tech"]:::dev
+  preview --> look{"Looks right?"}:::decision
+  devrel --> look
+  look -->|not yet| branch
+  look -->|"reviewed"| main["Merge to main"]:::step
+  main --> prod["Full checks, deploy to neon1.tech,<br/>tag vX.Y.Z"]:::prod
+  prod -->|"main merged back into dev"| dev
+
+  classDef step fill:#e8f5ea,stroke:#3b8f4a,color:#123d1b
+  classDef dev fill:#efe9fb,stroke:#7a4fd0,color:#2b1a52
+  classDef decision fill:#fff8e6,stroke:#d9b44a,color:#3d2f05
+  classDef prod fill:#fff1e3,stroke:#e07b14,color:#4a2700
+```
+
+- **Branches and the dev release.** Each branch has its own preview at `dev.neon1.tech/__preview?b=<branch>`. The `dev` branch is the dev release. After every push to main, a workflow merges main into `dev`, and a conflict stops it rather than forcing anything.
+- **Releases come only from main.** Main rebuilds with the full checks, including the browser tests and PDF printing dev skips.
+
+#### Who can open dev
+
+Anyone not signed in gets the same bare "Not found" on every address. Signing in takes a secret link, which only starts a sign-in, and a passkey or email code for an account in dev's access group. A leaked link alone lets nobody in.
+
+```mermaid
+%% alt: Sequence diagram of signing in to dev.neon1.tech. The browser opens the secret sign-in link. A small edge function checks the link and, if it's right, sends the browser to the dev sign-in page, bound to that browser. The person signs in with a passkey or an email code. The sign-in page sends the browser back with a one-time code. The edge function exchanges it, checks the person is in the dev access group, and sets a signed cookie for 30 days. From then on, CloudFront checks that cookie on every request and serves dev; without it, every address answers Not found.
+sequenceDiagram
+  autonumber
+  participant B as Browser
+  participant E as Edge sign-in function
+  participant C as Dev sign-in (Cognito)
+  participant F as CloudFront check
+  B->>E: Open the secret link
+  E-->>B: Wrong link: Not found. Right link: go to dev sign-in
+  B->>C: Passkey or email code
+  C-->>B: Back to dev with a one-time code
+  B->>E: One-time code
+  E->>C: Exchange it, check the dev access group
+  E-->>B: Signed cookie, 30 days
+  B->>F: Any dev page, with the cookie
+  F-->>B: The page (without the cookie: Not found)
+```
+
+### How a change ships
 
 A change starts on its own branch, where checks run on every push. Website and 1NEON changes can be seen on dev. Each batch is reviewed, and it goes to production once it passes. It merges to main and the pipeline checks it, deploys, confirms the live version, and tags the release. GitHub Actions signs in to AWS with short-lived OpenID Connect credentials, and each role trusts only its own repository, so no repository holds AWS keys.
 
@@ -338,7 +444,7 @@ flowchart TD
 
 - **Tags follow the changelog.** Each change adds an entry under `## Unreleased`. On deploy it becomes the new version, and the pipeline tags it once the live version is confirmed. Dev builds are never tagged.
 
-### Deploying the website
+#### Deploying the website
 
 ```mermaid
 %% alt: Flowchart of a site deploy. A change is merged to main on GitHub. GitHub Actions runs the checks: HTML, links, the asset manifest, and browser tests. If any fail, nothing is deployed. If they pass, the job gets short-lived AWS credentials through OpenID Connect, uploads shared fonts and media, uploads the whole release into its own folder, and then switches the release store to it, so every visitor moves at once. It confirms the live site serves the new version, tags the release, and keeps the last five releases for a one-step rollback.
@@ -361,109 +467,13 @@ flowchart TD
   classDef network fill:#efe9fb,stroke:#7a4fd0,color:#2b1a52
 ```
 
-### How far a change has been proven
+#### How far a change has been proven
 
 A version number says what changed. A release level says how far it has been proven: **Implemented** (merged with checks passing), **Verified** (named acceptance tests passed), **Released** (the right version is live and tagged), or **Qualified** (real use and recovery are established). A tag means Released, never Qualified on its own. The [versioning standard](../standards/versioning.md) has the rules.
 
-## Trying a change on dev first
+## Further detail
 
-Pushing any branch puts it on dev.neon1.tech, a private copy of the site and 1NEON, in about 30 seconds, because dev runs only the quick checks.
-
-```mermaid
-%% alt: Flowchart of the dev to production workflow. A push to any feature branch builds a private preview of that branch on dev.neon1.tech in about 30 seconds. The dev branch, which follows main, is the dev release at dev.neon1.tech. When a batch looks right and has been reviewed, the work is merged to main. Main runs the full checks, deploys to neon1.tech, and tags vX.Y.Z. After every push to main, main is merged back into the dev branch, so dev always starts from what is live.
-flowchart TD
-  branch["Push a feature branch"]:::step --> preview["Private preview<br/>dev.neon1.tech, about 30 seconds"]:::dev
-  dev["dev branch<br/>follows main"]:::step --> devrel["Dev release<br/>dev.neon1.tech"]:::dev
-  preview --> look{"Looks right?"}:::decision
-  devrel --> look
-  look -->|not yet| branch
-  look -->|"reviewed"| main["Merge to main"]:::step
-  main --> prod["Full checks, deploy to neon1.tech,<br/>tag vX.Y.Z"]:::prod
-  prod -->|"main merged back into dev"| dev
-
-  classDef step fill:#e8f5ea,stroke:#3b8f4a,color:#123d1b
-  classDef dev fill:#efe9fb,stroke:#7a4fd0,color:#2b1a52
-  classDef decision fill:#fff8e6,stroke:#d9b44a,color:#3d2f05
-  classDef prod fill:#fff1e3,stroke:#e07b14,color:#4a2700
-```
-
-- **Branches and the dev release.** Each branch has its own preview at `dev.neon1.tech/__preview?b=<branch>`. The `dev` branch is the dev release. After every push to main, a workflow merges main into `dev`, and a conflict stops it rather than forcing anything.
-- **Releases come only from main.** Main rebuilds with the full checks, including the browser tests and PDF printing dev skips.
-
-### Who can open dev
-
-Anyone not signed in gets the same bare "Not found" on every address. Signing in takes a secret link, which only starts a sign-in, and a passkey or email code for an account in dev's access group. A leaked link alone lets nobody in.
-
-```mermaid
-%% alt: Sequence diagram of signing in to dev.neon1.tech. The browser opens the secret sign-in link. A small edge function checks the link and, if it's right, sends the browser to the dev sign-in page, bound to that browser. The person signs in with a passkey or an email code. The sign-in page sends the browser back with a one-time code. The edge function exchanges it, checks the person is in the dev access group, and sets a signed cookie for 30 days. From then on, CloudFront checks that cookie on every request and serves dev; without it, every address answers Not found.
-sequenceDiagram
-  autonumber
-  participant B as Browser
-  participant E as Edge sign-in function
-  participant C as Dev sign-in (Cognito)
-  participant F as CloudFront check
-  B->>E: Open the secret link
-  E-->>B: Wrong link: Not found. Right link: go to dev sign-in
-  B->>C: Passkey or email code
-  C-->>B: Back to dev with a one-time code
-  B->>E: One-time code
-  E->>C: Exchange it, check the dev access group
-  E-->>B: Signed cookie, 30 days
-  B->>F: Any dev page, with the cookie
-  F-->>B: The page (without the cookie: Not found)
-```
-
-## One source for every word
-
-The website, the Knowledge Center, 1NEON's guide, and Neo all read from neon1-corpus, a repository of Markdown documents. Each tagged release publishes a bundle for each reader, so one correction reaches all of them.
-
-```mermaid
-%% alt: Flowchart of the corpus. Markdown documents in neon1-corpus are checked by a linter for front matter, links, and anything private. A tagged release exports a bundle for each reader. The site bundle feeds the case studies and questions on neon1.tech. The knowledge bundle feeds the Knowledge Center and its PDFs. The chat bundle feeds Neo, refreshed weekly. The portal bundle feeds the 1NEON guide that Neo searches inside 1NEON.
-flowchart TB
-  md["neon1-corpus<br/>Markdown documents"]:::source --> lint["Lint checks<br/>front matter, links,<br/>nothing private"]:::check
-  lint --> tag["Tagged release<br/>vX.Y.Z"]:::step
-  tag -->|site bundle| site["neon1.tech<br/>case studies,<br/>questions"]:::reader
-  tag -->|knowledge bundle| kc["Knowledge Center<br/>pages and PDFs"]:::reader
-  tag -->|chat bundle| neo["Neo<br/>refreshed weekly"]:::reader
-  tag -->|portal bundle| guide["1NEON guide<br/>for Neo<br/>in the portal"]:::reader
-
-  classDef source fill:#e8f5ea,stroke:#3b8f4a,color:#123d1b
-  classDef check fill:#fff8e6,stroke:#d9b44a,color:#3d2f05
-  classDef step fill:#efe9fb,stroke:#7a4fd0,color:#2b1a52
-  classDef reader fill:#fff1e3,stroke:#e07b14,color:#4a2700
-```
-
-## A project in 1NEON
-
-Every project moves through the same four layers.
-
-```mermaid
-%% alt: State diagram of a 1NEON project. It starts in Needs, where Pradeep listens, proposes options, and the client's decision maker decides. An approved option moves the project to Execute, where the work is built and shown as it lands. Then Observe, where results are measured against what was agreed. Then Normalize, where the work is handed over and becomes part of normal operations. From Normalize, a new need starts the cycle again.
-stateDiagram-v2
-  direction TB
-  [*] --> Needs
-  state Needs {
-    direction LR
-    Listen --> Propose
-    Propose --> Decide
-  }
-  Needs --> Execute: an option is approved
-  state Execute {
-    Build
-  }
-  Execute --> Observe: work lands
-  state Observe {
-    Measure
-  }
-  Observe --> Normalize: results hold
-  state Normalize {
-    HandOver: Hand over
-  }
-  Normalize --> Needs: a new need
-  Normalize --> [*]
-```
-
-## Where to read more
+### Where to read more
 
 - [neon1-aws-core](https://github.com/neon1llc/neon1-aws-core): the DNS, the CloudFront distribution, its routers and release store, the deploy permissions, and dev.neon1.tech (`edge-dev/`).
 - [neon1-site](https://github.com/neon1llc/neon1-site): the website and the Knowledge Center.
