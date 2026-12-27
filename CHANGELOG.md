@@ -165,6 +165,14 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 - On-site work reads "on site by arrangement" everywhere, and no page names a place beyond the public registered address. The early school case no longer names the school.
 - Search descriptions run 50 to 160 characters, and the tax preparers post has a shorter title.
 - A diagram that scrolls sideways can be reached and scrolled from the keyboard.
+## v0.55.0 - 2026-12-27
+
+### Added
+- A monitoring page covering the four optional website choices, their retention, regional starts, and the limits on captured text.
+
+### Changed
+- Privacy policy edition 5.0 describes the four choices, regional defaults, and text protections.
+- Cookie notice edition 2.1 lists the items the monitoring choices save, and it and the privacy policy open with their "Last updated" date.
 
 ## v0.54.3 - 2026-12-26
 
