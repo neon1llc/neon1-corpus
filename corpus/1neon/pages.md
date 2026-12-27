@@ -51,7 +51,21 @@ How the assessment and outline work is in [how 1NEON accounts work](../guides/fr
 
 ## One project
 
-`/1NEON/o/{org}/projects/{KEY}`, seen through six views: **Overview** (summary, status, people, measures, files), **Page** (one shared page), **Updates** (messages, status updates, comments, and changes in one stream), **Work** (the project's work as a list, board, spreadsheet, calendar, or timeline; the old `/board` and `/timeline` open it), **Plan** (deliverables and parts, with progress), and **NEON**, the four phases as tabs (`/needs`, `/execute`, `/observe`, `/normalize`), opening on the phase of the project's current lane. A project opens on the view its person last used, else the one set when it was made, else Overview. The header shows the key, name, health, the view switch, and the NEON path with the lane and how long it's been there. **Next step** shows on Overview and in NEON. Until a decision is made, the Overview shows **Ready for Execute** (see the projects guide). Status updates, with the project's health, are posted in Updates. Files asked for show under Needs with **Upload**, and measures take dated readings. Once an option is approved, **Kickoff** lists what's still to settle. **Status report** and, after handover or ending, **Closeout record** are pages of their own.
+- `/1NEON/o/{org}/projects/{KEY}`, seen through six views:
+  - **Overview** (summary, status, people, measures, files)
+  - **Page** (one shared page)
+  - **Updates** (messages, status updates, comments, and changes in one stream)
+  - **Work** (the project's work as a list, board, spreadsheet, calendar, or timeline; the old `/board` and `/timeline` open it)
+  - **Plan** (deliverables and parts, with progress), and
+  - **NEON**, the four phases as tabs (`/needs`, `/execute`, `/observe`, `/normalize`), opening on the phase of the project's current lane
+- A project opens on the view its person last used, else the one set when it was made, else Overview.
+- The header shows the key, name, health, the view switch, and the NEON path with the lane and how long it's been there.
+- **Next step** shows on Overview and in NEON.
+- Until a decision is made, the Overview shows **Ready for Execute** (see the projects guide).
+- Status updates, with the project's health, are posted in Updates.
+- Files asked for show under Needs with **Upload**, and measures take dated readings.
+- Once an option is approved, **Kickoff** lists what's still to settle.
+- **Status report** and, after handover or ending, **Closeout record** are pages of their own.
 
 | Action | Who |
 |---|---|
@@ -71,16 +85,29 @@ How the assessment and outline work is in [how 1NEON accounts work](../guides/fr
 
 ## All clients: Clients and Settings
 
-- **Clients** (`/1NEON/all/clients`, neon1 only): every organization with alerts counting projects behind (off track or past target), at risk, and asking neon1, people, access, age, and last activity. Filter by kind, access, or tag, or search inside them all. Tick several to tag, suspend, turn off, or open them, optionally until a date. A row opens to its dates and people. **New organization** is here. Potentials' old address opens it filtered to Free. A row's menu also promotes a free account, keeps it, makes a client potential again, or resets or deletes an organization. Reset and Delete archive first, and **Archived** restores.
+- **Clients** (`/1NEON/all/clients`, neon1 only): every organization with alerts counting projects behind (off track or past target), at risk, and asking neon1, people, access, age, and last activity.
+- Filter by kind, access, or tag, or search inside them all.
+- Tick several to tag, suspend, turn off, or open them, optionally until a date.
+- A row opens to its dates and people. **New organization** is here. Potentials' old address opens it filtered to Free.
+- A row's menu also promotes a free account, keeps it, makes a client potential again, or resets or deletes an organization. Reset and Delete archive first, and **Archived** restores.
 - **Suspended** is read only; **Off** can't be opened. Either fits an organization or one person. While suspended or paused, a client can still pay, choose **Pay another way**, dispute an invoice, or remove the saved card. No automatic charge is made while an organization is off or 1NEON is paused. A charge whose day passed then waits for neon1, which sets a new day with notice.
 - **Settings** (`/1NEON/all/settings`): **Pause 1NEON** (read only for all but neon1, with a notice on sign-in and the site), **Free sign-up**, and **Timers**.
 
 ## People, files, and settings
 
 - **People** (`/1NEON/o/{org}/people`) shows who's in the organization, with title, access, and when they were last seen or how their invitation is doing. Admins **Invite people** (up to 50 emails at once, with an access level and optional names and titles), see whether each invitation went out (queued, sent, or failed), **Resend** (rate limited), change access, or **Deactivate** someone until reactivated. neon1's row shows **super**. Once every project is closed or archived, an admin can **Remove neon1's access** and give it back.
-- **Files** (`/1NEON/o/{org}/documents`) lists every file, with uploads counted apart from invoices and proposals. Anyone, viewers too, can **Upload** at Organization level, under a project, or in one of its phases, up to 100 MB each (a free account holds 10 files, 25 MB each and 50 MB in all). **Move** refiles one. Issued invoices, unpaid first, and issued proposals follow in their own groups. The filter reads **All**, **Organization**, **Projects**, then the four phases. Files move through **Receiving**, **Checking** (virus and size), **Ready**, **Rejected** (a threat found), or **Failed**. PDFs, pictures, and text open in a tab, and others download. Uploaders and admins can delete.
-- **Settings** (`/1NEON/o/{org}/settings`) has **Where**: the organization's website, LinkedIn company page, and where it's based, checked as on sign-up. Any admin can **Change** it without confirming. It's optional. It also shows the agreement's signer and edition (or "not signed yet") with **Read and sign**, the case study and client list choices, **Download everything** under Your data, **Report a bug**, and **Workflows and blueprints**: Core, Established, Full, and Quick list, read-only, to duplicate into a workflow of your own (each lane's name, phase, "Done when", optional limit, and order), the default workflow and one per project type, and a blueprint per project type. **Save workflows** saves all (admins, after confirming it's them).
-- **Your profile** (`/1NEON/me`) has name, title, LinkedIn, your business on LinkedIn, website, phone (only you see it), time zone, motion, menu (Default or Mini), **AI credit** at `#credits` (what is left, adding more by bank or card with the fee shown before you pay, and **History** with a running balance), and **Notifications** by group (email, text, or neither). Most changes save by themselves. Also here: texts, **Two-step verification** at `#security`, **Replay the tour**, and **Sign out** (also at the top of the open menu, in two taps). Two-step changes and signing out take effect at once.
+- **Files** (`/1NEON/o/{org}/documents`) lists every file, with uploads counted apart from invoices and proposals. Anyone, viewers too, can **Upload** at Organization level, under a project, or in one of its phases, up to 100 MB each (a free account holds 10 files, 25 MB each and 50 MB in all).
+- **Move** refiles one. Issued invoices, unpaid first, and issued proposals follow in their own groups.
+- The filter reads **All**, **Organization**, **Projects**, then the four phases.
+- Files move through **Receiving**, **Checking** (virus and size), **Ready**, **Rejected** (a threat found), or **Failed**. PDFs, pictures, and text open in a tab, and others download. Uploaders and admins can delete.
+- **Settings** (`/1NEON/o/{org}/settings`) has **Where**: the organization's website, LinkedIn company page, and where it's based, checked as on sign-up. Any admin can **Change** it without confirming. It's optional.
+- It also shows the agreement's signer and edition (or "not signed yet") with **Read and sign**, the case study and client list choices, **Download everything** under Your data.
+- **Report a bug** and **Workflows and blueprints**: Core, Established, Full, and Quick list, read-only, to duplicate into a workflow of your own (each lane's name, phase, "Done when", optional limit, and order), the default workflow and one per project type, and a blueprint per project type.
+- **Save workflows** saves all (admins, after confirming it's them).
+- **Your profile** (`/1NEON/me`) has name, title, LinkedIn, your business on LinkedIn, website, phone (only you see it), time zone, motion, menu (Default or Mini),
+- **AI credit** at `#credits` (what is left, adding more by bank or card with the fee shown before you pay, and **History** with a running balance), and
+- **Notifications** by group (email, text, or neither). Most changes save by themselves.
+- Also here: texts, **Two-step verification** at `#security`, **Replay the tour**, and **Sign out** (also at the top of the open menu, in two taps). Two-step changes and signing out take effect at once.
 - **Contact** (`/1NEON/contact`), in the menu for every account, has **Chat**, email hello@neon1.tech, call or text (424) 32-neon1, **Write it out**, a 30-minute call, and neon1's hours. Anything about a project is best written in that project.
 
 ## Public pages
