@@ -79,4 +79,4 @@ Every part is optional, and a short answer is enough: about a dozen real charact
 | **How we'll know it worked** | A measure and where it is now, added in Observe. | "Quote time, now about 2 days." | Tracked in Observe, before and after. |
 | **Timing and limits** | A target date, budget, or must-nots. | "Before the spring rush, with nothing that changes the till." | The proposal's schedule and constraints. |
 
-Section 3 of the [terms of use](https://neon1.tech/1NEON/terms) covers these accounts, and the [privacy and data policy](https://neon1.tech/1NEON/privacy) covers what sign-up collects, including Cloudflare's invisible check that you're a person. Signing up doesn't add you to a mailing list.
+Section 3 of the [terms of use](https://neon1.tech/1NEON/terms) covers these accounts, and the [privacy and data policy](https://neon1.tech/knowledge/policies/privacy-1neon/#free-accounts) covers what sign-up collects, including Cloudflare's invisible check that you're a person. Signing up doesn't add you to a mailing list.
