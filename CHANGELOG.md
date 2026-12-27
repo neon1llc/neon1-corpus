@@ -12,6 +12,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- About neon1 (2.18), Saga (1.7), AI quality and oversight (1.10), Before you buy a new tool (1.4), and Backups you can trust (1.7) open with the Summary box. The open-source shortlist (1.6) groups its sections.
 - Service agreement, Terms of use, 1NEON help (2.60), How neon1 is built (1.19), and bright (1.8) open with the Summary box, with grouped sections and lists. The agreement and terms keep their editions.
 - Writing standard (2.8): one short line under each title, a Summary box on long pages, grouped sections, phone tables, and diagrams. `node tools/lint.mjs` notes pages that are hard to scan or whose top is missing or repetitive, without failing.
 - Services (2.19) and How neon1 uses AI (2.8) open with the Summary box, with long passages broken into steps and lists.

@@ -1,12 +1,16 @@
 ---
 id: guides-backups-you-can-trust
 title: "Backups you can trust"
-summary: "How a small office or household checks that its backups would restore what it needs."
+summary: "How a small office or household checks its backups would restore what it needs."
+short:
+  - "Until you've restored from a backup, you don't know it works."
+  - "Keep three copies, on two kinds of storage, with one away from the building."
+  - "Sync isn't backup. Do a test restore every few months."
 type: guide
 status: adopted
-updated: 2026-12-22
+updated: 2026-12-27
 created: 2025-09-10
-edition: "1.6"
+edition: "1.7"
 landing_read: 3
 consumers: [chat, knowledge, ai]
 pdf: true

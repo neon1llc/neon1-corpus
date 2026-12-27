@@ -1,14 +1,18 @@
 ---
 id: company-about
 title: About neon1
-summary: "neon1 is Pradeep's independent engineering and technology consulting practice: the experience behind it, the work so far, and how to start."
+summary: "Who is behind neon1, the work so far, and how to start."
+short:
+  - "neon1 is Pradeep Tathineni's independent engineering and technology consulting practice, formed in New York in July 2025."
+  - "More than eight years as a cloud and DevOps engineer, mostly on AWS."
+  - "I take a few clients at a time, and publish client work only with permission."
 type: page
 consumers: [site, chat, knowledge, ai]
 pdf: false
 status: adopted
-updated: 2026-12-22
+updated: 2026-12-27
 created: 2025-09-07
-edition: "2.17"
+edition: "2.18"
 ---
 
 # About neon1
