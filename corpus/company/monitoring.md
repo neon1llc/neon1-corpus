@@ -21,9 +21,9 @@ neon1 monitors its public website to understand how people use its pages and to 
 
 | Choice | What it covers | Kept |
 |---|---|---|
-| **Visits** | Pages viewed, clicks, scrolling, time on a page, load speed, errors, and form activity, without form contents. This can include where your pointer rests, repeated or unanswered clicks, idle and away time, control names and click positions, page titles and error messages, text that you pasted, how much text you copy, and which form fields you use, for how long, and whether you filled them in | 90 days |
+| **Visits** | Pages viewed, clicks, scrolling, time on a page, load speed, errors, and form activity, without form contents. This can include where your pointer rests, repeated or unanswered clicks, idle and away time, control names and click positions, page titles and error messages, that you pasted something (never the text), how much text you copy, and which form fields you use, for how long, and whether you filled them in | 90 days |
 | **Activity** | Session recordings of public pages as you use them | 30 days |
-| **Sources** | The site or campaign that brought you; your IP address, network, and connection fingerprints; approximate location (country, region, city, postal code, coordinates); and browser and device details such as language, time zone, screen, processor, and memory | 90 days |
+| **Sources** | The site or campaign that brought you; your IP address, network, and connection fingerprint; approximate location (country, region, and city); and browser and device details such as language, time zone, screen, processor, and memory | 90 days |
 | **Returns** | A random ID in your browser to recognize a return visit | Until 90 days after your last visit |
 
 The four choices work independently. With Visits off and Activity on, recordings can still show pages and clicks. When Visits and Activity are both off, no optional monitoring details are sent. You can change these choices from [privacy settings](https://neon1.tech/#privacy-settings) or **cookies: manage** at the foot of a page.

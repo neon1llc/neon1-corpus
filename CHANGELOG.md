@@ -9,6 +9,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 - Privacy policy edition 5.0 describes the four choices, regional defaults, text protections, Neo and 1NEON event names, and search-count handling.
+- Cookie notice edition 2.1 lists the items the monitoring choices save, and it and the privacy policy open with their "Last updated" date.
 
 ## v0.54.3 - 2026-12-26
 

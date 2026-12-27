@@ -100,3 +100,5 @@ The pricing wording changed in the service agreement and its template, so these 
 
 - Privacy policy edition 5.0 names the four optional website choices and their retention periods, updates the regional starts, and states the text and event limits in the monitoring release.
 - Added the first live edition of the monitoring page, covering the four site choices, their retention, regional behavior, and related privacy limits.
+- Both state that a paste is noted, never its text, and that approximate location means country, region, and city.
+- Cookie notice edition 2.1 lists the new saved items and says when each ends. The privacy policy and cookie notice open with their "Last updated" date again.
