@@ -3,14 +3,14 @@ id: policy-privacy-1neon
 title: Privacy in 1NEON
 summary: "What the 1NEON portal and free accounts hold, who gets it, and how long it stays."
 short:
-  - "Your organization's work is kept until it asks for deletion."
+  - "Clients' work is kept until they ask for deletion."
   - "Free accounts are deleted 30 days after the last change, with a warning first."
   - "Card and bank details go to Stripe, not neon1."
 type: policy
 status: adopted
 updated: 2026-12-26
 created: 2026-12-26
-edition: "1.0"
+edition: "1.1"
 consumers: [knowledge, ai]
 published: "https://neon1.tech/knowledge/policies/privacy-1neon/"
 pdf: true
