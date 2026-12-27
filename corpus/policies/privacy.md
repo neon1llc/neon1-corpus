@@ -4,19 +4,19 @@ title: Privacy and data policy
 summary: "What neon1 collects on neon1.tech, in Neo, in the 1NEON portal, and in client work, where it goes, how long it's kept, and what you can do about it."
 type: policy
 status: adopted
-updated: 2026-12-26
+updated: 2026-12-27
 created: 2026-11-06
-edition: "4.0"
+edition: "5.0"
 consumers: [site, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/1NEON/privacy"
 origin: neon1-1NEON apps/web/src/legal/privacy-policy.md
-related: [policy-cookies, policy-ai-use, policy-terms, policy-service-agreement, standards-security-and-data, company-architecture]
+related: [company-monitoring, policy-cookies, policy-ai-use, policy-terms, policy-service-agreement, standards-security-and-data, company-architecture]
 ---
 
 # Privacy and data policy
 
-This edition adds monitoring of the public website (device, connection, approximate location, actions, and session recordings), with a way to turn it off, and security access logs.
+This edition describes four optional monitoring choices for website visits, updated regional defaults, protections for recorded text, and named events in Neo and 1NEON.
 
 neon1 LLC ("neon1", "I", "me") runs the website neon1.tech, Neo (the assistant on the website), and the 1NEON client portal at neon1.tech/1NEON, and does technology work for clients. This policy covers all of them. The [cookie and browser storage notice](https://neon1.tech/1NEON/cookies) is part of it. [How neon1 is built](https://neon1.tech/knowledge/company/architecture/) describes the systems.
 
@@ -26,20 +26,24 @@ Turn website monitoring on or off in your [privacy settings](https://neon1.tech/
 
 ### The website
 
-There are no accounts on neon1.tech. To protect users, keep its systems secure, improve your experience, and see who visits and what they do there, neon1 monitors its public pages. It records:
+There are no accounts on neon1.tech. To protect users, keep its systems secure, improve the site, and understand how people use it, neon1 monitors its public pages. The four optional choices are **visits**, **activity**, **sources**, and **returns**. The [monitoring page](https://neon1.tech/knowledge/company/monitoring/) explains what each covers.
 
-- **Your device and browser:** the browser and operating system, language, time zone, screen and window size, and similar details, with a random ID saved in your browser so a return visit is recognized.
-- **Your connection:** your IP address, network, connection details, and approximate location (country, region, and city) worked out from them.
-- **What you do:** the pages you view and how you reached them, clicks, scrolling, time on a page, loading speed and errors, that a form was sent, and how much text you copy.
-- **Session recordings:** a replay of the pages as you see and use them. What you type is masked, Neo's panel is left out, and forms in the Knowledge Center aren't recorded.
+| Choice | What it covers | Kept |
+|---|---|---|
+| **visits** | Pages viewed, clicks, scrolling, time on a page, load speed, errors, and form activity, without form contents | 90 days |
+| **activity** | Session recordings of pages as you use them | 30 days |
+| **sources** | The site or campaign that brought you, your browser and device, your network, and approximate location | 90 days |
+| **returns** | A random ID in your browser to recognize a return visit | Until 90 days after your last visit |
 
-It never records passwords, sign-in codes, payment details, or what you type, and it doesn't run inside 1NEON, its demo, or its walkthrough.
+Each choice works on its own. With visits off and activity on, a recording can still show pages and clicks. With visits and activity both off, the page sends no optional monitoring details. You can manage the four choices under **cookies: manage** at the foot of a page or in [privacy settings](https://neon1.tech/#privacy-settings).
 
-Monitoring is on unless you turn it off. Under **cookies: manage** at the foot of a page you can turn off all of it, or just session recordings, device and location details, or recognizing return visits. In the EU, the EEA, the UK, and Switzerland it stays off unless you allow it. neon1 doesn't change what it monitors when your browser sends a Global Privacy Control or Do Not Track signal; use **cookies: manage** instead.
+In the EU, EEA, UK, Switzerland, and a country that cannot be identified, all four choices start off and stay off until you allow monitoring. In California and a region that cannot be identified, visit statistics can run, but session recordings and finer detail wait until you press **OK**. Elsewhere, all four choices start on until you turn them off. Closing the notice does not count as agreement.
 
-Whatever you choose, the servers that deliver neon1.tech and 1NEON (Amazon CloudFront) keep an access log of each request for security: your IP address, browser, country and network, the page or file asked for, the page you came from, and the response. Query strings and cookies are left out.
+Recordings continue after you start typing. Typed, pasted, and autofilled words are left out of requests and stored recordings. The site does not record passwords, sign-in codes, payment details, or form contents. 1NEON events use screen and action names only, and 1NEON is not session-recorded.
 
-Monitoring records are kept 90 days, session recordings 30 days, and access logs 90 days, in my AWS account in the United States. Only I see them. I don't sell them or use them for advertising. Your browser also saves the rain display settings you pick, on your device only.
+Neo events record when the website assistant opens, when a message is sent, and when a link is followed. They contain event names, not the message or other chat text. The same choices and regional rules apply to Neo and 1NEON events. A submitted search contributes only a count after email addresses and numbers are removed. Search text and visitor IDs are not kept.
+
+Security access logs are separate from the four choices. For each request they keep the IP address, browser, country, network, requested page or file, and response, while leaving out the page you came from, query strings, and cookies. Website records are in my AWS account in the United States. I don't sell them or use them for advertising. The rain display settings you pick stay on your device.
 
 ### The contact form and email
 

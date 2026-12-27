@@ -2,6 +2,14 @@
 
 neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, and a correction or clarification is a patch (see the [versioning standard](corpus/standards/versioning.md)). Releases up to v0.23.1 are listed with their bundles on GitHub's releases page. From v0.24.1, the release workflow tags each version in this file once it's on main and publishes its bundles.
 
+## Unreleased
+
+### Added
+- A monitoring page covering the four optional website choices, their retention, regional starts, and the limits on captured text and events.
+
+### Changed
+- Privacy policy edition 5.0 describes the four choices, regional defaults, text protections, Neo and 1NEON event names, and search-count handling.
+
 ## v0.54.3 - 2026-12-26
 
 ### Changed
