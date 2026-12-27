@@ -3,14 +3,14 @@ id: policy-privacy
 title: Privacy and data policy
 summary: "What neon1 collects, how long it's kept, and what you can do about it."
 short:
-  - "neon1 never sells your information or uses it for ads or AI training."
+  - "neon1 never sells your information or uses it for ads or AI training. For a copy or deletion, email [privacy@neon1.tech](mailto:privacy@neon1.tech)."
   - "[Website visits](#visiting-neon1-tech) are monitored and recorded with typing masked. You can turn that off."
-  - "1NEON keeps your work until you ask to delete it. For a copy or deletion, email [privacy@neon1.tech](mailto:privacy@neon1.tech)."
+  - "1NEON keeps clients' work until they ask to delete it. Free accounts are deleted 30 days after the last change."
 type: policy
 status: adopted
 updated: 2026-12-26
 created: 2026-11-06
-edition: "7.26"
+edition: "7.27"
 consumers: [site, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/1NEON/privacy"
