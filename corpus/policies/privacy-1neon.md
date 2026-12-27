@@ -2,6 +2,10 @@
 id: policy-privacy-1neon
 title: Privacy in 1NEON
 summary: "What the 1NEON portal and free accounts hold, who gets it, and how long it stays."
+short:
+  - "Your organization's work is kept until it asks for deletion."
+  - "Free accounts are deleted 30 days after the last change, with a warning first."
+  - "Card and bank details go to Stripe, not neon1."
 type: policy
 status: adopted
 updated: 2026-12-26
@@ -15,11 +19,11 @@ related: [policy-privacy, policy-terms]
 
 # Privacy in 1NEON
 
-This page is part of neon1's [Privacy and data policy](https://neon1.tech/knowledge/policies/privacy/). Its main page covers [the website, Neo, who else handles your information, your rights, and contact](https://neon1.tech/knowledge/policies/privacy/), which apply to 1NEON too.
+Part of the [Privacy and data policy](https://neon1.tech/knowledge/policies/privacy/), which also applies to 1NEON.
 
 ## The portal
 
-For people I or an organization's admin invite, and [free accounts](#free-accounts). Don't put passwords, keys, or other secrets in it.
+For people I or an organization's admin invite, and [free accounts](https://neon1.tech/knowledge/policies/privacy-1neon/#free-accounts). Don't put passwords, keys, or other secrets in it.
 
 | What it holds | Includes |
 |---|---|
