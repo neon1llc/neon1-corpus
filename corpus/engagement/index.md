@@ -1,7 +1,7 @@
 ---
 id: services
 title: Services
-summary: "Seven services, from custom software and automation to networks, security, and tech support, each from a focused assessment to a complete implementation."
+summary: "Start with a first call or a 1NEON account, then choose from six ways to engage, each scoped and priced in writing before work begins."
 type: page
 consumers: [site, chat, knowledge, ai]
 pdf: true
@@ -32,7 +32,16 @@ Pages: [custom software](../guides/use-case-custom-software.md), [workflow autom
 
 ## Ways to engage
 
-A quick fix, an assessment, advisory work, a scoped project, a project in parts, or ongoing care. [Ways to engage](ways-to-engage.md) says what each one is, when to choose it, and where to start from wherever you are. Each starts with a [first call](contact.md) and is [priced](pricing.md) in writing before it begins.
+Each engagement starts with a [first call](contact.md) and is [priced](pricing.md) in writing before it begins. [Ways to engage](ways-to-engage.md) explains each option and where to start.
+
+| Way to engage | When it fits |
+|---|---|
+| [Quick fix](ways-to-engage.md#quick-fix) | One small thing is broken or missing, and you can point at it |
+| [Assessment](ways-to-engage.md#assessment) | You need to understand a system before deciding what to build, or want findings before a review or renewal |
+| [Advisory](ways-to-engage.md#advisory) | You have a design, vendor, or build-or-buy decision to check |
+| [Scoped project](ways-to-engage.md#scoped-project) | You can say what done looks like, and the work fits in about six weeks or less |
+| [Project in parts](ways-to-engage.md#project-in-parts) | The work is too large or uncertain to price at once |
+| [Ongoing care](ways-to-engage.md#ongoing-care) | A system is in use and nobody on your side has time to look after it |
 
 ## Who keeps what
 
