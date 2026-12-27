@@ -1,7 +1,7 @@
 ---
 id: 1neon-guide-account
 title: "1NEON guide: sign-in, confirming it's you, notifications, and texts"
-summary: "How people get into 1NEON, why admin actions ask to confirm it's you, the three second steps, notifications, texts, and what to do when something is lost."
+summary: "Set up sign-in, confirm admin actions, choose notifications or texts, and find the recovery steps for a lost second step."
 type: guide
 status: adopted
 updated: 2026-12-26
