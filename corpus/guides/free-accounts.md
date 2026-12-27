@@ -1,12 +1,16 @@
 ---
 id: guides-free-accounts
 title: "How 1NEON accounts work"
-summary: "Free, with no payment card: write down your project in 1NEON, neon1's client portal, and get back a likely approach and the first questions to settle."
+summary: "Start a project in 1NEON, neon1's client portal, before any call."
+short:
+  - "Free, no payment card. Write down your project and get back a likely approach and first questions."
+  - "Room for 3 projects, with 50 open items each and files up to 25 MB."
+  - "Deleted 30 days after your last change. You can [keep it longer](#how-long-it-lasts) once."
 type: guide
 status: adopted
 updated: 2026-12-26
 created: 2026-11-15
-edition: "1.21"
+edition: "1.22"
 consumers: [chat, knowledge, ai, portal]
 pdf: false
 audience: "Anyone with a project in mind who'd rather write it down first"

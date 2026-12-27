@@ -102,10 +102,10 @@ function dataOf(d) {
   return data
 }
 
-// The short version, when a document has one, as a labeled list under the summary
-const shortOf = (d) => (d.short?.length ? `**The short version**\n\n${d.short.map((s) => `- ${s}`).join("\n")}\n\n` : "")
+// The Summary box, when a document has one, as a labeled list under the summary
+const shortOf = (d) => (d.short?.length ? `**Summary**\n\n${d.short.map((s) => `- ${s}`).join("\n")}\n\n` : "")
 
-// Each exported file starts with its title, summary, and short version so it reads on its own
+// Each exported file starts with its title, summary, and Summary box so it reads on its own
 function render(doc) {
   return `# ${doc.data.title}\n\n${doc.data.summary}\n\n${shortOf(doc.data)}${lead(doc.data)}${withNotes(doc)}\n`
 }

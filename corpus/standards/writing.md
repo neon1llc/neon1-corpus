@@ -48,7 +48,7 @@ Cut by default. People scan a page to find the answer or the next action.
 3. **Sentences of 15 to 20 words,** rarely over 25. One idea per sentence, one to three sentences per paragraph.
 4. **Verbs, not nouns.** "Decide," not "make a decision." Active voice.
 5. **Drop padding.** "In order to" is "to." "Please note that," "As mentioned above," and "In this document, I will" go entirely.
-6. **Say it once.** No repeated summary, closing recap, or restated heading. The one-sentence summary at the top is the only summary.
+6. **Say it once.** No repeated summary, closing recap, or restated heading. The line under the title and, on a long page, the Summary box are the only summaries, and neither repeats the other.
 7. **Interface text is shortest.** Buttons name the action. Labels are one to three words where possible. Errors say what happened and what to do. No "please," no "successfully." Don't explain what a visible control already says, or repeat a whole policy beside it. Keep a consequence, condition, or fee visible before the decision it affects.
 
 Never cut a cause, a limit, a cost, a consequence, or a legal obligation.
@@ -90,7 +90,7 @@ The [GOV.UK style guide](https://guidance.publishing.service.gov.uk/writing-to-g
 - **A line** is one fact, step, or instruction, with the word the reader looks for first. In a list scanned by label, the label is bold and ends with a period.
 - **A group** has grammatically alike items, two to seven. A longer group usually hides two.
 - **A section** answers one question, under a heading in the reader's words. Past about eight top sections, group them.
-- **A document** opens with what to do or know first, then exceptions, then background. The blurb under its title is its only summary: the answer, and on a long page any condition, cost, or limit that would change a decision. It ends with sources and where to go next. The [documentation standard](documentation.md) covers the Knowledge Center's documents.
+- **A document** has one short line under its title saying what it's for. A long one (past about 300 words) then has a Summary box of one to three bullets, 60 words in all, answer first. The box never repeats the line, and nothing else summarizes the page. The text runs from what to do, to exceptions, to background, and ends with sources and where to go next. The [documentation standard](documentation.md) covers the Knowledge Center's documents.
 - **A table** is read on a phone as one card per row, so the first column names the row and cells hold a phrase.
 - **A diagram** shows a sequence, a branch, or how parts connect. Nothing decorative.
 
@@ -105,7 +105,7 @@ The [GOV.UK style guide](https://guidance.publishing.service.gov.uk/writing-to-g
 
 | Kind | Its job | Structure |
 |---|---|---|
-| Policy | Tell people what's done with their information and their rights | Short version first, then sections by question. Dated by its Updated field. |
+| Policy | Tell people what's done with their information and their rights | Summary box first, then sections by question. Dated by its Updated field. |
 | Agreement or template | Record obligations exactly | Defined terms, numbered sections, blanks, an "example, not legal advice" note when it is one |
 | Standard | Say how neon1 works and why | What neon1 does, then the reason. Present tense. No claims of certification or results |
 | Guide or how-to | Help someone finish a task | Who it's for, what they need, numbered steps, what to do when it goes wrong |

@@ -1,15 +1,19 @@
 ---
 id: guides-ai-at-work
 title: "Using AI tools at work"
-summary: "A one-page rule set for a small team using ChatGPT, Claude, Copilot, Gemini, and similar tools: what can go in, what must be checked, and which accounts to use."
+summary: "Safe habits for a small team using ChatGPT, Claude, Copilot, or Gemini."
+short:
+  - "Use business accounts that don't train on your data."
+  - "Keep client and personal information out unless your contract and the tool's terms allow it."
+  - "A person checks anything before it leaves the business. [Copy the one-page rules](#one-page-rules)."
 short:
   - "Use business accounts that don't train on your data, keep client and personal information out unless the contract allows it, and have a person check anything that leaves the building."
   - "[Copy the one-page rules](#one-page-rules)."
 type: guide
 status: adopted
-updated: 2026-12-22
+updated: 2026-12-26
 created: 2026-12-22
-edition: "1.0"
+edition: "1.1"
 consumers: [chat, knowledge, ai]
 pdf: true
 audience: "Owners and teams starting to use AI assistants"
