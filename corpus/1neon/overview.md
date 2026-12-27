@@ -1,7 +1,7 @@
 ---
 id: 1neon-guide-overview
 title: "1NEON guide: overview, names, and addresses"
-summary: "What 1NEON is, how its frame works, every kind of ID and name it shows, and the address of every page."
+summary: "Find the 1NEON page or ID you need, and see how organizations and access levels fit together."
 type: guide
 status: adopted
 updated: 2026-12-22
@@ -25,10 +25,18 @@ origin: "neon1-1NEON apps/web/src (routes, Shell, Help, Palette) and packages/do
 
 ## Who's who
 
-- **neon1** is the *operator*. It proposes options, does the work, and can enter every client organization. The role comes from sign-in configuration, never from portal data.
-- **A client organization** is one business or household neon1 works with. Its admins or neon1 invite its people.
-- **neon1's own organization** has the slug `neon1` and the client ID **N1-0001**. There neon1 is also the client, so its people may approve options and name decision makers, which they can't do anywhere else.
-- **A member** is a person in an organization with one access level there: viewer, editor, or admin. One person can belong to several organizations at different levels.
+```mermaid
+%% alt: neon1 is the operator for client organizations. Members have one viewer, editor, or admin access level. In neon1's own organization, neon1 is also the client and its people may approve options and name decision makers.
+flowchart TD
+  operator["neon1 is the operator.<br/>It proposes options, does the work, and can<br/>enter every client organization.<br/>The role comes from sign-in configuration,<br/>never from portal data."]
+  client["A client organization is one business<br/>or household neon1 works with.<br/>Its admins or neon1 invite its people."]
+  own["neon1's own organization has the slug<br/>neon1 and the client ID N1-0001.<br/>There neon1 is also the client, so its<br/>people may approve options and name<br/>decision makers, which they can't do<br/>anywhere else."]
+  member["A member is a person in an organization<br/>with one access level there: viewer,<br/>editor, or admin.<br/>One person can belong to several<br/>organizations at different levels."]
+  operator --> client
+  client --> member
+  operator --> own
+  own --> member
+```
 
 ## IDs people see
 
