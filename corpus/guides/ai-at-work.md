@@ -6,9 +6,6 @@ short:
   - "Use business accounts that don't train on your data."
   - "Keep client and personal information out unless your contract and the tool's terms allow it."
   - "A person checks anything before it leaves the business. [Copy the one-page rules](#one-page-rules)."
-short:
-  - "Use business accounts that don't train on your data, keep client and personal information out unless the contract allows it, and have a person check anything that leaves the building."
-  - "[Copy the one-page rules](#one-page-rules)."
 type: guide
 status: adopted
 updated: 2026-12-26
