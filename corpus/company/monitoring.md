@@ -30,7 +30,7 @@ The four choices work independently. With Visits off and Activity on, recordings
 
 ## When monitoring starts
 
-In the EU, EEA, UK, Switzerland, and a country that cannot be identified, all four choices start off and stay off until you allow monitoring. In California, or a US state that can't be identified, visits and returns start on. Activity, sources, and finer detail (pointer rests, repeated clicks, field use, copy and paste, idle time) wait until you press **OK** or turn on activity or sources. Where monitoring starts off, the finer detail waits until you press **Allow** or turn on activity, even if you allowed monitoring before this edition. Elsewhere, all four choices start on until you turn them off. Closing the notice does not count as agreement.
+In the EU, EEA, UK, Switzerland, and a country that cannot be identified, all four choices start off and stay off until you allow monitoring. In California, or a US state that can't be identified, visits and returns start on. Activity, sources, and finer detail (pointer rests, repeated clicks, field use, copy and paste, idle time) wait until you press **OK** or turn on activity or sources. Where monitoring starts off, the finer detail waits until you press **Allow** or turn on activity or sources, even if you allowed monitoring before this edition. Elsewhere, all four choices start on until you turn them off. Closing the notice does not count as agreement.
 
 neon1 doesn't change what it monitors when your browser sends a Global Privacy Control or Do Not Track signal; use **cookies: manage** instead.
 
