@@ -8,7 +8,7 @@ type: page
 status: adopted
 updated: 2026-12-26
 created: 2026-12-26
-edition: "2.6"
+edition: "2.7"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 origin: "neon1-site, neon1-amplify, and neon1-aws-core source code"
@@ -85,7 +85,7 @@ Each has an automated test, and a release fails if one breaks.
 | California, or a US region that can't be told | Visit statistics are on. Session recordings and finer detail wait until you press OK |
 | Elsewhere | On until you turn it off |
 
-Open [your privacy choices](https://neon1.tech/#privacy-settings), also linked from the foot of a page. The **essential** parts stay on: **security** (security logs), **privacy** (your privacy choices, kept until you clear them), **sessions** (staying signed in to 1NEON, up to 30 days), and **preferences** (your display settings, kept until you clear them). Each **optional** switch works on its own:
+Open [your privacy choices](https://neon1.tech/#privacy-settings), also linked from the foot of a page. Of the **essential** parts, **security** (security logs) and **privacy** (your privacy choices, kept until you clear them) stay on. You can switch off **sessions** (staying signed in to 1NEON, up to 30 days; off, only until you close the browser) and **preferences** (your display settings; off, saved ones are cleared and picks last only in that tab). With both off, returns is off and its ID removed. Each **optional** switch works on its own:
 
 - **Visits**, the visit statistics. With it off and activity on, the visit is recorded but not counted.
 - **Activity**, the session recordings, which still show pages and clicks, with typing masked.
