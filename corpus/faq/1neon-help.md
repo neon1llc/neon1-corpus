@@ -1,12 +1,16 @@
 ---
 id: faq-1neon-help
 title: 1NEON help
-summary: Short answers about using the 1NEON client portal.
+summary: "Short answers about using the 1NEON client portal."
+short:
+  - "1NEON is where we plan your projects, do the work, and hand it over."
+  - "Tap ? at the top right of any page for help with that page."
+  - "You can try the walkthrough, sample project, and demo without signing in."
 type: faq
 status: adopted
-updated: 2026-12-26
+updated: 2026-12-27
 created: 2026-11-07
-edition: "2.59"
+edition: "2.60"
 consumers: [site, chat, knowledge, ai, portal]
 pdf: false
 published: "https://neon1.tech/1NEON/"

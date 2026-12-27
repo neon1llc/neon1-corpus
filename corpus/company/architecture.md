@@ -1,15 +1,19 @@
 ---
 id: company-architecture
 title: How neon1 is built
-summary: "neon1's site, 1NEON, and Neo run on AWS, while public writing is shared through neon1-corpus."
+summary: "Where neon1's site, portal, and assistant run, and how changes reach them."
+short:
+  - "The site, 1NEON, and Neo run on AWS."
+  - "Public words are written once, in neon1-corpus, and shared from there."
+  - "Changes are tried on dev before they reach the live site."
 type: page
 consumers: [site, knowledge, ai]
 pdf: false
 origin: "neon1-aws-core, neon1-site, neon1-1NEON, neon1-chat, and neon1-corpus"
 status: adopted
-updated: 2026-12-25
+updated: 2026-12-27
 created: 2026-11-11
-edition: "1.18"
+edition: "1.19"
 repo_rows:
   - "tools | 3 | refmark | refmark | MIT | Flags changed sources your documents cite, for review."
   - "site | 1 | neon1-aws-core | neon1-aws-core | FSL-1.1 code, CC BY-ND 4.0 text | Terraform for neon1.tech on AWS."
