@@ -28,7 +28,9 @@ related: [standards-technology-decisions, templates-decision-review, guides-befo
 
 Left off: projects that cost more to run than they save at small-business scale, or had an unresolved concern at review.
 
-## Automation
+## Business systems
+
+### Automation
 
 | Project | What it's for | Fit |
 |---|---|---|
@@ -36,7 +38,7 @@ Left off: projects that cost more to run than they save at small-business scale,
 | [Activepieces](https://github.com/activepieces/activepieces) | Visual automation, similar in spirit to Zapier | Worth a small trial |
 | [Kestra](https://github.com/kestra-io/kestra), [Windmill](https://github.com/windmill-labs/windmill), [Node-RED](https://github.com/node-red/node-red) | Orchestration and event-driven flows | Needs an owner |
 
-## Business applications
+### Business applications
 
 | Project | What it's for | Fit |
 |---|---|---|
@@ -44,14 +46,14 @@ Left off: projects that cost more to run than they save at small-business scale,
 | [Invoice Ninja](https://github.com/invoiceninja/invoiceninja) | Quotes, invoices, and payments | Worth a small trial |
 | [Akaunting](https://github.com/akaunting/akaunting), [Dolibarr](https://github.com/Dolibarr/dolibarr) | Accounting and small business management | Needs an owner, and your accountant's agreement |
 
-## Internal tools and databases
+### Internal tools and databases
 
 | Project | What it's for | Fit |
 |---|---|---|
 | [NocoDB](https://github.com/nocodb/nocodb), [Baserow](https://github.com/baserow/baserow) | Spreadsheet-style databases with forms and views | Worth a small trial |
 | [Appsmith](https://github.com/appsmithorg/appsmith), [ToolJet](https://github.com/ToolJet/ToolJet), [Budibase](https://github.com/Budibase/budibase) | Simple internal apps on top of existing data | Worth a small trial |
 
-## Documents and collaboration
+### Documents and collaboration
 
 | Project | What it's for | Fit |
 |---|---|---|
@@ -59,7 +61,9 @@ Left off: projects that cost more to run than they save at small-business scale,
 | [Outline](https://github.com/outline/outline), [BookStack](https://github.com/BookStackApp/BookStack), [Docmost](https://github.com/docmost/docmost) | A team wiki for procedures and how-tos | Worth a small trial |
 | [Documenso](https://github.com/documenso/documenso) | Electronic signatures | Needs an owner. Check that its signatures meet your legal needs |
 
-## Data and reporting
+## Data and operations
+
+### Data and reporting
 
 | Project | What it's for | Fit |
 |---|---|---|
@@ -67,7 +71,7 @@ Left off: projects that cost more to run than they save at small-business scale,
 | [DuckDB](https://github.com/duckdb/duckdb), [dlt](https://github.com/dlt-hub/dlt) | Fast local analysis, and loading data between systems | Worth a small trial |
 | [Supabase](https://github.com/supabase/supabase), [Airbyte](https://github.com/airbytehq/airbyte), [pgvector](https://github.com/pgvector/pgvector) | App backends, data pipelines, and vector search | Needs an owner |
 
-## Monitoring
+### Monitoring
 
 | Project | What it's for | Fit |
 |---|---|---|
@@ -75,14 +79,16 @@ Left off: projects that cost more to run than they save at small-business scale,
 | [Sentry](https://github.com/getsentry/sentry) | Error tracking for apps | Worth a small trial, often as the hosted service |
 | [Grafana](https://github.com/grafana/grafana), [Prometheus](https://github.com/prometheus/prometheus), [OpenTelemetry Collector](https://github.com/open-telemetry/opentelemetry-collector) | Metrics, dashboards, and tracing | Needs an owner |
 
-## Backup
+### Backup
 
 | Project | What it's for | Fit |
 |---|---|---|
 | [restic](https://github.com/restic/restic), [Kopia](https://github.com/kopia/kopia) | Encrypted backups with versions | Worth a small trial, with a test restore |
 | [rclone](https://github.com/rclone/rclone) | Copying files to and between cloud storage | Worth a small trial |
 
-## Security checks
+## Security, infrastructure, and AI
+
+### Security checks
 
 | Project | What it's for | Fit |
 |---|---|---|
@@ -91,7 +97,7 @@ Left off: projects that cost more to run than they save at small-business scale,
 | [Semgrep](https://github.com/semgrep/semgrep), [Checkov](https://github.com/bridgecrewio/checkov) | Code and infrastructure scanning | Worth a small trial |
 | [ZAP](https://github.com/zaproxy/zaproxy), [Prowler](https://github.com/prowler-cloud/prowler) | Web app testing and cloud account review | Needs an owner, and agreed scope before any scan |
 
-## Infrastructure and testing
+### Infrastructure and testing
 
 | Project | What it's for | Fit |
 |---|---|---|
@@ -101,7 +107,7 @@ Left off: projects that cost more to run than they save at small-business scale,
 | [Lighthouse](https://github.com/GoogleChrome/lighthouse), [axe-core](https://github.com/dequelabs/axe-core) | Performance and accessibility checks | Worth a small trial |
 | [Tailscale](https://github.com/tailscale/tailscale) | Private network access without opening ports | Worth a small trial, usually as the hosted service |
 
-## AI
+### AI
 
 | Project | What it's for | Fit |
 |---|---|---|
