@@ -4,9 +4,9 @@ title: Cookie and browser storage notice
 summary: "The only cookies and browser storage neon1.tech and 1NEON use, and why."
 type: policy
 status: adopted
-updated: 2026-12-26
+updated: 2026-12-27
 created: 2026-11-06
-edition: "4.11"
+edition: "4.12"
 consumers: [site, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/1NEON/cookies"
@@ -21,15 +21,17 @@ This notice is part of the [privacy and data policy](https://neon1.tech/knowledg
 
 ## neon1.tech
 
-neon1.tech monitors its public pages for security and to see how they're used, as the [privacy policy](https://neon1.tech/knowledge/policies/privacy/) says. A notice on your first visit says so, and **preferences** at the foot of a page (**cookies: manage** on a few pages) lets you switch off **sessions** and **preferences** and turn off each **optional** part: **visits** (visit statistics), **activity** (session recordings), **sources** (the site you came from, device and browser, including language, time zone, and screen, IP address, and rough area), and **returns** (return visits). In the EU, the EEA, the UK, Switzerland, and countries that can't be told, it stays off unless you allow it. In California, or where the region can't be told, session recordings and finer detail wait until you press **OK**. A Global Privacy Control or Do Not Track signal from your browser doesn't change this. [How neon1 monitors and records activity](https://neon1.tech/knowledge/company/monitoring/) explains it.
+neon1.tech monitors its public pages for security and to see how they're used, as the [privacy policy](https://neon1.tech/knowledge/policies/privacy/) says. A notice on your first visit says so, and **preferences** at the foot of a page (**cookies: manage** on a few pages) lets you switch off **sessions** and **preferences** and turn off each **optional** part: **visits** (visit statistics), **activity** (session recordings), **sources** (the site you came from, device and browser, including language, time zone, and screen, IP address, and rough area), and **returns** (return visits). In the EU, the EEA, the UK, Switzerland, and countries that can't be told, it stays off unless you allow it. In California, or where the region can't be told, session recordings, sources, and finer detail wait until you press **OK** or turn on **activity** or **sources**. Where monitoring starts off, the finer detail waits until you press **Allow** or turn on **activity** or **sources**, even if you allowed monitoring before this edition. A Global Privacy Control or Do Not Track signal from your browser doesn't change this. [How neon1 monitors and records activity](https://neon1.tech/knowledge/company/monitoring/) explains it.
 
 | Saved item, on monitored pages | What it's for | How long it lasts |
 |---|---|---|
 | `neon1.visitor` and `neon1.visitor.at` (local storage) | A random ID so website monitoring recognizes a return visit, and when it was last used | 90 days after your last visit, or until you turn **returns** off or clear it |
 | `neon1.visit` and `neon1.visit.seq` (session storage) | A random ID for one visit, and the order of its recording | Until the tab closes |
 | `neon1.privacy` and `neon1.privacy.seen` (local storage) | Your choice about monitoring, and when you closed the notice. The notice shows again after 6 months | Until you clear it |
-| `neon1.privacy.ok` (local storage) | That you pressed OK or Allow | Until you turn monitoring off or clear it |
+| `neon1.privacy.ok` (local storage) | That you pressed OK or Allow, or turned on activity or sources, for recordings and finer detail | Until you turn monitoring off or clear it |
 | `neon1.privacy.skip` (local storage) | The parts of monitoring you turned off | Until you change it or clear it |
+| `neon1.visit.typed` (session storage) | That you typed, pasted, or autofilled during this visit | Until the tab closes |
+| `neon1.privacy.return-migrated.v1` (local storage) | That your earlier return-visit choice was carried forward | Until you clear it |
 | `neon1_privacy` (cookie) | The same choices, so your browser doesn't drop them after a week away | 400 days after your last visit, or until you clear it |
 | `n1_keep` (cookie, on neon1.tech and its subdomains) | Whether you've switched off **sessions** or **preferences** | 400 days |
 | `neon1.privacy.keep` (local storage) | The same two choices | Until you clear it |

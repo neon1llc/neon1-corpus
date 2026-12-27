@@ -6,9 +6,9 @@ short:
   - "neon1.tech monitors and records visits to its public pages, with its own code. You can turn it off in your privacy choices, linked from the foot of a page."
 type: page
 status: adopted
-updated: 2026-12-26
+updated: 2026-12-27
 created: 2026-12-26
-edition: "2.8"
+edition: "2.9"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 origin: "neon1-site, neon1-amplify, and neon1-aws-core source code"
@@ -55,7 +55,7 @@ Daily totals and facts about networks and organizations are kept longer than the
 
 ## What is never recorded
 
-- What you type. Recording stops for the rest of the visit in that tab when you start typing or searching.
+- What you type. Recording stops for the rest of the visit in that tab when you start typing, pasting, choosing a file, or searching. Autofilled words are left out too.
 - Passwords, sign-in codes, and payment details.
 - Client, learner, and chat content. This monitoring doesn't run inside 1NEON or bright, and leaves out Neo's panel.
 - Coordinates or postal codes. Location stops at the city.
@@ -71,7 +71,7 @@ Each has an automated test, and a release fails if one breaks.
 | What you type is never recorded | Recording stops at your first keystroke, paste, or dropped file, and no field's contents are sent | Typing on a page is checked to send none of it, and the server drops a piece showing a search |
 | With returns off, a visit is never linked to another | No shared ID or connection is used to join it | An opted-out visit is checked to carry no ID and to make nothing another visit could share |
 | In the EU, EEA, UK, Switzerland, and unknown countries, nothing is kept before a yes | Your browser sends no activity, and the server refuses it. Security logs and the flood counter are separate | The page is checked to send nothing before Allow, and the server to store nothing |
-| In California and unknown regions, no recording or finer detail before a yes | Both wait until you press OK. Visit statistics are on | Nothing is recorded before OK, on the page or the server, while page views still arrive |
+| In California and unknown regions, no recording or finer detail before a yes | These and sources wait until you press OK or turn on activity or sources. Visit statistics are on | Nothing is recorded before OK, on the page or the server, while page views still arrive |
 | Closing the notice is not agreement | Only OK, Allow, or turning an item on counts | The page is closed and reloaded, and must not record |
 | With visits and activity off, the page sends nothing about the visit | Your choice is saved in your browser and in a cookie until you clear them | With both off, the page must send nothing |
 | A visitor's IP address is never sent to another service automatically | Organization lookups send only a network number or an organization's name | Outside lookups are checked for the visitor's address |
@@ -81,8 +81,8 @@ Each has an automated test, and a release fails if one breaks.
 
 | Where you are | Starts |
 |---|---|
-| The EU, the rest of the EEA, the UK, Switzerland, or a country that can't be told | Off until you allow it |
-| California, or a US region that can't be told | Visit statistics are on. Session recordings and finer detail wait until you press OK |
+| The EU, the rest of the EEA, the UK, Switzerland, or a country that can't be told | Off until you allow it. Finer detail also waits for Allow, or for turning on activity or sources |
+| California, or a US region that can't be told | Visit statistics and returns are on. Session recordings, sources, and finer detail wait until you press OK or turn on activity or sources |
 | Elsewhere | On until you turn it off |
 
 Open [your privacy choices](https://neon1.tech/#privacy-settings), also linked from the foot of a page. Of the **essential** parts, **security** (security logs) and **privacy** (your privacy choices, kept until you clear them) stay on. You can switch off **sessions** (staying signed in to 1NEON, up to 30 days; off, only until you close the browser) and **preferences** (your display settings; off, saved ones are cleared and picks last only in that tab). Each **optional** switch works on its own:

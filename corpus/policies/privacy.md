@@ -8,9 +8,9 @@ short:
   - "1NEON keeps clients' work until they ask to delete it. Free accounts are deleted 30 days after the last change."
 type: policy
 status: adopted
-updated: 2026-12-26
+updated: 2026-12-27
 created: 2026-11-06
-edition: "7.29"
+edition: "7.30"
 consumers: [site, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/knowledge/policies/privacy/"
@@ -59,7 +59,9 @@ Monitoring is on unless you turn it off, with these exceptions:
 | Where you are | What waits |
 |---|---|
 | EU, EEA, UK, Switzerland, or a country that can't be told | All monitoring stays off unless you allow it |
-| California, or a region that can't be told | Session recordings and finer detail (pointer rests, repeated or unanswered clicks, field use, copying, pasting, time away, idle time) wait until you press **OK** |
+| California, or a region that can't be told | Session recordings, sources, and finer detail (pointer rests, repeated or unanswered clicks, field use, copying, pasting, time away, idle time) wait until you press **OK** or turn on **activity** or **sources** |
+
+Where monitoring starts off, the finer detail waits until you press **Allow** or turn on **activity** or **sources**, even if you allowed monitoring before this edition. A choice to turn monitoring off stays off.
 
 Closing the notice isn't agreement. neon1 doesn't change what it monitors for a Global Privacy Control or Do Not Track signal; use the switches instead.
 

@@ -2,6 +2,11 @@
 
 Every substantive change to the legal pages, newest first, so a lawyer can review it. The terms of use and privacy policy mirror `apps/web/src/legal/` in the 1NEON repo, and the service agreement mirrors `packages/domain/src/agreement.ts`, so a change here is made there too.
 
+## Privacy 7.30 and cookie notice 4.12, December 27, 2026: what waits for a yes
+
+- **policies/privacy.md, policies/cookies.md, company/monitoring.md.** Carries the v0.55.0 release's facts into the dev text: sources wait with recordings and finer detail; turning on activity or sources counts as the yes; an earlier off stays off; three more saved items are listed.
+- For a lawyer: none beyond the earlier entries.
+
 ## Privacy 7.17 and cookie notice 4.9, December 26, 2026: privacy choices renamed and split
 
 - **policies/privacy.md and policies/cookies.md.** The panel lists essential items (security, privacy, sessions, preferences) and four optional switches that work on their own (visits, activity, sources, returns). An earlier opt-out of everything stays. The return ID now expires 90 days after the last visit, and recordings are also used to spot abuse. The footer's display settings are called preferences. Built on dev, not yet on the live site.
@@ -229,3 +234,11 @@ The pricing wording changed in the service agreement and its template, so these 
 - **templates/services-agreement.md, section 3, item 1.** "A fixed fee for the work described, or an estimate ... up to a stated ceiling" became an estimate that discovery sets, up to a stated high end, with unforeseen work or purchases agreed first, and a fixed fee allowed for a small, well-defined job. "Ceiling" became "high end".
 - **templates/proposal.md and examples/proposal.md.** The price row reads "Estimate for the work above (low to high end)" in place of "Fixed fee". The example's deposit is credited against the final invoice.
 - **Not a clause change:** the agreement's summary bullet, the pricing page, and the 1NEON help describe the same model.
+
+
+## policies/privacy.md and company/monitoring.md (December 27, 2026)
+
+- Privacy policy edition 5.0 names the four optional website choices and their retention periods, updates the regional starts, and states the text limits in the monitoring release.
+- Added the first live edition of the monitoring page, covering the four site choices, their retention, regional behavior, and related privacy limits.
+- Both state that a paste is noted, never its text, and that approximate location means country, region, and city.
+- Cookie notice edition 2.1 lists the new saved items and says when each ends. The privacy policy and cookie notice open with their "Last updated" date again.
