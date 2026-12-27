@@ -10,17 +10,19 @@ type: policy
 status: adopted
 updated: 2026-12-26
 created: 2026-11-06
-edition: "7.25"
+edition: "7.26"
 consumers: [site, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/1NEON/privacy"
 origin: neon1-1NEON apps/web/src/legal/privacy-policy.md
-related: [policy-cookies, policy-ai-use, policy-terms, policy-service-agreement, standards-security-and-data, company-architecture]
+related: [policy-privacy-1neon, policy-privacy-bright, policy-cookies, policy-ai-use, policy-terms, policy-service-agreement, standards-security-and-data, company-architecture]
 ---
 
 # Privacy and data policy
 
 This policy covers neon1 LLC ("neon1", "I", "me"): neon1.tech, Neo (the website's assistant), the 1NEON client portal at neon1.tech/1NEON, and technology work for clients. The [cookie and browser storage notice](https://neon1.tech/1NEON/cookies) is part of it. See also [how neon1 is built](https://neon1.tech/knowledge/company/architecture/).
+
+This policy has three parts: this page (the website, and what applies to everyone), [Privacy in 1NEON](https://neon1.tech/knowledge/policies/privacy-1neon/), and [Privacy in bright](https://neon1.tech/knowledge/policies/privacy-bright/).
 
 ## Visiting neon1.tech
 
@@ -51,8 +53,6 @@ There are no accounts on neon1.tech. neon1 monitors its public pages to protect 
 - It doesn't run inside 1NEON, its demo, or its walkthrough.
 
 [How neon1 monitors and records activity](https://neon1.tech/knowledge/company/monitoring/) explains it.
-
-### Your choices on the website
 
 Monitoring is on unless you turn it off, with these exceptions:
 
@@ -103,113 +103,7 @@ Closing the notice isn't agreement. neon1 doesn't change what it monitors for a 
 
 ## Using 1NEON
 
-### The 1NEON portal
-
-For people I or an organization's admin invite, and [free accounts](#free-accounts). Don't put passwords, keys, or other secrets in it.
-
-| What it holds | Includes |
-|---|---|
-| **Account** | Email; optionally name, job title, phone, photo, and LinkedIn or website links, which people in your organizations see |
-| **Organization** | Name; optionally location, website or public page (Google, Yelp), and LinkedIn page, so I know who I'm working with |
-| **Sign-in** | Emailed code or passkey (Amazon Cognito), optional authenticator app, no password, and security events: times, IP address, browser, method changes. The authenticator secret is encrypted, shown once, and deleted with the app |
-| **Your browsers** | Name, rough location, first and last use, random ID: to warn of a new one and sign it out, never linked to website monitoring |
-| **Project content** | Requirements, decisions, tasks, metrics, comments, files. Uploads are malware-scanned (Amazon GuardDuty) before download, and a failed file is blocked |
-| **Signatures** | Agreement (with case-study and naming choices and later changes), option approvals, handovers (with your words and whether I may quote them): name, email, time, IP address, browser, fingerprint of what you signed |
-| **Activity** | Who changed or opened what, and when, including handovers, reviews, disputes, reminders, pauses, and endings. Admins get it in **Download everything** |
-
-**This wasn't me** on a sign-in tells your admins and me.
-
-### Invoices and payments
-
-- Invoices name your organization and the person billed. Admins can add a PO number, accounts-payable email (which gets copies and payment notices), and tax ID (seen only by admins and me).
-- You pay on Stripe's page; I never see or store card or bank details. Stripe gets the amount, invoice number, a description naming your organization and project, and your email, and reports whether it succeeded.
-- For automatic charges, an admin saves a method with Stripe. 1NEON keeps brand or bank, last four digits, expiry, who saved it, and the authorization, kept like a signature.
-- Checks and transfers are recorded by hand.
-
-### Chat, emails, and texts
-
-- **Chat.** Your organization reads ordinary messages; a private one only its author and me, not encrypted end to end. I can read all of them. Edits keep up to 20 versions. Messages are project records, kept and deleted like them.
-- **Chat limits.** Counted per person and network address (one-way code). I may flag, mute, or ban; repeated refusals mute for a day. Drafts stay in your browser. A reply by email joins the conversation.
-- **Email.** What you need (invitations, codes, security notices, invoices) and change notices you can turn off.
-- **Texts**, only if you add a number and agree: up to 10 a day with organization, project, who, what happened, sometimes an item's title, and a sign-in link. Never amounts, message text, or files. A 6-digit code (stored only as a one-way code, expiring in 10 minutes) confirms each number. Rates may apply. Reply HELP for help or STOP to opt out, which is recorded and needs a new code to undo, or turn them off in your profile. Your number and consent are used only to send these, manage opt-outs, and prevent misuse, and are never sold or shared for others' marketing.
-
-### Neo inside 1NEON
-
-Where turned on, Neo's Project tab answers from your organization's work.
-
-- Your question, recent turns, and matching parts of your projects, items, pages, and 1NEON's guide and FAQ go to a model (Qwen3 Next 80B) in Amazon Bedrock in the United States.
-- An Amazon model turns text into numbers to find matches, kept per organization up to 120 days and deleted with your data.
-- It reads no files, comments, chat, proposals, or invoices, sees no other organization, and changes nothing.
-- Questions and answers aren't stored; logs hold counts, timing, and cost. Bedrock logging is off, and Amazon says it doesn't train on them.
-- **AI credit:** each use of Neo or bright's AI tools (time, tool, tokens, cost) and each payment on Stripe's page are recorded, never the text.
-
-### Free accounts
-
-Make one from neon1.tech to describe your projects' needs before we work together.
-
-| At sign-up | What happens |
-|---|---|
-| **You type** | Email, name, who you are, organization (optional for individuals), acceptance of the terms (with edition date). Optional: website, location, how you found neon1 |
-| **Checks** | Your email domain is looked up in public DNS and, with the address, checked against neon1's blocked list and public lists of temporary and malicious domains; your mailbox is never contacted. Links are checked for form only, never visited; a US city is matched against GeoNames. Results aren't stored |
-| **Refused addresses** | Kept with when, why, and who. Review requests keep your name, email, and additions a year. bright and invitations are checked the same way |
-| **Bot check** | Cloudflare Turnstile, on the sign-up form only, gets your IP address and browser details to tell people from scripts ([Privacy Addendum](https://www.cloudflare.com/turnstile-privacy-policy/)) |
-| **IP fingerprint** | A one-way code, kept with your sign-up, limits sign-ups; the address isn't stored |
-| **What you add** | Projects, needs, comments, files, and assessment or call requests, which reach me by email |
-
-Only you, people you add, and I see a free account. I use it to understand your needs, advise, suggest options, and offer to talk. No mailing list. You get sign-in codes and, if nothing changes, check-ins and a final notice.
-
-### Work on your own systems
-
-Much of my work happens in your accounts, not in 1NEON:
-
-- Named accounts with the least access the job needs, removed at handover and checked.
-- I look only as far as the work needs, and copy nothing to my systems unless the work requires it and you agree.
-- Your confidential information goes into no AI service you haven't approved in writing ([how neon1 uses AI](https://neon1.tech/knowledge/policies/ai-use/)).
-- No real client information in demos or code issues. Public posts and case studies follow the service agreement: anonymized and unidentifiable, or with your separate permission.
-
-### Regulated data
-
-The portal and standard services aren't designed for health records, payment card data, or similar regulated data. I take such work only after the right agreement is signed, such as a [business associate agreement](https://neon1.tech/knowledge/templates/business-associate-agreement/).
-
-### How neon1 uses your information
-
-- To answer you and talk about our work.
-- To run the portal: sign-in, your organization's projects, emails and texts, invoices.
-- To stay secure: detecting misuse, investigating problems, keeping an audit trail.
-- To meet legal, tax, and accounting obligations.
-
-No marketing or advertising (except anonymized case studies you've allowed), no identifiable or confidential client information made public without separate permission, no AI training, and no automated decisions that affect you.
-
-### How long 1NEON data is kept
-
-Clients' projects and files are never deleted on a schedule.
-
-| Information | Kept |
-|---|---|
-| Projects, items, comments, uploads, and trashed projects (hidden but kept) | Until your organization asks for deletion, even after our work ends |
-| Files you delete | Removed at once; earlier copies of deleted or replaced files erased after 90 days |
-| Database backups | 35 days |
-| Signatures, issued invoices, payments | Write-protected seven years (my business practice, subject to obligations and legal holds); only an administrator with special permission can shorten it |
-| Audit records of sign-ins and changes | Up to 3 years; sooner if the account or organization is deleted |
-| Opens of an invoice, file, agreement, or sensitive-data project, and anything I open in your organization | Up to 3 years |
-| Other opens of projects and items | 90 days |
-| Your browser list | 180 days after last use |
-| Sign-in and sign-out activity | 90 days |
-| "This wasn't me" links | 7 days |
-| Unfinished authenticator setup | 10 minutes |
-| Email replies to notices | 7 days; the reply stays in the conversation |
-| Email and text delivery records | 30 days |
-| Server logs (time, route, IP address, status, errors, never content) | 90 days |
-| Chat network-address counters | Two days |
-| AI credit records (date, tool, tokens, cost) | 7 years |
-| Information copied from your systems | Deleted when the project ends, unless you ask me to keep it |
-| Unconfirmed sign-up; sign-up counters | One day; two days |
-| Blocked addresses and the list's change record | Until no longer needed, or you ask and I agree |
-| Refused sign-up review requests | One year |
-
-**Free accounts** and everything in them are deleted 30 days after anyone's last change, unless we're working together or I've told you I'm keeping it. Home shows the date; **Keep it** adds 30 days, once. Check-ins come after 7 and 14 days, a final notice after 21. Suspended accounts wait for my review; turned-off, suspended, or legally held ones are kept meanwhile and warned before deletion. You can ask me to delete one sooner.
-
-Anything an actual or reasonably expected dispute, investigation, or legal obligation needs (such as delivery records, payment requests, and project evidence) is kept until resolved, even past these times.
+1NEON is neon1's client portal, with free accounts. [Privacy in 1NEON](https://neon1.tech/knowledge/policies/privacy-1neon/) covers what it holds, invoices, chat and texts, its Neo, free accounts, client work on your own systems, and how long each is kept.
 
 ## bright
 
@@ -225,7 +119,7 @@ Neo, the website's assistant, answers from neon1's public pages with a model (Qw
 
 ## Who else handles it
 
-All in the United States, each only for the purpose listed. I disclose only to them, when the law requires, or to protect people's rights and safety, and I'll list a new one before it receives anything.
+All in the United States, each only for the purpose listed. Nothing is sold, used for marketing or advertising (except anonymized case studies you've allowed), used to train AI, or used for automated decisions that affect you. I disclose only to them, when the law requires, or to protect people's rights and safety, and I'll list a new one before it receives anything.
 
 | Provider | Does | Receives |
 |---|---|---|
@@ -244,25 +138,21 @@ All in the United States, each only for the purpose listed. I disclose only to t
 - My admin access uses multi-factor sign-in; keys and passwords sit in a secure store, never in code.
 - Backups and an audit trail are kept.
 
-I take reasonable measures, but no system can guarantee absolute security.
+I take reasonable measures, but no system can guarantee absolute security. If someone got to your information who shouldn't have, I'll tell you promptly what happened and what I'm doing, and give any notice the law requires. See the [security disclosure policy](https://neon1.tech/knowledge/policies/security/).
 
-### Tests use made-up data
-
-Changes are tried on a private copy (dev.neon1.tech) only I can reach, and on my computer with fictional data, never real client information, with mail only to neon1. The public [demo](https://neon1.tech/1NEON/demo) and [walkthrough](https://neon1.tech/1NEON/live) use fictional data in your browser.
+Every change is tried on a private copy (dev.neon1.tech) only I can reach, and on my computer with fictional data, never real client information, with mail only to neon1. The public [demo](https://neon1.tech/1NEON/demo) and [walkthrough](https://neon1.tech/1NEON/live) use fictional data in your browser.
 
 ## Your choices and rights
 
 View and update your profile anytime. You can ask me to give you a copy of your information or your organization's, correct or delete it, or stop non-essential emails and texts. Your organization's administrator controls access to its workspace, and I may involve them for project content. I respond within 30 days. Laws such as the GDPR or state privacy laws may give you more rights, and you can complain to your data protection authority.
 
-### Getting a copy of your data
+### Getting a copy or deleting
 
 An organization administrator can get everything from Settings with **Download everything**: billing details and the chat with neon1 included, but not private messages between someone else and me (each person can ask for theirs), nor drafts of options and invoices, or what I wrote on them, before I share them. You can also ask me for a copy in a common format.
 
-### Deleting your data
-
 - Your organization can ask me to delete its data, or for a fresh start that clears its work and keeps what it names (people, settings, shared files). You can ask me to delete your account.
 - Deletion happens within 30 days, archived and closed until then so a mistake can be undone.
-- I remove it from active use, except records kept for the reasons and periods above. Backups, earlier file copies, delivery records, and reserved mobile identifiers expire on schedule.
+- I remove it from active use, except records kept for the reasons and periods in this policy and [Privacy in 1NEON](https://neon1.tech/knowledge/policies/privacy-1neon/#how-long-1neon-data-is-kept). Backups, earlier file copies, delivery records, and reserved mobile identifiers expire on schedule.
 - Signatures, issued invoices, and payment records stay seven years; other information only for a stated purpose, a dispute, or a legal obligation.
 - I'll explain what was deleted, what remains, why, and until when.
 
@@ -273,24 +163,14 @@ An organization administrator can get everything from Settings with **Download e
 | A protected identifier from a deleted account's confirmed mobile number | 30 days, to block immediate reuse; it can't send messages |
 | A record that a deletion happened (when, how much, who asked) | Indefinitely |
 
-### If something goes wrong
+### Changes, children, and cookies
 
-If someone got to your information who shouldn't have, I'll tell you promptly what happened and what I'm doing, and give any notice the law requires. See the [security disclosure policy](https://neon1.tech/knowledge/policies/security/).
-
-### Cookies and browser storage
-
-Website monitoring saves a few items you can turn off, one cookie remembers your look, and the portal uses only sign-in cookies. The [cookie notice](https://neon1.tech/1NEON/cookies) lists each and how long it lasts.
-
-### Children
-
-neon1's services are for adults and businesses, except [bright](#bright). Outside it I don't knowingly collect information from children under 13. In bright, a child under 13 joins only with a parent's account and consent.
-
-### Changes
-
-This edition reorganizes and shortens the policy and gives bright its own page. It also replaces visit counting with monitoring of the public website (device, connection, approximate location, actions, and session recordings), with a way to turn it off, and security access logs.
+This edition reorganizes and shortens the policy and gives 1NEON and bright their own pages. It also replaces visit counting with monitoring of the public website (device, connection, approximate location, actions, and session recordings), with a way to turn it off, and security access logs.
 
 When I change this policy, I update the date and say what changed here. For a change that matters, such as a new use or provider, I'll email portal users before it takes effect.
 
-### Contact
+neon1's services are for adults and businesses, except [bright](#bright). Outside it I don't knowingly collect information from children under 13. In bright, a child under 13 joins only with a parent's account and consent.
 
-neon1 LLC, 418 Broadway, Ste R, Albany, NY 12207 · [privacy@neon1.tech](mailto:privacy@neon1.tech)
+Website monitoring saves a few items you can turn off, one cookie remembers your look, and the portal uses only sign-in cookies. The [cookie notice](https://neon1.tech/1NEON/cookies) lists each and how long it lasts.
+
+Contact: neon1 LLC, 418 Broadway, Ste R, Albany, NY 12207 · [privacy@neon1.tech](mailto:privacy@neon1.tech)
