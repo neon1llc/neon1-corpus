@@ -17,7 +17,7 @@ related: [policy-privacy, policy-cookies, policy-security]
 
 # How neon1 monitors and records activity
 
-neon1 monitors and records activity across its website and related services to protect users, maintain the security and integrity of our systems, and improve your experience. This page explains it. The [Privacy Policy](https://neon1.tech/1NEON/privacy) is the full statement.
+neon1 monitors and records activity across its website and related services to protect users, maintain the security and integrity of our systems, and improve your experience. This page explains it. The [Privacy Policy](https://neon1.tech/knowledge/policies/privacy/) is the full statement.
 
 ## Where it happens
 

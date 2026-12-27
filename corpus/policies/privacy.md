@@ -13,7 +13,7 @@ created: 2026-11-06
 edition: "7.27"
 consumers: [site, knowledge, ai]
 pdf: true
-published: "https://neon1.tech/1NEON/privacy"
+published: "https://neon1.tech/knowledge/policies/privacy/"
 origin: neon1-1NEON apps/web/src/legal/privacy-policy.md
 related: [policy-privacy-1neon, policy-privacy-bright, policy-cookies, policy-ai-use, policy-terms, policy-service-agreement, standards-security-and-data, company-architecture]
 ---
