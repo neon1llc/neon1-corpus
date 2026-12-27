@@ -15,9 +15,9 @@ related: [policy-privacy, policy-terms]
 
 # Privacy in bright
 
-This page is part of neon1's [Privacy and data policy](https://neon1.tech/1NEON/privacy).
+This page is part of neon1's [Privacy and data policy](https://neon1.tech/knowledge/policies/privacy/).
 
-bright (neon1.tech/bright) is neon1's place to learn and be tutored. It's in development, not yet open. It uses your neon1 account, so everything in the [Privacy and data policy](https://neon1.tech/1NEON/privacy) about accounts, sign-in, providers, storage, and security applies.
+bright (neon1.tech/bright) is neon1's place to learn and be tutored. It's in development, not yet open. It uses your neon1 account, so everything in the [Privacy and data policy](https://neon1.tech/knowledge/policies/privacy/) about accounts, sign-in, providers, storage, and security applies.
 
 ## Who can use it
 
@@ -43,7 +43,7 @@ bright (neon1.tech/bright) is neon1's place to learn and be tutored. It's in dev
 
 - For each learner: name, birth month and year (for age group), signed-in devices, lesson progress, self-checks, practice answers, skill levels, notebook, messages, sessions, assignments, and recaps.
 - Under 13: the parent agrees to each use separately, gets an email confirming it with a withdrawal link, and can withdraw anytime. Each consent is recorded.
-- No ads, third-party analytics, or selling. Shared only with the [providers the policy lists](https://neon1.tech/1NEON/privacy).
+- No ads, third-party analytics, or selling. Shared only with the [providers the policy lists](https://neon1.tech/knowledge/policies/privacy/).
 - Live sessions (LiveKit) are never recorded. Guardians see every tutor message to a learner under 18; there's no private channel.
 
 ## Who sees what
