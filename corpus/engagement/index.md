@@ -1,15 +1,19 @@
 ---
 id: services
 title: Services
-summary: "Seven services, from custom software and automation to networks, security, and tech support, each from a focused assessment to a complete implementation."
+summary: "What neon1 does, and how to start."
+short:
+  - "Seven services, from custom software and automation to networks, security, and tech support."
+  - "You get the price in writing before work begins."
+  - "[Book a call](contact.md) or write it down in a [1NEON account](https://neon1.tech/1NEON/?signup=1)."
 type: page
 consumers: [site, chat, knowledge, ai]
 pdf: true
 origin: "neon1-site src/app/public/index.html#services"
 status: adopted
-updated: 2026-12-22
+updated: 2026-12-26
 created: 2025-09-07
-edition: "2.18"
+edition: "2.19"
 ---
 
 # Services
