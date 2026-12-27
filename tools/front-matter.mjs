@@ -34,6 +34,8 @@ export function parse(text) {
     if (at < 1) throw new Error(`can't read front matter line: ${line}`)
     const key = line.slice(0, at).trim()
     const raw = line.slice(at + 1).trim()
+    // A repeated key would silently replace the first one
+    if (Object.hasOwn(data, key)) throw new Error(`front matter repeats ${key}`)
     if (raw === "") {
       list = key
       data[key] = []
