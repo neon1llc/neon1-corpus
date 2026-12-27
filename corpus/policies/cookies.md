@@ -6,7 +6,7 @@ type: policy
 status: adopted
 updated: 2026-12-26
 created: 2026-11-06
-edition: "4.9"
+edition: "4.10"
 consumers: [site, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/1NEON/cookies"
@@ -38,6 +38,8 @@ Your browser keeps preferences on your device only. The shared appearance choice
 
 | Saved item | What it's for | How long it lasts |
 |---|---|---|
+| `n1_keep` (cookie) | Whether you want **sessions** and **preferences** kept | Up to 400 days, or until you clear it |
+| `neon1.privacy.keep` (local storage) | The same choice, used when the cookie isn't available | Until you clear it |
 | `neon1.rain` (local storage) | The rain preferences you pick: grid or free, the characters, and pause | Until you clear it |
 | `n1.entries` (session storage) | How far down you had scrolled on each page in this tab's history, so Back, Forward, and reload land where you were | Until the tab closes |
 | `n1_look` (cookie, on neon1.tech and its subdomains) | Your theme, light, dark or system, size, and motion, so the website and every portal follow one choice. It holds nothing else and is never sent anywhere but to neon1's own pages | Up to 400 days, or until you clear it |

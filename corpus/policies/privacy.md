@@ -6,7 +6,7 @@ type: policy
 status: adopted
 updated: 2026-12-26
 created: 2026-11-06
-edition: "7.23"
+edition: "7.24"
 consumers: [site, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/1NEON/privacy"
@@ -27,7 +27,7 @@ There are no accounts on neon1.tech. neon1 monitors its public pages to protect 
 | Item | What it covers | Kept |
 |---|---|---|
 | **security** | Logs of each request: IP address, browser, country, network, the page or file, and the response. A passed human check is also remembered 90 days, and a browser you've signed in to 1NEON on 180 days, to warn you of new ones | 90 days, or up to a year after an attack |
-| **privacy** | Your privacy choices | Until you clear them |
+| **privacy** | Your privacy choices (`n1_keep` and its local-storage copy) | The cookie lasts up to 400 days, or until you clear it. The local-storage copy stays until you clear it |
 | **sessions** | Staying signed in to 1NEON | Up to 30 days |
 | **preferences** | Your display settings | Until you clear them |
 

@@ -2,6 +2,12 @@
 
 Every substantive change to the legal pages, newest first, so a lawyer can review it. The terms of use and privacy policy mirror `apps/web/src/legal/` in the 1NEON repo, and the service agreement mirrors `packages/domain/src/agreement.ts`, so a change here is made there too.
 
+## Privacy 7.24 and cookie notice 4.10, December 26, 2026: privacy-choice storage lifetimes
+
+- **policies/privacy.md, edition 7.24.** The privacy-choice row names the `n1_keep` cookie and its local-storage copy, with each lifetime. The cookie lasts up to 400 days; the local-storage copy stays until cleared. Checked against neon1-site `dev` at `d9481fc8badfc87097b2edcc81f06e91df5f8135`. No new collection.
+- **policies/cookies.md, edition 4.10.** The notice lists `n1_keep` and `neon1.privacy.keep` with their purposes and lifetimes. Checked against the same source. No new collection.
+- For a lawyer: confirm the wording and lifetime of the privacy-choice cookie and its local-storage copy.
+
 ## Privacy 7.17 and cookie notice 4.9, December 26, 2026: privacy choices renamed and split
 
 - **policies/privacy.md and policies/cookies.md.** The panel lists essential items (security, privacy, sessions, preferences) and four optional switches that work on their own (visits, activity, sources, returns). An earlier opt-out of everything stays. The return ID now expires 90 days after the last visit, and recordings are also used to spot abuse. The footer's display settings are called preferences. Built on dev, not yet on the live site.
