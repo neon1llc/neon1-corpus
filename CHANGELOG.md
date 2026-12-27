@@ -13,6 +13,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 ### Changed
 
 - Writing standard (2.8): one short line under each title, a Summary box on long pages, grouped sections, phone tables, and diagrams. `node tools/lint.mjs` notes pages that are hard to scan or whose top is missing or repetitive, without failing.
+- Services (2.19) and How neon1 uses AI (2.8) open with the Summary box, with long passages broken into steps and lists.
 - "Using AI tools at work" (1.1), How 1NEON accounts work (1.22), and the FAQ (1.40) open with that pattern. The box is labeled "Summary" everywhere.
 - Privacy and data policy: shorter, grouped by what you're doing, with tables and lists.
 - Privacy and the monitoring page: essential is security, privacy, sessions, and preferences.
