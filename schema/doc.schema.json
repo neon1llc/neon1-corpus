@@ -34,7 +34,7 @@
         "type": "string"
       },
       "maxItems": 3,
-      "description": "The short version: one to three sentences, 60 words at most in all, on what the reader should do or know. Shown in a box between a page's facts and its text, and at the top of the Markdown export. Inline links are allowed, including to the document's own sections (#heading-key). Written as a block list, one \"  - item\" line per sentence."
+      "description": "The Summary box: one to three bullets, 60 words at most in all, one point each, answer first. Shown in a box between a page's facts and its text, and at the top of the Markdown export. Inline links are allowed, including to the document's own sections (#heading-key). Written as a block list, one \"  - item\" line per bullet."
     },
     "section_notes": {
       "type": "array",

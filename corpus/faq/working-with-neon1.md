@@ -1,7 +1,11 @@
 ---
 id: faq-working-with-neon1
 title: Working with neon1
-summary: "No call needed to start, and the price comes in writing before work does."
+summary: "What people ask before they start."
+short:
+  - "No call needed: [start a 1NEON account](https://neon1.tech/1NEON/?signup=1) or book one."
+  - "The price comes in writing before work does."
+  - "An outage or live incident needs a provider with emergency coverage first."
 type: faq
 consumers: [site, chat, knowledge, ai, portal]
 pdf: true
@@ -9,7 +13,7 @@ origin: "neon1-site src/app/public/index.html#faq"
 status: adopted
 updated: 2026-12-26
 created: 2026-11-07
-edition: "1.39"
+edition: "1.40"
 home:
   - "Can I start without a call?"
   - "How do you treat our data and accounts?"

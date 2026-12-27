@@ -94,7 +94,7 @@ for (const doc of docs) {
     const heads = new Set(doc.body.split("\n").filter((l) => /^## /.test(l)).map((l) => l.slice(3).trim()))
     for (const n of d.section_notes) { const h = String(n).split(" | ")[0]; if (h !== "top" && !heads.has(h)) err(`section_notes names "${h}", which isn't an H2`) }
   }
-  // The short version: one to three sentences, 60 words at most, and any #anchor must name one of its own sections
+  // The Summary box: one to three sentences, 60 words at most, and any #anchor must name one of its own sections
   if (d.short !== undefined && Array.isArray(d.short)) {
     if (!d.short.length || d.short.length > 3) err("short holds one to three sentences")
     if (d.short.some((s) => typeof s !== "string" || !s.trim())) err("short has an empty item")

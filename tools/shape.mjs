@@ -1,9 +1,13 @@
-// tools/shape.mjs - Notes where a page is hard to scan: long unbroken prose and
-// more top sections than a reader can hold. Warnings only (writing standard, Structure)
+// tools/shape.mjs - Notes where a page is hard to scan: long unbroken prose, more
+// top sections than a reader can hold, and a top that's missing or repeats itself.
+// Warnings only (writing standard, Structure)
 
 export const RUN = 150
 export const PARAGRAPH = 90
 export const SECTIONS = 8
+export const LONG = 300
+export const BULLET = 25
+export const LINE = 25
 
 export function shape(doc) {
   if (!(doc.data?.consumers ?? []).some((c) => c !== "ai")) return []
@@ -23,5 +27,16 @@ export function shape(doc) {
   if (longest > RUN) notes.push(`${longest} words with no heading, list, table, or figure`)
   const top = lines.filter((l) => l.startsWith("## ")).length
   if (top > SECTIONS && doc.data.type !== "faq") notes.push(`${top} top sections; group them under fewer`)
+  // The top of the page: one short line under the title, and a Summary box on a long one
+  const words = (s) => s.replace(/\]\([^)]*\)/g, "]").toLowerCase().match(/[a-z0-9]+/g) ?? []
+  const box = doc.data.short ?? []
+  const line = words(doc.data.summary ?? "")
+  if (!box.length && !["form", "template", "example"].includes(doc.data.type) && count(lines.join(" ")) > LONG) notes.push(`over ${LONG} words with no Summary box (short)`)
+  const long = box.filter((s) => words(s).length > BULLET).length
+  if (long) notes.push(`${long} Summary bullet(s) over ${BULLET} words`)
+  if (line.length > LINE) notes.push(`line under the title is ${line.length} words; keep it to one short sentence`)
+  const boxed = new Set(words(box.join(" ")))
+  const key = line.filter((w) => w.length > 3)
+  if (box.length && key.length && key.filter((w) => boxed.has(w)).length / key.length > 0.6) notes.push("line under the title repeats the Summary box")
   return notes
 }
