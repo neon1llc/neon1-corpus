@@ -69,7 +69,7 @@ Every project, as a list, a board, or a timeline.
 - **Lanes** `board-column`: Columns run left to right, from the first call to care after handover.
 - **Projects** `board-card`: Hold a card to move it to another lane, or open it to see the work.
 
-## Project
+## Project / Overview
 
 Page: `project`
 
@@ -99,7 +99,7 @@ One project, seen the way you work. Overview says what it is and where it stands
 - Ready for Execute shows what's left to outline. Everything in it is optional.
 - Post a status update under Updates, with the project's health.
 
-## Needs
+## Project / Needs
 
 Page: `needs`
 
@@ -124,7 +124,7 @@ What's wanted.
 - Add requests and the details behind them. Tap an item's title to comment.
 - Approving an option needs the service agreement signed once, and asks the decision maker to confirm it's them, free accounts too.
 
-## Execute
+## Project / Execute
 
 Page: `execute`
 
@@ -149,7 +149,7 @@ The work's records: changes, risks, and purchases. Tasks live in Work.
 
 - Tap an item's title for its owner, due date, details, and comments.
 
-## Observe
+## Project / Observe
 
 Page: `observe`
 
@@ -164,7 +164,7 @@ Whether it worked: measures, checks, and incidents.
 - **Next step** `next-step`: What has to happen now, and who it's waiting on.
 - **The NEON path** `layers`: Needs: what's wanted. Execute: the work. Observe: the results. Normalize: making it the normal way you work. The filled phase is where the project is.
 
-## Normalize
+## Project / Normalize
 
 Page: `normalize`
 
@@ -185,7 +185,7 @@ Handover, training, and care.
 
 - Tick handover steps as they're done.
 
-## New project
+## Project / New project
 
 Page: `newproject`
 
@@ -200,7 +200,7 @@ Start a project on one screen.
 
 - **One screen** `wizard`: What kind of project, a name, and a sentence. You can change everything later.
 
-## People
+## Organization / People
 
 Page: `people`
 
@@ -220,7 +220,7 @@ Who's in this organization, and what each person can do.
 
 - You can invite up to two more editors and up to five viewers.
 
-## Files
+## Organization / Files
 
 Page: `files`
 
@@ -243,7 +243,7 @@ Every file shared in this organization, with its invoices and proposals.
 - 10 files, 25 MB each and 50 MB in all.
 - Whoever uploaded a file, or an admin, can delete it.
 
-## Settings
+## Organization / Settings
 
 Page: `settings`
 
@@ -270,7 +270,7 @@ Your organization: its details, data, and workflows.
 - Admins download a copy of everything under Your data.
 - Workflows open once you're a client.
 
-## Your profile
+## Profile / Your profile
 
 Page: `me`
 
@@ -288,7 +288,7 @@ Your details, preferences, notifications, security, and sign out.
 
 - **Two-step verification** `passkey`: Add a passkey, authenticator app, or text codes. Admins need one to manage people and settings.
 
-## Contact
+## Navigation / Contact
 
 Page: `contact`
 
@@ -298,7 +298,7 @@ Chat, email, call or text, send a message, or book a call.
 - Write about a project in that project, so it stays together.
 - Under Neo's question box, a line shows about what a question costs, then what the last answer cost, and the AI credit left. Add credit appears there when it runs low and opens **AI credit** on your profile.
 
-## Projects (All clients)
+## All clients / Projects
 
 Page: `all`
 
@@ -312,7 +312,7 @@ Every client's projects in one read-only view.
 
 - **Read only** `board-column`: Look across clients here. Changes happen inside each client.
 
-## Clients
+## All clients / Clients
 
 Page: `clients`
 
@@ -326,7 +326,7 @@ Every organization: its alerts, people, access, age, and last activity, with rec
 - Free accounts also have Promote and Keep. Clients have Make potential and Keep off the inactivity clock.
 - Reset and Delete archive first for the days you pick: up to 30 for a real organization, 90 for a test one. Archived lists each with its purge date and Restore. Reset can keep people, settings and workflows, or shared files.
 
-## Settings (All clients)
+## All clients / Settings
 
 Page: `allsettings`
 
@@ -336,7 +336,7 @@ Switches for all of 1NEON, and every timer it runs on.
 - Free sign-up opens or pauses Create an account. A pause also stops sign-up.
 - Timers lists each clock and reminder, with where the public pages state it.
 
-## Proposal
+## Project records / Proposal
 
 Page: `proposal`
 
@@ -348,7 +348,7 @@ The proposal or quote as one document.
 - To suggest changes, comment on the option or quote, or mark up the Word copy and upload it under Files. When 1NEON asks "Is this an edited copy of Proposal 0039-r1?", choose "Yes, compare it".
 - Approve on the project's Needs tab.
 
-## Invoice
+## Project records / Invoice
 
 Page: `invoice`
 
@@ -360,7 +360,7 @@ What's billed, what's paid, and what's left.
 - If a line looks wrong, choose Dispute part of this invoice. The rest stays due on its date.
 - Print or save it as a PDF. Once it's paid in full, it's your receipt.
 
-## Status report
+## Project records / Status report
 
 Page: `statusreport`
 
@@ -371,7 +371,7 @@ Where the project stands, on one page to print or pass on.
 - Risks, open changes, measures, and hours against the approved price follow. A part with nothing to say is left out.
 - Word downloads it. Print or PDF prints it or saves a PDF.
 
-## Closeout record
+## Project records / Closeout record
 
 Page: `closeout`
 
@@ -382,7 +382,7 @@ The record you keep when a project ends.
 - Below are what was agreed, approved changes, what was accepted, results, what's still open, care from here, and the files.
 - Word downloads it. Print or PDF prints it or saves a PDF.
 
-## Service agreement
+## Organization / Service agreement
 
 Page: `agreement`
 
