@@ -1,11 +1,7 @@
 ---
 id: blog-why-neon1
 title: "Why I started neon1"
-summary: "Why neon1 exists, how I work, and how a 1NEON account lets you start whenever you have the time."
-short:
-  - "The hard part is usually where systems meet. I started neon1 to work there."
-  - "Every project runs through four phases, and you choose from a few options."
-  - "You can now open a free 1NEON account and write down what you need, whenever you have the time. [Start one](#starting-is-now-free)."
+summary: "Why neon1 works between systems, how projects move through four phases with options, and how to open a free 1NEON account and write down what you need when you have time."
 type: post
 topic: whats-and-whys
 status: adopted
@@ -21,13 +17,23 @@ related: [guides-free-accounts, company-process, product-1neon]
 
 # Why I started neon1
 
+## The work between systems
+
 The hard part of most technology work is rarely one system. It's the place where two or three of them meet: a point of sale that disagrees with a web store, a model that needs the right documents and the right permissions, a network that has to be segmented without breaking the equipment on it. Each piece usually has an owner. Few have one person looking at how they fit together.
+
+## Who started neon1
 
 I'm Pradeep. For more than eight years I've built and run cloud systems as an engineer, and the work I've learned the most from sat across those boundaries: integrations, migrations, AI that has to be measured, and networks that carry real equipment. neon1 is how I take that work on directly, for businesses, technical teams, and individuals.
 
+## What I work on
+
 My seven [services](../engagement/index.md) run from custom software and workflow automation to security and general tech support. I work remotely across the US, and on site by arrangement. Outside the US, ask.
 
+## How projects run
+
 Every project runs through [four phases](../engagement/process.md): Needs, Execute, Observe, and Normalize. I learn how the work gets done today, including what your own team already knows better than I do, before I suggest anything. Then you get one recommendation, or options when there's a real choice, and you decide. Sometimes the right option is a setting, a cleanup, or leaving something alone. When we're done, you have the documentation and the accounts, and everything stays yours.
+
+## What this blog covers
 
 This blog carries answers to questions clients ask, like [what a federal security rule means for a tax office](tax-preparers-are-financial-institutions.md), why I run neon1 the way I do, and what building neon1 in the open has taught me.
 

@@ -1,11 +1,7 @@
 ---
 id: blog-tax-preparers-are-financial-institutions
 title: "Tax preparers are financial institutions to the FTC"
-summary: "What the FTC Safeguards Rule asks of a small tax or accounting office, and what to get done before tax season."
-short:
-  - "If you prepare taxes, even alone at a kitchen table, the FTC counts you as a financial institution that needs a written security plan."
-  - "The plan comes down to one person in charge, multi-factor sign-in, encryption, and reporting large breaches within 30 days."
-  - "The IRS IP PIN tool is offline until mid-January. Finish other protections now. [See the checklist](#what-to-get-done-before-january)."
+summary: "Tax preparers need a written plan, one person in charge, MFA, and encryption. Report covered breaches to the FTC within 30 days; the IRS IP PIN tool is offline until mid-January, so finish other protections now. [See the checklist](#what-to-get-done-before-january)."
 type: post
 topic: questions
 status: adopted
@@ -24,7 +20,11 @@ A couple, invented for this example, has had their taxes done at the same small 
 
 Everything that return took sits in a preparer's client folder: Social Security numbers, income, prior returns, and the refund account.
 
-The Federal Trade Commission [names tax preparation services](https://www.ecfr.gov/current/title-16/section-314.2) as a "financial institution" under its [Safeguards Rule](https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know), whether you work alone at a kitchen table or run a ten-person firm. The Gramm-Leach-Bliley Act requires financial institutions to protect customers' personal information, and for most businesses outside banking the FTC enforces it through [16 CFR Part 314](https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-314). The FTC [rewrote the rule in 2021](https://www.federalregister.gov/documents/2021/12/09/2021-25736/standards-for-safeguarding-customer-information), mostly effective June 9, 2023, and a [later amendment](https://www.federalregister.gov/documents/2023/11/13/2023-24412/standards-for-safeguarding-customer-information) added a duty to report certain breaches, starting May 13, 2024.
+## Tax preparation falls under the FTC rule
+
+The Federal Trade Commission [names tax preparation services](https://www.ecfr.gov/current/title-16/section-314.2) as a "financial institution" under its [Safeguards Rule](https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know), whether you work alone at a kitchen table or run a ten-person firm.
+
+The Gramm-Leach-Bliley Act requires financial institutions to protect customers' personal information, and for most businesses outside banking the FTC enforces it through [16 CFR Part 314](https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-314). The FTC [rewrote the rule in 2021](https://www.federalregister.gov/documents/2021/12/09/2021-25736/standards-for-safeguarding-customer-information), mostly effective June 9, 2023, and a [later amendment](https://www.federalregister.gov/documents/2023/11/13/2023-24412/standards-for-safeguarding-customer-information) added a duty to report certain breaches, starting May 13, 2024.
 
 ## What the rule asks for
 
@@ -43,7 +43,9 @@ If you keep information on [fewer than 5,000 consumers](https://www.ecfr.gov/cur
 
 ## The 30-day clock
 
-Since May 13, 2024, if unencrypted information on 500 or more people is taken, you must tell the FTC through its online form within 30 days of finding out. Encrypted data counts as unencrypted if the key was taken too, and the FTC can publish these reports. New York's [breach notification law](https://ag.ny.gov/resources/organizations/data-breach-reporting) applies on top, with notices to the people affected and to the state. A stolen laptop with an encrypted disk means a police report. Without encryption, it can mean a federal filing and letters to every client on it.
+Since May 13, 2024, if unencrypted information on 500 or more people is taken, you must tell the FTC through its online form within 30 days of finding out.
+
+Encrypted data counts as unencrypted if the key was taken too, and the FTC can publish these reports. New York's [breach notification law](https://ag.ny.gov/resources/organizations/data-breach-reporting) applies on top, with notices to the people affected and to the state. A stolen laptop with an encrypted disk means a police report. Without encryption, it can mean a federal filing and letters to every client on it.
 
 ## What the IRS asks
 
@@ -51,7 +53,9 @@ Each time you apply for or renew your PTIN, [Form W-12](https://www.irs.gov/pub/
 
 ## The IP PIN gap
 
-The IRS's online tool for an [Identity Protection PIN](https://www.irs.gov/identity-theft-fraud-scams/get-an-identity-protection-pin), a six-digit number that helps stop someone else filing under a Social Security number, is offline from November 16, 2026, until mid-January 2027. Clients with a 2026 PIN should keep it with their tax records, since the IRS issues a new number each calendar year. Anyone seeking a 2027 PIN can request one through their IRS online account when the system returns. The IRS never calls, emails, or texts asking for an IP PIN, and clients share it with their preparer only when ready to file.
+The IRS's online tool for an [Identity Protection PIN](https://www.irs.gov/identity-theft-fraud-scams/get-an-identity-protection-pin), a six-digit number that helps stop someone else filing under a Social Security number, is offline from November 16, 2026, until mid-January 2027.
+
+Clients with a 2026 PIN should keep it with their tax records, since the IRS issues a new number each calendar year. Anyone seeking a 2027 PIN can request one through their IRS online account when the system returns. The IRS never calls, emails, or texts asking for an IP PIN, and clients share it with their preparer only when ready to file.
 
 ## What to get done before January
 

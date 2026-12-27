@@ -1,7 +1,7 @@
 ---
 id: ways-to-engage
 title: Ways to engage
-summary: "Six ways to work with neon1, from a quick fix to ongoing care, with when each fits and where to start from wherever you are."
+summary: "Six ways to start, whether you have an idea, a half-built system, a live problem, one quick fix, or a system needing an owner; each is scoped and priced before work."
 type: page
 status: adopted
 updated: 2026-12-22
@@ -11,8 +11,6 @@ consumers: [site, chat, knowledge, ai]
 pdf: true
 audience: "Owners, managers, and technical leads deciding how to start"
 related: [services, company-pricing, company-process, templates-care-plan]
-short:
-  - "Start wherever you are: an idea, a half-built system, something live that keeps breaking, or a system that needs an owner. Every engagement is scoped and priced in writing before it starts."
 ---
 
 # Ways to engage
