@@ -1,7 +1,7 @@
 ---
 id: company-history
 title: Saga
-summary: "What neon1 has done since the first free projects in 2024, with links to the public records: filings, client work, products, releases, and decisions."
+summary: "neon1 started with free projects in 2024, formed as a New York LLC in 2025, then took on client work and released products."
 type: page
 status: adopted
 updated: 2026-12-21
