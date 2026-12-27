@@ -10,7 +10,7 @@ type: policy
 status: adopted
 updated: 2026-12-26
 created: 2026-11-06
-edition: "7.27"
+edition: "7.28"
 consumers: [site, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/knowledge/policies/privacy/"
@@ -28,14 +28,14 @@ This policy has three parts: this page (the website, and what applies to everyon
 
 There are no accounts on neon1.tech. neon1 monitors its public pages to protect users, keep its systems secure, improve your experience, and see who visits and what they do. These are the items in your [privacy choices](https://neon1.tech/#privacy-settings), also under **preferences** at the foot of a page (**cookies: manage** on a few pages).
 
-**Essential** (always on)
+**Essential** (security and privacy are always on. You can switch off sessions and preferences)
 
 | Item | What it covers | Kept |
 |---|---|---|
 | **security** | Logs of each request: IP address, browser, country, network, the page or file, and the response. A passed human check is also remembered 90 days, and a browser you've signed in to 1NEON on 180 days, to warn you of new ones | 90 days, or up to a year after an attack |
 | **privacy** | Your privacy choices | Until you clear them |
-| **sessions** | Staying signed in to 1NEON | Up to 30 days |
-| **preferences** | Your display settings | Until you clear them |
+| **sessions** | Staying signed in to 1NEON. Switched off, you stay signed in only until you close the browser, a remembered browser or passed check doesn't outlast it, and a saved email is cleared | Up to 30 days |
+| **preferences** | Your display settings. Switched off, saved ones are cleared and your picks last only in that tab | Until you clear them |
 
 **Optional** (you can turn each off)
 
@@ -46,7 +46,8 @@ There are no accounts on neon1.tech. neon1 monitors its public pages to protect 
 | **sources** | The site or campaign you came from, device and browser (operating system, language, time zone, screen and window size, and similar details), IP address, network, connection details, and approximate location (country, region, city) | 90 days |
 | **returns** | A random ID in your browser, so a return visit is recognized | 90 days after your last visit |
 
-- The four switches work on their own. With visits off and activity on, a visit is recorded but not counted, and the recording still shows pages and clicks.
+- With sessions and preferences both off, returns is switched off and its ID removed.
+- The four optional switches work on their own. With visits off and activity on, a visit is recorded but not counted, and the recording still shows pages and clicks.
 - With visits and activity both off, the page sends nothing about your visit.
 - If you turned off "pages and actions" before, all four stay off.
 - It never records passwords, sign-in codes, payment details, or what you type or paste. Recordings mask typing and leave out Neo's panel and Knowledge Center forms.

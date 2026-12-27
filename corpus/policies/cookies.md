@@ -6,7 +6,7 @@ type: policy
 status: adopted
 updated: 2026-12-26
 created: 2026-11-06
-edition: "4.9"
+edition: "4.10"
 consumers: [site, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/1NEON/cookies"
@@ -21,7 +21,7 @@ This notice is part of the [privacy and data policy](https://neon1.tech/knowledg
 
 ## neon1.tech
 
-neon1.tech monitors its public pages for security and to see how they're used, as the [privacy policy](https://neon1.tech/knowledge/policies/privacy/) says. A notice on your first visit says so, and **preferences** at the foot of a page (**cookies: manage** on a few pages) lets you turn off each **optional** part: **visits** (visit statistics), **activity** (session recordings), **sources** (the site you came from, device and browser, including language, time zone, and screen, IP address, and rough area), and **returns** (return visits). In the EU, the EEA, the UK, Switzerland, and countries that can't be told, it stays off unless you allow it. In California, or where the region can't be told, session recordings and finer detail wait until you press **OK**. A Global Privacy Control or Do Not Track signal from your browser doesn't change this. [How neon1 monitors and records activity](https://neon1.tech/knowledge/company/monitoring/) explains it.
+neon1.tech monitors its public pages for security and to see how they're used, as the [privacy policy](https://neon1.tech/knowledge/policies/privacy/) says. A notice on your first visit says so, and **preferences** at the foot of a page (**cookies: manage** on a few pages) lets you switch off **sessions** and **preferences** and turn off each **optional** part: **visits** (visit statistics), **activity** (session recordings), **sources** (the site you came from, device and browser, including language, time zone, and screen, IP address, and rough area), and **returns** (return visits). In the EU, the EEA, the UK, Switzerland, and countries that can't be told, it stays off unless you allow it. In California, or where the region can't be told, session recordings and finer detail wait until you press **OK**. A Global Privacy Control or Do Not Track signal from your browser doesn't change this. [How neon1 monitors and records activity](https://neon1.tech/knowledge/company/monitoring/) explains it.
 
 | Saved item, on monitored pages | What it's for | How long it lasts |
 |---|---|---|
@@ -31,6 +31,8 @@ neon1.tech monitors its public pages for security and to see how they're used, a
 | `neon1.privacy.ok` (local storage) | That you pressed OK or Allow | Until you turn monitoring off or clear it |
 | `neon1.privacy.skip` (local storage) | The parts of monitoring you turned off | Until you change it or clear it |
 | `neon1_privacy` (cookie) | The same choices, so your browser doesn't drop them after a week away | 400 days after your last visit, or until you clear it |
+| `n1_keep` (cookie, on neon1.tech and its subdomains) | Whether you've switched off **sessions** or **preferences** | 400 days |
+| `neon1.privacy.keep` (local storage) | The same two choices | Until you clear it |
 | `neon1_device` (cookie) | Marks a browser you verified | 400 days, or until you choose **Turn off** |
 | `neon1.device` (local storage) | That this browser is verified | Until you choose **Turn off** or clear it |
 
@@ -47,6 +49,8 @@ Your browser keeps preferences on your device only. The shared appearance choice
 | `neon1.fill.` and a document's id (local storage) | What you write in a Knowledge Center form or template, so it's there when you come back. It never leaves this browser | Until you press **Start over** on that page, or clear it |
 | `neon1.fill.view` (local storage) | That you chose one column for forms and templates on a phone | Until you switch back, or clear it |
 | `neon1.reload:` and a page's path (session storage) | That a page whose styles failed to load was already reloaded once, so it can't loop | Until the page loads cleanly or the tab closes |
+
+With **preferences** off, the look and display items below aren't saved in your browser (they last only in that tab) and `n1_look` is removed. With **sessions** off, sign-in and browser cookies end when you close the browser, the check cookies below are removed, and `1neon.email` and `1neon.last` are cleared. With both off, **returns** is off and its ID removed.
 
 ## Forms and sign-in
 
