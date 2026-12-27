@@ -4,19 +4,19 @@ title: Privacy and data policy
 summary: "What neon1 collects on neon1.tech, in Neo, in the 1NEON portal, and in client work, where it goes, how long it's kept, and what you can do about it."
 type: policy
 status: adopted
-updated: 2026-12-26
+updated: 2026-12-27
 created: 2026-11-06
-edition: "4.0"
+edition: "5.0"
 consumers: [site, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/1NEON/privacy"
 origin: neon1-1NEON apps/web/src/legal/privacy-policy.md
-related: [policy-cookies, policy-ai-use, policy-terms, policy-service-agreement, standards-security-and-data, company-architecture]
+related: [company-monitoring, policy-cookies, policy-ai-use, policy-terms, policy-service-agreement, standards-security-and-data, company-architecture]
 ---
 
 # Privacy and data policy
 
-This edition adds monitoring of the public website (device, connection, approximate location, actions, and session recordings), with a way to turn it off, and security access logs.
+*Last updated December 27, 2026.* This edition describes four optional monitoring choices for website visits, updated regional defaults, and protections for recorded text.
 
 neon1 LLC ("neon1", "I", "me") runs the website neon1.tech, Neo (the assistant on the website), and the 1NEON client portal at neon1.tech/1NEON, and does technology work for clients. This policy covers all of them. The [cookie and browser storage notice](https://neon1.tech/1NEON/cookies) is part of it. [How neon1 is built](https://neon1.tech/knowledge/company/architecture/) describes the systems.
 
@@ -26,20 +26,28 @@ Turn website monitoring on or off in your [privacy settings](https://neon1.tech/
 
 ### The website
 
-There are no accounts on neon1.tech. To protect users, keep its systems secure, improve your experience, and see who visits and what they do there, neon1 monitors its public pages. It records:
+There are no accounts on neon1.tech. To protect users, keep its systems secure, improve the site, and understand how people use it, neon1 monitors its public pages. The four optional choices are **visits**, **activity**, **sources**, and **returns**. The [monitoring page](https://neon1.tech/knowledge/company/monitoring/) explains what each covers.
 
-- **Your device and browser:** the browser and operating system, language, time zone, screen and window size, and similar details, with a random ID saved in your browser so a return visit is recognized.
-- **Your connection:** your IP address, network, connection details, and approximate location (country, region, and city) worked out from them.
-- **What you do:** the pages you view and how you reached them, clicks, scrolling, time on a page, loading speed and errors, that a form was sent, and how much text you copy.
-- **Session recordings:** a replay of the pages as you see and use them. What you type is masked, Neo's panel is left out, and forms in the Knowledge Center aren't recorded.
+| Choice | What it covers | Kept |
+|---|---|---|
+| **visits** | Pages viewed, clicks, scrolling, time on a page, load speed, errors, and form activity, without form contents. This can include where your pointer rests, repeated or unanswered clicks, idle and away time, control names and click positions, page titles and error messages, that you pasted something (never the text), how much text you copy, and which form fields you use, for how long, and whether you filled them in | 90 days |
+| **activity** | Session recordings of pages as you use them | 30 days |
+| **sources** | The site or campaign that brought you; your IP address, network, and connection fingerprint; approximate location (country, region, and city); and browser and device details such as language, time zone, screen, processor, and memory | 90 days |
+| **returns** | A random ID in your browser to recognize a return visit | Until 90 days after your last visit, or until you turn returns off |
 
-It never records passwords, sign-in codes, payment details, or what you type, and it doesn't run inside 1NEON, its demo, or its walkthrough.
+Each choice works on its own. With visits off and activity on, a recording can still show pages and clicks. With visits and activity both off, the page sends no optional monitoring details. You can manage the four choices under **cookies: manage** at the foot of a page or in [privacy settings](https://neon1.tech/#privacy-settings).
 
-Monitoring is on unless you turn it off. Under **cookies: manage** at the foot of a page you can turn off all of it, or just session recordings, device and location details, or recognizing return visits. In the EU, the EEA, the UK, and Switzerland it stays off unless you allow it. neon1 doesn't change what it monitors when your browser sends a Global Privacy Control or Do Not Track signal; use **cookies: manage** instead.
+In the EU, EEA, UK, Switzerland, and a country that cannot be identified, all four choices start off and stay off until you allow monitoring. In California, or a US state that can't be identified, visits and returns start on. Activity, sources, and finer detail (pointer rests, repeated clicks, field use, copy and paste, idle time) wait until you press **OK** or turn on activity or sources. Where monitoring starts off, the finer detail waits until you press **Allow** or turn on activity or sources, even if you allowed monitoring before this edition. Elsewhere, all four choices start on until you turn them off. Closing the notice does not count as agreement.
 
-Whatever you choose, the servers that deliver neon1.tech and 1NEON (Amazon CloudFront) keep an access log of each request for security: your IP address, browser, country and network, the page or file asked for, the page you came from, and the response. Query strings and cookies are left out.
+neon1 doesn't change what it monitors when your browser sends a Global Privacy Control or Do Not Track signal; use **cookies: manage** instead.
 
-Monitoring records are kept 90 days, session recordings 30 days, and access logs 90 days, in my AWS account in the United States. Only I see them. I don't sell them or use them for advertising. Your browser also saves the rain display settings you pick, on your device only.
+A recording stops once you type, paste, or choose a file, and doesn't start again in that tab. Monitoring leaves out typed, pasted, and autofilled words. Boxes you tick can appear. Fields are masked, editable areas are left out, and addresses lose anything after '?', except campaign tags.
+
+This monitoring doesn't run inside 1NEON, its demo, or its walkthrough, and Neo's panel is left out of recordings.
+
+Security access logs are separate from the four choices. For each request they keep the IP address, browser, country, network, requested page or file, and response, while leaving out the page you came from, query strings, and cookies. They cover the website and 1NEON, are kept for 90 days, and only I can see them. To investigate an address, I may look it up with outside network and threat services. Website records are in my AWS account in the United States. I don't sell them or use them for advertising. The rain display settings you pick stay on your device.
+
+A one-way digest of your IP address and the day is kept for 7 days to enforce daily limits.
 
 ### The contact form and email
 
@@ -69,7 +77,7 @@ The portal is available to people invited by me or by an administrator of their 
 - **Account details:** your email address, and optionally your name, job title, phone number, and profile photo.
 - **Organization details:** your organization's name, and, if you add them, where it's based and a link to its website or a public page (Google, Yelp, LinkedIn). I use these to see who I'm working with.
 - **Sign-in data:** your sign-in methods (an emailed code or a passkey, with an authenticator app as an optional second step; there's no password) and security events, such as sign-in times, the IP address and browser used, and when a sign-in method was added or removed. Passkeys and email codes are handled by Amazon Cognito.
-- **Authenticator app key:** if you set up an authenticator app, the portal creates the app's secret key and keeps it, encrypted, so it can check your 6-digit codes. Only the portal's server reads it, you see it once during setup, and it's deleted when you remove the app. 
+- **Authenticator app key:** if you set up an authenticator app, the portal creates the app's secret key and keeps it, encrypted, so it can check your 6-digit codes. Only the portal's server reads it, you see it once during setup, and it's deleted when you remove the app.
 - **Project content:** what you and your colleagues add, such as requirements, decisions, tasks, metrics, comments, and files. Every uploaded file is scanned for malware (Amazon GuardDuty) before anyone can download it, and a file that fails the scan is blocked.
 - **Signatures:** when you sign the service agreement (with your case-study and naming choices, and any later change to them), approve an option, or accept a handover (including any words you leave about the work and whether I may quote them), the portal records your name, email address, the time, your IP address and browser, and a fingerprint of exactly what you signed, so either of us can later show what was agreed.
 - **Invoices and payments:** invoices name your organization and the person they're billed to. When you pay online, you enter your card or bank details on Stripe's own payment page. I never see or store them. Stripe receives the amount, the invoice number, a short description naming your organization and project, and your email address, and tells the portal whether the payment succeeded. Payments by check or transfer are recorded by hand.
@@ -132,7 +140,7 @@ I use a small number of service providers, all based in the United States, each 
 | Calendly | Booking calls from the website | What you enter when you book |
 | Cloudflare (Turnstile) | Tells people from automated scripts on the 1NEON sign-up form | Your IP address and browser details while you fill in the sign-up form |
 
-I disclose information only to these providers, when the law requires it, or to protect the rights and safety of people using neon1's services. If I add a provider that receives your information, I'll update this list first.
+I disclose information only to these providers, outside network and threat services when investigating an address, when the law requires it, or to protect the rights and safety of people using neon1's services. If I add a provider that receives your information, I'll update this list first.
 
 ## Where it's stored and how it's protected
 

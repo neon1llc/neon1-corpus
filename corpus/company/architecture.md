@@ -7,9 +7,9 @@ consumers: [knowledge, ai]
 pdf: false
 origin: "neon1-aws-infrastructure, neon1-site, neon1-1NEON, neon1-chat, and neon1-corpus"
 status: adopted
-updated: 2026-12-25
+updated: 2026-12-27
 created: 2026-11-11
-edition: "1.11"
+edition: "1.12"
 ---
 
 # How neon1 is built
@@ -261,7 +261,7 @@ flowchart TB
 One AWS account in us-east-1, encrypted in transit and at rest. Production holds real client data.
 
 ```mermaid
-%% alt: Diagram of where data lives. The website keeps no visitor data and emails contact form messages to neon1's inbox. Neo keeps no question text, only one-way fingerprints and visitor counts in DynamoDB for minutes, and two weeks of logs without message text. 1NEON keeps accounts, projects, and activity in DynamoDB with 35 days of backups, files in the documents bucket with 90 days of earlier versions, and write-protected copies of signatures, invoices, and payments in the records bucket for seven years. Card and bank details go only to Stripe. Dev 1NEON keeps generated test data only, with test records protected for one day. The corpus holds public documents only.
+%% alt: Diagram of where data lives. The website keeps monitoring records and access logs, and emails contact form messages to neon1's inbox. Neo keeps no question text, only one-way fingerprints and visitor counts in DynamoDB for minutes, and two weeks of logs without message text. 1NEON keeps accounts, projects, and activity in DynamoDB with 35 days of backups, files in the documents bucket with 90 days of earlier versions, and write-protected copies of signatures, invoices, and payments in the records bucket for seven years. Card and bank details go only to Stripe. Dev 1NEON keeps generated test data only, with test records protected for one day. The corpus holds public documents only.
 flowchart LR
   site["Website"]:::compute -->|"contact form"| inbox["neon1's inbox<br/>hello@neon1.tech"]:::comms
   neo["Neo"]:::ai --> limits[("DynamoDB<br/>fingerprints and counts,<br/>minutes, no question text")]:::storage
@@ -281,7 +281,7 @@ flowchart LR
 
 | Part | What it keeps | How long |
 |---|---|---|
-| **Website** | No accounts, cookies, or outside trackers. neon1's own monitoring records visits to public pages, and you can turn it off. Contact form messages are emailed to hello@neon1.tech, not stored. Form limits count senders by a one-way code of their address. | Monitoring records and access logs 90 days, session recordings 30 days. Form counters expire a day after the first count. |
+| **Website** | No accounts or outside trackers. neon1's own monitoring records visits to public pages and uses a cookie for your choices; you can turn monitoring off. Contact form messages are emailed to hello@neon1.tech, not stored. Form limits count senders by a one-way code of their address. | Monitoring records and access logs 90 days, session recordings 30 days. Form counters expire a day after the first count. |
 | **Neo** | No question or answer text. A one-way fingerprint of each question to spot repeats, and visitor counts by one-way code. Logs hold timing, length, and errors. Bedrock logging is off. | Fingerprints ten minutes. Logs two weeks. |
 | **1NEON projects** | Accounts, projects, decisions, comments, and activity in DynamoDB, and files in the documents bucket, each organization kept separate. | Deleted when an organization asks. Database backups roll off after 35 days, earlier file copies after 90. |
 | **1NEON records** | A copy of every signature, issued invoice, and payment under S3 Object Lock, because tax and contract law expect them kept. | Write-protected for seven years. |

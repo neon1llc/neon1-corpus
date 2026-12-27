@@ -4,9 +4,9 @@ title: Cookie and browser storage notice
 summary: "The only cookies and browser storage neon1.tech and 1NEON use, and why."
 type: policy
 status: adopted
-updated: 2026-12-26
+updated: 2026-12-27
 created: 2026-11-06
-edition: "2.0"
+edition: "2.1"
 consumers: [site, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/1NEON/cookies"
@@ -15,7 +15,7 @@ origin: neon1-1NEON apps/web/src/legal/cookie-notice.md
 
 # Cookies and browser storage
 
-This edition adds the items the website's monitoring saves in your browser.
+*Last updated December 27, 2026.* This edition adds the items the website's monitoring saves in your browser.
 
 This notice is part of the [privacy and data policy](https://neon1.tech/1NEON/privacy) and lists every cookie and item neon1 saves in your browser. neon1.tech monitors its public pages for security and to see how they're used, as the [privacy policy](https://neon1.tech/1NEON/privacy) says, and you can turn that off with **cookies: manage** at the foot of a page. The 1NEON portal has no analytics, and neither uses advertising.
 
@@ -25,10 +25,14 @@ The website's one cookie keeps your monitoring choices. Your browser keeps prefe
 
 | Saved item | What it's for | How long it lasts |
 |---|---|---|
-| `neon1.visitor` (local storage) | A random ID so website monitoring recognizes a return visit | Until you turn monitoring off or clear it |
+| `neon1.visitor` (local storage) | A random ID so website monitoring recognizes a return visit | Until 90 days after its last use, or until you turn monitoring or returns off, or clear it |
+| `neon1.visitor.at` (local storage) | When the return-visit ID was last used | Until 90 days after its last use, or until you turn monitoring or returns off, or clear it |
 | `neon1.visit` and `neon1.visit.seq` (session storage) | A random ID for one visit, and the order of its recording | Until the tab closes |
 | `neon1.privacy` and `neon1.privacy.seen` (local storage) | Your choice about monitoring, and when you closed the notice. The notice shows again after 6 months | Until you clear it |
 | `neon1.privacy.skip` (local storage) | The parts of monitoring you turned off | Until you change it or clear it |
+| `neon1.privacy.ok` (local storage) | That you pressed OK or Allow, or turned on activity or sources, for recordings and finer detail | Until you turn monitoring off or clear it |
+| `neon1.visit.typed` (session storage) | That you typed, pasted, or autofilled during this visit | Until the tab closes |
+| `neon1.privacy.return-migrated.v1` (local storage) | That your earlier return-visit choice was carried forward | Until you clear it |
 | `neon1_privacy` (cookie) | The same choices, so your browser doesn't drop them after a week away | 400 days after your last visit, or until you clear it |
 | `neon1.rain` (local storage) | The rain settings you pick: grid or free, the characters, and pause | Until you clear it |
 | `n1.entries` (session storage) | How far down you had scrolled on each page in this tab's history, so Back, Forward, and reload land where you were | Until the tab closes |

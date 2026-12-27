@@ -94,3 +94,11 @@ The pricing wording changed in the service agreement and its template, so these 
 - **templates/services-agreement.md, section 3, item 1.** "A fixed fee for the work described, or an estimate ... up to a stated ceiling" became an estimate that discovery sets, up to a stated high end, with unforeseen work or purchases agreed first, and a fixed fee allowed for a small, well-defined job. "Ceiling" became "high end".
 - **templates/proposal.md and examples/proposal.md.** The price row reads "Estimate for the work above (low to high end)" in place of "Fixed fee". The example's deposit is credited against the final invoice.
 - **Not a clause change:** the agreement's summary bullet, the pricing page, and the 1NEON help describe the same model.
+
+
+## policies/privacy.md and company/monitoring.md (December 27, 2026)
+
+- Privacy policy edition 5.0 names the four optional website choices and their retention periods, updates the regional starts, and states the text limits in the monitoring release.
+- Added the first live edition of the monitoring page, covering the four site choices, their retention, regional behavior, and related privacy limits.
+- Both state that a paste is noted, never its text, and that approximate location means country, region, and city.
+- Cookie notice edition 2.1 lists the new saved items and says when each ends. The privacy policy and cookie notice open with their "Last updated" date again.
