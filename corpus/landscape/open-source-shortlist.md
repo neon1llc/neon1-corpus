@@ -4,9 +4,9 @@ title: Open-source tools on neon1's shortlist
 summary: "The open-source projects neon1 looks at first for common small-business needs, what each is for, and what to check before relying on one."
 type: comparison
 status: adopted
-updated: 2026-12-22
+updated: 2026-12-27
 created: 2026-11-01
-edition: "1.5"
+edition: "1.6"
 reviewed: 2026-11-01
 consumers: [chat, ai]
 pdf: true

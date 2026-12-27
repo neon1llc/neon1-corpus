@@ -1,14 +1,18 @@
 ---
 id: standards-ai-quality
 title: AI quality and oversight
-summary: When neon1 uses AI, how it's tested before anyone relies on it, and where a person stays in charge.
+summary: "How neon1 decides to use AI, tests it, and keeps a person in charge."
+short:
+  - "AI is used only when it beats a simpler way after counting errors, review time, privacy, cost, and upkeep."
+  - "Sending, spending, or deleting needs a person to review it first."
+  - "Releases go in stages, and the AI part can always be switched off."
 type: standard
 status: adopted
-updated: 2026-12-22
+updated: 2026-12-27
 created: 2025-08-26
 consumers: [knowledge, chat, ai]
 pdf: true
-edition: "1.9"
+edition: "1.10"
 order: 14
 origin: "neon1's internal handbook, AI quality and oversight"
 related: [standards-security-and-data, standards-technology-decisions, policy-ai-use]

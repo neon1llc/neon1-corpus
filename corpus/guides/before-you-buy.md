@@ -1,12 +1,16 @@
 ---
 id: guides-before-you-buy
 title: "Before you buy a new tool"
-summary: "Ten questions to ask before adding software to your business, so it fits, lasts, and lets you leave."
+summary: "Ten questions to ask before adding software to your business."
+short:
+  - "Check first whether something you already pay for does it."
+  - "Count the yearly cost, and make sure you can get your data out and own the account."
+  - "Try it on one small piece of work, and measure whether it helped."
 type: guide
 status: adopted
-updated: 2026-12-22
+updated: 2026-12-27
 created: 2025-09-10
-edition: "1.3"
+edition: "1.4"
 landing_read: 2
 consumers: [chat, knowledge, ai]
 pdf: true
