@@ -72,7 +72,7 @@ An adult can take these courses alone or lead one live for a team. Joining a liv
 
 ## Withdrawing consent and erasure
 
-- If a parent withdraws consent for a child under 13 without asking to erase, data is erased 30 days later, with an email 7 days before and a download meanwhile. Consenting again cancels it, unless a parent also asked to erase: that request is cancelled on its own. If the email can't be sent, the erasure waits for it, 14 days at most.
+- If a parent withdraws consent for a child under 13 without asking to erase, data is erased 30 days later, with an email 7 days before and a download meanwhile. Consenting again cancels it, unless a parent also asked to erase: that request is cancelled on its own. If the email can't be sent, the erasure waits for it, so it can be up to 14 days later.
 - Asking to erase starts 14 days in which you can change your mind. For a child under 13, keeping the data also takes a parent's consent. Downloads are immediate.
 - Once erasure starts, it can't be stopped. It removes records, the learner's name and birth month in bright, files, device sign-ins, and invitations. The consent record, a note of the erasure, and the security log (sign-ins and changes, no lessons, messages, or notes) stay for three years.
 - A teen with their own account downloads and deletes their data; their guardian can download what they can see, can't delete, and is emailed if the teen asks to. For a child or teen on a parent's code, the parent does both. Parents can also write to [privacy@neon1.tech](mailto:privacy@neon1.tech).
@@ -80,7 +80,7 @@ An adult can take these courses alone or lead one live for a team. Joining a liv
 ## Inactive learners
 
 - Nudges after 7, 21, and 45 days without study, switchable per person and kind. A minor's guardians get copies, and their choices apply to the teen's.
-- After 12 months without study, learner data is deleted, with a warning at 11 months to learner and guardians and a copy offered. Studying cancels it. Tutored accounts are kept while tutoring continues. The shared neon1 account is never deleted by this.
+- After 12 months without study, learner data is deleted, with a warning at 11 months to learner and guardians and a copy offered. Studying, or choosing to keep the data, cancels it. Tutored accounts are kept while tutoring continues. The shared neon1 account is never deleted by this.
 
 ## How long bright keeps it
 
