@@ -2,6 +2,12 @@
 
 Every substantive change to the legal pages, newest first, so a lawyer can review it. The terms of use and privacy policy mirror `apps/web/src/legal/` in the 1NEON repo, and the service agreement mirrors `packages/domain/src/agreement.ts`, so a change here is made there too.
 
+## Terms 1.19 and cookie notice 4.18, December 28, 2026: bright opens
+
+- **policies/terms.md.** Section 8 no longer says bright isn't open. A guardian also sees what a teen shares with the tutor, and the AI tools aren't turned on yet.
+- **policies/cookies.md.** Adds bright's five-minute passkey cookie, more exact durations for three saved items, and what **sessions** and **preferences** do in bright.
+- For a lawyer: none.
+
 ## Privacy in bright 1.2, December 28, 2026: how long the consent record stays
 
 - **policies/privacy-bright.md.** The record of consent and of an erasure, and the security log, are kept three years. The page said only that they are kept. The code already does this.
