@@ -56,7 +56,7 @@ neon1 LLC runs bright and is the only company that collects information in it: 4
 |---|---|
 | **You** | Your notebook and pages are private; only what you share is shared. Under 18, what you show your tutor, your parent sees too |
 | **Guardians** (learner under 18) | Sessions, assignments, messages, recaps, skill levels, what the learner shares with the tutor, and an optional weekly email. They can't change a teen's work or read what the teen keeps private. Access ends at 18 |
-| **Tutor** (Pradeep Tathineni) | Sessions, assignments, messages, and levels of those taught; for a teen, also their own practice (progress, self-checks, levels, history), which a teen can't hide. Never notes or a page a teen keeps private, or an adult's solo study. To run bright, also the name, age group, and linked parents of everyone who has a learning profile |
+| **Tutor** (neon1) | Sessions, assignments, messages, and levels of those taught; for a teen, also their own practice (progress, self-checks, levels, history), which a teen can't hide. Never notes or a page a teen keeps private, or an adult's solo study. To run bright, also the name, age group, and linked parents of everyone who has a learning profile |
 | **A tutor's colleague** (learner 13 to 17) | Nothing until the guardian approves; then only given subjects, no messages or notes, and pages only if the tutor opens them. Never a child under 13 |
 | **Supporters** an adult chooses | Only what's granted, by subject; revocable |
 | **Teachers and onlookers** a guardian or adult invites (learner 13 and up) | Only chosen subjects |
@@ -101,4 +101,4 @@ These tools aren't turned on yet. This is how they work once they are, and a par
 
 - A tutor can have AI draft a recap or message from their notes, with names, emails, and phone numbers removed first, using an Anthropic model on Amazon Bedrock in the United States.
 - Under 13: only if the parent chose it when consenting. Teens: only once a linked parent or guardian allows it in **Family**. The parent can stop it anytime; so can the teen in **Account**, and it stays off until they lift it, even past 18. A parent's choice ends if they leave.
-- bright's assistant is for adults only and answers from public course content. Amazon says Bedrock doesn't train on prompts or answers, and neither do I on bright information.
+- bright's assistant is for adults only and answers from public course content. Amazon says Bedrock doesn't train on prompts or answers, and neon1 doesn't train on bright information.
