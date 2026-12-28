@@ -66,7 +66,7 @@ A second one is a backup. If one is lost:
 2. Remove the lost one.
 3. Add a new one.
 
-If all are lost, email hello@neon1.tech from the account's address. There's no self-service reset, and email alone isn't enough, since a stolen mailbox is what the second step guards against. neon1 confirms who it is by calling a number already on record (never one from the email), plus another admin's written OK if the organization has one. Then the lost methods are removed and dated, and the person is emailed to add a new one. Email codes still sign you in meanwhile. Only admin actions wait.
+If all are lost, email hello@neon1.tech from the account's address. neon1 confirms who it is by calling a number already on record (never one from the email), plus another admin's written OK if the organization has one. Then the lost methods are removed and dated, and the person is emailed to add a new one. Email codes still sign you in meanwhile. Only admin actions wait.
 
 ## Notifications and texts
 
@@ -93,4 +93,4 @@ Each text says what happened, where, and who did it, with a short link that open
 
 Invoices and payments are in each project's Execute phase. An admin can **Download everything** from Settings, under Your data. What the zip holds, and when it ends in -partial.zip, is in the [1NEON help](../faq/1neon-help.md). Data is kept as the record of the work unless the organization asks for deletion.
 
-neon1 is one person working planned hours, with no 24/7 response. For an emergency, contact the provider responsible first. Report a security problem in the portal to security@neon1.tech.
+For an emergency, contact the provider responsible first: neon1 isn't an emergency service. Report a security problem in the portal to security@neon1.tech.
