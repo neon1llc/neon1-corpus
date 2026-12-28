@@ -6,7 +6,7 @@ type: standard
 status: adopted
 updated: 2026-12-26
 created: 2025-08-26
-edition: "1.11"
+edition: "1.12"
 audience: "Developers"
 order: 6
 consumers: [ai]
@@ -26,6 +26,8 @@ Software follows [Semantic Versioning 2.0.0](https://semver.org/): `MAJOR.MINOR.
 | **Major** (X) | Something that worked stops working, or people must change how they use it | Removing a command, renaming a setting |
 | **Minor** (Y) | A client or visitor can newly do something, and everything that worked still works | A new tool, command, or option they can use |
 | **Patch** (Z) | Something is corrected or refined, with nothing newly possible. It gets a changelog line | A bug fix, a wrong fact, a security fix, reworded copy, layout or styling polish |
+
+A new command or option qualifies for a minor release only if it gives a client or visitor a new capability. Name each such release and add one short, plain note.
 
 Numbers to the right of a bump reset to zero: `v1.4.2` then `v1.5.0`.
 

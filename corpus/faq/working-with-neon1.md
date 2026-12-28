@@ -60,6 +60,10 @@ neon1 works in planned appointments, and a care plan sets response times in writ
 
 For anything your business can't go a day without, someone on your side runs it day to day.
 
+## What if Pradeep is unavailable partway through?
+
+neon1 is one person, so your protection is what you already hold: accounts in your name, vendors that bill you directly, and a runbook at each handover. Either side can end a project with 14 days' written notice. You get back your access and credentials, the work done so far with its records, and any unearned balance, refunded within 15 days after the final reconciliation. The [service agreement](../engagement/service-agreement.md) has the terms.
+
 ## How do you treat our data and accounts?
 
 neon1 uses only the access the job needs, keeps your information confidential, and removes its access when the work is done. You sign a short [service agreement](../engagement/service-agreement.md) once, before any paid work.
@@ -79,6 +83,10 @@ No. Security here rests on what stays secret: keys, passwords, sign-in codes, an
 When work calls for a better-suited third party, such as a licensed installer, an independent auditor, or a penetration tester, neon1 says so and helps source and vet the best options. Their role goes into the proposal.
 
 [What neon1 covers](../engagement/capabilities.md) has the full list. neon1 gets you ready for a review, and the reviewer makes the call. neon1 works with your lawyer, accountant, or auditor on the technical side, and takes on personal or health data once the right agreements and insurance are in place. What neon1 publishes is general information, and a professional decides what applies to you.
+
+## Do you earn anything from what you recommend?
+
+Only if you're told first. neon1 discloses any referral fee or benefit before you decide, doesn't recommend tools for affiliate programs, and recommends free or built-in options when they fit. Anything neon1 buys for you is paid back at the receipt's amount.
 
 ## Do you tutor?
 
