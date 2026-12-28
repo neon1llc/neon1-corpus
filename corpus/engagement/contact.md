@@ -36,10 +36,10 @@ landing_steps:
 | **LinkedIn** | [Pradeep](https://www.linkedin.com/in/pradeep-tathineni/) and [neon1](https://www.linkedin.com/company/neon1llc) |
 | **GitHub** | [neon1llc](https://github.com/neon1llc) |
 
-## What to expect
+## Hours and what to expect
 
 - **Where:** remote across the US, or on site by arrangement. Outside the US, ask.
-- **When:** Monday to Thursday 6pm to 9pm, Friday 6pm to 8pm, and weekends 8am to 8pm, Eastern time, by appointment.
+- **Business hours:** Monday to Thursday 6pm to 9pm, Friday 6pm to 8pm, and weekends 8am to 8pm, Eastern time, by appointment.
 - **Size:** from a [quick fix](pricing.md#quick-fixes) of a few hours to about six weeks for one piece of work. Larger efforts split into parts.
 - **First call:** free, 30 minutes, about your needs. A short proposal follows in writing.
 - **Before the call, if you like:** outline up to three projects in a [1NEON account](../guides/free-accounts.md), and neon1 reads them first.

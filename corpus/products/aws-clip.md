@@ -20,7 +20,7 @@ row_order: 1
 row_repo: aws-clip
 row_name: "AWS CLIP"
 row_license: "MIT"
-row_line: "AWS CLI Plus: account checks and approval prompts around the AWS CLI. A safety prompt, not access control."
+row_line: "AWS CLI Plus: account checks and approval prompts around the AWS CLI."
 ---
 
 # AWS CLIP

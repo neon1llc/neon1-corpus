@@ -1,7 +1,7 @@
 ---
 id: product-deploy-ops
 title: DeployOps
-summary: "Deploy pipelines with checks, approvals, and rollback: a local developer preview, not production-supported."
+summary: "Deploy pipelines with checks, approvals, and rollback."
 type: page
 consumers: [site, chat, knowledge, ai]
 pdf: false
@@ -16,7 +16,7 @@ row_order: 2
 row_repo: deploy-ops
 row_name: "DeployOps"
 row_license: "Apache-2.0"
-row_line: "A local developer preview of deploys with checks, approvals, and rollback."
+row_line: "Deploys with checks, approvals, and rollback."
 ---
 
 # DeployOps
