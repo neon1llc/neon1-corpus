@@ -2,6 +2,11 @@
 
 Every substantive change to the legal pages, newest first, so a lawyer can review it. The terms of use and privacy policy mirror `apps/web/src/legal/` in the 1NEON repo, and the service agreement mirrors `packages/domain/src/agreement.ts`, so a change here is made there too.
 
+## Privacy 7.31, cookie notice 4.15, and monitoring page 2.11, December 28, 2026: connecting a browser
+
+- **policies/privacy.md, policies/cookies.md, company/monitoring.md.** Anyone, not only neon1's owner, can link a browser's visits to an email address with a code. Says what is kept, for how long, that it needs returns on, and that Turn off deletes it. Lists the cookie that limits codes. Built on a branch, not on dev or the live site.
+- For a lawyer: whether linking visits to an email on request needs its own consent wording.
+
 ## Privacy in bright 1.1 and cookie notice 4.14, December 28, 2026: what bright holds, for how long
 
 - **policies/privacy-bright.md.** Names who runs bright and how to reach neon1; says nothing is collected from a child before a parent consents, how that consent is given, and that a child's details are erased after 30 days without it; adds team sessions and a table of how long each thing is kept and why.

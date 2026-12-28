@@ -8,7 +8,7 @@ type: page
 status: adopted
 updated: 2026-12-28
 created: 2026-12-26
-edition: "2.10"
+edition: "2.11"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 origin: "neon1-site, neon1-amplify, and neon1-aws-core source code"
@@ -94,9 +94,11 @@ Open [your privacy choices](https://neon1.tech/#privacy-settings), also linked f
 
 With visits and activity both off, the page sends nothing about your visit. If you turned off pages and actions before, all four optional switches stay off. Turning something off stops new records. Earlier ones expire on the schedule above. Security logs and the flood counter stay on. Your choices are saved for up to 400 days. neon1 doesn't change them for a Global Privacy Control or Do Not Track signal.
 
-## Verify device
+## Connect this browser
 
-neon1 can mark a browser as a known device. For now that's only neon1's own devices: a 6-digit code, good for 10 minutes, is sent only to neon1's owner. Entering it marks that browser's visits with a device name and leaves them out of neon1's totals. The name and date are kept for up to 400 days. **Turn off** deletes them, and past visits can no longer be matched to the device.
+You can tell neon1 which visits are yours. In your privacy choices, under **connect this browser**, enter your email. neon1 sends a 6-digit code, good for 10 minutes, and entering it links that browser's visits from then on to your email address while **returns** is on. Your earlier visits aren't linked, and your visits still count in neon1's totals. neon1's own browsers are left out of them.
+
+neon1 keeps the email, a name for the browser such as "Safari on iPhone", and the date for up to 400 days. **Turn off** in the same place deletes them, and past visits can no longer be matched to you. If you clear your cookies first, email [privacy@neon1.tech](mailto:privacy@neon1.tech) to have them deleted sooner. A record of the code email stays with neon1's mail, and a one-way code of your address limits repeat requests for 7 days.
 
 ## Organizations and people
 

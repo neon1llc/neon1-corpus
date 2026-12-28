@@ -8,9 +8,9 @@ short:
   - "1NEON keeps clients' work until they ask to delete it. Free accounts are deleted 30 days after the last change."
 type: policy
 status: adopted
-updated: 2026-12-27
+updated: 2026-12-28
 created: 2026-11-06
-edition: "7.30"
+edition: "7.31"
 consumers: [site, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/knowledge/policies/privacy/"
@@ -49,6 +49,7 @@ There are no accounts on neon1.tech. neon1 monitors its public pages to protect 
 - The four optional switches work on their own. With visits off and activity on, a visit is recorded but not counted, and the recording still shows pages and clicks.
 - With visits and activity both off, the page sends nothing about your visit.
 - If you turned off "pages and actions" before, all four stay off.
+- You can connect a browser to your email address with a code sent to it, under **connect this browser** in your privacy choices. neon1 then knows that browser's visits are yours while returns is on. The email, the browser's name, and the date are kept up to 400 days, or until you choose **Turn off**, which deletes them. The code email itself stays in neon1's sent mail.
 - It never records passwords, sign-in codes, payment details, or what you type or paste. Recordings mask typing and leave out Neo's panel and Knowledge Center forms.
 - It doesn't run inside 1NEON, its demo, or its walkthrough.
 

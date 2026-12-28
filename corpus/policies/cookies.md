@@ -6,7 +6,7 @@ type: policy
 status: adopted
 updated: 2026-12-28
 created: 2026-11-06
-edition: "4.14"
+edition: "4.15"
 consumers: [site, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/1NEON/cookies"
@@ -35,8 +35,9 @@ neon1.tech monitors its public pages for security and to see how they're used, a
 | `neon1_privacy` (cookie) | The same choices, so your browser doesn't drop them after a week away | 400 days after your last visit, or until you clear it |
 | `n1_keep` (cookie, on neon1.tech and its subdomains) | Whether you've switched off **sessions** or **preferences** | 400 days |
 | `neon1.privacy.keep` (local storage) | The same two choices | Until you clear it |
-| `neon1_device` (cookie) | Marks a browser you verified | 400 days, or until you choose **Turn off** |
-| `neon1.device` (local storage) | That this browser is verified | Until you choose **Turn off** or clear it |
+| `neon1_device` (cookie) | Marks a browser you connected to your email | 400 days, or until you choose **Turn off** |
+| `neon1.device` (local storage) | That this browser is connected | Until you choose **Turn off** or clear it |
+| `neon1_device_request` (cookie) | Limits how many codes one browser can ask for | 30 days |
 
 Your browser keeps preferences on your device only. The shared appearance choice is the `n1_look` cookie and the storage items below.
 
