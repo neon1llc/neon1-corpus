@@ -4,9 +4,9 @@ title: Privacy and data policy
 summary: "What neon1 collects on neon1.tech, in Neo, in the 1NEON portal, and in client work, where it goes, how long it's kept, and what you can do about it."
 type: policy
 status: adopted
-updated: 2026-12-27
+updated: 2026-12-28
 created: 2026-11-06
-edition: "5.0"
+edition: "5.1"
 consumers: [site, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/1NEON/privacy"
@@ -16,9 +16,9 @@ related: [company-monitoring, policy-cookies, policy-ai-use, policy-terms, polic
 
 # Privacy and data policy
 
-*Last updated December 27, 2026.* This edition describes four optional monitoring choices for website visits, updated regional defaults, and protections for recorded text.
+*Last updated December 28, 2026.* This edition describes four optional monitoring choices for website visits, updated regional defaults, and protections for recorded text.
 
-neon1 LLC ("neon1", "I", "me") runs the website neon1.tech, Neo (the assistant on the website), and the 1NEON client portal at neon1.tech/1NEON, and does technology work for clients. This policy covers all of them. The [cookie and browser storage notice](https://neon1.tech/1NEON/cookies) is part of it. [How neon1 is built](https://neon1.tech/knowledge/company/architecture/) describes the systems.
+neon1 LLC ("neon1", "I", "me") runs the website neon1.tech, Neo (the assistant on the website), the 1NEON client portal at neon1.tech/1NEON, and bright at neon1.tech/bright, and does technology work for clients. This policy covers all of them, and [Privacy in bright](https://neon1.tech/knowledge/policies/privacy-bright/) says what bright holds, about children and teens too. The [cookie and browser storage notice](https://neon1.tech/1NEON/cookies) is part of it. [How neon1 is built](https://neon1.tech/knowledge/company/architecture/) describes the systems.
 
 Turn website monitoring on or off in your [privacy settings](https://neon1.tech/#privacy-settings).
 

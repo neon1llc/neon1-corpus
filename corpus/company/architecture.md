@@ -11,9 +11,9 @@ consumers: [site, knowledge, ai]
 pdf: false
 origin: "neon1-aws-core, neon1-site, neon1-1NEON, neon1-chat, and neon1-corpus"
 status: adopted
-updated: 2026-12-27
+updated: 2026-12-28
 created: 2026-11-11
-edition: "1.20"
+edition: "1.21"
 repo_rows:
   - "tools | 3 | refmark | refmark | MIT | Flags changed sources your documents cite, for review."
   - "site | 1 | neon1-aws-core | neon1-aws-core | FSL-1.1 code, CC BY-ND 4.0 text | Terraform for neon1.tech on AWS."
@@ -301,7 +301,7 @@ flowchart TB
 | **Knowledge Center and blog** | Built with every site deploy, and republished within about 15 minutes of a new corpus release. | Built from the newest corpus release or a corpus branch. PDFs are copied, not printed. |
 | **1NEON** | neon1.tech/1NEON, with its own API, table, buckets, and sign-in pool. Malware scanning and seven-year record protection are on. | dev.neon1.tech/1NEON, with generated test data only. Only neon1's accounts can sign in, mail goes only to neon1, and texts go only to test numbers, and malware scan is off. |
 | **Neo** | neon1.tech/chat/api, from the corpus copy it was last released with. | dev.neon1.tech/chat/api, its own copy, with no budget or alarms. |
-| **bright** | Not open yet. It will live at neon1.tech/bright and use the same neon1 account as 1NEON. | dev.neon1.tech/bright, where it is built and tried first. |
+| **bright** | neon1.tech/bright, with the same neon1 account as 1NEON. | dev.neon1.tech/bright, where it is built and tried first. |
 
 ### What data each part keeps
 
