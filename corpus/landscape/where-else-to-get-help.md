@@ -1,7 +1,7 @@
 ---
 id: landscape-where-else-to-get-help
 title: "Ways to get technology work done"
-summary: "The ways to get technology work done, and what each one suits."
+summary: "What each option suits, and what it usually charges."
 short:
   - "For one task inside a tool you already use, start with the tool's own help."
   - "For a help desk, 24/7 coverage, or an audit opinion, look to a specialist provider."
