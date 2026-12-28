@@ -9,9 +9,9 @@ area: migration
 kind: neon1
 role: "As neon1"
 when: "2025"
-updated: 2026-12-18
+updated: 2026-12-28
 created: 2025-09-22
-edition: "2.3"
+edition: "2.4"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 key: migration
@@ -58,4 +58,4 @@ Both offices moved to AWS without an application rewrite.
 
 ## After handover
 
-The technical lead runs it, with the architecture and operating steps written down. Bigger changes come only if reliability, capacity, or cost makes the case.
+The technical lead runs it, with the architecture and operating steps written down.

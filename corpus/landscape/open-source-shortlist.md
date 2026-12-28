@@ -4,9 +4,9 @@ title: Open-source tools on neon1's shortlist
 summary: "The open-source projects neon1 looks at first for common small-business needs, what each is for, and what to check before relying on one."
 type: comparison
 status: adopted
-updated: 2026-12-27
+updated: 2026-12-28
 created: 2026-11-01
-edition: "1.6"
+edition: "1.7"
 reviewed: 2026-11-01
 consumers: [chat, ai]
 pdf: true
@@ -18,7 +18,7 @@ related: [standards-technology-decisions, templates-decision-review, guides-befo
 # Open-source tools on neon1's shortlist
 
 > [!warning] A shortlist, not a recommendation
-> Repositories, purpose, and licenses reviewed in November 2026. That's discovery, not a production test or security review. Open-source software still costs time to host, update, and back up. The [technology decisions](../standards/technology-decisions.md) standard explains how a tool earns its place.
+> Repositories, purpose, and licenses reviewed in November 2026. Open-source software still costs time to host, update, and back up. The [technology decisions](../standards/technology-decisions.md) standard explains how a tool earns its place.
 
 ## How to read this
 

@@ -8,9 +8,9 @@ pdf: false
 stage: "public, first release"
 origin: "neon1-site src/app/public/index.html#products"
 status: adopted
-updated: 2026-12-22
+updated: 2026-12-28
 created: 2026-11-06
-edition: "1.14"
+edition: "1.15"
 row_group: guides
 row_order: 1
 row_repo: ready-secure-go
@@ -25,7 +25,7 @@ row_line: "Security steps for each kind of space, from a home network to an offi
 
 **Security steps for each kind of space.** Plain-language guidance for a phone, a home network, a classroom, a small office, or a company heading into SOC 2: five things to do first, then what's next. It's open on [GitHub](https://github.com/neon1llc/ready-secure-go).
 
-- **What's in it:** ten spaces, from Me to Builders, each with five first steps, plus a readiness check, practices by level, playbooks for when something goes wrong, teach kits, and printable handouts. It was called neon1 Ready until November 2026.
+- **What's in it:** ten spaces, from Me to Builders, each with five first steps, plus a readiness check, practices by level, playbooks for when something goes wrong, teach kits, and printable handouts.
 - **Licenses:** code under MIT, written material under CC BY-SA 4.0.
 
 ## Companion guides
@@ -37,10 +37,6 @@ Five deeper guides sit alongside it, under the same licenses.
 - [Compliance basics for small businesses](you-have-20-seconds-to-comply.md): short explanations of HIPAA, PCI DSS, privacy, accessibility, and more, as a starting point.
 - [A phishing awareness session kit](phish-out-of-water.md): slides, exercises, and a one-page takeaway.
 - [A household tech handbook](home-is-where-the-smart-is.md): for the person who looks after a family's devices and accounts.
-
-## Current limits
-
-Its scope is stable. Updates fix accuracy and sources, with no new modules for now, and the same goes for the five companion guides. Settings menus change, so it names where to look, and vendors' help pages have the latest steps.
 
 ## Next step
 

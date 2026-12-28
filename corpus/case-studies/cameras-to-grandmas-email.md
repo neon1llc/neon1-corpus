@@ -9,9 +9,9 @@ area: home tech
 kind: founder
 role: "Personal project, before neon1"
 when: "2025"
-updated: 2026-11-27
+updated: 2026-12-28
 created: 2025-09-22
-edition: "2.0"
+edition: "2.1"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 key: home
@@ -25,7 +25,7 @@ stat: "· before neon1"
 short_problem: "Home technology needed to be easier to manage and secure."
 short_work: "Camera monitoring, network filtering, passwords, and stronger sign-in."
 short_results: "Easier to manage without giving up security."
-short_after: "Not a client engagement."
+short_after: "A personal project."
 origin: "neon1-site src/app/public/index.html#case-home"
 ---
 
@@ -41,8 +41,8 @@ Before founding neon1 LLC, I helped my family improve home technology and accoun
 
 ## The results
 
-The goal was to make everyday technology easier to manage without sacrificing security.
+Everyday technology that is easier to manage, without giving up security.
 
 ## After handover
 
-This was a personal project, not a commercial client engagement.
+This was a personal project.

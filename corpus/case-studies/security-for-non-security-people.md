@@ -9,9 +9,9 @@ area: security
 kind: community
 role: "Community education"
 when: "2025"
-updated: 2026-12-23
+updated: 2026-12-28
 created: 2025-09-22
-edition: "2.1"
+edition: "2.2"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 key: security
@@ -24,7 +24,7 @@ stat_key: "practical steps"
 stat: "· for any level"
 short_problem: "People knew they were exposed online, but not where to start."
 short_work: "Practical online safety sessions."
-short_results: "Educational, not certified training."
+short_results: "Steps people can apply themselves."
 short_after: "Sessions for your group on request."
 origin: "neon1-site src/app/public/index.html#case-security"
 ---
@@ -43,7 +43,7 @@ The sessions cover account security, fraud, home and business networks, privacy,
 
 ## The results
 
-These are educational sessions, not certified training or a formal security assessment.
+Practical online safety steps, for any level of experience.
 
 ## After handover
 

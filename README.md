@@ -15,7 +15,7 @@ From [neon1](https://neon1.tech). *1 is glad to be of service.*
 | [`corpus/products/`](corpus/products) | 1NEON, bright, AWS CLIP, DeployOps, Ready, Secure, Go, and the education guides |
 | [`corpus/standards/`](corpus/standards) | How neon1 works: operating principles, discovery and delivery, security, AI quality, technology decisions, reliability, measurement, writing and client trust |
 | [`corpus/guides/`](corpus/guides) | How-tos and typical engagements, for owners, teams, and families |
-| [`corpus/landscape/`](corpus/landscape) | Where else to get help, and when another provider would serve you better |
+| [`corpus/landscape/`](corpus/landscape) | The ways to get technology work done, and an open-source shortlist |
 | [`corpus/templates/`](corpus/templates) | Blank proposal, decision review, care plan, partner responsibilities, business associate agreement and its request questionnaire |
 | [`corpus/forms/`](corpus/forms) | Blank intake, discovery, change request, handover, service profile, tool decision, incident, metric and publication records |
 | [`corpus/examples/`](corpus/examples) | Templates and forms filled in for a fictional client |

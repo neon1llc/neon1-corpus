@@ -10,7 +10,7 @@ type: guide
 status: adopted
 updated: 2026-12-28
 created: 2025-09-10
-edition: "1.8"
+edition: "1.9"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 audience: "Organizations facing a security review, a customer requirement, or a risk they want closed"
@@ -26,7 +26,7 @@ card_when:
   - "Backups exist, but a restore has never been tested."
 card_facts:
   - "You get: Prioritized findings, a remediation plan, the changes made and verified, and evidence of the checks performed."
-  - "Around the review: neon1 gets you ready, and an independent auditor gives the opinion. A compliance platform such as Vanta, Drata, or Secureframe can carry ongoing evidence collection, and neon1 helps set one up. For a penetration test neon1 brings in a specialist and turns the findings into fixes. Legal questions go to your lawyer, with neon1 on the technical side. Work with health information starts once a business associate agreement is signed. neon1 also runs practical security awareness sessions for groups."
+  - "Around the review: neon1 gets you ready, and an independent auditor gives the opinion. For a penetration test neon1 brings in a specialist and turns the findings into fixes. neon1 also runs practical security awareness sessions for groups."
 card_related: "[Security awareness sessions](/knowledge/case-studies/security-for-non-security-people/) and the [security guides](/#products)."
 card_cta: "Discuss a security review"
 ---
@@ -62,7 +62,6 @@ card_cta: "Discuss a security review"
 - **The audit opinion.** neon1 gets you ready, and an independent auditor, such as a CPA firm for SOC 2, gives the opinion.
 - **Ongoing evidence.** A compliance platform such as Vanta, Drata, or Secureframe can carry evidence collection across many controls, and neon1 helps set it up.
 - **Penetration tests.** neon1 brings in a specialist and turns the findings into fixes.
-- **Legal questions.** On a question about an obligation, neon1 works with your lawyer on the technical side.
 - **Health information.** Work with it starts once a [business associate agreement](../templates/business-associate-agreement.md) is signed.
 
 ## Security awareness
@@ -73,7 +72,7 @@ card_cta: "Discuss a security review"
 - A busy season is coming, or a wider security project is under way.
 - A team, school, or family wants habits they can use the same day.
 
-The sessions are informational and hands-on, not certified training.
+The sessions are informational and hands-on.
 
 ### How a session runs
 

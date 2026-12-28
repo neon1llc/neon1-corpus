@@ -1,14 +1,14 @@
 ---
 id: company-charter
 title: Charter
-summary: What neon1 is for, who it works with, the values it works by, and what it leaves to others.
+summary: What neon1 is for, who it works with, the values it works by.
 type: page
 status: adopted
-updated: 2026-12-24
+updated: 2026-12-28
 created: 2025-07-28
 consumers: [ai]
 pdf: true
-edition: "2.8"
+edition: "2.9"
 origin: "neon1's internal handbook, charter (public parts)"
 related: [company-mission, standards-operating-principles, company-about, company-names, services]
 ---
@@ -33,9 +33,7 @@ neon1 uses cloud and AI software, infrastructure, and connected devices where th
 | **Migrate** | Move it somewhere that fits better, with your data intact |
 | **Replace** | Swap it for something that does the job with less effort |
 | **Retire** | Stop paying for it and shut it down cleanly |
-| **Outsource** | Someone else is better placed to run it, and neon1 says so |
-
-Moving everything to the cloud, or to an AI model, is never the default answer.
+| **Outsource** | Someone else is better placed to run it |
 
 ## Values, as behavior
 
@@ -48,20 +46,4 @@ Moving everything to the cloud, or to an AI model, is never the default answer.
 
 ## Who neon1 works with
 
-Businesses, technical teams, and individuals with a defined goal, described by their situation rather than their size. [Customers](../standards/customers.md) has the detail, and [services](../engagement/index.md) lists the seven services. Larger organizations get one focused piece of work, inside their own security, procurement, and change processes.
-
-## Who neon1 brings in
-
-Some work is best done alongside a specialist. [When someone else fits better](../standards/customers.md#when-someone-else-fits-better) lists which.
-
-## Community help
-
-Paid work is paid. Separately, neon1 sets aside a little time each month for community help, at its discretion. It's a habit, not a claim to be a nonprofit.
-
-## Products
-
-neon1 also builds public tools and publishes teaching material, each with its own license and release status. None is sold as a service until it can be supported like one.
-
-## Related companies
-
-neon1 LLC owns N1 Supply LLC, a separate company for product experiments. The two don't share money, contracts, or intellectual property unless a written agreement says otherwise.
+Businesses, technical teams, and individuals with a defined goal, described by their situation rather than their size. [Customers](../standards/customers.md) has the detail, and [services](../engagement/index.md) lists the seven services.

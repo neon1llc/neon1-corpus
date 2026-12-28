@@ -1,17 +1,16 @@
 ---
 id: landscape-where-else-to-get-help
-title: Where else to get help
-summary: "Other ways to get technology work done, and when they'd serve you better than neon1."
+title: "Ways to get technology work done"
+summary: "The ways to get technology work done, and what each one suits."
 short:
-  - "If a tool you already use can do it, or your team can, start there."
-  - "For a help desk, 24/7 coverage, an audit opinion, or a large team, hire a specialist provider."
+  - "For one task inside a tool you already use, start with the tool's own help."
+  - "For a help desk, 24/7 coverage, or an audit opinion, look to a specialist provider."
   - "neon1 fits a bounded result that needs judgment across several systems."
 type: comparison
 status: adopted
 updated: 2026-12-28
 created: 2026-11-09
-edition: "2.5"
-landing_read: 5
+edition: "2.6"
 reviewed: 2026-11-18
 consumers: [chat, knowledge, ai]
 pdf: true
@@ -19,13 +18,13 @@ featured: true
 related: [company-charter, services]
 ---
 
-# Where else to get help
+# Ways to get technology work done
 
 Prices and terms change, so check each provider's quote before deciding.
 
 ## Do it yourself
 
-| Option | Best for | Usually charges | Better than neon1 when |
+| Option | Best for | Usually charges | A good fit when |
 |---|---|---|---|
 | Doing it yourself, with vendor support | One task inside a tool you already use | Included in your subscription | The product's own features and help cover it |
 | Your own team, with AI assistants and coding agents | Work your team understands and can review | Staff time and tool subscriptions | Someone on your side can judge the output, test it, and own it afterward |
@@ -34,7 +33,7 @@ Prices and terms change, so check each provider's quote before deciding.
 
 ## Get one thing done
 
-| Option | Best for | Usually charges | Better than neon1 when |
+| Option | Best for | Usually charges | A good fit when |
 |---|---|---|---|
 | Free advising: [SCORE](https://www.score.org/how-mentoring-works/), [NY Small Business Development Centers](https://www.nysbdc.org/), [New York Public Library](https://www.nypl.org/) | Planning and an independent second opinion | Free | You're still deciding what to do, or need business advice beyond technology |
 | Freelance marketplaces: [Upwork](https://www.upwork.com/pricing/client), [Fiverr](https://www.fiverr.com/legal-portal/legal-terms/payment-terms-of-service) | A narrow, well-defined build | The freelancer's price plus platform fees | You can write the specification and check the result yourself |
@@ -42,7 +41,7 @@ Prices and terms change, so check each provider's quote before deciding.
 
 ## Bring in ongoing help
 
-| Option | Best for | Usually charges | Better than neon1 when |
+| Option | Best for | Usually charges | A good fit when |
 |---|---|---|---|
 | Hiring an employee | Steady work that never ends | Salary and benefits | The need is ongoing and big enough to fill a role |
 | Managed service providers (MSPs) | Help desk, devices, and security for a team | A monthly fee per user or device | Your staff need a help desk or someone to answer at 2 a.m. |
@@ -58,8 +57,6 @@ Prices and terms change, so check each provider's quote before deciding.
 ## Where neon1 fits
 
 neon1 suits a bounded result that needs judgment across systems: an assessment, an integration, a migration, a network design, or security work. It's built in your accounts, tested against agreed criteria, and handed over to whoever runs it.
-
-Choose someone else for 24/7 coverage, sustained team capacity, formal assurance, or regulated professional judgment. Not sure? Ask, and neon1 will point you elsewhere when someone fits better.
 
 ## Sources
 

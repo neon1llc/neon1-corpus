@@ -7,11 +7,11 @@ status: adopted
 client: small local business
 area: workflows
 kind: neon1
-role: "As neon1, my first business client"
+role: "As neon1"
 when: "2025"
-updated: 2026-12-23
+updated: 2026-12-28
 created: 2025-09-22
-edition: "2.7"
+edition: "2.8"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 key: business
@@ -38,7 +38,7 @@ highlights:
 
 ## The problem
 
-A small business ran its point-of-sale and order tracking as two systems that didn't know about each other. To see whether the business was on track, the owner had to be there, or open each system in turn.
+A small business ran its point-of-sale and order tracking as two separate systems. To see whether the business was on track, the owner had to be there, or open each system in turn.
 
 The ask: see what's happening, from the floor or from home, without one more screen for staff to look after.
 
@@ -56,4 +56,4 @@ The owner can see and act on problems without being on site.
 
 ## After handover
 
-neon1 manages the setup remotely, and the owner and staff use it day to day. Computer vision is in progress, and it gets tested before anyone relies on it.
+neon1 manages the setup remotely, and the owner and staff use it day to day. Computer vision is in progress.

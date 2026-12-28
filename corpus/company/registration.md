@@ -11,7 +11,7 @@ status: adopted
 updated: 2026-12-28
 created: 2026-11-11
 reviewed: 2026-11-11
-edition: "1.7"
+edition: "1.8"
 consumers: [knowledge, ai]
 pdf: true
 audience: "Clients, partners, and anyone confirming that neon1 LLC is a registered, active business"
@@ -51,20 +51,14 @@ Copied from the state's public record. If the two differ, the [live record](#che
 
 - **Registered agent.** Registered Agents Inc., 418 Broadway, Ste R, Albany, NY 12207.
 - **Service of process.** When the Secretary of State is served on neon1 LLC's behalf, the state mails a copy to the same agent and address.
-- **Electronic service.** Not permitted on this record, so papers arrive by mail.
 
 ## Check the live record
 
-Search the [New York Department of State's public inquiry](https://apps.dos.ny.gov/publicInquiry/) for `neon1 LLC` as an entity name (limited liability companies), or by DOS ID `7668765`, and open **NEON1 LLC** in the results. The database has no links to single records.
+Search the [New York Department of State's public inquiry](https://apps.dos.ny.gov/publicInquiry/) for `neon1 LLC` as an entity name (limited liability companies), or by DOS ID `7668765`, and open **NEON1 LLC** in the results.
 
 ## Official proof
 
-Search results aren't a certified document. When a bank, agency, or client needs proof, the Department of State issues two kinds:
-
-- **Certificate of status** (good standing), requested in writing for $25.
-- **Copies of filed documents,** plain or certified.
-
-neon1 can request either one for you. Ask through [contact](../engagement/contact.md) and say who needs it.
+When a bank, agency, or client needs proof, the Department of State issues a **certificate of status** (good standing) and **copies of filed documents**. neon1 can request either one for you: ask through [contact](../engagement/contact.md) and say who needs it.
 
 ## Sources
 

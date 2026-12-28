@@ -9,9 +9,9 @@ area: community
 kind: founder
 role: "Free work, before neon1"
 when: "2024 to 2025"
-updated: 2026-12-09
+updated: 2026-12-28
 created: 2025-10-01
-edition: "1.1"
+edition: "1.2"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 key: free-work
@@ -24,14 +24,14 @@ stat: "· 2024 to 2025"
 short_problem: "People I knew had technology that was failing them, and no one to call."
 short_work: "Monitoring, alerts, cloud records, lab rebuilds, point-of-sale, and bookkeeping."
 short_results: "Each one runs on its own, and the owners know how it works."
-short_after: "Not client engagements."
+short_after: "The owners run each one."
 ---
 
 # Free work for neighbors, schools, and small businesses
 
 ## The problem
 
-Before I formed neon1 LLC, people I knew had technology that was failing them: a landline alert that no longer worked, records on paper, a lab where machines had died, a register that couldn't keep up. None of them had someone to call.
+Before I formed neon1 LLC, people I knew had technology that was failing them: a landline alert that no longer worked, records on paper, a lab where machines had died, a register that couldn't keep up.
 
 ## The work
 
@@ -61,6 +61,6 @@ Each setup runs without me, and the people who use it know how it works.
 
 ## After handover
 
-The owners run each setup themselves and call when something new comes up. The same habits carry into neon1's paid work: use what's already there, add only what's missing, and explain it in plain words.
+The owners run each setup themselves.
 
 See also [where neon1 started](../company/history.md#where-neon1-started) and [home technology and account security](cameras-to-grandmas-email.md), and the [saga](../company/history.md).

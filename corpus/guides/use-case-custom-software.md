@@ -10,7 +10,7 @@ type: guide
 status: adopted
 updated: 2026-12-28
 created: 2025-09-10
-edition: "1.2"
+edition: "1.3"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 audience: "Businesses, teams, and individuals who need software that doesn't exist yet, or that has outgrown what they bought"
@@ -50,7 +50,7 @@ card_cta: "Discuss a software project"
 
 ## What you get
 
-- A short requirements and design record that says what the software does and what it doesn't.
+- A short requirements and design record.
 - The working application in your accounts, with its source code in your repository.
 - Tests against the agreed acceptance criteria, including failure cases.
 - Release, monitoring, and recovery steps written down for whoever runs it next.
@@ -64,6 +64,6 @@ card_cta: "Discuss a software project"
 
 ## Build only what's needed
 
-A product, a configuration change, or an [automation](use-case-workflows.md) is checked first, because that usually costs less to own. When building is right, neon1 chooses common, well-supported tools, so the code stays maintainable by you or another developer. You own the code, the accounts, and the data.
+A product, a configuration change, or an [automation](use-case-workflows.md) is checked first. When building is right, neon1 chooses common, well-supported tools, so the code stays maintainable by you or another developer. You own the code, the accounts, and the data.
 
 [Book a call](../engagement/contact.md) with what the software needs to do and who will use it.

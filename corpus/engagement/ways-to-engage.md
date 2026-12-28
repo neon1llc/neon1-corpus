@@ -10,7 +10,7 @@ type: page
 status: adopted
 updated: 2026-12-28
 created: 2026-12-09
-edition: "1.2"
+edition: "1.3"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 audience: "Owners, managers, and technical leads deciding how to start"
@@ -19,7 +19,7 @@ related: [services, company-pricing, company-process, templates-care-plan]
 
 # Ways to engage
 
-Every engagement starts with a [first call](contact.md) and is scoped and priced in writing before work begins. [Pricing](pricing.md) explains how.
+Every engagement starts with a [first call](contact.md) and is scoped and priced in writing before work begins.
 
 ## Start wherever you are
 
@@ -50,7 +50,6 @@ Choose it when:
 
 - You need to know what you have before deciding what to build.
 - A review, renewal, or audit is coming and you want the gaps first.
-- Two people on your team disagree about the state of a system.
 
 ### Advisory
 
@@ -77,7 +76,7 @@ Larger work split into parts. Each part is a self-contained piece of up to about
 
 Choose it when:
 
-- The whole effort is too large or too uncertain to price at once.
+- The whole effort is too large to price at once.
 - You want a working result, and a point to stop or change course, at the end of every part.
 
 ### Ongoing care
@@ -91,6 +90,6 @@ Choose it when:
 
 ## How each is priced
 
-A [quick fix](pricing.md#quick-fixes) gets one quote, a capped estimate or a fixed price, with nothing paid up front. Assessments, advisory work, and scoped projects are each priced as an estimate. A project in parts is priced part by part. Ongoing care is monthly. A proposal makes one recommendation, or sets out options when there's a real choice.
+A [quick fix](pricing.md#quick-fixes) gets one quote. Assessments, advisory work, and scoped projects each get an estimate, a project in parts is priced part by part, and ongoing care is monthly. [Pricing](pricing.md) has the detail.
 
-You can also outline a project in a [1NEON account](../guides/free-accounts.md) and ask for its initial assessment: a written read, with a likely approach and the first questions to settle. It's lighter than the paid assessment above.
+An assessment asked for from a [1NEON account](../guides/free-accounts.md) is free and lighter: a written read of your outline, with a likely approach and the first questions to settle.

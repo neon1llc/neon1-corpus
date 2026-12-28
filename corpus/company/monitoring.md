@@ -8,7 +8,7 @@ type: page
 status: adopted
 updated: 2026-12-28
 created: 2026-12-26
-edition: "2.11"
+edition: "2.12"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 origin: "neon1-site, neon1-amplify, and neon1-aws-core source code"
@@ -66,16 +66,16 @@ Form fields and menu choices are masked, editable areas are left out, and page a
 
 Each has an automated test, and a release fails if one breaks.
 
-| Promise | How it's kept | How it's tested |
-|---|---|---|
-| What you type is never recorded | Recording stops at your first keystroke, paste, or dropped file, and no field's contents are sent | Typing on a page is checked to send none of it, and the server drops a piece showing a search |
-| With returns off, a visit is never linked to another | No shared ID or connection is used to join it | An opted-out visit is checked to carry no ID and to make nothing another visit could share |
-| In the EU, EEA, UK, Switzerland, and unknown countries, nothing is kept before a yes | Your browser sends no activity, and the server refuses it. Security logs and the flood counter are separate | The page is checked to send nothing before Allow, and the server to store nothing |
-| In California and unknown regions, no recording or finer detail before a yes | These and sources wait until you press OK or turn on activity or sources. Visit statistics are on | Nothing is recorded before OK, on the page or the server, while page views still arrive |
-| Closing the notice is not agreement | Only OK, Allow, or turning an item on counts | The page is closed and reloaded, and must not record |
-| With visits and activity off, the page sends nothing about the visit | Your choice is saved in your browser and in a cookie until you clear them | With both off, the page must send nothing |
-| A visitor's IP address is never sent to another service automatically | Organization lookups send only a network number or an organization's name | Outside lookups are checked for the visitor's address |
-| Visits 90 days, recordings 30, links that name a setup expire with it | They're deleted automatically | Expiry times on stored visits, recordings, links, and analyses are checked |
+| Promise | How it's kept |
+|---|---|
+| What you type is never recorded | Recording stops at your first keystroke, paste, or dropped file, and no field's contents are sent |
+| With returns off, a visit is never linked to another | No shared ID or connection is used to join it |
+| In the EU, EEA, UK, Switzerland, and unknown countries, nothing is kept before a yes | Your browser sends no activity, and the server refuses it. Security logs and the flood counter are separate |
+| In California and unknown regions, no recording or finer detail before a yes | These and sources wait until you press OK or turn on activity or sources. Visit statistics are on |
+| Closing the notice is not agreement | Only OK, Allow, or turning an item on counts |
+| With visits and activity off, the page sends nothing about the visit | Your choice is saved in your browser and in a cookie until you clear them |
+| A visitor's IP address is never sent to another service automatically | Organization lookups send only a network number or an organization's name |
+| Visits are kept 90 days and recordings 30, and links that name a setup expire with it | They're deleted automatically |
 
 ## Your choices
 
@@ -119,5 +119,3 @@ If requests look like an attack, neon1 may keep that incident's times, addresses
 | IPinfo, ARIN, AbuseIPDB, and similar | An IP address | When neon1 looks one up to protect the site |
 | The network an attack came from | The times, addresses, and requests involved | When neon1 reports it |
 | Cloudflare Turnstile | Your IP address and browser details, to tell a person from a script | While you fill in the 1NEON sign-up form |
-
-neon1 can set up monitoring like this on a client's site, with a notice and choices to match.
