@@ -105,8 +105,8 @@ Clients' projects and files are never deleted on a schedule.
 | Information | Kept |
 |---|---|
 | Projects, items, comments, uploads, and trashed projects (hidden but kept) | Until your organization asks for deletion, even after our work ends |
-| Files you delete | Removed at once; earlier copies of deleted or replaced files erased after 90 days |
-| Database backups | 35 days |
+| Files you delete | Removed at once; earlier copies of deleted or replaced files erased after 90 days, and from backups up to 35 days later |
+| Database and file backups | 35 days |
 | Signatures, issued invoices, payments | Write-protected seven years (my business practice, subject to obligations and legal holds); only an administrator with special permission can shorten it |
 | Audit records of sign-ins and changes | Up to 3 years; sooner if the account or organization is deleted |
 | Opens of an invoice, file, agreement, or sensitive-data project, and anything I open in your organization | Up to 3 years |
