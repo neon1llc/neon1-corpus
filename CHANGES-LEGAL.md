@@ -5,7 +5,7 @@ Every substantive change to the legal pages, newest first, so a lawyer can revie
 ## bright opens, publish with its first release: Privacy, Privacy in bright 1.2, and Terms
 
 - **policies/privacy.md, policies/privacy-bright.md, policies/terms.md.** No longer say bright is in development. They say its AI tools aren't turned on yet.
-- **policies/privacy-bright.md.** Only parents and the tutor see a child under 13. The tutor sees the name, age group, and linked parents of everyone with a learning profile. The consent record, the note of an erasure, and the security log are kept three years instead of without end. Adds request logs, and says how the 14 days before an erasure work.
+- **policies/privacy-bright.md.** Only parents and the tutor see a child under 13. The tutor sees the name, age group, and linked parents of everyone with a learning profile. The consent record, the note of an erasure, and the security log are kept three years instead of without end. Adds request logs, and says how the 14 days before an erasure work. What a learner under 18 shares with the tutor, their parent sees too. An erasure for missing consent waits up to 14 days when the email before it can't be sent.
 - **policies/cookies.md 4.15.** Says which choices bright doesn't follow yet, and how long three bright items really last.
 
 ## Privacy in bright 1.1 and cookie notice 4.14, December 28, 2026: what bright holds, for how long

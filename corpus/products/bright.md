@@ -38,7 +38,7 @@ edition: "1.10"
   - Either can leave while the other is linked.
   - If the one who leaves gave the consent, the other is asked for theirs.
   - If a parent withdraws without asking to erase, the child's data is erased 30 days later, and the parent is reminded 7 days before.
-- **Teens 13 to 17** can learn on their own. Tutoring starts once a parent is linked. Your tutor sees your practice, meaning levels, checks, and practice history, and you can't hide it. Your notebook and pages stay private.
+- **Teens 13 to 17** can learn on their own. Tutoring starts once a parent is linked. Your tutor sees your practice, meaning levels, checks, and practice history, and you can't hide it. Your notebook and pages stay private until you share them. What you show your tutor, your parent sees too.
 - **Turning 13.** A parent can give a child their own account from **Family**. The child signs in with their own email, and their lessons, notes, and tutoring come with them. The parent still sees sessions, messages, and skill levels until 18. At 18 the learner can also start this from **Account**.
 
 ## Who sees what

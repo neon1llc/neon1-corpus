@@ -54,10 +54,10 @@ neon1 LLC runs bright and is the only company that collects information in it: 4
 
 | Who | Sees |
 |---|---|
-| **You** | Your notebook and pages are private; only what you share is shared |
-| **Guardians** (learner under 18) | Sessions, assignments, messages, recaps, skill levels, and an optional weekly email. They can't change a teen's work or read what the teen keeps private. Access ends at 18 |
-| **Tutor** (Pradeep Tathineni) | Sessions, assignments, messages, and levels of those taught; for a teen, also their own practice (progress, self-checks, levels, history), which a teen can't hide. Never a teen's notebook, a page a teen keeps private, or an adult's solo study. To run bright, also the name, age group, and linked parents of everyone who has a learning profile |
-| **A tutor's colleague** (learner 13 to 17) | Nothing until the guardian approves; then only given subjects, no messages, and pages only if the tutor opens them. Never a child under 13 |
+| **You** | Your notebook and pages are private; only what you share is shared. Under 18, what you show your tutor, your parent sees too |
+| **Guardians** (learner under 18) | Sessions, assignments, messages, recaps, skill levels, what the learner shares with the tutor, and an optional weekly email. They can't change a teen's work or read what the teen keeps private. Access ends at 18 |
+| **Tutor** (Pradeep Tathineni) | Sessions, assignments, messages, and levels of those taught; for a teen, also their own practice (progress, self-checks, levels, history), which a teen can't hide. Never notes or a page a teen keeps private, or an adult's solo study. To run bright, also the name, age group, and linked parents of everyone who has a learning profile |
+| **A tutor's colleague** (learner 13 to 17) | Nothing until the guardian approves; then only given subjects, no messages or notes, and pages only if the tutor opens them. Never a child under 13 |
 | **Supporters** an adult chooses | Only what's granted, by subject; revocable |
 | **Teachers and onlookers** a guardian or adult invites (learner 13 and up) | Only chosen subjects |
 
@@ -72,9 +72,9 @@ An adult can take these courses alone or lead one live for a team. Joining a liv
 
 ## Withdrawing consent and erasure
 
-- If a parent withdraws consent for a child under 13 without asking to erase, data is erased 30 days later, with an email 7 days before and a download meanwhile. Consenting again cancels it.
+- If a parent withdraws consent for a child under 13 without asking to erase, data is erased 30 days later, with an email 7 days before and a download meanwhile. Consenting again cancels it, unless a parent also asked to erase: that request is cancelled on its own. If the email can't be sent, the erasure waits for it, 14 days at most.
 - Asking to erase starts 14 days in which you can change your mind. For a child under 13, keeping the data also takes a parent's consent. Downloads are immediate.
-- Erasure removes records, files, device sign-ins, and invitations. The consent record, a note of the erasure, and the security log (sign-ins and changes, no lessons, messages, or notes) stay for three years.
+- Once erasure starts, it can't be stopped. It removes records, the learner's name and birth month in bright, files, device sign-ins, and invitations. The consent record, a note of the erasure, and the security log (sign-ins and changes, no lessons, messages, or notes) stay for three years.
 - A teen with their own account downloads and deletes their data; their guardian can download what they can see, can't delete, and is emailed if the teen asks to. For a child or teen on a parent's code, the parent does both. Parents can also write to [privacy@neon1.tech](mailto:privacy@neon1.tech).
 
 ## Inactive learners
@@ -87,7 +87,7 @@ An adult can take these courses alone or lead one live for a team. Joining a liv
 | What | Why | How long |
 |---|---|---|
 | Learner information | To teach, and show progress | While the learner uses bright; erased after 12 months without study, or when asked |
-| A child's details without a parent's consent | To ask for consent | 30 days |
+| A child's details without a parent's consent | To ask for consent | 30 days, or up to 14 more if the email before it can't be sent |
 | Live team sessions (first names and answers) | To run the session | 30 days after it opens |
 | Sign-in codes, cards, and PINs | To let a child in | Until used, replaced, turned off, or expired |
 | The record of consent and of an erasure, and the security log | To show what was agreed and who did what | Consent while the learner uses bright and three years after erasure; the rest three years. No lessons, messages, or notes |
