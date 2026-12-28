@@ -7,7 +7,7 @@ import { parse } from "./front-matter.mjs"
 
 
 export const root = join(dirname(fileURLToPath(import.meta.url)), "..")
-export const corpusDir = join(root, "corpus")
+const corpusDir = join(root, "corpus")
 
 // Export order, so bundles read like the site: who, what, how, proof, products, then the paperwork and fine print.
 // Each folder is also a shelf in the Knowledge Center, with the label and one-line description below

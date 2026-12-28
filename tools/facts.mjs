@@ -12,7 +12,7 @@ import { fileURLToPath } from "node:url"
 
 // Each fact: `values` pulls numbers out of the text with a pattern and says what they must be; `stale` is wording
 // that contradicts the fact; `required` lists corpus documents that must hold `phrase`
-export const FACTS = [
+const FACTS = [
   {
     name: "Anyone can make a free 1NEON account",
     stale: [/\b(you )?need an invit(e|ation)\b/i, /\bby invitation only\b/i, /\binvite[- ]only\b/i, /\bfor neon1 clients, by invitation\b/i],
