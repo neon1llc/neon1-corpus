@@ -46,6 +46,8 @@ jobs:
             git merge-base --is-ancestor "$commit" origin/main || { echo "::error::$commit is not on main"; exit 1; }
           elif [ "$GITHUB_REF_TYPE" = "tag" ]; then
             version="${GITHUB_REF_NAME#v}"; commit="$GITHUB_SHA"
+            # A tag can name any commit; only one that main already holds is released
+            git merge-base --is-ancestor "$commit" origin/main || { echo "::error::tag $GITHUB_REF_NAME is not on main"; exit 1; }
           else
             version=$(sed -n 's/^## v\([0-9][0-9.]*[0-9a-z.-]*\).*/\1/p' CHANGELOG.md | head -1)
             commit="$GITHUB_SHA"
