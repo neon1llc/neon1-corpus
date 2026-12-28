@@ -6,7 +6,7 @@ type: policy
 status: adopted
 updated: 2026-12-27
 created: 2026-11-06
-edition: "4.12"
+edition: "2.1"
 consumers: [site, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/1NEON/cookies"
@@ -15,53 +15,29 @@ origin: neon1-1NEON apps/web/src/legal/cookie-notice.md
 
 # Cookies and browser storage
 
-Your theme, light or dark, size, and motion are one choice, kept in **preferences** and shared by neon1.tech, 1NEON, the admin, and bright. A product can keep its own with **Use here only**. Older theme preferences remain readable during migration.
+*Last updated December 27, 2026.* This edition adds the items the website's monitoring saves in your browser.
 
-This notice is part of the [privacy and data policy](https://neon1.tech/knowledge/policies/privacy/) and lists every cookie and item neon1 saves in your browser. Neither neon1.tech nor the 1NEON portal uses advertising or third-party tracking. The portal has no analytics. neon1.tech monitors its public pages unless you turn that off.
+This notice is part of the [privacy and data policy](https://neon1.tech/1NEON/privacy) and lists every cookie and item neon1 saves in your browser. neon1.tech monitors its public pages for security and to see how they're used, as the [privacy policy](https://neon1.tech/1NEON/privacy) says, and you can turn that off with **cookies: manage** at the foot of a page. The 1NEON portal has no analytics, and neither uses advertising.
 
 ## neon1.tech
 
-neon1.tech monitors its public pages for security and to see how they're used, as the [privacy policy](https://neon1.tech/knowledge/policies/privacy/) says. A notice on your first visit says so, and **preferences** at the foot of a page (**cookies: manage** on a few pages) lets you switch off **sessions** and **preferences** and turn off each **optional** part: **visits** (visit statistics), **activity** (session recordings), **sources** (the site you came from, device and browser, including language, time zone, and screen, IP address, and rough area), and **returns** (return visits). In the EU, the EEA, the UK, Switzerland, and countries that can't be told, it stays off unless you allow it. In California, or where the region can't be told, session recordings, sources, and finer detail wait until you press **OK** or turn on **activity** or **sources**. Where monitoring starts off, the finer detail waits until you press **Allow** or turn on **activity** or **sources**, even if you allowed monitoring before this edition. A Global Privacy Control or Do Not Track signal from your browser doesn't change this. [How neon1 monitors and records activity](https://neon1.tech/knowledge/company/monitoring/) explains it.
-
-| Saved item, on monitored pages | What it's for | How long it lasts |
-|---|---|---|
-| `neon1.visitor` and `neon1.visitor.at` (local storage) | A random ID so website monitoring recognizes a return visit, and when it was last used | 90 days after your last visit, or until you turn **returns** off or clear it |
-| `neon1.visit` and `neon1.visit.seq` (session storage) | A random ID for one visit, and the order of its recording | Until the tab closes |
-| `neon1.privacy` and `neon1.privacy.seen` (local storage) | Your choice about monitoring, and when you closed the notice. The notice shows again after 6 months | Until you clear it |
-| `neon1.privacy.ok` (local storage) | That you pressed OK or Allow, or turned on activity or sources, for recordings and finer detail | Until you turn monitoring off or clear it |
-| `neon1.privacy.skip` (local storage) | The parts of monitoring you turned off | Until you change it or clear it |
-| `neon1.visit.typed` (session storage) | That you typed, pasted, or autofilled during this visit | Until the tab closes |
-| `neon1.privacy.return-migrated.v1` (local storage) | That your earlier return-visit choice was carried forward | Until you clear it |
-| `neon1_privacy` (cookie) | The same choices, so your browser doesn't drop them after a week away | 400 days after your last visit, or until you clear it |
-| `n1_keep` (cookie, on neon1.tech and its subdomains) | Whether you've switched off **sessions** or **preferences** | 400 days |
-| `neon1.privacy.keep` (local storage) | The same two choices | Until you clear it |
-| `neon1_device` (cookie) | Marks a browser you verified | 400 days, or until you choose **Turn off** |
-| `neon1.device` (local storage) | That this browser is verified | Until you choose **Turn off** or clear it |
-
-Your browser keeps preferences on your device only. The shared appearance choice is the `n1_look` cookie and the storage items below.
+The website's one cookie keeps your monitoring choices. Your browser keeps preferences on your device only. The shared theme and mode choices are listed with the portal storage below.
 
 | Saved item | What it's for | How long it lasts |
 |---|---|---|
-| `neon1.rain` (local storage) | The rain preferences you pick: grid or free, the characters, and pause | Until you clear it |
+| `neon1.visitor` (local storage) | A random ID so website monitoring recognizes a return visit | Until 90 days after its last use, or until you turn monitoring or returns off, or clear it |
+| `neon1.visitor.at` (local storage) | When the return-visit ID was last used | Until 90 days after its last use, or until you turn monitoring or returns off, or clear it |
+| `neon1.visit` and `neon1.visit.seq` (session storage) | A random ID for one visit, and the order of its recording | Until the tab closes |
+| `neon1.privacy` and `neon1.privacy.seen` (local storage) | Your choice about monitoring, and when you closed the notice. The notice shows again after 6 months | Until you clear it |
+| `neon1.privacy.skip` (local storage) | The parts of monitoring you turned off | Until you change it or clear it |
+| `neon1.privacy.ok` (local storage) | That you pressed OK or Allow, or turned on activity or sources, for recordings and finer detail | Until you turn monitoring off or clear it |
+| `neon1.visit.typed` (session storage) | That you typed, pasted, or autofilled during this visit | Until the tab closes |
+| `neon1.privacy.return-migrated.v1` (local storage) | That your earlier return-visit choice was carried forward | Until you clear it |
+| `neon1_privacy` (cookie) | The same choices, so your browser doesn't drop them after a week away | 400 days after your last visit, or until you clear it |
+| `neon1.rain` (local storage) | The rain settings you pick: grid or free, the characters, and pause | Until you clear it |
 | `n1.entries` (session storage) | How far down you had scrolled on each page in this tab's history, so Back, Forward, and reload land where you were | Until the tab closes |
-| `n1_look` (cookie, on neon1.tech and its subdomains) | Your theme, light, dark or system, size, and motion, so the website and every portal follow one choice. It holds nothing else and is never sent anywhere but to neon1's own pages | Up to 400 days, or until you clear it |
-| `neon1.prefs` (local storage) | The same choice, for browsers that don't send the cookie | Until you clear it |
-| `neon1.prefs.` and a product's name (local storage) | Your own choice for that one product, when you turn on **Use here only** | Until you turn it off, or clear it |
-| `neon1.theme.shared` (local storage) | That you picked a look in this browser, so older pages follow it | Until you clear it |
-| `neon1.fill.` and a document's id (local storage) | What you write in a Knowledge Center form or template, so it's there when you come back. It never leaves this browser | Until you press **Start over** on that page, or clear it |
-| `neon1.fill.view` (local storage) | That you chose one column for forms and templates on a phone | Until you switch back, or clear it |
+| `neon1.theme.shared` (local storage) | That you picked a look in this browser, so neon1.tech and 1NEON both follow it | Until you clear it |
 | `neon1.reload:` and a page's path (session storage) | That a page whose styles failed to load was already reloaded once, so it can't loop | Until the page loads cleanly or the tab closes |
-
-With **preferences** off, the look and display items below aren't saved in your browser (they last only in that tab) and `n1_look` is removed. With **sessions** off, sign-in and browser cookies end when you close the browser, the check cookies below are removed, and `1neon.email` and `1neon.last` are cleared.
-
-## Forms and sign-in
-
-These are strictly necessary, and are set on neon1.tech and 1NEON to stop abuse.
-
-| Cookie | What it's for | How long it lasts |
-|---|---|---|
-| `__Host-neon1_pass` | Skips the puzzle and emailed code after you've confirmed your email or signed in | 90 days |
-| `__Host-neon1_clear` | Lets you continue after a security email check | 24 hours |
 
 ## The 1NEON portal
 
@@ -74,7 +50,6 @@ The portal uses only the cookies it needs to sign you in and keep you signed in:
 | `__Secure-1neon_step` | Holds a sign-in in progress between steps | 5 minutes |
 | `__Secure-1neon_rm` | Remembers your "remember me" choice during sign-in | 5 minutes |
 | `__Secure-1neon_flow` | Protects sign-in with Google, which is turned off today, so it isn't set | 10 minutes |
-| `__Secure-1neon_dv` | Recognizes a browser you've signed in on, for alerts and your device list | 180 days |
 | Sign-in service cookies on auth.neon1.tech | Protect the sign-in step (Amazon Cognito) | Your sign-in session |
 
 These cookies are strictly necessary, can only be read by the portal's own server, and are never used for advertising or analytics or shared, so the portal shows no cookie consent banner. If you block them, you can't sign in.
@@ -88,8 +63,8 @@ The portal also saves, on your device only:
 | `1neon.lastOrg` (local storage) | The organization you last had open, so pages outside one (your profile, the FAQs) keep its menu | Until you clear it |
 | `1neon.signup` (local storage) | Whether free-account sign-up was open when you last opened sign-in, so the page shows the right wording at once | Until you clear it |
 | `neon1.theme` and `neon1.theme.business` (local storage) | Older theme choices, read only to migrate | Until you clear them |
-| `neon1.style` (local storage) | Matrix or Sentinel, kept for older pages | Until you clear it |
-| `neon1.mode` (local storage) | Light or dark, kept for older pages | Until you clear it |
+| `neon1.style` (local storage) | Matrix or Sentinel, shared with neon1.tech | Until you clear it |
+| `neon1.mode` (local storage) | Light or dark mode, kept when switching themes and shared with neon1.tech | Until you clear it |
 | `1neon.motion` (local storage) | That you chose **Reduced** motion on your profile, which turns 1NEON's animations off in this browser | Until you choose **Smooth** again, or clear it |
 | `1neon.face-ask.` and an organization's ID (local storage) | Admins only: that you chose **Not now** when Home asked where to see your business, so it stops asking in this browser | Until you clear it |
 | `1neon.signin` (session storage) | Your email and the sign-in step in progress, so a reload mid sign-in returns to the code step. The code itself is never saved | 5 minutes, or until the tab closes |
@@ -97,7 +72,7 @@ The portal also saves, on your device only:
 | `1neon.tour-offered` (session storage) | That the welcome tour was already offered, so it isn't offered again in this tab | Until the tab closes |
 | `1neon.entries` (session storage) | How far down you had scrolled on each page in this tab's history, so Back, Forward, and reload land where you were | Until the tab closes, or you sign out |
 | `1neon.scroll` (session storage) | The older scroll record, kept per section; removed the next time the portal opens | Until then |
-| `1neon.chat.draft.` and an organization's ID (local storage) | A chat message you've typed and not sent, and who it's for, so closing the page loses nothing | Until you send it or clear it |
+| `1neon.chat.draft.` and an organization's ID (local storage) | A chat message you've typed and not sent, so closing the page loses nothing | Until you send it or clear it |
 | `1neon.peeked` (session storage) | That the chat button already showed its label once in this tab | Until the tab closes |
 | `1neon-export` (the browser's private file storage) | Admins only: the zip from **Download everything** while it's built, so a large export doesn't fill memory. Never sent anywhere; your browser copies it to your downloads | 30 minutes after it's saved; if you close the tab sooner, the next time you open Settings or start an export |
 
@@ -114,29 +89,4 @@ The interactive demo (neon1.tech/1NEON/demo) and the guided walkthrough (neon1.t
 | `1neon.liveFrom` (session storage) | Guided walkthrough: the page and answer you opened it from, so Exit takes you back there | Until the tab closes |
 | `1neon.liveSpeed` (local storage) | The walkthrough speed you picked | Until you clear it |
 
-## bright
-
-bright uses only the cookies it needs to sign you in:
-
-| Cookie | What it's for | How long it lasts |
-|---|---|---|
-| `__Secure-bright_at` | Keeps you signed in (access token) | Until you close the browser, renewed while you're signed in |
-| `__Secure-bright_rt` | Renews your sign-in without asking again | Up to 30 days, or until you sign out. Without "remember me", until you close the browser |
-| `__Secure-bright_step` | Holds a sign-in in progress between steps | 5 minutes |
-| `__Secure-bright_rm` | Remembers your "remember me" choice during sign-in | 5 minutes |
-| `__Secure-bright_age` | Remembers that a birth month under 13 was entered at sign-up, so it can't be changed to get past | A day |
-| `__Secure-bright_cs` | Keeps a child signed in on a device | Up to 30 days with a parent's code, or a day with a card or PIN. Ends when a parent signs the device out |
-
-These cookies are strictly necessary and can only be read by bright's own server. bright also saves these in your browser:
-
-| Item | What it's for | How long it lasts |
-|---|---|---|
-| `bright.reading` (local storage) | Your motion and contrast for reading | Until you clear it |
-| `bright.invite` (local storage) | An invitation you open before signing in | Up to an hour |
-| `bright.who` (local storage) | The initial shown at the top of the page, so the bar doesn't shift while your account loads | Until you sign out |
-| `bright.menu` and `bright.hold` (local storage) | The menu's rows and the height of page sections, so the page doesn't shift while it loads | Until you clear them |
-| `bright.roster.view` (local storage) | How a tutor's list of learners is shown | Until you clear it |
-| `bright.practice`, `bright.quiz`, `bright.explore`, and `bright.levels` (session storage) | Your place in a practice set, quiz, or lesson, and the skill levels you last saw | Until the tab closes, you sign out, or someone else signs in |
-| `bright.person` (session storage) | Your account's ID, so the next person to sign in here doesn't get your unfinished work | Until the tab closes or you sign out |
-
-Any other optional cookie or storage will be listed here and will ask for your consent first.
+If I add more cookies or storage, I'll update this notice.
