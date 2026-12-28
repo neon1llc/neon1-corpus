@@ -1,12 +1,12 @@
 ---
 id: guides-use-case-tech-support
 title: "General tech support"
-summary: "Help with the computers, phones, accounts, Wi-Fi, and smart-home devices a person, family, or small office runs on: what's covered and what you keep."
+summary: "Help with the devices, accounts, and Wi-Fi a person, family, or small office runs on."
 type: guide
 status: adopted
-updated: 2026-12-22
+updated: 2026-12-28
 created: 2026-12-08
-edition: "1.1"
+edition: "1.2"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 audience: "People, families, and small offices with technology that needs setting up, fixing, or explaining"

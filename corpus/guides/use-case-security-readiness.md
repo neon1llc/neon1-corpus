@@ -1,12 +1,16 @@
 ---
 id: guides-use-case-security-readiness
 title: "Security readiness and awareness"
-summary: "Assessing technical risk, strengthening controls, preparing for a security review or audit, and awareness sessions for teams and families: what you get and how the work runs."
+summary: "Getting ready for a security review or audit, and awareness sessions for teams and families."
+short:
+  - "neon1 finds the gaps, fixes them with you, and gathers the evidence. An independent auditor gives the opinion."
+  - "Worth doing when a questionnaire or audit is coming, access has grown loose, or a restore was never tested."
+  - "Awareness sessions take about an hour and are hands-on."
 type: guide
 status: adopted
-updated: 2026-12-22
+updated: 2026-12-28
 created: 2025-09-10
-edition: "1.7"
+edition: "1.8"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 audience: "Organizations facing a security review, a customer requirement, or a risk they want closed"
@@ -49,11 +53,17 @@ card_cta: "Discuss a security review"
 
 ## What you get
 
-Prioritized findings, a remediation plan, the changes made and verified, and evidence of the checks performed.
+- Prioritized findings and a remediation plan.
+- The changes, made and verified.
+- Evidence of the checks performed.
 
 ## Around the review
 
-neon1 gets you ready, and an independent auditor, such as a CPA firm for SOC 2, gives the opinion. A compliance platform such as Vanta, Drata, or Secureframe can carry ongoing evidence collection across many controls, and neon1 helps set it up. For a penetration test neon1 brings in a specialist and turns the findings into fixes. On a legal question about an obligation, neon1 works with your lawyer on the technical side. Work with health information starts once a [business associate agreement](../templates/business-associate-agreement.md) is signed.
+- **The audit opinion.** neon1 gets you ready, and an independent auditor, such as a CPA firm for SOC 2, gives the opinion.
+- **Ongoing evidence.** A compliance platform such as Vanta, Drata, or Secureframe can carry evidence collection across many controls, and neon1 helps set it up.
+- **Penetration tests.** neon1 brings in a specialist and turns the findings into fixes.
+- **Legal questions.** On a question about an obligation, neon1 works with your lawyer on the technical side.
+- **Health information.** Work with it starts once a [business associate agreement](../templates/business-associate-agreement.md) is signed.
 
 ## Security awareness
 

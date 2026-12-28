@@ -1,12 +1,16 @@
 ---
 id: guides-do-you-need-a-baa
 title: "Do you need a business associate agreement?"
-summary: "A plain guide for health practices on when a vendor needs a BAA, and what to check before signing one."
+summary: "For health practices: when a vendor needs a BAA, and what to check before you sign one."
+short:
+  - "You need one when your practice is covered by HIPAA and the vendor creates, receives, keeps, or sends patient information for you."
+  - "Sign it before the vendor gets any access."
+  - "First ask whether patient information is needed at all. Often made-up data will do."
 type: guide
 status: adopted
-updated: 2026-12-22
+updated: 2026-12-28
 created: 2025-09-10
-edition: "1.6"
+edition: "1.7"
 consumers: [chat, knowledge, ai]
 pdf: true
 audience: "Health practices and their vendors"
@@ -24,7 +28,12 @@ You need a BAA with a vendor when **both** are true:
 - [ ] Your practice is a covered entity, such as a provider that bills insurance electronically, a health plan, or a clearinghouse
 - [ ] The vendor creates, receives, keeps, or sends patient information for you
 
-Examples: your practice management or health record system, a billing service, a cloud storage or email provider holding patient messages, an IT consultant who works inside those systems, and a transcription service.
+Common examples:
+
+- Your practice management or health record system
+- A billing or transcription service
+- A cloud storage or email provider holding patient messages
+- An IT consultant who works inside those systems
 
 ## Who usually doesn't
 

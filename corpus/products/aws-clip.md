@@ -1,16 +1,20 @@
 ---
 id: product-aws-clip
 title: AWS CLIP
-summary: "AWS CLI Plus: account guards and approval checks around the AWS CLI, for people who juggle several AWS profiles."
+summary: "Account guards and approval checks around the AWS CLI, for people with several AWS profiles."
+short:
+  - "See which account you're in, and confirm before a risky command runs."
+  - "It's a safety prompt, not access control. IAM still decides what's allowed."
+  - "Public under the MIT license. It's early software, so commands may change before v1.0."
 type: page
 consumers: [site, chat, knowledge, ai]
 pdf: false
 stage: "public, early release"
 origin: "neon1-site src/app/public/index.html#products; aws-clip README.md at v0.2.1"
 status: adopted
-updated: 2026-12-09
+updated: 2026-12-28
 created: 2026-09-13
-edition: "1.9"
+edition: "1.10"
 row_group: tools
 row_order: 1
 row_repo: aws-clip

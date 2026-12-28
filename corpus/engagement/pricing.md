@@ -1,19 +1,21 @@
 ---
 id: company-pricing
 title: How neon1 prices its work
-summary: "How a neon1 project is priced: a first call, a written estimate for each piece of work, changes agreed first, approval before work starts, and payment."
+summary: "How a price is set, what it includes, when it can change, and how you pay."
+short:
+  - "You get a written estimate, with the hours behind it, and approve it before work starts."
+  - "If the work takes fewer hours, you pay for fewer. It never passes the high end without your approval."
+  - "A small fix gets one quote, with nothing paid up front."
 type: page
 status: adopted
-updated: 2026-12-22
+updated: 2026-12-28
 created: 2026-11-13
-edition: "1.18"
+edition: "1.19"
 consumers: [knowledge, chat, ai]
 pdf: true
 featured: true
 audience: "Owners and managers deciding whether to ask for a proposal"
 related: [examples-proposal-options, policy-service-agreement, faq-working-with-neon1, templates-care-plan]
-short:
-  - "Every piece of work is priced in writing before it starts: a first call, a written estimate with the hours behind it, changes agreed before they are added, and your approval to begin. Larger efforts are priced part by part. If the work takes fewer hours, you pay for fewer."
 ---
 
 # How neon1 prices its work
@@ -30,7 +32,11 @@ Every setup is different, so each piece of work is priced on its own, in writing
 
 ## Quick fixes
 
-A fix of a few hours gets one quote instead of a proposal: a capped estimate or a fixed price. Nothing is paid up front. You save a card or bank account before you approve the quote. When you accept the finished fix, its price is held on a saved card, not taken, and the final invoice is charged once neon1 has reviewed it. A saved bank account can't be held, so it's charged when that invoice is issued.
+A fix of a few hours gets one quote instead of a proposal: a capped estimate or a fixed price. Nothing is paid up front.
+
+1. **Save a way to pay.** You add a card or bank account, then approve the quote.
+2. **Accept the finished fix.** Its price is held on a saved card, not taken. A bank account can't be held.
+3. **Pay the final invoice.** A card is charged once neon1 has reviewed the invoice, and a bank account when it's issued.
 
 ## What moves a price
 
@@ -59,7 +65,11 @@ After a project, an optional [care plan](../templates/care-plan.md) covers updat
 
 ## When the price can change
 
-Only with your approval. If the work turns out bigger, or something unforeseen or a purchase comes up, you hear before it costs more, and a revised proposal shows the new estimate. If the work takes fewer hours, you pay for fewer, and any unearned deposit is refunded. Until you accept the handover, you can pick another option, say why, and sign again. What you've paid counts toward it, and nothing is billed twice.
+Only with your approval.
+
+- **More work:** if the job turns out bigger, or something unforeseen or a purchase comes up, you hear before it costs more. A revised proposal shows the new estimate.
+- **Less work:** you pay for fewer hours, and any unearned deposit is refunded.
+- **A different option:** until you accept the handover, you can pick another one, say why, and sign again. What you've paid counts toward it, and nothing is billed twice.
 
 ## Paying
 

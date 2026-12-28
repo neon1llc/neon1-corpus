@@ -1,7 +1,7 @@
 ---
 id: blog-why-neon1
 title: "Why I started neon1"
-summary: "Why neon1 exists, how I work, and how a 1NEON account lets you start whenever you have the time."
+summary: "Where neon1 came from, and what working with me is like."
 short:
   - "The hard part is usually where systems meet. I started neon1 to work there."
   - "Every project runs through four phases, and you choose from a few options."
@@ -9,9 +9,9 @@ short:
 type: post
 topic: whats-and-whys
 status: adopted
-updated: 2026-12-22
+updated: 2026-12-28
 created: 2026-11-15
-edition: "1.12"
+edition: "1.13"
 landing_read: 1
 consumers: [chat, blog, ai]
 pdf: false
@@ -27,7 +27,11 @@ I'm Pradeep. For more than eight years I've built and run cloud systems as an en
 
 My seven [services](../engagement/index.md) run from custom software and workflow automation to security and general tech support. I work remotely across the US, and on site by arrangement. Outside the US, ask.
 
-Every project runs through [four phases](../engagement/process.md): Needs, Execute, Observe, and Normalize. I learn how the work gets done today, including what your own team already knows better than I do, before I suggest anything. Then you get one recommendation, or options when there's a real choice, and you decide. Sometimes the right option is a setting, a cleanup, or leaving something alone. When we're done, you have the documentation and the accounts, and everything stays yours.
+## How I work
+
+Every project runs through [four phases](../engagement/process.md): Needs, Execute, Observe, and Normalize. I learn how the work gets done today, including what your own team already knows better than I do, before I suggest anything.
+
+Then you get one recommendation, or options when there's a real choice, and you decide. Sometimes the right option is a setting, a cleanup, or leaving something alone. When we're done, you have the documentation and the accounts, and everything stays yours.
 
 This blog carries answers to questions clients ask, like [what a federal security rule means for a tax office](tax-preparers-are-financial-institutions.md), why I run neon1 the way I do, and what building neon1 in the open has taught me.
 

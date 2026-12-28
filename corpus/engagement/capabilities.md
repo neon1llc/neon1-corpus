@@ -1,14 +1,18 @@
 ---
 id: company-capabilities
 title: Capability statement
-summary: "neon1 on one page for a buyer, partner, or procurement office: what it does, how it differs, work it has delivered, and the company's details."
+summary: "neon1 on one page for a buyer, partner, or procurement office."
+short:
+  - "Independent engineering and technology consulting, run by one engineer with more than eight years in cloud, automation, and software."
+  - "Scope, acceptance criteria, and price are agreed before work starts."
+  - "New York LLC, formed in July 2025, working remotely across the US."
 type: page
 status: adopted
-updated: 2026-12-22
+updated: 2026-12-28
 created: 2025-08-05
 consumers: [chat, knowledge, ai]
 pdf: true
-edition: "3.4"
+edition: "3.5"
 audience: "Business buyers, partners, and procurement offices that ask for a capability statement before talking"
 related: [company-mission, company-registration, company-contact, services, company-charter]
 ---
@@ -19,7 +23,15 @@ neon1 is an independent engineering and technology consulting practice run by Pr
 
 ## What neon1 does
 
-Seven services: [custom software](../guides/use-case-custom-software.md), [workflow automation](../guides/use-case-workflows.md), [cloud, DevOps, and AI](../guides/use-case-cloud.md), [modernization](../guides/use-case-modernization.md), [networks, connected devices, and IoT](../guides/use-case-networks.md), security [readiness](../guides/use-case-security-readiness.md) and [awareness](../guides/use-case-security-readiness.md#security-awareness) for any age or audience, and [general tech support](../guides/use-case-tech-support.md). Audit opinions come from independent auditors.
+- [Custom software](../guides/use-case-custom-software.md)
+- [Workflow automation](../guides/use-case-workflows.md)
+- [Cloud, DevOps, and AI](../guides/use-case-cloud.md)
+- [Modernization](../guides/use-case-modernization.md)
+- [Networks, connected devices, and IoT](../guides/use-case-networks.md)
+- Security [readiness](../guides/use-case-security-readiness.md) and [awareness](../guides/use-case-security-readiness.md#security-awareness), for any age or audience
+- [General tech support](../guides/use-case-tech-support.md)
+
+Audit opinions come from independent auditors.
 
 ## How engagements work
 

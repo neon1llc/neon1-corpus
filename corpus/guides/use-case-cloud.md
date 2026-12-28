@@ -1,12 +1,16 @@
 ---
 id: guides-use-case-cloud
 title: "Cloud, DevOps, and AI"
-summary: "Cloud architecture, infrastructure as code, delivery, migrations, and AI applications: when it's worth doing, what you get, and what your team keeps."
+summary: "When outside cloud, DevOps, or AI help is worth it, and what you get."
+short:
+  - "For cloud design, infrastructure as code, migrations, and AI applications that need a review or a builder."
+  - "The work happens in your repositories and change process. Your team keeps ownership and on-call."
+  - "If a managed platform or existing product does the job for less, neon1 recommends that."
 type: guide
 status: adopted
-updated: 2026-12-22
+updated: 2026-12-28
 created: 2025-09-10
-edition: "2.6"
+edition: "2.7"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 audience: "Engineering leads, technical founders, and businesses running software in the cloud"
@@ -49,7 +53,13 @@ card_cta: "Discuss a cloud or AI project"
 
 ## What you get
 
-Depending on scope: written findings and options, reviewed changes in your repositories, test and evaluation results, rollback and recovery procedures, and a handover to the engineers who'll run it.
+Depending on scope:
+
+- Written findings and options.
+- Reviewed changes in your repositories.
+- Test and evaluation results.
+- Rollback and recovery procedures.
+- A handover to the engineers who'll run it.
 
 ## How it fits your team
 
@@ -57,6 +67,9 @@ The work happens in your repositories, under your conventions and change process
 
 ## Right-sized choices
 
-When a managed platform or an existing AI product meets the need at lower cost, neon1 recommends it. When the team needs sustained capacity, neon1 helps you weigh a hire against a staffing partner. Larger migrations run in parts you approve one at a time. AI work includes evaluation, access control, and a named human owner before it ships, because an AI demo isn't a production system.
+- **An existing product.** When a managed platform or an existing AI product meets the need at lower cost, neon1 recommends it.
+- **More people.** When the team needs sustained capacity, neon1 helps you weigh a hire against a staffing partner.
+- **Larger migrations.** They run in parts you approve one at a time.
+- **AI work.** It includes evaluation, access control, and a named human owner before it ships, because an AI demo isn't a production system.
 
 [Book a call](../engagement/contact.md) with the system, the decision or change ahead, and how your team will judge the result.

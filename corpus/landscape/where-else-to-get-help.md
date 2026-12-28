@@ -1,12 +1,16 @@
 ---
 id: landscape-where-else-to-get-help
 title: Where else to get help
-summary: "The other ways a business, technical team, or household can get technology work done, who each suits, and when they'd serve you better than neon1."
+summary: "Other ways to get technology work done, and when they'd serve you better than neon1."
+short:
+  - "If a tool you already use can do it, or your team can, start there."
+  - "For a help desk, 24/7 coverage, an audit opinion, or a large team, hire a specialist provider."
+  - "neon1 fits a bounded result that needs judgment across several systems."
 type: comparison
 status: adopted
-updated: 2026-12-17
+updated: 2026-12-28
 created: 2026-11-09
-edition: "2.4"
+edition: "2.5"
 landing_read: 5
 reviewed: 2026-11-18
 consumers: [chat, knowledge, ai]

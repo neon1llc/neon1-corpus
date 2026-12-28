@@ -3,9 +3,9 @@ id: policy-service-agreement
 title: Service agreement
 summary: "How work is agreed, paid for, accepted, and ended."
 short:
-  - "One agreement covers every project, and each option you approve sets its scope, price, and timeline."
-  - "A deposit is due before work begins; others in 15 days or charged to a saved card. Paying never depends on, or counts as, accepting the work."
-  - "You review and accept the work yourself; silence never counts, and you choose about case studies."
+  - "One agreement covers every project. Each option you approve sets its scope, price, and timeline."
+  - "A deposit is usually due before work begins. Other invoices are due in 15 days, or charged to a saved card or bank account."
+  - "You accept the work yourself. Silence never counts as acceptance."
 type: policy
 status: adopted
 updated: 2026-12-22
@@ -41,7 +41,13 @@ Prices for equipment, software, and services from other vendors are estimates. Y
 
 ### Paying
 
-- I invoice through 1NEON for work performed under an approved proposal, according to its billing schedule. For estimated work, I bill the hours worked at the agreed rate, every two weeks unless the proposal says otherwise. Each hour is listed in 1NEON, and the total never passes the estimate's high end unless you approve a change first. For a fixed price, set for a small, well-defined job, I bill by the agreed milestones or on delivery, and that price is the whole price for the work described. Unforeseen work or purchases are agreed with you before I add them. I send the itemized record of work with each invoice, within seven days after the billing period, milestone, or delivery. Any different submission deadline needed for your payment process is agreed in the proposal before work begins.
+- I invoice through 1NEON for work performed under an approved proposal, according to its billing schedule.
+
+- For estimated work, I bill the hours worked at the agreed rate, every two weeks unless the proposal says otherwise. Each hour is listed in 1NEON, and the total never passes the estimate's high end unless you approve a change first.
+
+- For a fixed price, set for a small, well-defined job, I bill by the agreed milestones or on delivery, and that price is the whole price for the work described. Unforeseen work or purchases are agreed with you before I add them.
+
+- I send the itemized record of work with each invoice, within seven days after the billing period, milestone, or delivery. Any different submission deadline needed for your payment process is agreed in the proposal before work begins.
 
 - A project usually starts with a deposit of 30% of its fixed price or the low end of its estimate. The proposal may set a different amount, or no deposit, based on the work and payment schedule.
 
@@ -49,7 +55,11 @@ Prices for equipment, software, and services from other vendors are estimates. Y
 
 - Each other invoice is due within 15 days unless we agree otherwise in writing, or on its charge date when it is charged to a saved card or bank account. Payment for properly performed work does not depend on you recording acceptance, and paying an invoice does not mean you have accepted the work or given up a valid claim. You can pay by bank transfer (ACH), card, check, Zelle, or wire.
 
-- An admin of your organization can save a card or US bank account in 1NEON, under the payment authorization shown there, and remove or replace it at any time. A quick fix has no deposit, so it needs a saved card or bank account. When you accept it as done, its price is held on a saved card, not taken. I then review its final invoice, which can add sales tax and extra hours or purchases you approved, and charge it to the saved card or bank account when I issue it. The charge that day is never more than the quoted price plus the extra hours and purchases you approved in writing, and sales tax. A total above that isn't charged that day. It's charged three business days after it's issued, like any other invoice, unless you choose to pay it another way. With one saved, any other invoice except a deposit is charged to it three business days after it is issued, unless you choose to pay that invoice another way before then. An amount you dispute is not charged while the dispute is open. If a charge fails, I may try once more three business days later, and then the invoice is paid another way.
+- An admin of your organization can save a card or US bank account in 1NEON, under the payment authorization shown there, and remove or replace it at any time.
+
+- A quick fix has no deposit, so it needs a saved card or bank account. When you accept it as done, its price is held on a saved card, not taken. I then review its final invoice, which can add sales tax and extra hours or purchases you approved, and charge it to the saved card or bank account when I issue it. The charge that day is never more than the quoted price plus the extra hours and purchases you approved in writing, and sales tax. A total above that isn't charged that day. It's charged three business days after it's issued, like any other invoice, unless you choose to pay it another way.
+
+- With one saved, any other invoice except a deposit is charged to it three business days after it is issued, unless you choose to pay that invoice another way before then. An amount you dispute is not charged while the dispute is open. If a charge fails, I may try once more three business days later, and then the invoice is paid another way.
 
 - If you believe an invoice includes work that wasn't agreed, performed, or delivered as required, tell me promptly, in 1NEON or by email, which amount you dispute and why.
 
@@ -62,6 +72,7 @@ Prices for equipment, software, and services from other vendors are estimates. Y
 - When payment is received or we agree on another arrangement, I resume the work as soon as reasonably practical and confirm any changes to the schedule.
 
 - A pause doesn't cancel obligations already incurred, disable your systems, withhold your data or access, or prevent you from arranging other support.
+
 ### Review and acceptance
 
 When the work is ready, I hand it over: the agreed deliverables, the documentation, and the access you need to use and review the work. I record that date in 1NEON and tell you in writing. Please review the work within 10 business days, and record your acceptance in 1NEON or tell me what does not work as agreed.
@@ -81,6 +92,7 @@ If an agreed check fails, I correct the work and present it again for review. Si
 - If you resolve the delay before the project ends, we'll agree on a reasonable revised schedule. I'll confirm when I can resume.
 
 - You remain responsible for work properly performed and purchases you approved. I don't charge for unperformed work merely because the project is delayed.
+
 ### Quality and defect correction
 
 I do the work with care. I fix defects in the agreed work at no charge when you report them within 30 days of handover. A defect is something that does not work as the proposal requires. Handover happens only when I have actually provided what the work needs, as described under Review and acceptance; marking a project complete doesn't start the 30 days on its own. Defects reported in that time remain mine to fix until they are resolved. This period does not limit rights or remedies that the law doesn't allow to be limited.
@@ -104,6 +116,7 @@ Your existing systems, data, accounts, credentials, and business records are alw
 - This duty continues for three years after the agreement ends. Trade secrets stay protected for as long as they remain trade secrets. Personal information, credentials, and security-sensitive information remain protected while held and sensitive, and for as long as applicable law or a separate agreement requires.
 
 - Publication requires the permission described in this agreement. Nothing here reduces protections required by law or a separate data protection agreement.
+
 ### Case studies
 
 You choose whether I may describe our work in anonymized case studies, articles, or examples. Your choice does not affect your services or their price.
@@ -149,6 +162,7 @@ Neither of us is liable to the other for indirect or consequential losses, such 
 - I send a final statement, credit any deposit and previous payments, and refund any unearned balance within fifteen days after final reconciliation. I return your access and credentials and hand over the work completed so far, with its records. Ownership of commissioned work follows the Ownership section.
 
 - Payment owed, ownership, confidentiality, publication choices, recordkeeping, liability limits, and obligations to correct defects reported within the agreed period continue after ending.
+
 ### Disputes and law
 
 We will first try to settle any disagreement by talking it through. New York law governs this agreement, and disputes go to the state or federal courts in New York County, New York. Nothing in this agreement waives rights the law doesn't allow to be waived.

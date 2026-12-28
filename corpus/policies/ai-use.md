@@ -1,16 +1,16 @@
 ---
 id: policy-ai-use
 title: How neon1 uses AI
-summary: "How neon1 works with AI."
+summary: "Where the line sits between the tools and the person responsible."
 short:
   - "A person decides what neon1 says, builds, and ships. AI helps do it faster."
   - "Your confidential information, passwords, and payment details stay out of AI services unless you approve one in writing."
   - "[AI credit](#ai-credit) costs what the use costs neon1, with no markup."
 type: policy
 status: adopted
-updated: 2026-12-26
+updated: 2026-12-28
 created: 2026-11-09
-edition: "2.8"
+edition: "2.9"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/knowledge/policies/ai-use/"
@@ -25,9 +25,13 @@ I write and publish under my own name, and I make the decisions: what neon1 says
 
 Everything neon1 publishes, code and writing, builds on years of my own work: what I've learned and checked, the curricula I wrote, the guides and documentation I built, and constant study.
 
+### Research
+
 AI is my main tool for broad research, current and historical. I check facts, figures, and sources against the original before I use them.
 
-It also reviews and polishes what I write, for a consistent voice and a short length. That matters to me because I tend to overwrite, whether it's a blog post a few people read or a comment no one will. AI helps me say it in fewer words, so I don't waste your time.
+### Writing
+
+AI also reviews and polishes what I write, for a consistent voice and a short length. That matters to me because I tend to overwrite, whether it's a blog post a few people read or a comment no one will. AI helps me say it in fewer words, so I don't waste your time.
 
 None of this plays down my part. The ideas are mine, and so are the hours of building, trying, refining, and getting something ready to share.
 
@@ -51,20 +55,34 @@ One loop runs through everything:
 4. It's reviewed there, the release is approved, and it goes live.
 5. After release, budgets and caps watch spend and misuse, and a weekly refresh keeps Neo's documents current.
 
-neon1's words are written once, in the public corpus that holds this page. The site, Neo, and 1NEON read from it, so a fact changes in one place, and you can read what Neo and neon1's AI tools work from. When a model changes, Neo's test questions decide whether the new one replaces the old. [How neon1 is built](../company/architecture.md) shows the parts.
+neon1's words are written once, in the public corpus that holds this page. The site, Neo, and 1NEON read from it, so a fact changes in one place, and you can read what Neo and neon1's AI tools work from.
+
+When a model changes, Neo's test questions decide whether the new one replaces the old. [How neon1 is built](../company/architecture.md) shows the parts.
 
 ## Neo
 
-Neo, the chat on neon1.tech (and the first tab of the round button in 1NEON), is an automated assistant and says so. It answers from neon1's public documents, can't take actions, and doesn't keep your messages. It's run against a fixed set of prospect questions before it changes, and its rules are public in [Neo's directives](../neo/chat.md). When it can't answer, it offers Pradeep by email or a call.
+Neo, the chat on neon1.tech (and the first tab of the round button in 1NEON), is an automated assistant and says so.
+
+- **What it does:** it answers from neon1's public documents. When it can't answer, it offers Pradeep by email or a call.
+- **What it doesn't:** it can't take actions, and it doesn't keep your messages.
+- **How it's checked:** it's run against a fixed set of prospect questions before it changes, and its rules are public in [Neo's directives](../neo/chat.md).
 
 ### Neo inside 1NEON
 
-Neo's Project tab inside 1NEON answers questions about your organization's own projects, items, and pages, and how to use 1NEON from its guide and FAQ, with a link to where it found each answer. It's an automated assistant too: it suggests, can't change anything, and keeps neither your questions nor its answers. Each answer is paid from your [AI credit](#ai-credit) and shows what it cost. What it sends to its model, and for how long its search index lasts, is in the [privacy policy](privacy.md).
+Neo's Project tab inside 1NEON is an automated assistant too.
+
+- **What it does:** it answers questions about your organization's own projects, items, and pages, and how to use 1NEON from its guide and FAQ, with a link to where it found each answer.
+- **What it doesn't:** it suggests, can't change anything, and keeps neither your questions nor its answers.
+- **What it costs:** each answer is paid from your [AI credit](#ai-credit) and shows what it cost.
+
+What it sends to its model, and for how long its search index lasts, is in the [privacy policy](privacy.md).
 
 ## AI credit
 
-Where an AI tool asks a model to work for you, it's paid for from AI credit: bright's writing tools, and Neo in 1NEON. One balance covers both, on one account. Every adult account gets $0.75 of free credit each month, and all free credit together is capped at $15 a month, so free use can't run past neon1's budget. Neo on neon1.tech stays free. Past that you can add credit, in 1NEON on your profile or in bright: $5, $10, $20 or $50, or any whole dollar from $5 to $500.
+Where an AI tool asks a model to work for you, it's paid for from AI credit: bright's writing tools, and Neo in 1NEON. One balance covers both, on one account. Neo on neon1.tech stays free.
 
+- **Free each month:** every adult account gets $0.75 of credit. All free credit together is capped at $15 a month, so free use can't run past neon1's budget.
+- **Adding more:** in 1NEON on your profile, or in bright. Choose $5, $10, $20, or $50, or any whole dollar from $5 to $500.
 - **Price:** what the use costs neon1 and nothing more: what Amazon charges for the words the model read and wrote, a fraction of a cent for the servers that run it, and the card or bank fee on what you paid.
 - **Fees:** adding $10 by bank costs $10.08 and by card $10.61 (the card fee is 2.9% plus 30 cents, the bank fee 0.8%). Your account shows that breakdown before you pay.
 - **No profit:** neon1 makes no money from it, because the lessons and sources it works from are public.

@@ -1,14 +1,14 @@
 ---
 id: templates-care-plan
 title: Care plan
-summary: "The monthly agreement for care after a project: what's looked after, what each month includes, how fast neon1 responds, what it costs, and how it ends."
+summary: "The monthly agreement for looking after a system once a project ends."
 type: template
 status: adopted
-updated: 2026-12-22
+updated: 2026-12-28
 created: 2025-09-16
 consumers: [knowledge, ai]
 pdf: true
-edition: "1.3"
+edition: "1.4"
 related: [policy-service-agreement, templates-proposal, forms-service-and-recovery-profile, forms-incident-and-restore, standards-reliability-and-recovery]
 ---
 

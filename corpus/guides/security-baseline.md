@@ -1,15 +1,15 @@
 ---
 id: guides-security-baseline
 title: "A security baseline for a small office"
-summary: "The ten steps that stop most attacks on a small office, in the order to take them, with a link to the how-to for each."
+summary: "Ten steps that stop most attacks on a small office, in the order to take them."
 short:
   - "Start with a second sign-in step on email and admin accounts, tested backups, automatic updates, and a call-back rule for payment changes."
   - "Then list your devices and accounts, close what nobody uses, and write down who to call. [See the ten steps](#the-ten-steps)."
 type: guide
 status: adopted
-updated: 2026-12-22
+updated: 2026-12-28
 created: 2026-12-22
-edition: "1.0"
+edition: "1.1"
 consumers: [chat, knowledge, ai]
 pdf: true
 featured: true

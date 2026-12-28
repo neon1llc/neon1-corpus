@@ -2,14 +2,18 @@
 id: company-contact
 title: Contact
 summary: "How to reach neon1, when, and what the first call covers."
+short:
+  - "Email, call, text, or book a free 30-minute call."
+  - "neon1 works evenings and weekends by appointment. For an emergency, contact a provider with around-the-clock coverage first."
+  - "For the call, bring one real example of the problem. Don't send passwords, health details, or payment information."
 type: page
 consumers: [site, chat, knowledge, ai, portal]
 pdf: false
 origin: "neon1-site src/app/public/index.html#contact"
 status: adopted
-updated: 2026-12-22
+updated: 2026-12-28
 created: 2025-09-07
-edition: "1.22"
+edition: "1.23"
 related: [company-process, forms-intake]
 landing_fit:
   - "availability: Weekday evenings (6pm to 9pm, Friday to 8pm) \\ Weekends (8am to 8pm) \\ Eastern time \\ By appointment"
@@ -87,4 +91,4 @@ Don't send passwords, health details, or payment information. If the work involv
 
 If it makes sense, a short proposal follows. The [intake form](../forms/intake.md) is filled in from the conversation.
 
-[Book a call](https://calendly.com/book-neon1/initial) or see [contact](contact.md) for other ways to reach neon1.
+[Book a call](https://calendly.com/book-neon1/initial).

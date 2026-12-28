@@ -1,14 +1,14 @@
 ---
 id: templates-baa-request
 title: Business associate agreement request
-summary: "The short questionnaire that tells us whether a project involves health information, and if so, what the business associate agreement needs to cover."
+summary: "A short questionnaire that shows whether a project involves health information, and what a BAA must cover."
 type: template
 status: adopted
-updated: 2026-12-17
+updated: 2026-12-28
 created: 2025-09-16
 consumers: [knowledge, ai]
 pdf: true
-edition: "1.4"
+edition: "1.5"
 origin: "Written for neon1-corpus, based on 45 CFR 160.103 and the HHS guidance on business associates"
 related: [templates-business-associate-agreement, examples-baa-request, forms-intake]
 ---

@@ -1,12 +1,16 @@
 ---
 id: guides-use-case-custom-software
 title: "Custom software"
-summary: "Web apps, portals, internal tools, APIs, and services for needs off-the-shelf software doesn't meet: when to build, what you get, what you keep."
+summary: "When building your own software is worth it, what you get, and what it takes from you."
+short:
+  - "Build when no product fits, or the closest one needs constant workarounds. A product, a setting, or an automation is checked first."
+  - "You own the code, the accounts, and the data."
+  - "Plan for someone who knows the work, real examples, and time to try it at each milestone."
 type: guide
 status: adopted
-updated: 2026-12-22
+updated: 2026-12-28
 created: 2025-09-10
-edition: "1.1"
+edition: "1.2"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 audience: "Businesses, teams, and individuals who need software that doesn't exist yet, or that has outgrown what they bought"
