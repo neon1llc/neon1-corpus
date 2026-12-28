@@ -2,12 +2,13 @@
 // top sections than a reader can hold, and a top that's missing or repeats itself.
 // Warnings only (writing standard, Structure)
 
-export const RUN = 150
-export const PARAGRAPH = 90
-export const SECTIONS = 8
-export const LONG = 300
-export const BULLET = 25
-export const LINE = 25
+// Limits in words, except SECTIONS, which counts H2 headings
+const RUN = 150
+const PARAGRAPH = 90
+const SECTIONS = 8
+const LONG = 300
+const BULLET = 25
+const LINE = 25
 
 export function shape(doc) {
   if (!(doc.data?.consumers ?? []).some((c) => c !== "ai")) return []

@@ -16,16 +16,16 @@ import { root, load } from "./corpus.mjs"
 import { diagramKey, diagramAlt } from "./markdown.mjs"
 
 
-export const diagramsDir = join(root, "diagrams")
+const diagramsDir = join(root, "diagrams")
 
 // Labels stay readable where a drawing is shown smallest. 12px is the design system's smallest type step
 // (--fs-xs). neon1.tech scales a drawing down to its column, which is narrowest, 706px, at a 1024px-wide
 // screen; on a phone it scrolls sideways and is never narrower than that
-export const MIN_LABEL_PX = 12
-export const NARROWEST_COLUMN_PX = 706
+const MIN_LABEL_PX = 12
+const NARROWEST_COLUMN_PX = 706
 
 /** The smallest label in a drawing as it renders in the narrowest column, in CSS pixels */
-export function smallestLabel(svg) {
+function smallestLabel(svg) {
   const width = Number(svg.match(/viewBox="[^"]*?\s([\d.]+)\s[\d.]+"/)?.[1])
   const sizes = [...svg.matchAll(/<(?:text|tspan)\b[^>]*?\sfont-size="([\d.]+)px"[^>]*>(?=[^<]*[^<\s])/g)].map((m) => Number(m[1]))
   if (!width || !sizes.length) return undefined

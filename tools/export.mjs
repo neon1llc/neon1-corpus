@@ -8,7 +8,7 @@
 // ever parses Markdown. The manifest lists both, in export order, with each file's sha256 and length and a digest
 // of the whole bundle, so consumers can tell when it changed and fetch only the documents they need.
 // bundle.json holds the manifest and every Markdown text in one file, for a consumer that takes the whole set
-// in one download, such as neon1-chat's weekly refresh. Tagged releases attach it as <target>.bundle.json.
+// in one download, such as neon1-chat's refresh. Tagged releases attach it as <target>.bundle.json.
 
 import { writeFileSync, mkdirSync, rmSync } from "node:fs"
 import { join, resolve, relative } from "node:path"
@@ -141,7 +141,8 @@ function json(doc) {
 
 
 // Mermaid fences render as their committed drawings (tools/diagrams.mjs)
-useDiagrams(loadDiagrams())
+const drawn = loadDiagrams()
+useDiagrams(drawn)
 
 // --sections narrows a bundle to some shelves, such as only the standards as context for development work
 const only = option("--sections", "").split(",").filter(Boolean)
@@ -150,7 +151,6 @@ rmSync(outDir, { recursive: true, force: true })
 mkdirSync(outDir, { recursive: true })
 
 // The drawings these documents use, beside them, for consumers that serve the HTML (the Knowledge Center)
-const drawn = loadDiagrams()
 const used = new Set(docs.flatMap((d) => [...d.body.matchAll(/^ {0,3}```mermaid\s*\n([\s\S]*?)\n {0,3}```/gm)].map((m) => diagramKey(m[1]))))
 for (const key of used) if (drawn[key]) {
   mkdirSync(join(outDir, "diagrams"), { recursive: true })

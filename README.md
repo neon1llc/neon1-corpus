@@ -12,11 +12,11 @@ From [neon1](https://neon1.tech). *1 is glad to be of service.*
 | [`corpus/engagement/`](corpus/engagement) | Working with neon1: the services, ways to engage, pricing, how a project runs, contact, the agreement |
 | [`corpus/faq/`](corpus/faq) | Working with neon1, and help for the 1NEON portal |
 | [`corpus/case-studies/`](corpus/case-studies) | Past projects, each told as Needs, Execute, Observe, Normalize |
-| [`corpus/products/`](corpus/products) | 1NEON, AWS CLIP, DeployOps, Ready, Secure, Go |
+| [`corpus/products/`](corpus/products) | 1NEON, bright, AWS CLIP, DeployOps, Ready, Secure, Go, and the education guides |
 | [`corpus/standards/`](corpus/standards) | How neon1 works: operating principles, discovery and delivery, security, AI quality, technology decisions, reliability, measurement, writing and client trust |
 | [`corpus/guides/`](corpus/guides) | How-tos and typical engagements, for owners, teams, and families |
 | [`corpus/landscape/`](corpus/landscape) | Where else to get help, and when another provider would serve you better |
-| [`corpus/templates/`](corpus/templates) | Blank proposal, decision review, partner responsibilities, business associate agreement and its request questionnaire |
+| [`corpus/templates/`](corpus/templates) | Blank proposal, decision review, care plan, partner responsibilities, business associate agreement and its request questionnaire |
 | [`corpus/forms/`](corpus/forms) | Blank intake, discovery, change request, handover, service profile, tool decision, incident, metric and publication records |
 | [`corpus/examples/`](corpus/examples) | Templates and forms filled in for a fictional client |
 | [`corpus/policies/`](corpus/policies) | Privacy policy, terms of use, cookie notice, accessibility statement, security disclosure, how I work with AI |
@@ -32,7 +32,7 @@ Everything here is public. Nothing private belongs here, even as a draft.
 ---
 id: services
 title: Services
-summary: Four kinds of help, from automating a small business to SOC 2 readiness.
+summary: "What neon1 does, and how to start."
 type: page            # page, standard, guide, policy, template, form, example, faq, case-study, comparison, directive or post
 status: adopted       # draft, adopted or retired. Only adopted documents are exported
 updated: 2026-11-09   # when it last changed in substance
@@ -55,6 +55,8 @@ node tools/lint.mjs                     # front matter, per-type rules, links, b
 node tools/facts.mjs <file>             # the same business facts over another repo's copy (site, 1NEON help)
 node tools/export.mjs --target site     # writes dist/site/. Also chat, knowledge, ai, portal or blog
 node tools/diagrams.mjs check           # every diagram is drawn and has alt text
+node tools/drift.mjs --root <dir>       # sentences in the other repos, checked out side by side in <dir>, that copy the corpus by hand
+node --test tools/*.test.mjs            # the tools' own tests
 ```
 
 ### Diagrams
@@ -75,7 +77,7 @@ Consumers never parse Markdown. The export does it once and writes each document
 | `<id>.md` | The whole document as Markdown, with its card facts written out | Reading whole, such as Neo's prompt or AI context |
 | `<id>.json` | `id`, `type`, `title`, `summary`, `source`, all front matter as `data`, the body as `html`, and `sections`: one entry per H2 with `key`, `heading`, `headingHtml` and `html` (text before the first H2 has the key `lead`) | Pages that place parts of a document, such as a case study card |
 | `manifest.json` | Every document in export order with its `type`, both file names, sha256 and length, and a `digest` of the whole bundle | Picking documents, and telling when anything changed |
-| `bundle.json` | The manifest with every document's Markdown inline, one file for the whole set. Each tagged release attaches it as `<target>.bundle.json` | Taking everything in one download, such as Neo's weekly refresh |
+| `bundle.json` | The manifest with every document's Markdown inline, one file for the whole set. Each tagged release attaches it as `<target>.bundle.json` | Taking everything in one download, such as Neo's refresh |
 
 To use it, pin a tag and export at build time:
 

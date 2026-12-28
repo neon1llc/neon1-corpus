@@ -15,7 +15,7 @@ import { createHash } from "node:crypto"
 
 // Escaping for text and attribute values
 const ESC = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }
-export const escape = (text) => text.replace(/[&<>]/g, (c) => ESC[c])
+const escape = (text) => text.replace(/[&<>]/g, (c) => ESC[c])
 const attr = (text) => text.replace(/[&<>"]/g, (c) => ESC[c])
 
 // --- Link safety ---
@@ -60,7 +60,7 @@ function diagram(source) {
 
 
 // Lowercase words joined by hyphens, used for heading ids and section keys
-export const slug = (text) =>
+const slug = (text) =>
   text
     .toLowerCase()
     .replace(/<[^>]+>/g, "")
@@ -192,15 +192,18 @@ export function quantity(text) {
 // A cell that reads as a number, alone or with its unit, sits right so the digits line up (GOV.UK's tables)
 const numeric = (text) => quantity(text) !== null || /^[-+]?[$€£]?\d[\d,.]*\s*[–-]\s*[$€£]?\d[\d,.]*\s*%?$/.test(text.trim())
 
-// Two values as paired bars on one scale: before muted above, after in the accent below. Shares use the whole
-// 0 to 100 scale; other values the larger of the two. Drawn with SVG attributes only, so no inline style is needed
+// A bar's width out of 100, never too thin to see. Shares run on the whole 0 to 100 scale; other values to the largest
+const scaleTop = (all) => (all[0].family === "share" ? Math.max(100, ...all.map((q) => q.n)) : Math.max(...all.map((q) => q.n)))
+const barWidth = (n, top) => Math.max(1.5, Math.round((n / top) * 1000) / 10)
+
+// Two values as paired bars on one scale: before muted above, after in the accent below. Drawn with SVG
+// attributes only, so no inline style is needed
 function pair(before, after) {
   const a = quantity(before), b = quantity(after)
   if (!a || !b || a.family !== b.family || (a.n === 0 && b.n === 0)) return ""
-  const top = a.family === "share" ? Math.max(100, a.n, b.n) : Math.max(a.n, b.n)
-  const w = (n) => Math.max(1.5, Math.round((n / top) * 1000) / 10)
+  const top = scaleTop([a, b])
   return `<svg class="pair" viewBox="0 0 100 14" preserveAspectRatio="none" aria-hidden="true" focusable="false">` +
-    `<rect class="pair-before" x="0" y="1" width="${w(a.n)}" height="5" rx="1"/><rect class="pair-after" x="0" y="8" width="${w(b.n)}" height="5" rx="1"/></svg>`
+    `<rect class="pair-before" x="0" y="1" width="${barWidth(a.n, top)}" height="5" rx="1"/><rect class="pair-after" x="0" y="8" width="${barWidth(b.n, top)}" height="5" rx="1"/></svg>`
 }
 
 // A table. Columns whose body cells are all numbers sit right (or as the separator row says). A table with a
@@ -223,31 +226,33 @@ function table(lines, start) {
   return `<table${compare ? ' class="compare"' : ""}><thead><tr>${head.map((c, n) => cell("th", c, n)).join("")}${extra}</tr></thead><tbody>${rows.join("")}</tbody></table>`
 }
 
+// The "- **value** label" items of a figures or bars block, as [value, label] pairs, or null when any line is something else
+function valueItems(inner) {
+  const parsed = inner.map((l) => l.trim()).filter(Boolean).map((l) => l.match(/^[-*+] +\*\*(.+?)\*\* +(.+)$/))
+  return parsed.length && parsed.every(Boolean) ? parsed.map(([, value, label]) => [value, label]) : null
+}
+const figuresTitle = (title) => (title ? `<p class="figures-title">${inline(title)}</p>` : "")
+
 // "> [!figures] Optional title" over "- **value** label" items: a row of key figures, each a value over its label.
 // Any other line makes it an ordinary callout's list, so nothing is lost
 function figures(inner, title) {
-  const items = inner.map((l) => l.trim()).filter(Boolean)
-  const parsed = items.map((l) => l.match(/^[-*+] +\*\*(.+?)\*\* +(.+)$/))
-  if (!parsed.length || parsed.some((m) => !m)) return null
-  const head = title ? `<p class="figures-title">${inline(title)}</p>` : ""
-  return `<div class="figures">${head}<dl>${parsed.map((m) => `<div><dt>${inline(m[2])}</dt><dd>${inline(m[1])}</dd></div>`).join("")}</dl></div>`
+  const items = valueItems(inner)
+  if (!items) return null
+  return `<div class="figures">${figuresTitle(title)}<dl>${items.map(([value, label]) => `<div><dt>${inline(label)}</dt><dd>${inline(value)}</dd></div>`).join("")}</dl></div>`
 }
 
 // "> [!bars] Optional title" over "- **value** label" items: one bar a row, every bar on one scale, for a few
-// values of one kind side by side (Tufte's word-sized graphics). Shares run 0 to 100; other values to the largest.
-// Values that don't measure the same thing leave an ordinary callout's list
+// values of one kind side by side (Tufte's word-sized graphics). Values that don't measure
+// the same thing leave an ordinary callout's list
 function barList(inner, title) {
-  const items = inner.map((l) => l.trim()).filter(Boolean)
-  const parsed = items.map((l) => l.match(/^[-*+] +\*\*(.+?)\*\* +(.+)$/))
-  if (parsed.length < 2 || parsed.some((m) => !m)) return null
-  const q = parsed.map((m) => quantity(m[1]))
+  const items = valueItems(inner)
+  if (!items || items.length < 2) return null
+  const q = items.map(([value]) => quantity(value))
   if (q.some((x) => !x || x.family !== q[0].family)) return null
-  const top = q[0].family === "share" ? Math.max(100, ...q.map((x) => x.n)) : Math.max(...q.map((x) => x.n))
+  const top = scaleTop(q)
   if (!top) return null
-  const w = (n) => Math.max(1.5, Math.round((n / top) * 1000) / 10)
-  const bar = (n) => `<svg class="bar" viewBox="0 0 100 6" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect x="0" y="0" width="${w(n)}" height="6" rx="1"/></svg>`
-  const head = title ? `<p class="figures-title">${inline(title)}</p>` : ""
-  return `<div class="barlist">${head}<dl>${parsed.map((m, k) => `<div><dt>${inline(m[2])}</dt><dd>${inline(m[1])}</dd><dd class="bar-cell">${bar(q[k].n)}</dd></div>`).join("")}</dl></div>`
+  const bar = (n) => `<svg class="bar" viewBox="0 0 100 6" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect x="0" y="0" width="${barWidth(n, top)}" height="6" rx="1"/></svg>`
+  return `<div class="barlist">${figuresTitle(title)}<dl>${items.map(([value, label], k) => `<div><dt>${inline(label)}</dt><dd>${inline(value)}</dd><dd class="bar-cell">${bar(q[k].n)}</dd></div>`).join("")}</dl></div>`
 }
 
 // The whole document. Headings get ids from their text
