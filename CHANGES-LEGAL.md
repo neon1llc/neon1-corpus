@@ -2,6 +2,12 @@
 
 Every substantive change to the legal pages, newest first, so a lawyer can review it. The terms of use and privacy policy mirror `apps/web/src/legal/` in the 1NEON repo, and the service agreement mirrors `packages/domain/src/agreement.ts`, so a change here is made there too.
 
+## Cookie notice 4.13 and monitoring page 2.10, December 28, 2026: four saved items, and referring pages
+
+- **policies/cookies.md.** Lists four display items already saved: the theme before the Matrix pill, Home card positions, and each project's layout and view.
+- **company/monitoring.md.** Removes the line saying security logs can hold a tag from the page you came from. They don't record the referring page.
+- For a lawyer: none.
+
 ## Privacy 7.30 and cookie notice 4.12, December 27, 2026: what waits for a yes
 
 - **policies/privacy.md, policies/cookies.md, company/monitoring.md.** Carries the v0.55.0 release's facts into the dev text: sources wait with recordings and finer detail; turning on activity or sources counts as the yes; an earlier off stays off; three more saved items are listed.

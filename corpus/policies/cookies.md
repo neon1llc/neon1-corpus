@@ -4,9 +4,9 @@ title: Cookie and browser storage notice
 summary: "The only cookies and browser storage neon1.tech and 1NEON use, and why."
 type: policy
 status: adopted
-updated: 2026-12-27
+updated: 2026-12-28
 created: 2026-11-06
-edition: "4.12"
+edition: "4.13"
 consumers: [site, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/1NEON/cookies"
@@ -47,6 +47,7 @@ Your browser keeps preferences on your device only. The shared appearance choice
 | `n1_look` (cookie, on neon1.tech and its subdomains) | Your theme, light, dark or system, size, and motion, so the website and every portal follow one choice. It holds nothing else and is never sent anywhere but to neon1's own pages | Up to 400 days, or until you clear it |
 | `neon1.prefs` (local storage) | The same choice, for browsers that don't send the cookie | Until you clear it |
 | `neon1.prefs.` and a product's name (local storage) | Your own choice for that one product, when you turn on **Use here only** | Until you turn it off, or clear it |
+| `neon1.pill.last` (local storage) | The theme you had before switching to Matrix with the pill, so the pill takes you back to it | Until you clear it |
 | `neon1.theme.shared` (local storage) | That you picked a look in this browser, so older pages follow it | Until you clear it |
 | `neon1.fill.` and a document's id (local storage) | What you write in a Knowledge Center form or template, so it's there when you come back. It never leaves this browser | Until you press **Start over** on that page, or clear it |
 | `neon1.fill.view` (local storage) | That you chose one column for forms and templates on a phone | Until you switch back, or clear it |
@@ -95,6 +96,9 @@ The portal also saves, on your device only:
 | `1neon.signin` (session storage) | Your email and the sign-in step in progress, so a reload mid sign-in returns to the code step. The code itself is never saved | 5 minutes, or until the tab closes |
 | `1neon.projects.view`, `1neon.projects.view.sort` (local storage) | Whether you last looked at projects as a list or a timeline, and how you sorted them | Until you clear it |
 | `1neon.tour-offered` (session storage) | That the welcome tour was already offered, so it isn't offered again in this tab | Until the tab closes |
+| `1neon.homeBoxes.` and an organization's ID (local storage) | Where the cards on Home sat last time, so they don't move while it loads | Until you clear it |
+| `work-layout:` and a project's ID (local storage) | The layout you last picked for that project's work | Until you clear it |
+| `lens:` and a project's ID (local storage) | The view you last opened that project on | Until you clear it |
 | `1neon.entries` (session storage) | How far down you had scrolled on each page in this tab's history, so Back, Forward, and reload land where you were | Until the tab closes, or you sign out |
 | `1neon.scroll` (session storage) | The older scroll record, kept per section; removed the next time the portal opens | Until then |
 | `1neon.chat.draft.` and an organization's ID (local storage) | A chat message you've typed and not sent, and who it's for, so closing the page loses nothing | Until you send it or clear it |

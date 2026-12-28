@@ -6,9 +6,9 @@ short:
   - "neon1.tech monitors and records visits to its public pages, with its own code. You can turn it off in your privacy choices, linked from the foot of a page."
 type: page
 status: adopted
-updated: 2026-12-27
+updated: 2026-12-28
 created: 2026-12-26
-edition: "2.9"
+edition: "2.10"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 origin: "neon1-site, neon1-amplify, and neon1-aws-core source code"
@@ -60,7 +60,7 @@ Daily totals and facts about networks and organizations are kept longer than the
 - Client, learner, and chat content. This monitoring doesn't run inside 1NEON or bright, and leaves out Neo's panel.
 - Coordinates or postal codes. Location stops at the city.
 
-Form fields and menu choices are masked, editable areas are left out, and page addresses are recorded without anything after a "?", apart from campaign tags (utm_). Boxes you tick can show, in recordings and in the record of clicks. In security logs, the page you came from can include a campaign or page tag, never what you typed in a search.
+Form fields and menu choices are masked, editable areas are left out, and page addresses are recorded without anything after a "?", apart from campaign tags (utm_). Boxes you tick can show, in recordings and in the record of clicks.
 
 ## The promises
 
