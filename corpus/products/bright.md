@@ -43,9 +43,10 @@ edition: "1.10"
 
 ## Who sees what
 
-- **A colleague** who helps with a learner under 18 sees nothing until that learner's guardian approves. One given only some subjects sees only those, and none of the messages.
+- **For a child under 13,** only the parents and the tutor see anything.
+- **A colleague** who helps with a learner aged 13 to 17 sees nothing until that learner's guardian approves, and never the messages. One given only some subjects sees only those.
 - **A supporter**, someone an adult learner chooses, sees only what the learner grants, subject by subject. Nothing is shared by default, and the learner can take a grant back.
-- **A teacher or onlooker** sees only the subjects a guardian or an adult learner picks.
+- **A teacher or onlooker,** for a learner aged 13 or older, sees only the subjects a guardian or an adult learner picks.
 - **A guardian** of anyone under 18 sees sessions, assignments, messages, recaps, and skill levels until the learner turns 18. A guardian can download a teen's data, but a teen with their own account is the one who can delete it.
 - **An assistant**, not turned on yet, answers adults only, from public course content. Names, email addresses, and phone numbers are removed before a tutor's notes go to an AI model for a draft. For anyone under 18, those drafts stay off until a parent allows them, and a teen can stop them.
 
