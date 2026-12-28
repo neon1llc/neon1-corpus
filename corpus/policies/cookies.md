@@ -54,7 +54,7 @@ Your browser keeps preferences on your device only. The shared appearance choice
 | `neon1.fill.view` (local storage) | That you chose one column for forms and templates on a phone | Until you switch back, or clear it |
 | `neon1.reload:` and a page's path (session storage) | That a page whose styles failed to load was already reloaded once, so it can't loop | Until the page loads cleanly or the tab closes |
 
-With **preferences** off, the look and display items below aren't saved in your browser (they last only in that tab) and `n1_look` is removed. With **sessions** off, sign-in and browser cookies end when you close the browser, the check cookies below are removed, and `1neon.email` and `1neon.last` are cleared.
+With **preferences** off, the look and display items below aren't saved in your browser (they last only in that tab) and `n1_look` is removed. With **sessions** off, sign-in and browser cookies end when you close the browser, the check cookies below are removed, and `1neon.email` and `1neon.last` are cleared. In bright, **sessions** off keeps your email from being filled in. Its display choices and a child's sign-in don't follow these switches yet, and last as listed under bright.
 
 ## Forms and sign-in
 
