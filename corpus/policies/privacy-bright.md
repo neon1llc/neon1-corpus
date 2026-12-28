@@ -6,7 +6,7 @@ type: policy
 status: adopted
 updated: 2026-12-28
 created: 2026-12-26
-edition: "1.1"
+edition: "1.2"
 consumers: [knowledge, ai]
 published: "https://neon1.tech/knowledge/policies/privacy-bright/"
 pdf: true
@@ -74,7 +74,7 @@ An adult can take these courses alone or lead one live for a team. Joining a liv
 
 - If a parent withdraws consent for a child under 13 without asking to erase, data is erased 30 days later, with an email 7 days before and a download meanwhile. Consenting again cancels it.
 - Erasure and download requests have 14 days' grace, cancellable.
-- Erasure removes records, files, device sign-ins, and invitations. The consent record, a note of the erasure, and the security log (sign-ins and changes, no lessons, messages, or notes) stay.
+- Erasure removes records, files, device sign-ins, and invitations. The consent record, a note of the erasure, and the security log (sign-ins and changes, no lessons, messages, or notes) stay for three years.
 - A teen with their own account downloads and deletes their data; their guardian can download what they can see, can't delete, and is emailed if the teen asks to. For a child or teen on a parent's code, the parent does both. Parents can also write to [privacy@neon1.tech](mailto:privacy@neon1.tech).
 
 ## Inactive learners
@@ -90,7 +90,7 @@ An adult can take these courses alone or lead one live for a team. Joining a liv
 | A child's details without a parent's consent | To ask for consent | 30 days |
 | Live team sessions (first names and answers) | To run the session | 30 days after it opens |
 | Sign-in codes, cards, and PINs | To let a child in | Until used, replaced, turned off, or expired |
-| The record of consent and of an erasure, and the security log | To show what was agreed and who did what | Kept, with no lessons, messages, or notes |
+| The record of consent and of an erasure, and the security log | To show what was agreed and who did what | Three years, with no lessons, messages, or notes. For consent, counted from the erasure |
 | Server logs (times and errors) | To fix faults | 30 days |
 | Backups of the records | To recover from a mistake | 35 days |
 

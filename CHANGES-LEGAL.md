@@ -2,6 +2,11 @@
 
 Every substantive change to the legal pages, newest first, so a lawyer can review it. The terms of use and privacy policy mirror `apps/web/src/legal/` in the 1NEON repo, and the service agreement mirrors `packages/domain/src/agreement.ts`, so a change here is made there too.
 
+## Privacy in bright 1.2, December 28, 2026: how long the consent record stays
+
+- **policies/privacy-bright.md.** The record of consent and of an erasure, and the security log, are kept three years. The page said only that they are kept. The code already does this.
+- For a lawyer: none.
+
 ## Privacy 7.32, Privacy in 1NEON 1.2, cookie notice 4.16, and monitoring page 2.13, December 28, 2026: every line checked against the code
 
 - **policies/privacy.md.** Adds what neon1 keeps when it writes to a business first (deleted 12 months after the last activity unless they become a client), how to ask for deletion of website visits, and the grounds relied on where EU or UK law applies. Names what Pushover, Stripe, and Google Workspace also receive, and the lookup services. Says limits against abuse are automatic and can be reviewed. Corrects: the human check's counts stop once monitoring is turned off, the flood counter runs only while monitoring sends, a repeat fingerprint lasts about 15 minutes, the contact form sends a time zone, and the project record behind an invoice is kept seven years with it.
