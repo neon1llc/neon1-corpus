@@ -72,7 +72,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 - Cookie notice (edition 3.2): Bright keeps an invitation you open before signing in for up to an hour.
 - Privacy (edition 6.5), Terms (1.16), and Bright (1.5): from 13 a parent can move a child to their own account, and a teen with one is the one who deletes their data. A parent can invite the child's other parent, and can leave while another parent is linked.
 - Neo (edition 3.19): asked about privacy or cookies, Neo links the two policies and never guesses at what they say.
-- Less first person across 60 documents: "you" first, neon1 as the actor, and "I" only in About, the founding story, blog posts, and case-study role lines. "How I price my work" is now "How neon1 prices its work", "How I work with AI" is "How neon1 uses AI", "Where I learn from" is "Where neon1 learns from", and "Open-source tools on my shortlist" is "on neon1's shortlist". Addresses are unchanged. The writing standard states the rule. The service agreement, privacy policy, terms, and cookie notice keep their wording for legal review.
+- Less first person across 60 documents: "you" first, neon1 as the actor, and "I" only in About, the founding story, blog posts, and case-study role lines. Four titles follow: How neon1 prices its work, How neon1 uses AI, Where neon1 learns from, and Open-source tools on neon1's shortlist. Addresses are unchanged. The writing standard states the rule. The service agreement, privacy policy, terms, and cookie notice keep their wording for legal review.
 - 1NEON pages and page help, the FAQ, and How neon1 uses AI: adding AI credit is on your 1NEON profile, under **AI credit**, by bank or card at cost, the same prices as Bright.
 - Privacy policy (edition 6.4) and Bright (1.4): AI drafts about a teen stay off until the teen or a guardian turns them on.
 - Terms of use (edition 1.15): a Bright section, drafted for legal review: who can use it, teens, AI credit, and refunds.
@@ -80,7 +80,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 - Terms of use (edition 1.14) and the FAQ (edition 2.42): the two automatic suspensions, what stays open, and how to ask to recommission.
 - Privacy (edition 6.3): in Bright, AI drafts from a tutor's notes about a child under 13 only when the parent chose it.
 - Ways to engage (edition 1.1), Services (edition 2.17), and Contact (edition 1.21): a quick fix is the smallest way to engage, and larger work is a project in parts, the word used everywhere else.
-- How I work with AI (edition 2.6) and the 1NEON FAQ (edition 2.40): adding AI credit opens with Bright; until then Trin waits for the next month's free credit.
+- How neon1 uses AI (edition 2.6) and the 1NEON FAQ (edition 2.40): adding AI credit opens with Bright; until then Trin waits for the next month's free credit.
 - 1NEON page help (edition 1.11) adds Status report and Closeout record, the bell, archived projects, how Updates folds, who decides a request, constraints, reporting an incident, Report a bug and Feedback, and the AI credit line. 1NEON projects (edition 2.27), page help, and the FAQ (edition 2.40): an invoice taken off its automatic charge is due 15 days after it was issued.
 - Cookie notice (edition 3.1) lists Bright's sign-in cookies and its reading choice.
 - Cookie notice (edition 3.0) carries the opt-out visit counting under a new number. Privacy (edition 6.1) names saved cards and bank accounts, LiveKit for Bright's live sessions, the look cookie, and up to 20 earlier versions of an edited chat message. Terms (edition 1.12) and privacy say the people you add see a free account too. CHANGES-LEGAL lists each edition since 1.10, 5.3, and 2.3.
@@ -92,15 +92,15 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 - 1NEON projects (edition 2.22), page help, and the FAQ: Quick list is the fourth built-in workflow, and invoices are listed on Files.
 - Bright says what each skill level means and what a parent sees.
 - 1NEON projects: ending on written notice records the date the notice went out and waits the agreement's 14 days.
-- Free accounts can sign the service agreement, approve an option, initial a change, and accept a handover after confirming it's them: terms (edition 1.11) match the portal's wording, and free accounts, page help, and Why I started neon1 agree. Proposals and billing still open once we work together.
+- Free accounts can sign the service agreement, approve an option, initial a change, and accept a handover after confirming it's them: terms (edition 1.11) match the portal's wording, and free accounts, page help, and Why neon1 exists agree. Proposals and billing still open once we work together.
 - Free accounts have Trin, with a smaller monthly limit: How 1NEON accounts work (edition 1.17) and the FAQ (edition 2.33).
 - Neo and Trin read the same everywhere: the 1NEON overview (edition 1.17) and How neon1.tech works (edition 1.24) describe the Neo that runs in 1NEON today and that the demo includes it; Neo's directives (edition 3.14) send questions about your own work to Trin or neon1; the FAQ (edition 2.32) says Trin leaves flagged projects out; Architecture decisions (edition 1.2) gives the current prompt size.
 
 ### Added
-- One Neo, and Trin for everything inside 1NEON: Neo answers about neon1 from public pages and is the same everywhere; Trin answers about your organization's work and how to do things in 1NEON, from the guide and FAQ. The signed-in Neo is gone, so the privacy policy (edition 6.2) drops its paragraph. How I work with AI (edition 2.5), the terms (edition 1.13, which no longer holds the assistant back until we work together), the 1NEON guide pages (overview 1.21, pages 1.29, projects 2.26, people and account 1.24), the FAQ (edition 2.38), Neo's directives (edition 3.17), How neon1.tech works (1.27), architecture (1.16), and the glossary (1.15) say the same.
-- AI credit pays for Trin in 1NEON as well as Bright's tools, one balance per account: How I work with AI (edition 2.4), privacy (edition 6.1), the FAQ (edition 2.37) with a new answer, the overview, How neon1.tech works, free accounts, and the glossary say so, and free accounts no longer have a separate monthly cap on Trin.
-- AI credit in Bright: a free monthly amount, then credit at exactly cost with the card or bank fee shown, refundable and never expiring. How I work with AI (edition 2.3), privacy (edition 5.4), and the FAQ (edition 1.37).
-- Eight guides for small offices: A security baseline for a small office, Stop fake invoices and payment changes, The first hour after something goes wrong, Stop others sending email as you, Own your domain, accounts, and records, When someone joins or leaves, Keep cloud bills from surprising you, and Using AI tools at work. Security readiness (edition 1.6) and Where I learn from (edition 1.6) point to them.
+- One Neo, and Trin for everything inside 1NEON: Neo answers about neon1 from public pages and is the same everywhere; Trin answers about your organization's work and how to do things in 1NEON, from the guide and FAQ. The signed-in Neo is gone, so the privacy policy (edition 6.2) drops its paragraph. How neon1 uses AI (edition 2.5), the terms (edition 1.13, which no longer holds the assistant back until we work together), the 1NEON guide pages (overview 1.21, pages 1.29, projects 2.26, people and account 1.24), the FAQ (edition 2.38), Neo's directives (edition 3.17), How neon1.tech works (1.27), architecture (1.16), and the glossary (1.15) say the same.
+- AI credit pays for Trin in 1NEON as well as Bright's tools, one balance per account: How neon1 uses AI (edition 2.4), privacy (edition 6.1), the FAQ (edition 2.37) with a new answer, the overview, How neon1.tech works, free accounts, and the glossary say so, and free accounts no longer have a separate monthly cap on Trin.
+- AI credit in Bright: a free monthly amount, then credit at exactly cost with the card or bank fee shown, refundable and never expiring. How neon1 uses AI (edition 2.3), privacy (edition 5.4), and the FAQ (edition 1.37).
+- Eight guides for small offices: A security baseline for a small office, Stop fake invoices and payment changes, The first hour after something goes wrong, Stop others sending email as you, Own your domain, accounts, and records, When someone joins or leaves, Keep cloud bills from surprising you, and Using AI tools at work. Security readiness (edition 1.6) and Where neon1 learns from (edition 1.6) point to them.
 - Neo reads every guide, blog post, the open-source shortlist, and the education products in full (`chat` consumer), and its directives (edition 3.16) answer from a page's full text and link the page.
 - Blog: Turning on multi-factor authentication in a small office.
 - A client admin can save a card or US bank account in 1NEON under a payment authorization: a quick fix needs one, its price is held on the card when accepted, and its reviewed invoice is charged when issued, and other invoices except deposits are charged three business days after issue unless paid another way. Service agreement (edition 2.6; 2.5 signatures still cover approvals), pricing (edition 1.17, which now describes quick fixes), projects (edition 2.25), page help (edition 1.10), and the FAQ (edition 2.36).
@@ -110,7 +110,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 - Bright (edition 1.0), neon1's place to learn and be tutored, in development: free courses, tutoring with sessions, assignments, messages, and levels, and how children and teens join. The glossary (edition 1.12) names it.
 - Security disclosure (edition 1.6) adds Secure in the open: Kerckhoffs's principle, why publishing neon1's design is safe, and what stays secret. Security and data (edition 1.8), the FAQ (edition 1.36), the glossary (edition 1.11), and How neon1.tech works (edition 1.23) point to it.
 - Cookie notice 2.0 and privacy 5.0 describe visit counting on neon1.tech: on unless you turn it off, a Yes or No for each kind of count, and never for a browser that sends Global Privacy Control.
-- Five blog posts and guides name their place in the landing's articles (`landing_read`): Why I started neon1, Before you buy a new tool, Backups you can trust, A password manager for your family, and Where else to get help.
+- Five blog posts and guides name their place in the landing's articles (`landing_read`): Why neon1 exists, Before you buy a new tool, Backups you can trust, A password manager for your family, and Where else to get help.
 - A case's figure can ring its after blocks and link them to a word (`figure_link`); Two-site server migration rings what moved to AWS and links it to the VPN.
 - Permission-aware document assistant carries the client's own words, approved in writing (`quote`, `quote_by`), on its page and for the landing.
 - Contact (edition 1.19) carries the landing's three steps from first call to the work (`landing_steps`), which replace its "first call" and "then" facts.
@@ -152,23 +152,23 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 - The 1NEON overview, people and account, and projects guides, and the family password manager guide, set parallel facts and ordered steps as lists.
 - History is now titled Saga, and About, How this site works, and the free-work case study link it by that name. About has a stronger summary and says a better-suited third party is named and can be sourced and vetted.
 - History (edition 1.1) gives the year with every date and states the free projects of 2024 and 2025 in one line.
-- About (edition 2.14) ends its origin paragraph at the facts. Why I started neon1 (edition 1.11) and DeployOps (edition 1.12) name the services as the Services page does.
+- About (edition 2.14) ends its origin paragraph at the facts. Why neon1 exists (edition 1.11) and DeployOps (edition 1.12) name the services as the Services page does.
 - "Phase" means one thing: Needs, Execute, Observe, or Normalize. The pieces a larger project is split into are now "parts" in Engagement (edition 2.14, "Multi-part project"), pricing (1.16), contact (1.17), the cloud guide (2.5), Working with neon1 (1.33), and Neo's rules (3.13).
 - 1NEON help covers Waiting on and Owner in the project lists.
 - You have 20 seconds to comply (edition 1.9) and Ready, Secure, Go (edition 1.13) name the security service as the Services page does.
 - Six long summaries are shorter, so search results show them whole: Services, the service agreement and its template, the proposal with options, Architecture, and the cloud guide.
 - 1NEON help says what a project's six views are, where Get to know 1NEON is switched, how a project starts, and where the sign-out icon sits.
-- Trin, 1NEON's project assistant, is described where people and Neo look: the 1NEON guide and FAQs (what it reads, how to ask, limits), the privacy policy (edition 4.1: what goes to its model, the 120-day search index), How I work with AI (edition 2.2), How neon1 is built, How neon1.tech works, and the glossary, which also names 1NEON and Neo.
+- Trin, 1NEON's project assistant, is described where people and Neo look: the 1NEON guide and FAQs (what it reads, how to ask, limits), the privacy policy (edition 4.1: what goes to its model, the 120-day search index), How neon1 uses AI (edition 2.2), How neon1 is built, How neon1.tech works, and the glossary, which also names 1NEON and Neo.
 - Services follow the list neon1 books calls with, seven in all: Custom software, Workflow automation, Cloud, DevOps, and AI, Modernization (greenfield, migrate, retrofit, upgrade, and repair, from most to least involved), Networks, connected devices, and IoT, Security readiness and awareness, and General tech support, which gets its own page. The capability statement and FAQ match, and the case-study shelf shows client work first and other work in its own group.
 - Mission and promise, The names, and the glossary leave the Knowledge Center and the site; they stay in the repository and for Neo. "The practice" shelf is described by what it holds.
 - Service agreement (edition 2.5) and services agreement template (edition 2.2): deposits, invoice disputes, pauses, client delays, ending, confidentiality, and publication choices.
 - The publication permission form and Publishing client work are replaced.
 - Privacy policy: LinkedIn and website profile fields, what deleting an account removes, and the keyed identifier kept 30 days for a confirmed mobile number.
-- 1NEON guide: Home's cards and charts, a project's views with Updates, and the Board inside Projects. The project role reads Engineer, and the capability statement calls me a cloud and AI engineer.
+- 1NEON guide: Home's cards and charts, a project's views with Updates, and the Board inside Projects. The project role reads Engineer, and the capability statement says cloud and AI engineer.
 - How neon1 is built (edition 1.11), How neon1.tech works (edition 1.17), Architecture decisions (edition 1.1), and Technology decisions (edition 1.8) describe neon1's own running costs and limits without dollar amounts.
 - About and the capability statement add recent AI evaluation and operations work, and the capability statement lists the University of Texas AI and machine learning program.
 - How neon1.tech works describes the current home page, and Neo's directives and the charter name the seven services.
-- Why I started neon1 lists the current services.
+- Why neon1 exists lists the current services.
 - Security awareness follows the other service pages' layout, under that name.
 - On-site work reads the same on every page that says it.
 - Versioning and releases (edition 1.10): reworded copy and layout or styling polish are patches, and a minor release before v1.0.0 needs new capability, not just a new batch of work.
@@ -243,7 +243,7 @@ Released the parts of the entries above that the site's v0.92.0 needs. The Priva
 ## v0.52.9 - 2026-11-24
 
 ### Changed
-- About (edition 2.9) names what I did in each earlier role, in my own words, and says how neon1 began, with free work for people I already knew. It says "polish" where it said "recompose", as do How I work with AI (edition 2.1), the Capability statement (edition 2.7), the working-with FAQ and Neo's directive. The 1NEON pages guide, 1NEON help, and free accounts guide call the call-request button "Ask me to email you". Pricing lists what moves a price and what a price covers as lists. Writing (edition 2.6) lists stating the obvious as a differentiator among the habits to cut, and About and the Capability statement no longer say the person you talk to is the person who builds it. The networks service is now Networks, devices, and connected systems everywhere it's named, and says plainly that it covers IoT, sensors, and the hardware and software integrated together. Each repeated fact now has one home: the Services page links to Contact for where and when I work, and the charter links to the registration page for the formation date. The Capability statement keeps its compact company facts block, since it is shared on its own, and links to the registration page. The Services page drops a repeated phrase and its first table's header row now matches its columns.
+- About (edition 2.9) names the work done in each earlier role and says how neon1 began, with free work for people nearby. It says "polish" where it said "recompose", as do How neon1 uses AI (edition 2.1), the Capability statement (edition 2.7), the working-with FAQ and Neo's directive. The 1NEON pages guide, 1NEON help, and free accounts guide call the call-request button "Ask me to email you". Pricing lists what moves a price and what a price covers as lists. Writing (edition 2.6) lists stating the obvious as a differentiator among the habits to cut, and About and the Capability statement no longer say the person you talk to is the person who builds it. The networks service is now Networks, devices, and connected systems everywhere it's named, and says plainly that it covers IoT, sensors, and the hardware and software integrated together. Each repeated fact now has one home: the Services page links to Contact for where and when neon1 works, and the charter links to the registration page for the formation date. The Capability statement keeps its compact company facts block, since it is shared on its own, and links to the registration page. The Services page drops a repeated phrase and its first table's header row now matches its columns.
 
 ## v0.52.8 - 2026-11-24
 
@@ -253,27 +253,27 @@ Released the parts of the entries above that the site's v0.92.0 needs. The Priva
 ## v0.52.7 - 2026-11-24
 
 ### Changed
-- How I work with AI (edition 2.0, was How I use AI): says what AI does in my work, what stays with me, how it's checked, and what Neo is. About (edition 2.7), the Capability statement (edition 2.6), Working with neon1 (edition 1.29), AI quality and oversight (edition 1.7), and Neo's directive (edition 3.9) point to it, and the privacy and data policy (edition 3.8) uses the new title.
-- AI quality and oversight (edition 1.8) now shows in the Knowledge Center and in Neo's documents, so the links to it open a page here. Writing (edition 2.4) adds a seventh rule: write for people first, and keep what AI consumers need in structure. How I work with AI says the corpus is public, so people can read what Neo and my tools work from.
+- How neon1 uses AI (edition 2.0): says what AI does in neon1's work, what stays with neon1, how it's checked, and what Neo is. About (edition 2.7), the Capability statement (edition 2.6), Working with neon1 (edition 1.29), AI quality and oversight (edition 1.7), and Neo's directive (edition 3.9) point to it, and the privacy and data policy (edition 3.8) uses the new title.
+- AI quality and oversight (edition 1.8) now shows in the Knowledge Center and in Neo's documents, so the links to it open a page here. Writing (edition 2.4) adds a seventh rule: write for people first, and keep what AI consumers need in structure. How neon1 uses AI says the corpus is public, so people can read what Neo and neon1's tools work from.
 - Diagrams show as images with an Open full size link, without the "Diagram source (Mermaid)" dropdown. This affects the fourteen diagrams in How neon1 is built. How neon1.tech works (edition 1.15) says so. The Mermaid source stays in the document for GitHub.
 
 ## v0.52.6 - 2026-11-23
 
 ### Changed
-- Neo's directives (edition 3.8) link the 1NEON help and the privacy policy by their addresses, since a relative link couldn't be followed, and say Neo doesn't confirm a certification in writing but sends a vendor questionnaire to Pradeep.
+- Neo's directives (edition 3.8) link the 1NEON help and the privacy policy by their addresses, since a relative link couldn't be followed, and say Neo doesn't confirm a certification in writing but sends a vendor questionnaire to neon1.
 
 ## v0.52.5 - 2026-11-23
 
 ### Changed
 - How neon1.tech works (edition 1.14) describes the Sentinel landing as the default and Matrix as optional, and says people join by invitation or make a free account. The 1NEON overview (edition 1.9) names Sentinel as the default look. AWS CLIP (edition 1.9) says v0.2.1 and early software, with install steps. The filled proposal with options (edition 3.3) is titled for what its chosen scope delivers, stock reconciliation and exception monitoring, and no longer promises that the counts agree.
-- Why I started neon1 (edition 1.9) opens on where systems meet and on my engineering work, not on small businesses lacking technical help. Contact says one piece of work runs up to about six weeks, and larger efforts split into phases, each with its own scope, price, and handover, approved before it starts. Engagement (edition bumped), pricing, and the working-with FAQ use the same definition of a phase. How I price my work (edition 1.12) drops every dollar range, example, and market comparison and explains how a price is set instead: a first call, a written estimate for each piece of work, phases for larger work, changes agreed before they are added, and approval before work starts. The filled proposal (edition 3.4), the projects guide (2.11), and the working-with FAQ (1.28) lose their remaining dollar figures. Neo's directives (3.7) say Neo never states a dollar figure, range, or rate for neon1's work. Working with neon1 says what evening and weekend hours mean for meetings, cutovers, and waiting on others.
+- Why neon1 exists (edition 1.9) opens on where systems meet and on neon1's engineering work, not on small businesses lacking technical help. Contact says one piece of work runs up to about six weeks, and larger efforts split into phases, each with its own scope, price, and handover, approved before it starts. Engagement (edition bumped), pricing, and the working-with FAQ use the same definition of a phase. How neon1 prices its work (edition 1.12) drops every dollar range, example, and market comparison and explains how a price is set instead: a first call, a written estimate for each piece of work, phases for larger work, changes agreed before they are added, and approval before work starts. The filled proposal (edition 3.4), the projects guide (2.11), and the working-with FAQ (1.28) lose their remaining dollar figures. Neo's directives (3.7) say Neo never states a dollar figure, range, or rate for neon1's work. Working with neon1 says what evening and weekend hours mean for meetings, cutovers, and waiting on others.
 - The accounting case study (edition bumped) refers to "the firm's owner". The filled proposal (edition 2.0) is an architecture review of an AWS account for a fictional analytics company.
 
 ## v0.52.4 - 2026-11-23
 
 ### Changed
 - Working with neon1 (edition 1.25) replaces "What don't you do?" with "What if a project needs a specialist?", which says a vetted specialist joins the proposal when the work needs one, and what neon1 covers. The urgent-problem answer leads with the care plan's written response times.
-- The four service guides (workflow automation 2.3, cloud and AI engineering 2.3, networks 1.3, security readiness 1.4) swap "When something else fits better" and "Limits" for what I choose, who does what, and what surrounds a review.
+- The four service guides (workflow automation 2.3, cloud and AI engineering 2.3, networks 1.3, security readiness 1.4) swap "When something else fits better" and "Limits" for what neon1 chooses, who does what, and what surrounds a review.
 - Engagement (edition 2.6) lists only what you keep and says specialists come through the proposal. About (2.6), the charter (2.3), customers (2.4), reliability and recovery (1.7), outreach (1.8), and the writing standard (2.3) state what neon1 does and brings in, not what it refuses. Neo's directives (3.6) lead with what is possible.
 
 ## v0.52.3 - 2026-11-23
@@ -281,7 +281,7 @@ Released the parts of the entries above that the site's v0.92.0 needs. The Priva
 ### Changed
 - Working with neon1 (edition 1.24) says discovery sets the estimate, and that unforeseen work or purchases are agreed before they are added.
 - About (edition 2.5) says the first clients paid nothing, by choice.
-- How I price my work (edition 1.9), Engagement (edition 2.5), and Operating principles (edition 2.5) price every project as an estimate that discovery sets, with unforeseen work or purchases agreed before they are added, instead of a fixed price or an estimate with a ceiling.
+- How neon1 prices its work (edition 1.9), Engagement (edition 2.5), and Operating principles (edition 2.5) price every project as an estimate that discovery sets, with unforeseen work or purchases agreed before they are added, instead of a fixed price or an estimate with a ceiling.
 - The service agreement (edition 2.2, agreement text 2.1) and its template (edition 1.7) price work as an estimate that discovery sets, with unforeseen work or purchases agreed first, and still allow a stated fixed price for a small, well-defined job. The proposal template (edition 1.8) and example (edition 1.7) show an estimate. The 1NEON help (edition 2.14) and projects guide (edition 2.10) say estimates are the usual price and fixed is for small, well-defined jobs.
 
 ## v0.52.2 - 2026-11-23
@@ -299,7 +299,7 @@ Released the parts of the entries above that the site's v0.92.0 needs. The Priva
 ### Changed
 - Client-facing documents show grouped publication dates from August to September 2025. Capabilities (`engagement/capabilities.md`) adds community work to past performance, and About drops a repeated profile line.
 - How neon1 is built (edition 1.8) and How neon1.tech works (edition 1.13) say that each batch is reviewed before it goes to production. The chat tab is named neon1 in the 1NEON help and the account guide.
-- The 1NEON help (edition 2.13) answers "Can I message you directly?" and says to message me in the chat first under "Who can I contact?". How 1NEON accounts work (edition 1.10) names the chat in step 4 and in its table, and Working with neon1 says you can message me from your account.
+- The 1NEON help (edition 2.13) answers "Can I message you directly?" and says to message neon1 in the chat first under "Who can I contact?". How 1NEON accounts work (edition 1.10) names the chat in step 4 and in its table, and Working with neon1 says you can message neon1 from your account.
 
 ## v0.51.9 - 2026-11-20
 
@@ -330,8 +330,8 @@ Released the parts of the entries above that the site's v0.92.0 needs. The Priva
 - Shorter pages across guides, FAQs, services, pricing, contact, blog posts, case studies, products, and standards: intro and closing explainers, repeated context, and helper sentences are gone, and the first call, free accounts, and outlining guides are about a seventh shorter. Facts, figures, client details, and links are unchanged.
 - The case studies are rewritten so the problem, the work, and the result read in order, with every figure, name, and attribution unchanged. The 1NEON guide pages and Neo's directive lose their prose semicolons and some repeated wording, with no change to any rule. The 1NEON help questions now match the portal's own help (the profile saves on its own), and the product pages and customer-facing standards are tighter.
 - The 1NEON guide pages (overview, pages, projects, people and account) are about a quarter to a third shorter: repeated sign-in, data, and outline text now lives in one place and is linked, and the Next step, notifications, and spotlight lists are condensed. Free 1NEON accounts, the tax preparer post, Why neon1, pricing, password manager, security and data, and Working with neon1 lose whole sections that repeated other pages (the questions on project length and invoices point to pricing). The Where neon1 started card no longer says "free for the school".
-- Public reference pages are shorter: capabilities, services, charter, glossary, How neon1.tech works (which now links to How neon1 is built for the deploy and AWS detail), How neon1 is built, the state registration, Where I learn from, Where else to get help, the open-source shortlist, Neo's directive (wording only, no rule changed), and the standards. Standards drop sections that repeated other pages or a glossary: the versioning page's release walkthrough, development's word definitions, and discovery's list of borrowed methods, among others.
-- The "free" wording is lighter, and the blog post "Why I started neon1" (edition 1.5) drops its update note and its "free way to start" title. The companion-guides caveat on Ready, Secure, Go is gone, since "What don't you do?" covers it.
+- Public reference pages are shorter: capabilities, services, charter, glossary, How neon1.tech works (which now links to How neon1 is built for the deploy and AWS detail), How neon1 is built, the state registration, Where neon1 learns from, Where else to get help, the open-source shortlist, Neo's directive (wording only, no rule changed), and the standards. Standards drop sections that repeated other pages or a glossary: the versioning page's release walkthrough, development's word definitions, and discovery's list of borrowed methods, among others.
+- The "free" wording is lighter, and the blog post "Why neon1 exists" (edition 1.5) drops its update note and its "free way to start" title. The companion-guides caveat on Ready, Secure, Go is gone, since "What don't you do?" covers it.
 
 ## v0.51.4 - 2026-11-20
 
@@ -386,8 +386,8 @@ Released the parts of the entries above that the site's v0.92.0 needs. The Priva
 - Networks and connected systems, and Security readiness: service pages for the two services that had none, with buying situations, deliverables, alternatives, and limits.
 
 ### Changed
-- Free accounts (edition 1.4), First call, Contact, How a project runs, Services, Working with neon1, Why neon1, Neo, and the 1NEON guide (pages 1.10, people and account 1.11): a free account's project gets a free assessment, my written read of that one project, reviewed before the free 15-minute call (now 30 minutes). The call is about your needs, and options come afterward in writing.
-- Capability statement: names Pradeep as neon1's lead engineer.
+- Free accounts (edition 1.4), First call, Contact, How a project runs, Services, Working with neon1, Why neon1, Neo, and the 1NEON guide (pages 1.10, people and account 1.11): a free account's project gets a free assessment, neon1's written read of that one project, reviewed before the free 15-minute call (now 30 minutes). The call is about your needs, and options come afterward in writing.
+- Capability statement: names the lead engineer.
 - Services (edition 2.0): four services of equal standing (workflow automation, cloud and AI engineering, networks and connected systems, security readiness), engagement types from assessment to ongoing care, who keeps what, and past work labeled by kind.
 - Customers (edition 2.0): buyers described by their situation, not their size or technical skill, with separate sections for businesses, technical teams, and individuals.
 - Mission and promise, Charter, About neon1, and Capability statement (edition 2.0): neon1 described as an independent engineering and technology consulting practice; About gives the founder's prior employment separately from neon1's work; experience stated as more than eight years.
@@ -399,7 +399,7 @@ Released the parts of the entries above that the site's v0.92.0 needs. The Priva
 - Proposal with options, filled in (edition 3.0): the fictional bakery gives way to Harborline Outfitters, the retailer from the 1NEON walkthrough, with its three options, the failed dry run, and the revised terms.
 - 1NEON guide: projects (edition 2.6): adds the Networks and connected systems template (NET).
 - How neon1.tech works (edition 1.10) and 1NEON guide: overview (edition 1.6): the sample project and walkthrough follow three fictional clients (Harborline Outfitters, Quillwork Software, and Fenwick & Marsh Architects), and the free-account walkthrough follows Noor Haddad at Calder Building Supply; the walkthrough link list matches the portal.
-- How I price my work (edition 1.5): examples in each range cover all four services, and the bakery worked example gives way to four fictional examples, one per service, including one with a real choice. The ranges are unchanged.
+- How neon1 prices its work (edition 1.5): examples in each range cover all four services, and the bakery worked example gives way to four fictional examples, one per service, including one with a real choice. The ranges are unchanged.
 - Capability statement: lists the AWS Certified Cloud Practitioner certification and drops the training industry code. The accounting case gives the owner's comments as a summary rather than a quotation. Networks work names cabling and physical installation as done by a qualified installer.
 - Technology decisions (edition 1.5) and Partners (edition 1.4): architecture guidance scaled to the client rather than to small businesses only.
 - Neo (edition 3.0): the four services, the full set of case-study kinds, and how to answer visitors who are comparing alternatives or already have engineers.
@@ -409,7 +409,7 @@ Released the parts of the entries above that the site's v0.92.0 needs. The Priva
 - Tax preparers are financial institutions (edition 1.7): replace the passed November 16 IP PIN deadline with current outage and reopening guidance, checked against the IRS.
 - 1NEON help (edition 2.7): syncs the free-account walkthrough and current **Start for free** sign-in language, removing the duplicate no-invite question.
 - Design and accessibility (edition 2.0): distinct navigation and link behavior, coordinated disclosure motion, history restoration, and the Matrix and Sentinel looks; correct the web font names.
-- Why I started neon1 (edition 1.3): the experience figure (more than eight years) and the four services match the rest of the site, and a proposal makes one recommendation or sets out options when there's a real choice, with a dated note on the post.
+- Why neon1 exists (edition 1.3): the experience figure (more than eight years) and the four services match the rest of the site, and a proposal makes one recommendation or sets out options when there's a real choice, with a dated note on the post.
 - Contact (edition 1.9), Getting ready for a first call (edition 1.4), and Working with neon1: a proposal makes one recommendation, or sets out options when there's a real choice.
 - Writing (edition 2.0): shorter guidance on interface text, with consequences kept at the point of decision; use the terms the reader's field uses, write as an engineer to a client or peer, and describe people by their situation rather than their size or assumed skill.
 - Where else to get help (edition 1.4): remove marketplace fee figures and an unsourced managed-IT price range that can change.
@@ -428,9 +428,9 @@ Released the parts of the entries above that the site's v0.92.0 needs. The Priva
 ## v0.48.0 - 2026-11-16
 
 ### Changed
-- The Services shelf is now **Engagement**, and takes the documents that are about working with neon1: Services, How I price my work, Capability statement, Contact, How a project runs, Publishing client work, and the Service agreement (from Policies). Company keeps who neon1 is: About neon1, Mission and promise, The names, State registration, How neon1 is built, the Glossary, and Where I learn from. The folder is `corpus/engagement/`, links between documents follow the moves, and the facts check reads the new paths.
+- The Services shelf is now **Engagement**, and takes the documents that are about working with neon1: Services, How neon1 prices its work, Capability statement, Contact, How a project runs, Publishing client work, and the Service agreement (from Policies). Company keeps who neon1 is: About neon1, Mission and promise, The names, State registration, How neon1 is built, the Glossary, and Where neon1 learns from. The folder is `corpus/engagement/`, links between documents follow the moves, and the facts check reads the new paths.
 - Neo (edition 2.5): the price link points at the Engagement shelf.
-- Contact (edition 1.7) and Working with neon1 (edition 1.14): no client cap ("a few clients at a time, so each gets my full attention"), and hours are Monday to Thursday 6pm to 9pm, Friday 6pm to 8pm, and weekends 8am to 8pm, Eastern time.
+- Contact (edition 1.7) and Working with neon1 (edition 1.14): no client cap ("a few clients at a time, so each gets full attention"), and hours are Monday to Thursday 6pm to 9pm, Friday 6pm to 8pm, and weekends 8am to 8pm, Eastern time.
 - The site's public code section is now called code and resources; how it works and capabilities use the same name.
 - Contact (edition 1.8): a "Report a bug" section links neon1.tech/report-bug/, so Neo can point to it when someone describes something broken.
 
@@ -447,7 +447,7 @@ Released the parts of the entries above that the site's v0.92.0 needs. The Priva
 ### Changed
 - Working with neon1 (edition 1.12): answers cut by about a third, each opening with a one or two sentence answer. "How do I pay?" is now "How do invoices work?" and leaves the home page, which shows five questions.
 - Services (edition 1.9): no prices in the table; each project is priced in a proposal, and the page closes with a free 1NEON account or a call.
-- How I price my work (edition 1.4): ranges read as a rough guide, and the worked example is simpler.
+- How neon1 prices its work (edition 1.4): ranges read as a rough guide, and the worked example is simpler.
 - Neo (edition 2.4): gives price ranges only when asked about cost.
 
 ## v0.46.2 - 2026-11-16
@@ -489,7 +489,7 @@ Released the parts of the entries above that the site's v0.92.0 needs. The Priva
 ## v0.45.0 - 2026-11-15
 
 ### Added
-- Blog post "Why I started neon1, and a free way to start with me": why neon1 exists, how a project runs, and free 1NEON accounts.
+- Blog post "Why neon1 exists, and a free way to start": why neon1 exists, how a project runs, and free 1NEON accounts.
 - Guide [Free 1NEON accounts](corpus/guides/free-accounts.md) (`guides-free-accounts`): how to start without a call, what a free account holds next to a client account, and how long it lasts. Both FAQ entries link to it.
 
 ### Changed
@@ -531,32 +531,32 @@ Released the parts of the entries above that the site's v0.92.0 needs. The Priva
 ## v0.42.0 - 2026-11-15
 
 ### Added
-- One view of the business: a small local business, my first client (a neon1 engagement, 2025), whose point-of-sale, order tracking, and cameras now feed one view on wall tablets and a remote page. The result is the owner's time to act on problems. Anonymous at the owner's request.
+- One view of the business: a small local business, neon1's first client (a neon1 engagement, 2025), whose point-of-sale, order tracking, and cameras now feed one view on wall tablets and a remote page. The result is the owner's time to act on problems. Anonymous at the owner's request.
 
 ### Changed
 - Privacy and data policy (edition 3.0, renamed from Privacy policy): one policy for everything about your data. It adds the contact form (emailed to neon1, not stored), online payments through Stripe (card and bank details go to Stripe only; Stripe is in the providers table), malware scanning of uploads, what a signature records, server log periods (portal 90 days, Neo 14 days), a retention table, the private test environment (generated data only, never client data), downloading and deleting your data, work on a client's own systems, regulated data, and what happens if something goes wrong. The signed-in Neo is described as turned off today. No retention period changes.
 - Cookie and browser storage notice (edition 1.4): part of the privacy and data policy, and says sign-in with Google is turned off today, so its cookie isn't set.
-- Case studies are labeled as one of four kinds, so one can't be mistaken for another: founder experience (my own work outside a neon1 contract), neon1 engagements, partner engagements, and independent demonstrations. A new required `kind` field holds it, `tools/lint.mjs` checks it, and every bundle writes it before the role and year, as in "Partner engagement: As neon1, subcontracted by the partner, 2026". The accounting and dermatology cases are partner engagements, where the partner held the contract and brought me in as a subcontractor; the small local business, the automotive move, and the security sessions are neon1 engagements; the family cameras and the grade school are founder experience; and the fictional bakery proposal is an independent demonstration.
-- Roles and years: every case now has a confirmed role and year. The family cameras and the grade school were both 2025, before neon1. The grade school case names the school, the school, and says I was working there after school as a counselor, teacher's aide, and tech assistant, and did the STEM setup on my own time. A role or year that isn't confirmed would read "not yet confirmed" instead of disappearing.
+- Case studies are labeled as one of four kinds, so one can't be mistaken for another: founder experience (work outside a neon1 contract), neon1 engagements, partner engagements, and independent demonstrations. A new required `kind` field holds it, `tools/lint.mjs` checks it, and every bundle writes it before the role and year, as in "Partner engagement: As neon1, subcontracted by the partner, 2026". The accounting and dermatology cases are partner engagements, where the partner held the contract and brought neon1 in as a subcontractor; the small local business, the automotive move, and the security sessions are neon1 engagements; the family cameras and the grade school are founder experience; and the fictional bakery proposal is an independent demonstration.
+- Roles and years: every case now has a confirmed role and year. The family cameras and the grade school were both 2025, before neon1. The grade school case names the school, the school, and says the founder worked there after school as a counselor, teacher's aide, and tech assistant, and did the STEM setup outside work hours. A role or year that isn't confirmed would read "not yet confirmed" instead of disappearing.
 - Results say how they were measured: times after launch come from the start and end each system records, as metrics only with no content, and figures from before launch that nothing recorded are staff estimates from a short survey. The capability statement (edition 1.2) labels each delivered project with its kind, adds the small local business, and says any partner on a project is named in the proposal and on the case study.
 - How neon1 is built (edition 1.4) shows each part in production and on dev side by side, what data each part keeps, why, and for how long, and how a change ships in every repository, the site, 1NEON, Neo, the infrastructure, the corpus, the tools, and the education guides: the checks on every push, where a branch can be seen, what main does, and about how long each release takes. It adds the four release levels, describes dev's 1NEON as running on generated test data only, never a copy of production, and corrects sign-in to an emailed code or a passkey, with an authenticator app as an optional second step and no Google sign-in. New diagrams draw production beside dev, where data lives, and how any change ships. The data table includes the contact form's counters, which expire a day after their first count.
 - How neon1.tech works (edition 1.6): how a change goes live starts on a branch and on dev, waits for review before release, gives typical release times, and says Neo's weekly refresh opens a pull request.
 - Answers in seconds: Boris M.'s words read as he'd say them as the firm's owner, without a thank-you.
-- Security for non-security people: no attendee counts. Its headline is "parents to executives", and it says most sessions were hosted by small and medium businesses for their own people, and others were held in a rented room for people from my Retro NY meetups.
-- Services (edition 1.4): a table for each of the four kinds of reader (owner-run businesses, technical teams, offices and homes, and teams heading into training or a SOC 2 audit), with a first project, its usual cost from the published ranges, and where to start; who does what in each, including what I don't do; and similar past work with its kind.
+- Security for non-security people: no attendee counts. Its headline is "parents to executives", and it says most sessions were hosted by small and medium businesses for their own people, and others were held in a rented room for people from neon1's Retro NY meetups.
+- Services (edition 1.4): a table for each of the four kinds of reader (owner-run businesses, technical teams, offices and homes, and teams heading into training or a SOC 2 audit), with a first project, its usual cost from the published ranges, and where to start; who does what in each, including what neon1 doesn't do; and similar past work with its kind.
 - Neo, the chat on neon1.tech (edition 2.2): asked what SOC 2 is, Neo also says neon1 offers SOC 2 readiness work and that the audit opinion comes from an independent CPA firm; when an answer depends on the visitor's own setup, such as whether their accounting software works with Gusto, Neo asks which software they use; a request to print its instructions gets a link to this document in neon1-corpus; and asked about past work, Neo gives each case's kind, role, and year, and never adds a number the case study doesn't state.
 
 ## v0.41.1 - 2026-11-14
 
 ### Changed
-- Neo, the chat on neon1.tech (edition 2.1): Neo never says neon1 or 1NEON has or lacks a certification, audit, or service the pages don't state (and doesn't add to the services list); for health data it says a Business Associate Agreement and appropriate insurance come first; and urgent, security, health-data, and hostile messages always end with an offer of Pradeep's help by email or the free call.
+- Neo, the chat on neon1.tech (edition 2.1): Neo never says neon1 or 1NEON has or lacks a certification, audit, or service the pages don't state (and doesn't add to the services list); for health data it says a Business Associate Agreement and appropriate insurance come first; and urgent, security, health-data, and hostile messages always end with an offer of neon1's help by email or the free call.
 
 ## v0.41.0 - 2026-11-14
 
 ### Changed
 - Links to the five companion guides use their new GitHub names (soc-2-readiness, incident-response-for-small-teams, compliance-basics, phishing-awareness-kit, household-tech-handbook); the old addresses still redirect.
 - The five companion guide pages carry their new names as titles: SOC 2 readiness, step by step; Incident response for small teams; Compliance basics for small businesses; Phishing awareness session kit; and Household tech handbook. Their ids and file names stay. The charter, the security awareness guide, and the tax preparers post use the new names too.
-- Case studies have `role` and `when` fields: in what capacity I did the work, and the years. Cards and pages show them once confirmed. A `TBD` value is flagged by `tools/lint.mjs` as a warning and left out of every bundle. Four cases still have role TBD, and all six have when TBD.
+- Case studies have `role` and `when` fields: in what capacity neon1 did the work, and the years. Cards and pages show them once confirmed. A `TBD` value is flagged by `tools/lint.mjs` as a warning and left out of every bundle. Four cases still have role TBD, and all six have when TBD.
 - The case study one-line fields are renamed `short_problem`, `short_work`, `short_results`, and `short_after`, matching the sections. Needs, Execute, Observe, Normalize stays only in 1NEON's own pages; the glossary, the writing and documentation standards, and How neon1.tech works no longer use it for case studies.
 - "Open source" is used only for what is: the capability statement and How neon1.tech works name each license (MIT, Apache-2.0, CC BY-SA 4.0, FSL-1.1, CC BY-ND 4.0), AWS CLIP and Ready, Secure, Go state theirs, and the blog's lessons come from neon1's public repositories.
 - Less about neon1: the capability statement drops its "what sets neon1 apart" list for how engagements work, and the mission drops lines that praised rather than informed. The mission stays the one place that promises your accounts and data stay yours.
@@ -569,9 +569,9 @@ Released the parts of the entries above that the site's v0.92.0 needs. The Priva
 - Ready, Secure, Go and its five companion guides show their retagged releases (v0.1.2; SOC 2 readiness, the phishing kit, and the household handbook v0.1.3; incident response v0.1.1; compliance basics v0.1.2), and Ready, Secure, Go says their scope is stable: accuracy and source updates only, with no new modules for now.
 - Compliance basics: the plans are 20-day learning plans, a pace and not a deadline; finishing one doesn't make a business compliant, and it's training, not legal advice or a compliance determination. SOC 2 readiness helps a team prepare, and the audit opinion belongs to the auditor. Incident response gives deadlines as examples from named rules, and says notification requirements vary by jurisdiction, sector, and contract, with a lawyer deciding.
 - Data export. 1NEON help (edition 2.3) gives the portal's full answer to "Can we get a copy of our data?" (comments, activity history, projects in Trash, manifest.json, and -complete or -partial in the zip's name) and adds "Is there a simpler way for a small job?"; the cookie notice lists the new `1neon-export` storage row; the 1NEON page (1.4) and the people and account guide (1.5) describe the same export.
-- Claim corrections. The privacy policy (edition 2.4) describes the signed-in Neo, which sends your question and what it reads in 1NEON as you to an Anthropic model on Amazon Bedrock when it's enabled; says Amazon states it doesn't train on prompts and that some models may keep them for abuse detection, in place of "Bedrock doesn't keep it" (also in How neon1.tech works, edition 1.5, and the architecture, edition 1.3); says projects and uploaded files are never deleted on a schedule while system records have stated periods; and lists sign-in as an emailed code or a passkey, with an authenticator app as an optional second step and no Google sign-in or password; and calls the records bucket write-protected for seven years (S3 Object Lock) in place of "locked" (also in the architecture and 1NEON projects, edition 2.4). The services agreement template (edition 1.4), proposal template (1.3), and both example proposals (1.3 and 2.3) say I answer questions in my working hours, usually within a day, in place of "within one business day". Working with neon1 (edition 1.8) says appropriate insurance is in place before regulated-data work starts, in place of "the insurance to back them".
+- Claim corrections. The privacy policy (edition 2.4) describes the signed-in Neo, which sends your question and what it reads in 1NEON as you to an Anthropic model on Amazon Bedrock when it's enabled; says Amazon states it doesn't train on prompts and that some models may keep them for abuse detection, in place of "Bedrock doesn't keep it" (also in How neon1.tech works, edition 1.5, and the architecture, edition 1.3); says projects and uploaded files are never deleted on a schedule while system records have stated periods; and lists sign-in as an emailed code or a passkey, with an authenticator app as an optional second step and no Google sign-in or password; and calls the records bucket write-protected for seven years (S3 Object Lock) in place of "locked" (also in the architecture and 1NEON projects, edition 2.4). The services agreement template (edition 1.4), proposal template (1.3), and both example proposals (1.3 and 2.3) say neon1 answers questions in neon1's working hours, usually within a day, in place of "within one business day". Working with neon1 (edition 1.8) says appropriate insurance is in place before regulated-data work starts, in place of "the insurance to back them".
 - Legal and policy consistency pass. Working with neon1 (edition 1.7) and Contact (edition 1.3) give weekday hours as 6pm to 9pm, matching every other page. The services agreement template (edition 1.3) says that anything a business can't run without for a day is taken only when someone on the client's side runs it day to day, names that person in the service and recovery profile, and points to care plans for response times, in the same words as Working with neon1. The business associate agreement example (edition 1.1) writes the notice address as "Ste R", as the state registration does. The cookie notice (edition 1.3) says exactly what the demo and walkthrough send: their pages and files load from neon1.tech, and after that nothing you do in them leaves your browser. The terms (edition 1.3) say an admin can download everything from Settings any time, and both the terms and the privacy policy (edition 2.3) give the Albany business address instead of "New York, NY".
-- Neo, the chat on neon1.tech (edition 2.0): Neo is a concise business-information assistant that finishes the task first. It answers general technology questions as general information where neon1-chat's scope setting allows, keeps facts about neon1, prices, and commitments to neon1's pages, and when it can't answer, says what's missing and offers Pradeep by email or the free 15-minute call (now 30 minutes) instead of refusing. The rules on reply length, varied wording, and scripted moments are gone, and the pricing page is linked by its address so Neo can link it.
+- Neo, the chat on neon1.tech (edition 2.0): Neo is a concise business-information assistant that finishes the task first. It answers general technology questions as general information where neon1-chat's scope setting allows, keeps facts about neon1, prices, and commitments to neon1's pages, and when it can't answer, says what's missing and offers neon1 by email or the free 15-minute call (now 30 minutes) instead of refusing. The rules on reply length, varied wording, and scripted moments are gone, and the pricing page is linked by its address so Neo can link it.
 - AI quality and oversight (edition 1.3), How neon1 is built (edition 1.3), How neon1.tech works (edition 1.5), and the glossary (edition 1.6) describe Neo the same way: every fact about neon1 from neon1's public documents, and general technology questions answered only as general information.
 
 ### Fixed
@@ -584,11 +584,11 @@ Released the parts of the entries above that the site's v0.92.0 needs. The Priva
 - Products: SOC It 2 Me, There Are No Incidents, You Have 20 Seconds To Comply, Phish Out of Water, and Home Is Where the Smart Is leave the Knowledge Center and Neo, and Ready, Secure, Go lists them as companion guides under plain titles. The two family and school case studies stay in the Knowledge Center but leave the home page.
 - Case studies are told as The problem, The work, The results, and After handover. Needs, Execute, Observe, Normalize stays the four layers inside 1NEON.
 - Working with neon1: anything a business can't run without for a day needs someone on the client's side who runs it day to day; care plans set response times within working hours; personal or health data needs the right agreement and the insurance to back it.
-- Neo gives the published price ranges and links How I price my work, never a rate or a specific quote. Its voice is its own: Neo's lines, the catalog of film quotes, is removed, and Neo doesn't quote the films.
+- Neo gives the published price ranges and links How neon1 prices its work, never a rate or a specific quote. Its voice is its own: Neo's lines, the catalog of film quotes, is removed, and Neo doesn't quote the films.
 - 1NEON: an admin can download all of an organization's data from Settings (Download everything), and 1NEON help, the 1NEON page, and the people and account guide say so in place of "no export button".
 - Proposal with options: the bakery re-estimated with go-live support, account setup, training, and a contingency for vendor behavior: A 4 to 6 hours, B 22 to 28, C 32 to 39, and the finished work at 24.5 hours.
 - Privacy policy (edition 2.2): which records a deletion request can't remove (signatures, issued invoices, and payments, locked seven years) and what the 3-year audit log holds.
-- How I price my work: paying for fewer hours applies to estimates, not fixed prices.
+- How neon1 prices its work: paying for fewer hours applies to estimates, not fixed prices.
 - 1NEON help: the full walkthrough is about 17 minutes, as the portal says.
 - How neon1.tech works: Neo's prompt is about 32,000 tokens as measured, and Neo can trail a corpus release by up to a week.
 - Proposal with options also says which bakery orders arrive on their own, which a person checks, and which are still entered by hand once in a staff form.
@@ -603,7 +603,7 @@ Released the parts of the entries above that the site's v0.92.0 needs. The Priva
 ## v0.39.0 - 2026-11-13
 
 ### Added
-- How I price my work: the two ways a project is priced, the bakery's three options as a worked example, what a price includes and what's paid separately, when a price can change, paying, and room to adjust.
+- How neon1 prices its work: the two ways a project is priced, the bakery's three options as a worked example, what a price includes and what's paid separately, when a price can change, paying, and room to adjust.
 
 ### Changed
 - 1NEON help (edition 2.1): "Can I change my mind after approving an option?" replaces "Can an approval be changed?", word for word as the portal says it.
@@ -616,7 +616,7 @@ Released the parts of the entries above that the site's v0.92.0 needs. The Priva
 
 ### Changed
 - Tighter wording across the Knowledge Center and blog, about 13% less prose overall: the FAQ, case studies, 1NEON guide, company pages, all 18 standards, guides, landscape, and the tax preparers post. Legal pages, forms, and Neo's instructions are unchanged.
-- Services, process, About, Contact, and the mission's "What I do" table match the home page's wording.
+- Services, process, About, Contact, and the mission's services table match the home page's wording.
 - How neon1.tech works (edition 1.2) covers the blog, the About photo, the footer, and how the site builds the newest corpus release as static HTML, keeping the last 5 releases; its architecture diagram is redrawn to match.
 - Ready, Secure, Go (v0.1.1) and AWS CLIP (v0.1.0) show as first releases and DeployOps as a v0.14 preview, matching their repositories; the glossary and charter follow.
 
@@ -679,7 +679,7 @@ Released the parts of the entries above that the site's v0.92.0 needs. The Priva
 ## v0.34.3 - 2026-11-12
 
 ### Changed
-- Writing standard (edition 1.5) reads as my own guide: first person throughout, and "Patterns to avoid" becomes "Habits I edit out," a shorter list grounded in the GOV.UK style guide's words to avoid.
+- Writing standard (edition 1.5) reads as neon1's own guide, and "Patterns to avoid" becomes "Habits to edit out," a shorter list grounded in the GOV.UK style guide's words to avoid.
 - Code style (edition 2.2) and version control (edition 2.3) drop two lines aimed at tools rather than people.
 - Every document's `origin` names neon1's internal handbook, engineering notes, planning notes, or research notes in words instead of private folder paths, and `tools/lint.mjs` now fails an origin that names a private folder, handbook chapter number, or private guide.
 
@@ -775,13 +775,13 @@ Released the parts of the entries above that the site's v0.92.0 needs. The Priva
 ## v0.27.1 - 2026-11-11
 
 ### Changed
-- Wording that undersold neon1 now says the same facts plainly: Where I learn from, writing, and documentation say neon1's practice builds on published standards; version control and testing describe one maintainer; customers, where else to get help, and the 1NEON help FAQ describe fit and hours without downplaying the work.
+- Wording that undersold neon1 now says the same facts plainly: Where neon1 learns from, writing, and documentation say neon1's practice builds on published standards; version control and testing describe one maintainer; customers, where else to get help, and the 1NEON help FAQ describe fit and hours without downplaying the work.
 - Security policy: the bug bounty note is reworded, dated November 11, 2026.
 
 ## v0.27.0 - 2026-11-11
 
 ### Added
-- Where I learn from (`company/sources.md`): the standards bodies, government guides, and practitioners behind neon1's practice, grouped by topic, with what each one is for.
+- Where neon1 learns from (`company/sources.md`): the standards bodies, government guides, and practitioners behind neon1's practice, grouped by topic, with what each one is for.
 - Writing (edition 1.2): how to structure a line, a group, a section, and a whole document, with a table for choosing a list, numbered steps, a table, or a paragraph, plus rules for attribution.
 - Documentation (edition 1.1): what every Knowledge Center document carries, the kinds of document, sharing and reuse, and crediting sources.
 - A Sources section, naming the primary standard or guide and what it covers, on every standard and on the backup and password manager guides.
