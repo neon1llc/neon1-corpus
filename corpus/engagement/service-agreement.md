@@ -8,7 +8,7 @@ short:
   - "You accept the work yourself. Silence never counts as acceptance."
 type: policy
 status: adopted
-updated: 2026-12-22
+updated: 2026-12-28
 created: 2026-11-12
 edition: "2.6"
 consumers: [site, chat, knowledge, ai, portal]
@@ -349,7 +349,6 @@ Fill this in before a shared engagement starts. The client sees it. A past proje
 | Invoices, and for what | ____ | ____ | ____ |
 | Has access to which data | ____ | ____ | ____ |
 | Owns the deliverables and licenses | ____ | ____ | ____ |
-| Carries insurance for | ____ | ____ | ____ |
 
 **Referral fee or benefit, disclosed to the client:** ____
 

@@ -13,7 +13,7 @@ origin: "neon1-site src/app/public/index.html#faq"
 status: adopted
 updated: 2026-12-28
 created: 2026-11-07
-edition: "1.41"
+edition: "1.42"
 home:
   - "Can I start without a call?"
   - "How do you treat our data and accounts?"
@@ -82,7 +82,7 @@ No. Security here rests on what stays secret: keys, passwords, sign-in codes, an
 
 When work calls for a better-suited third party, such as a licensed installer, an independent auditor, or a penetration tester, neon1 says so and helps source and vet the best options. Their role goes into the proposal.
 
-[What neon1 covers](../engagement/capabilities.md) has the full list. neon1 gets you ready for a review, and the reviewer makes the call. neon1 works with your lawyer, accountant, or auditor on the technical side, and takes on personal or health data once the right agreements and insurance are in place. What neon1 publishes is general information, and a professional decides what applies to you.
+[What neon1 covers](../engagement/capabilities.md) has the full list. neon1 gets you ready for a review, and the reviewer makes the call. neon1 works with your lawyer, accountant, or auditor on the technical side, and takes on personal or health data once the right agreements are in place. What neon1 publishes is general information, and a professional decides what applies to you.
 
 ## Do you earn anything from what you recommend?
 
@@ -90,7 +90,7 @@ Only if you're told first. neon1 discloses any referral fee or benefit before yo
 
 ## Do you tutor?
 
-Yes, with [bright](../products/bright.md) for the sessions and lessons. Pradeep tutors math, physics, electricity and magnetism, coding, and computer logic, one-on-one or in a small group, for any age. Children under 13 join through a parent's account. To ask about tutoring, [book a first call](../engagement/contact.md).
+Yes, with [bright](../products/bright.md) for the sessions and lessons. Pradeep tutors math, physics, electricity and magnetism, coding, and computer logic, one-on-one or in a small group, for any age. Children under 13 join through a parent's account. Sessions fit the [hours above](#when-do-you-work). To ask about tutoring, [book a first call](../engagement/contact.md).
 
 ## Do you run security training?
 

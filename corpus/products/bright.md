@@ -14,7 +14,7 @@ origin: "neon1-bright docs/plan.md"
 status: adopted
 updated: 2026-12-28
 created: 2026-12-21
-edition: "1.9"
+edition: "1.10"
 ---
 
 # bright
@@ -42,6 +42,10 @@ edition: "1.9"
   - If a parent withdraws without asking to erase, the child's data is erased 30 days later, and the parent is reminded 7 days before.
 - **Teens 13 to 17** can learn on their own. Tutoring starts once a parent is linked. Your tutor sees your practice, meaning levels, checks, and practice history, and you can't hide it. Your notebook and pages stay private.
 - **Turning 13.** A parent can give a child their own account from **Family**. The child signs in with their own email, and their lessons, notes, and tutoring come with them. The parent still sees sessions, messages, and skill levels until 18. At 18 the learner can also start this from **Account**.
+
+## Tutoring hours
+
+Monday to Thursday 6pm to 9pm, Friday 6pm to 8pm, and weekends 8am to 8pm, Eastern time. A parent can sit in on any session with a learner under 18.
 
 ## Who sees what
 
