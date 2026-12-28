@@ -110,7 +110,7 @@ I may write to a business I'd like to work with, or to someone referred to me.
 
 - I keep your name, business, public contact details, where I found them, why I'm writing, my notes, and our messages. They sit in neon1's AWS account and its Google mailbox.
 - They're deleted 12 months after the last activity, or sooner if you ask, unless you become a client. Email itself is kept as correspondence.
-- Every email says how to stop them. Your address then stays only as a one-way code, so I don't write again.
+- Every email says how to stop them. After your details are deleted, a one-way code of your address stays, so I don't write again.
 
 ## Using 1NEON
 
