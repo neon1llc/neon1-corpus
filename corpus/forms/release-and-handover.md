@@ -4,11 +4,11 @@ title: Release and handover record
 summary: "The checklist that closes a project: acceptance, ownership, recovery, training, access removal, and follow-up."
 type: form
 status: adopted
-updated: 2026-11-24
+updated: 2026-12-28
 created: 2025-09-04
 consumers: [knowledge, ai]
 pdf: true
-edition: "1.1"
+edition: "1.2"
 origin: "neon1's internal handbook, release and handover form and the planning notes, working templates"
 related: [standards-discovery-and-delivery, examples-release-and-handover, forms-service-and-recovery-profile]
 ---
@@ -72,6 +72,6 @@ Acceptance is a decision you record, never assumed from silence.
 | | For the client | For neon1 LLC |
 |---|---|---|
 | Signature | ____ | ____ |
-| Name | ____ | Pradeep Tathineni |
+| Name | ____ | ____ |
 | Title | ____ | Owner |
 | Date | ____ | ____ |

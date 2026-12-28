@@ -12,7 +12,7 @@ origin: "neon1-site src/app/public/index.html#faq"
 status: adopted
 updated: 2026-12-28
 created: 2026-11-07
-edition: "1.43"
+edition: "1.44"
 home:
   - "Can I start without a call?"
   - "How do you treat our data and accounts?"
@@ -61,7 +61,7 @@ neon1 uses only the access the job needs, keeps your information confidential, a
 
 ## Do you use AI?
 
-Yes. It helps with research, polish, review, and building, under Pradeep's direction. He makes the decisions and approves every release. [How neon1 uses AI](../policies/ai-use.md) has the detail.
+Yes. It helps with research, polish, review, and building, under a person's direction. A person makes the decisions and approves every release. [How neon1 uses AI](../policies/ai-use.md) has the detail.
 
 ## What if a project needs a specialist?
 
@@ -73,7 +73,7 @@ neon1 tells you about any referral fee or benefit before you decide. Anything it
 
 ## Do you tutor?
 
-Yes, with [bright](../products/bright.md) for the sessions and lessons. Pradeep tutors math, physics, electricity and magnetism, coding, and computer logic, one-on-one or in a small group, for any age. Children under 13 join through a parent's account. Sessions fit the [hours above](#when-do-you-work). To ask about tutoring, [book a first call](../engagement/contact.md).
+Yes, with [bright](../products/bright.md) for the sessions and lessons. neon1 tutors math, physics, electricity and magnetism, coding, and computer logic, one-on-one or in a small group, for any age. Children under 13 join through a parent's account. Sessions fit the [hours above](#when-do-you-work). To ask about tutoring, [book a first call](../engagement/contact.md).
 
 ## Do you run security training?
 

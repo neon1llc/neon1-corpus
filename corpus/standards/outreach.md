@@ -8,7 +8,7 @@ updated: 2026-12-28
 created: 2025-08-12
 consumers: [ai]
 pdf: true
-edition: "1.10"
+edition: "1.11"
 order: 18
 origin: "neon1's planning notes, community marketing and sales (ethical persuasion)"
 related: [standards-customers, landscape-where-else-to-get-help]
@@ -27,9 +27,9 @@ related: [standards-customers, landscape-where-else-to-get-help]
 
 ## Claims and evidence
 
-Every public claim has a record: wording, support, scope, date, permission, and limits. A case study states the problem, Pradeep's role, what was delivered, how it was checked, and the result.
+Every public claim has a record: wording, support, scope, date, permission, and limits. A case study states the problem, neon1's role, what was delivered, how it was checked, and the result.
 
-Work Pradeep did as an employee is labeled as his own background. Testimonials reflect real experience, disclose relationships such as family, and never put a technical guarantee in a client's mouth, following the [FTC's guidance on reviews and testimonials](https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers). Experiments are labeled as experiments.
+Work done as someone's employee is labeled as personal background, on About. Testimonials reflect real experience, disclose relationships such as family, and never put a technical guarantee in a client's mouth, following the [FTC's guidance on reviews and testimonials](https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers). Experiments are labeled as experiments.
 
 ## Sources
 

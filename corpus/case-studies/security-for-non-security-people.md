@@ -11,7 +11,7 @@ role: "Community education"
 when: "2025"
 updated: 2026-12-28
 created: 2025-09-22
-edition: "2.2"
+edition: "2.3"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 key: security
@@ -37,9 +37,9 @@ People knew their accounts, homes, and businesses were exposed, but the advice t
 
 ## The work
 
-I've led practical online safety sessions for people with different levels of technical experience.
+neon1 leads practical online safety sessions for people with different levels of technical experience.
 
-The sessions cover account security, fraud, home and business networks, privacy, and connected devices. I focus on steps participants can understand and apply themselves.
+The sessions cover account security, fraud, home and business networks, privacy, and connected devices. The focus is on steps participants can understand and apply themselves.
 
 ## The results
 

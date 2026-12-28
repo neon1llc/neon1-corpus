@@ -8,7 +8,7 @@ updated: 2026-12-28
 created: 2025-09-16
 consumers: [knowledge, ai]
 pdf: true
-edition: "1.4"
+edition: "1.5"
 related: [policy-service-agreement, templates-proposal, forms-service-and-recovery-profile, forms-incident-and-restore, standards-reliability-and-recovery]
 ---
 
@@ -78,7 +78,7 @@ Third-party services, such as cloud hosting, licenses, and hardware, are billed 
 | | Client | neon1 LLC |
 |---|---|---|
 | Signature | ____ | ____ |
-| Name | ____ | Pradeep Tathineni |
+| Name | ____ | ____ |
 | Title | ____ | Owner |
 | Date | ____ | ____ |
 

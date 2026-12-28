@@ -4,12 +4,12 @@ title: Business associate agreement
 summary: "An example HIPAA business associate agreement with neon1 LLC as the business associate, modeled on the HHS sample provisions."
 type: template
 status: adopted
-updated: 2026-11-20
+updated: 2026-12-28
 created: 2025-09-16
 consumers: [knowledge, ai]
 pdf: true
 featured: true
-edition: "1.2"
+edition: "1.3"
 origin: "Modeled on the HHS Office for Civil Rights sample business associate agreement provisions (January 2013), adapted for neon1 LLC"
 related: [templates-baa-request, examples-baa-request, standards-security-and-data, policy-privacy]
 ---
@@ -97,7 +97,7 @@ These commitments describe how Business Associate meets Section 2 for typical ne
 | | Covered Entity | Business Associate |
 |---|---|---|
 | Signature | ____ | ____ |
-| Name | ____ | Pradeep Tathineni |
+| Name | ____ | ____ |
 | Title | ____ | Owner, neon1 LLC |
 | Date | ____ | ____ |
 | Notice address | ____ | neon1 LLC, 418 Broadway, Ste R, Albany, NY 12207 |

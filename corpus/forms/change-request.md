@@ -4,11 +4,11 @@ title: Change request
 summary: "How a change to agreed scope is written down, priced, and approved before any work happens."
 type: form
 status: adopted
-updated: 2026-12-17
+updated: 2026-12-28
 created: 2025-09-04
 consumers: [knowledge, ai]
 pdf: true
-edition: "1.2"
+edition: "1.3"
 origin: "neon1's planning notes, working templates"
 related: [templates-proposal, standards-discovery-and-delivery]
 ---
@@ -51,6 +51,6 @@ ____
 | | Approved for the client | For neon1 LLC |
 |---|---|---|
 | Signature | ____ | ____ |
-| Name | ____ | Pradeep Tathineni |
+| Name | ____ | ____ |
 | Title | ____ | Owner |
 | Date | ____ | ____ |

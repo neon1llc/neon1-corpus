@@ -9,9 +9,9 @@ created: 2025-08-12
 consumers: [chat, ai]
 pdf: true
 featured: true
-edition: "2.4"
+edition: "2.5"
 audience: "Anyone deciding whether to work with neon1, and anyone who wants the short version of what it stands for"
-origin: "Pradeep's mission statement, Our Mission, and Promise to You (five drafts, 2025), reconciled on November 11, 2026 with the charter, neon1.tech, the GitHub profile, and the LinkedIn page"
+origin: "The mission statement, Our Mission, and Promise to You (five drafts, 2025), reconciled on November 11, 2026 with the charter, neon1.tech, the GitHub profile, and the LinkedIn page"
 related: [company-charter, company-about, company-names, company-process, company-capabilities, services]
 ---
 
@@ -23,7 +23,7 @@ Design, build, and improve technology that does a defined job well, and leave th
 
 ## The promise
 
-neon1 is Pradeep Tathineni's independent engineering and technology consulting practice, for businesses, technical teams, and individuals. You can count on five things:
+neon1 is an independent engineering and technology consulting practice, for businesses, technical teams, and individuals. You can count on five things:
 
 - **A clear recommendation.** What will help, and what it costs to build and run, before you decide.
 - **Scope you approve.** Deliverables, acceptance criteria, and price agreed before work starts, and changed only with your approval.

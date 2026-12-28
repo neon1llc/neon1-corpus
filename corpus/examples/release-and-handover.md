@@ -4,9 +4,9 @@ title: "Release and handover record, filled in"
 summary: "The handover record that closed a fictional physical therapy practice's intake project."
 type: example
 status: adopted
-updated: 2026-11-15
+updated: 2026-12-28
 created: 2025-09-16
-edition: "1.2"
+edition: "1.3"
 consumers: [knowledge, ai]
 pdf: true
 example_of: forms-release-and-handover
@@ -52,7 +52,7 @@ related: [forms-release-and-handover]
 
 **Where the instructions live:** "Front desk intake guide" in the practice's shared drive.
 
-**Temporary data deleted by (date and owner):** April 5, Pradeep. The made-up test patients were removed from the practice system.
+**Temporary data deleted by (date and owner):** April 5, neon1. The made-up test patients were removed from the practice system.
 
 ## Closing
 
@@ -67,4 +67,4 @@ related: [forms-release-and-handover]
 
 **Signed for the client:** Dana Reyes **Date:** April 5
 
-**Signed for neon1:** Pradeep Tathineni **Date:** April 5
+**Signed for neon1 LLC:** its owner **Date:** April 5

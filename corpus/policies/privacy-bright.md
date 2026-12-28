@@ -6,7 +6,7 @@ type: policy
 status: adopted
 updated: 2026-12-28
 created: 2026-12-26
-edition: "1.2"
+edition: "1.3"
 consumers: [knowledge, ai]
 published: "https://neon1.tech/knowledge/policies/privacy-bright/"
 pdf: true
@@ -56,7 +56,7 @@ neon1 LLC runs bright and is the only company that collects information in it: 4
 |---|---|
 | **You** | Your notebook and pages are private; only what you share is shared |
 | **Guardians** (learner under 18) | Sessions, assignments, messages, recaps, skill levels, and an optional weekly email. They can't change a teen's work or read what the teen keeps private. Access ends at 18 |
-| **Tutor** (Pradeep Tathineni) | Sessions, assignments, messages, and levels of those taught; for a teen, also their own practice (progress, self-checks, levels, history), which a teen can't hide. Never a teen's notebook or pages, or an adult's solo study |
+| **Tutor** (neon1) | Sessions, assignments, messages, and levels of those taught; for a teen, also their own practice (progress, self-checks, levels, history), which a teen can't hide. Never a teen's notebook or pages, or an adult's solo study |
 | **A tutor's colleague** (learner under 18) | Nothing until the guardian approves; then only given subjects, no messages, and shared pages only if the tutor opens them |
 | **Supporters** an adult chooses | Only what's granted, by subject; revocable |
 | **Teachers and onlookers** a guardian or adult invites | Only chosen subjects |
@@ -98,4 +98,4 @@ An adult can take these courses alone or lead one live for a team. Joining a liv
 
 - A tutor can have AI draft a recap or message from their notes, with names, emails, and phone numbers removed first, using an Anthropic model on Amazon Bedrock in the United States.
 - Under 13: only if the parent chose it when consenting. Teens: only once a linked parent or guardian allows it in **Family**. The parent can stop it anytime; so can the teen in **Account**, and it stays off until they lift it, even past 18. A parent's choice ends if they leave.
-- bright's assistant is for adults only and answers from public course content. Amazon says Bedrock doesn't train on prompts or answers, and neither do I on bright information.
+- bright's assistant is for adults only and answers from public course content. Amazon says Bedrock doesn't train on prompts or answers, and neon1 doesn't either on bright information.

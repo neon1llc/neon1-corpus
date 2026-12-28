@@ -4,9 +4,9 @@ title: "Proposal, filled in"
 summary: "A complete neon1 proposal for a fictional analytics company's architecture review of its AWS account."
 type: example
 status: adopted
-updated: 2026-12-22
+updated: 2026-12-28
 created: 2025-09-16
-edition: "2.2"
+edition: "2.3"
 consumers: [knowledge, ai]
 pdf: true
 example_of: templates-proposal
@@ -25,7 +25,7 @@ related: [templates-proposal, examples-proposal-options, policy-service-agreemen
 
 **Valid until:** April 14
 
-**Prepared by:** Pradeep Tathineni, neon1 **Prepared for:** Maya Okafor, head of engineering
+**Prepared by:** neon1 **Prepared for:** Maya Okafor, head of engineering
 
 ## Your problem
 
@@ -118,6 +118,6 @@ A written architecture review the team can act on: what the account looks like t
 
 **For the client:** Maya Okafor **Title:** Head of engineering **Date:** March 16
 
-**For neon1 LLC:** Pradeep Tathineni **Date:** March 16
+**For neon1 LLC:** signed by its owner **Date:** March 16
 
 *1 is glad to be of service.*

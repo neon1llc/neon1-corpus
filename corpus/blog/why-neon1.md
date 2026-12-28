@@ -1,9 +1,9 @@
 ---
 id: blog-why-neon1
-title: "Why I started neon1"
-summary: "Where neon1 came from, and what working with me is like."
+title: "Why neon1 started"
+summary: "Where neon1 came from, and what working with it is like."
 short:
-  - "The hard part is usually where systems meet. I started neon1 to work there."
+  - "The hard part is usually where systems meet. neon1 started to work there."
   - "Every project runs through four phases, and you choose from a few options."
   - "You can now open a free 1NEON account and write down what you need, whenever you have the time. [Start one](#starting-is-now-free)."
 type: post
@@ -11,7 +11,7 @@ topic: whats-and-whys
 status: adopted
 updated: 2026-12-28
 created: 2026-11-15
-edition: "1.14"
+edition: "1.15"
 landing_read: 1
 consumers: [chat, blog, ai]
 pdf: false
@@ -19,25 +19,25 @@ audience: "Anyone deciding whether neon1 is worth a conversation"
 related: [guides-free-accounts, company-process, product-1neon]
 ---
 
-# Why I started neon1
+# Why neon1 started
 
 The hard part of most technology work is rarely one system. It's the place where two or three of them meet: a point of sale that disagrees with a web store, a model that needs the right documents and the right permissions, a network that has to be segmented without breaking the equipment on it. Each piece usually has an owner. Few have one person looking at how they fit together.
 
-I'm Pradeep. For more than eight years I've built and run cloud systems as an engineer, and the work I've learned the most from sat across those boundaries: integrations, migrations, AI that has to be measured, and networks that carry real equipment. neon1 is how I take that work on directly, for businesses, technical teams, and individuals.
+neon1 takes that work on directly, for businesses, technical teams, and individuals: integrations, migrations, AI that has to be measured, and networks that carry real equipment. Behind it is [more than eight years](../company/about.md) of building and running cloud systems.
 
-My seven [services](../engagement/index.md) run from custom software and workflow automation to security and general tech support. I work remotely across the US, and on site by arrangement.
+The seven [services](../engagement/index.md) run from custom software and workflow automation to security and general tech support, remotely across the US, and on site by arrangement.
 
-## How I work
+## How it works
 
-Every project runs through [four phases](../engagement/process.md): Needs, Execute, Observe, and Normalize. I learn how the work gets done today before I suggest anything.
+Every project runs through [four phases](../engagement/process.md): Needs, Execute, Observe, and Normalize. It starts with how the work gets done today, before any suggestion.
 
-Then you get one recommendation, or options when there's a real choice, and you decide. When we're done, you have the documentation and the accounts, and everything stays yours.
+Then you get one recommendation, or options when there's a real choice, and you decide. At the end you have the documentation and the accounts, and everything stays yours.
 
-This blog carries answers to questions clients ask, like [what a federal security rule means for a tax office](tax-preparers-are-financial-institutions.md), why I run neon1 the way I do, and what building neon1 in the open has taught me.
+This blog carries answers to questions clients ask, like [what a federal security rule means for a tax office](tax-preparers-are-financial-institutions.md), why neon1 runs the way it does, and what building it in the open has taught.
 
 ## Starting is now free
 
-Anyone can open a [free 1NEON account](../guides/free-accounts.md), the portal where I run every client project, and outline what their projects need in their own words. From the account you can ask for an assessment of up to three projects, or book a call, and I'll have read what you wrote before we talk.
+Anyone can open a [free 1NEON account](../guides/free-accounts.md), the portal where neon1 runs every client project, and outline what their projects need in their own words. From the account you can ask for an assessment of up to three projects, or book a call, and neon1 will have read what you wrote before the call.
 
 To see the portal first, the [guided walkthrough](https://neon1.tech/1NEON/live) plays a made-up project in about three minutes.
 

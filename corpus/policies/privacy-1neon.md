@@ -10,7 +10,7 @@ type: policy
 status: adopted
 updated: 2026-12-28
 created: 2026-12-26
-edition: "1.2"
+edition: "1.3"
 consumers: [knowledge, ai]
 published: "https://neon1.tech/knowledge/policies/privacy-1neon/"
 pdf: true
@@ -23,31 +23,31 @@ Part of the [Privacy and data policy](https://neon1.tech/knowledge/policies/priv
 
 ## The portal
 
-For people I or an organization's admin invite, and [free accounts](https://neon1.tech/knowledge/policies/privacy-1neon/#free-accounts). Don't put passwords, keys, or other secrets in it.
+For people neon1 or an organization's admin invite, and [free accounts](https://neon1.tech/knowledge/policies/privacy-1neon/#free-accounts). Don't put passwords, keys, or other secrets in it.
 
 | What it holds | Includes |
 |---|---|
 | **Account** | Email; optionally name, job title, phone, time zone, and LinkedIn or website links, which people in your organizations see |
-| **Organization** | Name; optionally location, website or public page (Google, Yelp), and LinkedIn page, so I know who I'm working with |
+| **Organization** | Name; optionally location, website or public page (Google, Yelp), and LinkedIn page, so neon1 knows who it is working with |
 | **Sign-in** | Emailed code or passkey (Amazon Cognito), optional authenticator app, no password, and security events: times, rough location, browser, method changes. The authenticator secret is encrypted, shown once, and deleted with the app |
 | **Your browsers** | Name, rough location, first and last use, random ID: to warn of a new one and sign it out, never linked to website monitoring |
 | **Project content** | Requirements, decisions, tasks, metrics, comments, files. Uploads are malware-scanned (Amazon GuardDuty) before download, and a failed file is blocked |
-| **Signatures** | Agreement (with case-study and naming choices and later changes), option approvals, handovers (with your words and whether I may quote them): name, email, time, IP address, browser, fingerprint of what you signed |
+| **Signatures** | Agreement (with case-study and naming choices and later changes), option approvals, handovers (with your words and whether neon1 may quote them): name, email, time, IP address, browser, fingerprint of what you signed |
 | **Activity** | Who changed or opened what, and when, including handovers, reviews, disputes, reminders, pauses, and endings. Admins get it in **Download everything** |
 
-**This wasn't me** on a sign-in tells your admins and me.
+**This wasn't me** on a sign-in tells your admins and neon1.
 
 ## Invoices and payments
 
-- Invoices name your organization and the person billed. Admins can add a PO number, accounts-payable email (which gets copies and payment notices), and tax ID (seen only by admins and me).
-- You pay on Stripe's page; I never see or store card or bank details. Stripe gets the amount, invoice number, a description naming your organization and project, and your email, and reports whether it succeeded.
+- Invoices name your organization and the person billed. Admins can add a PO number, accounts-payable email (which gets copies and payment notices), and tax ID (seen only by admins and neon1).
+- You pay on Stripe's page; neon1 never sees or stores card or bank details. Stripe gets the amount, invoice number, a description naming your organization and project, and your email, and reports whether it succeeded.
 - For automatic charges, an admin saves a method with Stripe. 1NEON keeps brand or bank, last four digits, expiry, who saved it, and the authorization, kept like a signature.
 - Checks and transfers are recorded by hand.
 
 ## Chat, emails, and texts
 
-- **Chat.** Your organization reads ordinary messages; a private one only its author and me, not encrypted end to end. I can read all of them. Edits keep up to 20 versions. Messages are project records, kept and deleted like them.
-- **Chat limits.** Counted per person and network address (one-way code). I may flag, mute, or ban; repeated refusals mute for a day. Drafts stay in your browser. A reply by email joins the conversation.
+- **Chat.** Your organization reads ordinary messages; a private one only its author and neon1, not encrypted end to end. neon1 can read all of them. Edits keep up to 20 versions. Messages are project records, kept and deleted like them.
+- **Chat limits.** Counted per person and network address (one-way code). neon1 may flag, mute, or ban; repeated refusals mute for a day. Drafts stay in your browser. A reply by email joins the conversation.
 - **Email.** What you need (invitations, codes, security notices, invoices) and change notices you can turn off.
 - **Texts**, only if you add a number and agree: up to 10 a day with organization, project, who, what happened, sometimes an item's title, and a sign-in link. Never amounts, message text, or files. A 6-digit code (stored only as a one-way code, expiring in 10 minutes) or a YES reply confirms each number. Where offered, sign-in codes can come by text too. Rates may apply. Reply HELP for help or STOP to opt out, which is recorded and needs a new code to undo, or turn them off in your profile. Your number and consent are used only to send these, manage opt-outs, and prevent misuse, and are never sold or shared for others' marketing.
 
@@ -72,22 +72,22 @@ Make one from neon1.tech to describe your projects' needs before we work togethe
 | **Refused addresses** | Kept with when, why, and who. Review requests keep your name, email, and additions a year. bright and invitations are checked the same way |
 | **Bot check** | Cloudflare Turnstile, on the sign-up form only, gets your IP address and browser details to tell people from scripts ([Privacy Addendum](https://www.cloudflare.com/turnstile-privacy-policy/)) |
 | **IP fingerprint** | A one-way code, kept with your sign-up, limits sign-ups; the address isn't stored |
-| **What you add** | Projects, needs, comments, files, and assessment or call requests, which reach me by email |
+| **What you add** | Projects, needs, comments, files, and assessment or call requests, which reach neon1 by email |
 
-Only you, people you add, and I see a free account. I use it to understand your needs, advise, suggest options, and offer to talk. No mailing list. You get sign-in codes and, if nothing changes, check-ins and a final notice.
+Only you, people you add, and neon1 see a free account. neon1 uses it to understand your needs, advise, suggest options, and offer to talk. No mailing list. You get sign-in codes and, if nothing changes, check-ins and a final notice.
 
 ## Work on your own systems
 
-Much of my work happens in your accounts, not in 1NEON:
+Much of neon1's work happens in your accounts, not in 1NEON:
 
 - Named accounts with the least access the job needs, removed at handover and checked.
-- I look only as far as the work needs, and copy nothing to my systems unless the work requires it and you agree.
+- neon1 looks only as far as the work needs, and copies nothing to its systems unless the work requires it and you agree.
 - Your confidential information goes into no AI service you haven't approved in writing ([how neon1 uses AI](https://neon1.tech/knowledge/policies/ai-use/)).
 - No real client information in demos or code issues. Public posts and case studies follow the service agreement: anonymized and unidentifiable, or with your separate permission.
 
 ## Regulated data
 
-The portal and standard services aren't designed for health records, payment card data, or similar regulated data. I take such work only after the right agreement is signed, such as a [business associate agreement](https://neon1.tech/knowledge/templates/business-associate-agreement/).
+The portal and standard services aren't designed for health records, payment card data, or similar regulated data. neon1 takes such work only after the right agreement is signed, such as a [business associate agreement](https://neon1.tech/knowledge/templates/business-associate-agreement/).
 
 ## How neon1 uses your information
 
@@ -96,7 +96,7 @@ The portal and standard services aren't designed for health records, payment car
 - To stay secure: detecting misuse, investigating problems, keeping an audit trail.
 - To meet legal, tax, and accounting obligations.
 
-No marketing or advertising (except anonymized case studies you've allowed), no identifiable or confidential client information made public without separate permission, and no AI training. Refused sign-ups and limits against abuse are automatic; ask and I'll review one.
+No marketing or advertising (except anonymized case studies you've allowed), no identifiable or confidential client information made public without separate permission, and no AI training. Refused sign-ups and limits against abuse are automatic; ask and neon1 will review one.
 
 ## How long 1NEON data is kept
 
@@ -107,9 +107,9 @@ Clients' projects and files are never deleted on a schedule.
 | Projects, items, comments, uploads, and trashed projects (hidden but kept) | Until your organization asks for deletion, even after our work ends |
 | Files you delete | Removed at once; earlier copies of deleted or replaced files erased after 90 days |
 | Database backups | 35 days |
-| Signatures, issued invoices, payments, and the project record behind them (decisions, updates, proposals, constraints, time, agreements) | Write-protected seven years (my business practice, subject to obligations and legal holds); only an administrator with special permission can shorten it |
+| Signatures, issued invoices, payments, and the project record behind them (decisions, updates, proposals, constraints, time, agreements) | Write-protected seven years (neon1's business practice, subject to obligations and legal holds); only an administrator with special permission can shorten it |
 | Audit records of sign-ins and changes | Up to 3 years; sooner if the account or organization is deleted |
-| Opens of an invoice, file, agreement, or sensitive-data project, and anything I open in your organization | Up to 3 years; what I open in a free account, 90 days |
+| Opens of an invoice, file, agreement, or sensitive-data project, and anything neon1 opens in your organization | Up to 3 years; what neon1 opens in a free account, 90 days |
 | Other opens of projects and items | 90 days |
 | Your browser list | 180 days after last use |
 | Sign-in and sign-out activity | 90 days |
@@ -120,11 +120,11 @@ Clients' projects and files are never deleted on a schedule.
 | Server logs (time, page or route, IP address, browser, country, network, status, errors, never content) | 90 days, or up to a year after an attack |
 | Chat network-address counters | Two days |
 | AI credit records (date, tool, tokens, cost) | 7 years |
-| Information copied from your systems | Deleted when the project ends, unless you ask me to keep it |
+| Information copied from your systems | Deleted when the project ends, unless you ask neon1 to keep it |
 | Unconfirmed sign-up; sign-up counters | One day; two days |
-| Blocked addresses and the list's change record | Until no longer needed, or you ask and I agree |
+| Blocked addresses and the list's change record | Until no longer needed, or you ask and neon1 agrees |
 | Refused sign-up review requests | One year |
 
-**Free accounts** and everything in them are deleted 30 days after anyone's last change, unless we're working together or I've told you I'm keeping it. Home shows the date; **Keep it** adds 30 days, once. Check-ins come after 7 and 14 days, a final notice after 21. Suspended accounts wait for my review; turned-off, suspended, or legally held ones are kept meanwhile and warned before deletion. You can ask me to delete one sooner.
+**Free accounts** and everything in them are deleted 30 days after anyone's last change, unless we're working together or neon1 has told you it is keeping it. Home shows the date; **Keep it** adds 30 days, once. Check-ins come after 7 and 14 days, a final notice after 21. Suspended accounts wait for neon1's review; turned-off, suspended, or legally held ones are kept meanwhile and warned before deletion. You can ask neon1 to delete one sooner.
 
 Anything an actual or reasonably expected dispute, investigation, or legal obligation needs (such as delivery records, payment requests, and project evidence) is kept until resolved, even past these times.

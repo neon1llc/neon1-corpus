@@ -10,7 +10,7 @@ type: policy
 status: adopted
 updated: 2026-12-28
 created: 2026-11-09
-edition: "2.10"
+edition: "2.11"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/knowledge/policies/ai-use/"
@@ -19,12 +19,12 @@ related: [standards-ai-quality, standards-development, standards-security-and-da
 
 # How neon1 uses AI
 
-AI helps neon1 research, polish, review, and build faster. I make the decisions: what neon1 says, how its systems are built, and what ships.
+AI helps neon1 research, polish, review, and build faster. A person makes the decisions: what neon1 says, how its systems are built, and what ships.
 
-- **Research.** AI is my main tool for broad research. I check facts, figures, and sources against the original before I use them.
-- **Writing.** The ideas are mine. AI reviews and polishes what I write.
-- **Building.** AI does much of the writing and checking of code, under my direction. Automated tests and scans run on every change.
-- **Releases.** Nothing reaches production without my approval.
+- **Research.** AI is the main tool for broad research. Facts, figures, and sources are checked against the original before they're used.
+- **Writing.** The ideas are neon1's own. AI reviews and polishes the writing.
+- **Building.** AI does much of the writing and checking of code, under a person's direction. Automated tests and scans run on every change.
+- **Releases.** Nothing reaches production without a person's approval.
 
 The [AI quality and oversight](../standards/ai-quality.md) standard sets how AI is tested and where a person stays in charge.
 
@@ -32,7 +32,7 @@ The [AI quality and oversight](../standards/ai-quality.md) standard sets how AI 
 
 Neo, the chat on neon1.tech (and the first tab of the round button in 1NEON), is an automated assistant and says so.
 
-- **What it does:** it answers from neon1's public documents. When it can't answer, it offers Pradeep by email or a call.
+- **What it does:** it answers from neon1's public documents. When it can't answer, it offers neon1 by email or a call.
 - **What it doesn't:** it can't take actions, and it doesn't keep your messages.
 
 ### Neo inside 1NEON

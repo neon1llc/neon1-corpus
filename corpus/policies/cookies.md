@@ -6,7 +6,7 @@ type: policy
 status: adopted
 updated: 2026-12-28
 created: 2026-11-06
-edition: "4.16"
+edition: "4.17"
 consumers: [site, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/1NEON/cookies"
@@ -111,7 +111,7 @@ The portal also saves, on your device only:
 
 Your other preferences are saved with your account.
 
-The interactive demo (neon1.tech/1NEON/demo) and the guided walkthrough (neon1.tech/1NEON/live) run entirely in your browser. Once their pages and files have loaded from neon1.tech, they make no further calls, with one exception: a question to Neo in the demo is sent as it is on the website. Nothing else you do in them is sent to me or to anyone else, and they use no analytics, fonts, or media from other sites. The interactive demo keeps your changes where your browser allows, and otherwise lasts until you close or reload the tab. The guided walkthrough starts from fresh fictional data on every load and never saves its data.
+The interactive demo (neon1.tech/1NEON/demo) and the guided walkthrough (neon1.tech/1NEON/live) run entirely in your browser. Once their pages and files have loaded from neon1.tech, they make no further calls, with one exception: a question to Neo in the demo is sent as it is on the website. Nothing else you do in them is sent to neon1 or to anyone else, and they use no analytics, fonts, or media from other sites. The interactive demo keeps your changes where your browser allows, and otherwise lasts until you close or reload the tab. The guided walkthrough starts from fresh fictional data on every load and never saves its data.
 
 | Saved item | What it's for | How long it lasts |
 |---|---|---|

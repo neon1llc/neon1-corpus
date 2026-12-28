@@ -11,7 +11,7 @@ role: "Personal project, before neon1"
 when: "2025"
 updated: 2026-12-28
 created: 2025-09-22
-edition: "2.1"
+edition: "2.2"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 key: home
@@ -37,7 +37,7 @@ Everyday technology at home needed to be easier to manage without giving up secu
 
 ## The work
 
-Before founding neon1 LLC, I helped my family improve home technology and account security. I set up camera monitoring, network-level filtering, password management, and stronger sign-in protection.
+Before neon1 LLC was formed, its founder helped family improve home technology and account security. The work covered camera monitoring, network-level filtering, password management, and stronger sign-in protection.
 
 ## The results
 

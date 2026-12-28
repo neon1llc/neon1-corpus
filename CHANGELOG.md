@@ -15,10 +15,11 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- One voice: every page says neon1, and first person stays on About. The service agreement (2.7) says neon1 throughout, with its terms unchanged. `node tools/lint.mjs` fails on a page that slips back.
 - Privacy Policy (7.32), Privacy in 1NEON (1.2), Cookie notice (4.16), and How neon1 monitors (2.13): each line checked against the code and corrected where it differed.
 - Shorter pages across Company, Engagement, FAQ, Case studies, Products, Guides, Standards, and Policies, each up one minor edition. "Where else to get help" is now "Ways to get technology work done", at the same address.
-- FAQ (1.42) and bright (1.10): tutoring hours match working hours. Neo (3.20) offers Pradeep for any business detail the pages leave out.
-- FAQ (1.41): what happens if Pradeep is unavailable partway through a project, and whether neon1 earns anything from what it recommends.
+- FAQ (1.42) and bright (1.10): tutoring hours match working hours. Neo (3.20) offers a person for any business detail the pages leave out.
+- FAQ (1.41): what happens if neon1 is unavailable partway through a project, and whether neon1 earns anything from what it recommends.
 - Pricing (1.19), Contact (1.23), Capability statement (3.5), Ways to engage (1.2), Where else to get help (2.5), State registration (1.7), AWS CLIP (1.10), Security disclosure (1.8), the BAA guide (1.7), and six service guides open with the Summary box, with dense passages turned into lists. Security disclosure puts reporting first.
 - How neon1 uses AI (2.9): Neo and AI credit as short lists. Service agreement: shorter list items and a plainer Summary, with the agreement's words and edition unchanged.
 - Numbered lists keep counting past an indented paragraph, so the service agreement's items match the numbers its sections cite. The wording is unchanged.

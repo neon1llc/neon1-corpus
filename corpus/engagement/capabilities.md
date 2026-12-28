@@ -12,14 +12,14 @@ updated: 2026-12-28
 created: 2025-08-05
 consumers: [chat, knowledge, ai]
 pdf: true
-edition: "3.6"
+edition: "3.7"
 audience: "Business buyers, partners, and procurement offices that ask for a capability statement before talking"
 related: [company-mission, company-registration, company-contact, services, company-charter]
 ---
 
 # Capability statement
 
-neon1 is an independent engineering and technology consulting practice run by Pradeep Tathineni, a cloud and AI engineer with more than eight years in cloud infrastructure, automation, and software delivery, with recent work in AI evaluation and operations.
+neon1 is an independent engineering and technology consulting practice. Its [owner](../company/about.md) is a cloud and AI engineer with more than eight years in cloud infrastructure, automation, and software delivery, with recent work in AI evaluation and operations.
 
 ## What neon1 does
 
@@ -58,7 +58,6 @@ neon1 is an independent engineering and technology consulting practice run by Pr
 | **New York DOS ID** | 7668765, active ([state registration](../company/registration.md)) |
 | **Business address** | 418 Broadway, Ste R, Albany, NY 12207 |
 | **Service area** | Remote across the US, or on site by arrangement. Outside the US, ask |
-| **Owner** | Pradeep Tathineni |
 | **Credentials** | AWS Certified Cloud Practitioner (renewed November 2025), and a postgraduate program in AI and machine learning, University of Texas at Austin (completed October 2026) |
 | **Email** | hello@neon1.tech |
 | **Phone** | [(424) 32-neon1](tel:+14243263661), that's (424) 326-3661 |

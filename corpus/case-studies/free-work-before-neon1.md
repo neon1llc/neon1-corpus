@@ -11,7 +11,7 @@ role: "Free work, before neon1"
 when: "2024 to 2025"
 updated: 2026-12-28
 created: 2025-10-01
-edition: "1.2"
+edition: "1.3"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 key: free-work
@@ -21,7 +21,7 @@ other_line: "Monitoring, cloud records, a computer lab rebuild, point-of-sale, a
 order: 8
 stat_key: "free work"
 stat: "· 2024 to 2025"
-short_problem: "People I knew had technology that was failing them, and no one to call."
+short_problem: "People nearby had technology that was failing them, and no one to call."
 short_work: "Monitoring, alerts, cloud records, lab rebuilds, point-of-sale, and bookkeeping."
 short_results: "Each one runs on its own, and the owners know how it works."
 short_after: "The owners run each one."
@@ -31,11 +31,11 @@ short_after: "The owners run each one."
 
 ## The problem
 
-Before I formed neon1 LLC, people I knew had technology that was failing them: a landline alert that no longer worked, records on paper, a lab where machines had died, a register that couldn't keep up.
+Before neon1 LLC was formed, its founder helped people whose technology was failing them: a landline alert that no longer worked, records on paper, a lab where machines had died, a register that couldn't keep up.
 
 ## The work
 
-| When | Who | What I did |
+| When | Who | What was done |
 |---|---|---|
 | August 2024 | A farm, in a dry season | Soil moisture and pump monitoring across three crops |
 | September 2024 | A school tutoring program | Moved it online |
@@ -57,7 +57,7 @@ Before I formed neon1 LLC, people I knew had technology that was failing them: a
 
 ## The results
 
-Each setup runs without me, and the people who use it know how it works.
+Each setup runs on its own, and the people who use it know how it works.
 
 ## After handover
 

@@ -10,7 +10,7 @@ origin: "neon1-site src/app/public/index.html#products"
 status: adopted
 updated: 2026-12-28
 created: 2026-11-06
-edition: "1.15"
+edition: "1.16"
 row_group: guides
 row_order: 1
 row_repo: ready-secure-go
@@ -25,7 +25,7 @@ row_line: "Security steps for each kind of space, from a home network to an offi
 
 **Security steps for each kind of space.** Plain-language guidance for a phone, a home network, a classroom, a small office, or a company heading into SOC 2: five things to do first, then what's next. It's open on [GitHub](https://github.com/neon1llc/ready-secure-go).
 
-- **What's in it:** ten spaces, from Me to Builders, each with five first steps, plus a readiness check, practices by level, playbooks for when something goes wrong, teach kits, and printable handouts.
+- **What's in it:** ten spaces, from "Me" to "Builders", each with five first steps, plus a readiness check, practices by level, playbooks for when something goes wrong, teach kits, and printable handouts.
 - **Licenses:** code under MIT, written material under CC BY-SA 4.0.
 
 ## Companion guides

@@ -11,7 +11,7 @@ role: "As neon1"
 when: "2025"
 updated: 2026-12-28
 created: 2025-09-22
-edition: "2.8"
+edition: "2.9"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 key: business
@@ -44,7 +44,7 @@ The ask: see what's happening, from the floor or from home, without one more scr
 
 ## The work
 
-I kept each system as the record for what it does best and added only what joins them.
+neon1 kept each system as the record for what it does best and added only what joins them.
 
 - Both systems moved to the cloud, joined by small AWS services that tie their events together.
 - Wall tablets show the business's state, and the owner sees the same view remotely after signing in.

@@ -11,7 +11,7 @@ role: "As neon1"
 when: "2025"
 updated: 2026-12-28
 created: 2025-09-22
-edition: "2.4"
+edition: "2.5"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 key: migration
@@ -45,7 +45,7 @@ An automotive business ran its application, database, and files on two local ser
 
 ## The work
 
-He led the inventory and dependency discovery. I owned the AWS design, sizing, and migration plan.
+He led the inventory and dependency discovery. neon1 owned the AWS design, sizing, and migration plan.
 
 - A private AWS network built with Terraform, with the application, database, and files each on a service that suits them.
 - A site-to-site VPN connects both offices.

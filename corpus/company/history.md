@@ -10,7 +10,7 @@ type: page
 status: adopted
 updated: 2026-12-28
 created: 2025-09-07
-edition: "1.8"
+edition: "1.9"
 consumers: [knowledge, chat, ai]
 pdf: false
 audience: "Clients, partners, and anyone checking how long neon1 has been working and on what"
@@ -65,11 +65,11 @@ The records are the [state registration](registration.md), case studies, release
 
 ### The problem
 
-Before forming neon1 LLC, I worked with a local school community, helping teachers and students make better use of technology.
+Before neon1 LLC was formed, its founder worked with a local school community, helping teachers and students make better use of technology.
 
 ### The work
 
-Alongside my work at the school, I helped plan and set up educational technology and shared practical online safety guidance with teachers and families.
+Alongside work at the school, that meant helping plan and set up educational technology and shared practical online safety guidance with teachers and families.
 
 ### The results
 
@@ -77,4 +77,4 @@ That experience helped shape neon1: technology should be understandable, useful,
 
 ### After handover
 
-Schools and community groups can [contact me](../engagement/contact.md).
+Schools and community groups can [contact neon1](../engagement/contact.md).

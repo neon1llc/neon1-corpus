@@ -13,7 +13,7 @@ origin: "neon1-site src/app/public/index.html#contact"
 status: adopted
 updated: 2026-12-28
 created: 2025-09-07
-edition: "1.24"
+edition: "1.25"
 related: [company-process, forms-intake]
 landing_fit:
   - "availability: Weekday evenings (6pm to 9pm, Friday to 8pm) \\ Weekends (8am to 8pm) \\ Eastern time \\ By appointment"
@@ -33,7 +33,7 @@ landing_steps:
 | **Call or text** | [(424) 32-neon1](tel:+14243263661), that's (424) 326-3661 |
 | **Message** | [send a message](https://neon1.tech/#contact) |
 | **Book a call** | [calendly.com/book-neon1/initial](https://calendly.com/book-neon1/initial) |
-| **LinkedIn** | [Pradeep](https://www.linkedin.com/in/pradeep-tathineni/) and [neon1](https://www.linkedin.com/company/neon1llc) |
+| **LinkedIn** | [neon1](https://www.linkedin.com/company/neon1llc) |
 | **GitHub** | [neon1llc](https://github.com/neon1llc) |
 
 ## Hours and what to expect

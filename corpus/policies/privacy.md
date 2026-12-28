@@ -10,7 +10,7 @@ type: policy
 status: adopted
 updated: 2026-12-28
 created: 2026-11-06
-edition: "7.32"
+edition: "7.33"
 consumers: [site, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/knowledge/policies/privacy/"
@@ -20,7 +20,7 @@ related: [policy-privacy-1neon, policy-privacy-bright, policy-cookies, policy-ai
 
 # Privacy and data policy
 
-This policy covers neon1 LLC ("neon1", "I", "me"): neon1.tech, Neo (the website's assistant), the 1NEON client portal at neon1.tech/1NEON, and technology work for clients. The [cookie and browser storage notice](https://neon1.tech/1NEON/cookies) is part of it. See also [how neon1 is built](https://neon1.tech/knowledge/company/architecture/).
+This policy covers neon1 LLC ("neon1"): neon1.tech, Neo (the website's assistant), the 1NEON client portal at neon1.tech/1NEON, and technology work for clients. The [cookie and browser storage notice](https://neon1.tech/1NEON/cookies) is part of it. See also [how neon1 is built](https://neon1.tech/knowledge/company/architecture/).
 
 This policy has three parts: this page (the website, and what applies to everyone), [Privacy in 1NEON](https://neon1.tech/knowledge/policies/privacy-1neon/), and [Privacy in bright](https://neon1.tech/knowledge/policies/privacy-bright/).
 
@@ -68,13 +68,13 @@ Closing the notice isn't agreement. neon1 doesn't change what it monitors for a 
 
 ### Logs, abuse, and forms
 
-- Security logs come from the servers that deliver neon1.tech and 1NEON (Amazon CloudFront), whatever you choose, and leave out cookies, query strings, and the page you came from. Only I see them.
-- Website records are in my AWS account in the United States. Daily totals that name no address or visitor are kept indefinitely.
-- If requests look like an attack, I may keep their times, addresses, and requests up to a year and report them to their network.
-- To protect the site, I may look up an IP address with services such as IPinfo, ARIN, and AbuseIPDB, which then receive it.
-- I may name the organization behind a visit's network from public registries such as Wikidata and GLEIF, using the network's number and name, never your IP address. A home, mobile, VPN, or hosting network leads only to its provider, never to a person.
+- Security logs come from the servers that deliver neon1.tech and 1NEON (Amazon CloudFront), whatever you choose, and leave out cookies, query strings, and the page you came from. Only neon1 sees them.
+- Website records are in neon1's AWS account in the United States. Daily totals that name no address or visitor are kept indefinitely.
+- If requests look like an attack, neon1 may keep their times, addresses, and requests up to a year and report them to their network.
+- To protect the site, neon1 may look up an IP address with services such as IPinfo, ARIN, and AbuseIPDB, which then receive it.
+- neon1 may name the organization behind a visit's network from public registries such as Wikidata and GLEIF, using the network's number and name, never your IP address. A home, mobile, VPN, or hosting network leads only to its provider, never to a person.
 - A form may ask for a short puzzle or an emailed code. Counts of key presses, pointer moves, and touches, and whether your browser is automated, are checked, not stored, and not sent once you've turned monitoring off.
-- Security records are used only for security, and keep addresses and networks as one-way codes unless I block one, log that, or get your review request. Refused by mistake? Email [security@neon1.tech](mailto:security@neon1.tech).
+- Security records are used only for security, and keep addresses and networks as one-way codes unless neon1 blocks one, logs that, or gets your review request. Refused by mistake? Email [security@neon1.tech](mailto:security@neon1.tech).
 - Rain display preferences stay on your device.
 
 | Security record (deletion can lag a few days) | Kept |
@@ -94,23 +94,23 @@ Closing the notice isn't agreement. neon1 doesn't change what it monitors for a 
 | When you | neon1 gets | Where it goes |
 |---|---|---|
 | Send the contact form | Name, email address, organization, message, your browser's time zone, and how you found neon1 if you say | Emailed through Amazon to hello@neon1.tech, with your address as reply-to; the form saves it nowhere else |
-| Email me | Your email | My business email (Google Workspace), as correspondence |
-| [Report a bug](https://neon1.tech/report-bug/) or give [feedback](https://neon1.tech/feedback/) | What you write, the part of neon1 you pick, your email if given, the page you came from (nothing after "?" or "#"), browser, window size, theme, and up to three screenshots (bugs) | Emailed to me |
-| Book a call | Name, email address, and what you add | Calendly handles it under [its privacy policy](https://calendly.com/legal/privacy-notice); it reaches me and my calendar |
+| Email neon1 | Your email | neon1's business email (Google Workspace), as correspondence |
+| [Report a bug](https://neon1.tech/report-bug/) or give [feedback](https://neon1.tech/feedback/) | What you write, the part of neon1 you pick, your email if given, the page you came from (nothing after "?" or "#"), browser, window size, theme, and up to three screenshots (bugs) | Emailed to neon1 |
+| Book a call | Name, email address, and what you add | Calendly handles it under [its privacy policy](https://calendly.com/legal/privacy-notice); it reaches neon1's inbox and calendar |
 
 - These forms count messages per sender with a one-way code of the IP address, not the address.
 - The contact form checks your email address as sign-up does, and may email a code. You can skip it; your message then arrives marked unconfirmed, unless there are signs of abuse.
 - Screenshots are scanned for malware and attached to the email. Check that they show nothing private.
-- I keep a private list of inquiries and booked calls so none goes unanswered: name, email, subject, dates, and my status and notes, never the message. It's kept while useful for following up, or until you ask me to delete your entry.
-- Messages are kept while useful for our work or required by law, or until you ask me to delete them. Bug screenshots are kept 90 days; the copy on the email is kept as correspondence.
+- neon1 keeps a private list of inquiries and booked calls so none goes unanswered: name, email, subject, dates, status, and notes, never the message. It's kept while useful for following up, or until you ask neon1 to delete your entry.
+- Messages are kept while useful for our work or required by law, or until you ask neon1 to delete them. Bug screenshots are kept 90 days; the copy on the email is kept as correspondence.
 
-### If I write to you first
+### If neon1 writes to you first
 
-I may write to a business I'd like to work with, or to someone referred to me.
+neon1 may write to a business it would like to work with, or to someone referred to it.
 
-- I keep your name, business, public contact details, where I found them, why I'm writing, my notes, and our messages. They sit in neon1's AWS account and its Google mailbox.
+- neon1 keeps your name, business, public contact details, where neon1 found them, why neon1 is writing, its notes, and our messages. They sit in neon1's AWS account and its Google mailbox.
 - They're deleted 12 months after the last activity, or sooner if you ask, unless you become a client. Email itself is kept as correspondence.
-- Every email says how to stop them. After your details are deleted, a one-way code of your address stays, so I don't write again.
+- Every email says how to stop them. After your details are deleted, a one-way code of your address stays, so neon1 doesn't write again.
 
 ## Using 1NEON
 
@@ -130,14 +130,14 @@ Neo, the website's assistant, answers from neon1's public pages with a model (Qw
 
 ## Who else handles it
 
-All in the United States, each only for the purpose listed. Nothing is sold, used for advertising, or used to train AI. My only marketing is [writing first](#if-i-write-to-you-first) and anonymized case studies you've allowed. Limits and blocks against abuse are automatic; ask and I'll review one. I disclose only to these providers, to the lookup services and networks named under [logs](#logs-abuse-and-forms), when the law requires, or to protect people's rights and safety, and I'll list a new provider before it receives anything.
+All in the United States, each only for the purpose listed. Nothing is sold, used for advertising, or used to train AI. neon1's only marketing is [writing first](#if-neon1-writes-to-you-first) and anonymized case studies you've allowed. Limits and blocks against abuse are automatic; ask and neon1 will review one. neon1 discloses only to these providers, to the lookup services and networks named under [logs](#logs-abuse-and-forms), when the law requires, or to protect people's rights and safety, and neon1 will list a new provider before it receives anything.
 
 | Provider | Does | Receives |
 |---|---|---|
 | Amazon Web Services | Hosting, storage, upload scans, sign-in, email and texts, Neo's models (Bedrock) | Everything in the portal, website requests, contact, bug, and feedback messages, Neo questions |
-| Pushover | Alerts to my phone | Your name, organization, kind of request, project or decision title, and payment amount with invoice number, never your message |
+| Pushover | Alerts to neon1's phone | Your name, organization, kind of request, project or decision title, and payment amount with invoice number, never your message |
 | Stripe | Online payments | Payment details (on its page), amount, invoice number, description, organization, email, and the name of the admin who saves a payment method |
-| Google Workspace | Business email and calendar | Your emails, contact, bug, and feedback messages, bookings, and notices to me from 1NEON, which can include chat messages, requests, and comments |
+| Google Workspace | Business email and calendar | Your emails, contact, bug, and feedback messages, bookings, and notices to neon1 from 1NEON, which can include chat messages, requests, and comments |
 | Calendly | Website call booking | What you enter |
 | Cloudflare (Turnstile) | Bot check on 1NEON sign-up | IP address and browser details on that form |
 | LiveKit | Live audio and video in bright, nothing recorded | Audio, video, shared screens, display names |
@@ -145,31 +145,31 @@ All in the United States, each only for the purpose listed. Nothing is sold, use
 ### Where it's stored and how it's protected
 
 - Portal data and files: AWS US East (N. Virginia), encrypted in transit and at rest.
-- Each organization is kept separate, and the server checks every request against your access. I test that one can't reach another.
-- My admin access uses multi-factor sign-in; keys and passwords sit in a secure store, never in code.
+- Each organization is kept separate, and the server checks every request against your access. neon1 tests that one can't reach another.
+- neon1's admin access uses multi-factor sign-in; keys and passwords sit in a secure store, never in code.
 - Backups and an audit trail are kept.
 
-I take reasonable measures, but no system can guarantee absolute security. If someone got to your information who shouldn't have, I'll tell you promptly what happened and what I'm doing, and give any notice the law requires. See the [security disclosure policy](https://neon1.tech/knowledge/policies/security/).
+neon1 takes reasonable measures, but no system can guarantee absolute security. If someone got to your information who shouldn't have, neon1 will tell you promptly what happened and what it is doing, and give any notice the law requires. See the [security disclosure policy](https://neon1.tech/knowledge/policies/security/).
 
-Every change is tried on a private copy (dev.neon1.tech) only I can reach, and on my computer with fictional data, never real client information, with mail only to neon1. The public [demo](https://neon1.tech/1NEON/demo) and [walkthrough](https://neon1.tech/1NEON/live) use fictional data in your browser.
+Every change is tried on a private copy (dev.neon1.tech) only neon1 can reach, and on neon1's computer with fictional data, never real client information, with mail only to neon1. The public [demo](https://neon1.tech/1NEON/demo) and [walkthrough](https://neon1.tech/1NEON/live) use fictional data in your browser.
 
 ## Your choices and rights
 
-View and update your profile anytime. You can ask me to give you a copy of your information or your organization's, correct or delete it, or stop non-essential emails and texts. Your organization's administrator controls access to its workspace, and I may involve them for project content. I respond within 30 days. Laws such as the GDPR or state privacy laws may give you more rights, and you can complain to your data protection authority.
+View and update your profile anytime. You can ask neon1 to give you a copy of your information or your organization's, correct or delete it, or stop non-essential emails and texts. Your organization's administrator controls access to its workspace, and neon1 may involve them for project content. neon1 responds within 30 days. Laws such as the GDPR or state privacy laws may give you more rights, and you can complain to your data protection authority.
 
-Where EU or UK law applies, I rely on your consent for website monitoring, on our contract for accounts and client work, on the law for tax records, and on legitimate interests (security, answering you, and offering my services) for the rest. You can withdraw consent or object at any time.
+Where EU or UK law applies, neon1 relies on your consent for website monitoring, on our contract for accounts and client work, on the law for tax records, and on legitimate interests (security, answering you, and offering its services) for the rest. You can withdraw consent or object at any time.
 
 ### Getting a copy or deleting
 
-An organization administrator can get everything from Settings with **Download everything**: billing details and the chat with neon1 included, but not private messages between someone else and me (each person can ask for theirs), nor drafts of options and invoices, or what I wrote on them, before I share them. You can also ask me for a copy in a common format.
+An organization administrator can get everything from Settings with **Download everything**: billing details and the chat with neon1 included, but not private messages between someone else and neon1 (each person can ask for theirs), nor drafts of options and invoices, or what neon1 wrote on them, before it shares them. You can also ask neon1 for a copy in a common format.
 
-**Website visits** carry no name, so tell me how to find yours: the email you connected, the ID your browser saves as `neon1.visitor`, or when and roughly where you visited. I'll delete the visits, recordings, and what was made from them. Security logs and attack evidence stay for the periods above.
+**Website visits** carry no name, so tell neon1 how to find yours: the email you connected, the ID your browser saves as `neon1.visitor`, or when and roughly where you visited. neon1 will delete the visits, recordings, and what was made from them. Security logs and attack evidence stay for the periods above.
 
-- Your organization can ask me to delete its data, or for a fresh start that clears its work and keeps what it names (people, settings, shared files). You can ask me to delete your account.
+- Your organization can ask neon1 to delete its data, or for a fresh start that clears its work and keeps what it names (people, settings, shared files). You can ask neon1 to delete your account.
 - Deletion happens within 30 days, archived and closed until then so a mistake can be undone.
-- I remove it from active use, except records kept for the reasons and periods in this policy and [Privacy in 1NEON](https://neon1.tech/knowledge/policies/privacy-1neon/#how-long-1neon-data-is-kept). Backups (up to 35 days), earlier file copies, delivery records, and reserved mobile identifiers expire on schedule.
+- neon1 removes it from active use, except records kept for the reasons and periods in this policy and [Privacy in 1NEON](https://neon1.tech/knowledge/policies/privacy-1neon/#how-long-1neon-data-is-kept). Backups (up to 35 days), earlier file copies, delivery records, and reserved mobile identifiers expire on schedule.
 - Signatures, issued invoices, payment records, and the project record behind them stay seven years; other information only for a stated purpose, a dispute, or a legal obligation.
-- I'll explain what was deleted, what remains, why, and until when.
+- neon1 will explain what was deleted, what remains, why, and until when.
 
 | After a deletion | Kept |
 |---|---|
@@ -182,9 +182,9 @@ An organization administrator can get everything from Settings with **Download e
 
 This edition reorganizes and shortens the policy and gives 1NEON and bright their own pages. It also replaces visit counting with monitoring of the public website (device, connection, approximate location, actions, and session recordings), with a way to turn it off, and security access logs.
 
-When I change this policy, I update the date and say what changed here. For a change that matters, such as a new use or provider, I'll email portal users before it takes effect.
+When neon1 changes this policy, it updates the date and says what changed here. For a change that matters, such as a new use or provider, neon1 will email portal users before it takes effect.
 
-neon1's services are for adults and businesses, except [bright](#bright). Outside it I don't knowingly collect information from children under 13. In bright, a child under 13 joins only with a parent's account and consent.
+neon1's services are for adults and businesses, except [bright](#bright). Outside it neon1 doesn't knowingly collect information from children under 13. In bright, a child under 13 joins only with a parent's account and consent.
 
 Website monitoring saves a few items you can turn off, one cookie remembers your look, and the portal uses only sign-in cookies. The [cookie notice](https://neon1.tech/1NEON/cookies) lists each and how long it lasts.
 
