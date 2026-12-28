@@ -4,9 +4,9 @@ title: "1NEON guide: sign-in, confirming it's you, notifications, and texts"
 summary: "How people get into 1NEON, why admin actions ask to confirm it's you, the three second steps, notifications, texts, and what to do when something is lost."
 type: guide
 status: adopted
-updated: 2026-12-26
+updated: 2026-12-28
 created: 2026-11-10
-edition: "1.27"
+edition: "1.28"
 consumers: [portal, ai]
 audience: "People signed in to 1NEON, and Neo inside it"
 pdf: false

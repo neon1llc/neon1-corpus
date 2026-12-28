@@ -194,7 +194,7 @@ Suspended is read only. Off can't be opened at all. Either can apply to a whole 
 Once texts are on. Add your mobile number on your profile, agree to texts, save, and type the code 1NEON texts you. Each text says what happened, where, and who did it, with a link that opens it. Amounts, message text, and files stay in the portal. Reply STOP to turn them off. [Watch it](https://neon1.tech/1NEON/live?play=texts).
 
 ### Why does it ask me to confirm it's me?
-- To protect your organization, admin actions (inviting people, changing access or settings, and deleting a project or someone else's comment or file) also need a recent confirmation with a passkey, an authenticator app, or a text-message code.
+- Admin actions (inviting people, changing access or settings, and deleting a project or someone else's comment or file) also need a recent confirmation with a passkey, an authenticator app, or a text-message code.
 - Add one under Two-step verification, plus a backup.
 - You won't be asked again for 12 hours in that sign-in. [Watch it](https://neon1.tech/1NEON/live?play=passkey).
 - Approvals, signatures, and payment changes need one from the last 10 minutes: your passkey, or an emailed code if you have none.
