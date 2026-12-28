@@ -1,9 +1,9 @@
 ---
 id: blog-why-neon1
-title: "Why neon1 started"
-summary: "Where neon1 came from, and what working with it is like."
+title: "Why neon1 exists"
+summary: "What neon1 is for, and what working with it is like."
 short:
-  - "The hard part is usually where systems meet. neon1 started to work there."
+  - "The hard part is usually where systems meet. neon1 exists to work there."
   - "Every project runs through four phases, and you choose from a few options."
   - "You can now open a free 1NEON account and write down what you need, whenever you have the time. [Start one](#starting-is-now-free)."
 type: post
@@ -19,7 +19,7 @@ audience: "Anyone deciding whether neon1 is worth a conversation"
 related: [guides-free-accounts, company-process, product-1neon]
 ---
 
-# Why neon1 started
+# Why neon1 exists
 
 The hard part of most technology work is rarely one system. It's the place where two or three of them meet: a point of sale that disagrees with a web store, a model that needs the right documents and the right permissions, a network that has to be segmented without breaking the equipment on it. Each piece usually has an owner. Few have one person looking at how they fit together.
 
