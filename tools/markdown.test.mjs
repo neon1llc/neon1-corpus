@@ -80,7 +80,7 @@ test("callouts: GitHub's alert words, caution drawn as a warning", () => {
 test("lists: an indented paragraph or list after a blank line stays in its item, and the numbering carries on", () => {
   assert.equal(
     render("1. One\n2. Two\n\n   More on two.\n\n   And more.\n\n3. Three\n\n   - Sub\n\nAfter."),
-    "<ol><li>One</li><li>Two<p>More on two.</p><p>And more.</p></li><li>Three<ul><li>Sub</li></ul></li></ol>\n<p>After.</p>",
+    "<ol><li>One</li><li><p>Two</p><p>More on two.</p><p>And more.</p></li><li>Three<ul><li>Sub</li></ul></li></ol>\n<p>After.</p>",
   )
   assert.equal(render("- One\n\nNot in the list."), "<ul><li>One</li></ul>\n<p>Not in the list.</p>")
 })
