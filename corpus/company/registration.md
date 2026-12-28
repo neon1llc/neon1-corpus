@@ -11,7 +11,7 @@ status: adopted
 updated: 2026-12-28
 created: 2026-11-11
 reviewed: 2026-11-11
-edition: "1.6"
+edition: "1.7"
 consumers: [knowledge, ai]
 pdf: true
 audience: "Clients, partners, and anyone confirming that neon1 LLC is a registered, active business"
@@ -68,7 +68,9 @@ neon1 can request either one for you. Ask through [contact](../engagement/contac
 
 ## Sources
 
-- [Public inquiry](https://apps.dos.ny.gov/publicInquiry/), New York Department of State, Division of Corporations: the live record for DOS ID 7668765, including its entity display, name, filing, merger, and assumed name history.
-- [Biennial statements for business corporations and limited liability companies](https://dos.ny.gov/biennial-statements-business-corporations-and-limited-liability-companies), New York Department of State: when the statement is due and what happens when it's late.
-- [Certificate of assumed name for domestic and foreign limited liability companies](https://dos.ny.gov/certificate-assumed-name-domestic-and-foreign-limited-liability-companies-0), New York Department of State: how an LLC registers a name it does business under, as General Business Law section 130 requires.
-- [Certificate of status](https://dos.ny.gov/certificate-status) and [copies of corporation or business entity documents](https://dos.ny.gov/copies-corporation-or-business-entity-documents), New York Department of State: how to order official proof and copies.
+All from the New York Department of State.
+
+- [Public inquiry](https://apps.dos.ny.gov/publicInquiry/): the live record, with its name, filing, and merger history.
+- [Biennial statements](https://dos.ny.gov/biennial-statements-business-corporations-and-limited-liability-companies): when one is due and what happens when it's late.
+- [Certificate of assumed name](https://dos.ny.gov/certificate-assumed-name-domestic-and-foreign-limited-liability-companies-0): how an LLC registers a name it does business under, as General Business Law section 130 requires.
+- [Certificate of status](https://dos.ny.gov/certificate-status) and [copies of filed documents](https://dos.ny.gov/copies-corporation-or-business-entity-documents): how to order them.

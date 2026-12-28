@@ -128,6 +128,22 @@ function list(lines, i) {
         i++
       } else break
     }
+    // After a blank line, a paragraph or list indented to the item's text still belongs to the item, so numbering carries on
+    const inside = indent + m[0].length - m[1].length - m[3].length
+    while (i < lines.length) {
+      let next = i
+      while (next < lines.length && !lines[next].trim()) next++
+      if (next === i || next === lines.length || lines[next].search(/\S/) < inside) break
+      if (listItem(lines[next])) {
+        const [html, end] = list(lines, next)
+        nested += html
+        i = end
+      } else if (!startsBlock(lines, next)) {
+        const para = []
+        for (i = next; i < lines.length && lines[i].trim() && !startsBlock(lines, i); i++) para.push(lines[i].trim())
+        nested += `<p>${inline(para.join("\n"))}</p>`
+      } else break
+    }
     // "[ ] " or "[x] " at the start makes a checkbox to tick, on screen or on paper
     const task = text[0].match(/^\[( |x|X)\] +(.*)$/)
     if (task) {
