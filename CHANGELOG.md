@@ -6,6 +6,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Added
 
+- Privacy in bright (1.1), Cookie notice (4.14), and bright (1.9): consent before anything is collected from a child, erasure after 30 days without it, courses for adults and teams, how long each thing is kept, and every item bright saves in the browser.
 - Privacy in 1NEON (1.0): 1NEON's part of the Privacy Policy, on its own page.
 - Privacy in bright (1.0): bright's part of the Privacy Policy, on its own page.
 - How neon1 monitors its website (1.0): what's recorded, how long it's kept, who sees it, and how to turn it off. Privacy (7.1) and the Cookie notice (4.1) link to it.

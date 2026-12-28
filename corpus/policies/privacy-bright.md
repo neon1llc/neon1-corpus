@@ -4,9 +4,9 @@ title: Privacy in bright
 summary: "What bright holds about learners, who sees it, how long it stays, and the choices parents, teens, and adults have."
 type: policy
 status: adopted
-updated: 2026-12-26
+updated: 2026-12-28
 created: 2026-12-26
-edition: "1.0"
+edition: "1.1"
 consumers: [knowledge, ai]
 published: "https://neon1.tech/knowledge/policies/privacy-bright/"
 pdf: true
@@ -41,9 +41,13 @@ bright (neon1.tech/bright) is neon1's place to learn and be tutored. It's in dev
 
 ## Children's and teens' information
 
-- For each learner: name, birth month and year (for age group), signed-in devices, lesson progress, self-checks, practice answers, skill levels, notebook, messages, sessions, assignments, and recaps.
-- Under 13: the parent agrees to each use separately, gets an email confirming it with a withdrawal link, and can withdraw anytime. Each consent is recorded.
-- No ads, third-party analytics, or selling. Shared only with the [providers the policy lists](https://neon1.tech/knowledge/policies/privacy/).
+neon1 LLC runs bright and is the only company that collects information in it: 418 Broadway, Ste R, Albany, NY 12207, (424) 326-3661, [privacy@neon1.tech](mailto:privacy@neon1.tech).
+
+- For each learner: name, birth month and year (for age group), signed-in devices, lesson progress, self-checks, practice answers, skill levels, notebook and pages, files, messages, sessions, assignments, and recaps. It's used to teach the learner and keep the account safe.
+- Under 13: nothing is collected from the child until a parent consents. The parent signs in with a code sent to their email, reads what bright keeps, agrees to each use separately, and gets an email confirming it with a way to withdraw. Each consent is recorded.
+- A parent can see, download, and delete their child's information, and stop any more being collected, at any time. A child never has to give more than an activity needs.
+- If no parent consents, the child's name and birth month are erased 30 days after they were added, with an email 7 days before. The same happens if the parent who consented leaves and no other parent consents.
+- No ads, third-party analytics, or selling, and nothing a child makes is public. Shared only with two [providers the policy lists](https://neon1.tech/knowledge/policies/privacy/): Amazon Web Services, which stores it and sends email, and LiveKit, which carries live sound and video. Neither may use it for anything else.
 - Live sessions (LiveKit) are never recorded. Guardians see every tutor message to a learner under 18; there's no private channel.
 
 ## Who sees what
@@ -59,6 +63,13 @@ bright (neon1.tech/bright) is neon1's place to learn and be tutored. It's in dev
 
 A tutor can't turn tutoring on for an adult; the adult must accept an invitation.
 
+## Courses for adults and teams
+
+An adult can take these courses alone or lead one live for a team. Joining a live session takes an adult's neon1 account and the session's code, link, or QR code.
+
+- The leader sees the first name of each person who joins, how many have answered, and the group's answers as totals, with no names beside them. In a very small group, the totals can give away what someone chose.
+- For a course taken alone, bright keeps your place and answers with your learning. **Start again** clears them. They're in your download and erased with your bright data.
+
 ## Withdrawing consent and erasure
 
 - If a parent withdraws consent for a child under 13 without asking to erase, data is erased 30 days later, with an email 7 days before and a download meanwhile. Consenting again cancels it.
@@ -70,6 +81,18 @@ A tutor can't turn tutoring on for an adult; the adult must accept an invitation
 
 - Nudges after 7, 21, and 45 days without study, switchable per person and kind. A minor's guardians get copies, and their choices apply to the teen's.
 - After 12 months without study, learner data is deleted, with a warning at 11 months to learner and guardians and a copy offered. Studying cancels it. Tutored accounts are kept while tutoring continues. The shared neon1 account is never deleted by this.
+
+## How long bright keeps it
+
+| What | Why | How long |
+|---|---|---|
+| Learner information | To teach, and show progress | While the learner uses bright; erased after 12 months without study, or when asked |
+| A child's details without a parent's consent | To ask for consent | 30 days |
+| Live team sessions (first names and answers) | To run the session | 30 days after it opens |
+| Sign-in codes, cards, and PINs | To let a child in | Until used, replaced, turned off, or expired |
+| The record of consent and of an erasure, and the security log | To show what was agreed and who did what | Kept, with no lessons, messages, or notes |
+| Server logs (times and errors) | To fix faults | 30 days |
+| Backups of the records | To recover from a mistake | 35 days |
 
 ## AI in bright
 

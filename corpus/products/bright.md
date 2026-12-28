@@ -12,9 +12,9 @@ pdf: false
 stage: "in development, not open yet"
 origin: "neon1-bright docs/plan.md"
 status: adopted
-updated: 2026-12-27
+updated: 2026-12-28
 created: 2026-12-21
-edition: "1.8"
+edition: "1.9"
 ---
 
 # bright
@@ -27,6 +27,7 @@ edition: "1.8"
 | --- | --- |
 | **Learning, free.** | Anyone 13 and up signs up; children under 13 join through a parent's account. Every course, with guided lessons, a notebook for trying ideas, and self-checks. Nothing is timed, and there are no day streaks, points, or leaderboards. |
 | **Tutoring for any age, with Pradeep Tathineni.** | Children, teens, adults, and older learners, one-on-one or in a small group, such as a family or a team. Your tutor plans each session and closes it with a short recap, what you did on your own, and one next step. Assignments link to a lesson when there is one, and your tutor answers each one with feedback. Tutoring turns on for an adult only when the adult accepts an invitation. |
+| **For adults and teams.** | Courses on staying safe that an adult takes alone, or a leader runs live for a team: join with a code, answer on your own screen, and see how the group did. The leader sees who joined and the totals, with no names beside answers. The first is Scams and phishing. |
 | **Practice that counts.** | In Math, Electromagnetism, The invisible world, Robots, and Security, each skill has a skill level, one of five: Not started, Attempted, Familiar, Proficient, and Mastered, as you practice and pass quizzes and unit tests. For anyone under 18, a parent sees these skill levels and can get a weekly email of what moved, with or without tutoring. |
 | **Messages and progress in one place.** | You, your tutor, and for anyone under 18, your parent see the same messages, sessions, and assignments. Each goal shows your tutor's level, with the reason, beside your own rating. |
 

@@ -6,7 +6,7 @@ type: policy
 status: adopted
 updated: 2026-12-28
 created: 2026-11-06
-edition: "4.13"
+edition: "4.14"
 consumers: [site, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/1NEON/cookies"
@@ -128,19 +128,27 @@ bright uses only the cookies it needs to sign you in:
 | `__Secure-bright_rt` | Renews your sign-in without asking again | Up to 30 days, or until you sign out. Without "remember me", until you close the browser |
 | `__Secure-bright_step` | Holds a sign-in in progress between steps | 5 minutes |
 | `__Secure-bright_rm` | Remembers your "remember me" choice during sign-in | 5 minutes |
+| `__Secure-bright_in` | Tells the page that you're signed in, so what it showed last time can appear at once. It holds nothing else | As long as your sign-in |
 | `__Secure-bright_age` | Remembers that a birth month under 13 was entered at sign-up, so it can't be changed to get past | A day |
 | `__Secure-bright_cs` | Keeps a child signed in on a device | Up to 30 days with a parent's code, or a day with a card or PIN. Ends when a parent signs the device out |
 
-These cookies are strictly necessary and can only be read by bright's own server. bright also saves these in your browser:
+These cookies are strictly necessary. All but `__Secure-bright_in` can only be read by bright's own server. bright also saves these in your browser:
 
 | Item | What it's for | How long it lasts |
 |---|---|---|
-| `bright.reading` (local storage) | Your motion and contrast for reading | Until you clear it |
+| `bright.reading` (local storage) | Your text size, motion, and contrast for reading | Until you clear it |
+| `bright.layout` (local storage) | The look you picked for bright, and what it shows on screen | Until you clear it |
+| `bright.email` (local storage) | Adults only: with "remember me" ticked, the email you signed in with, so it's filled in next time | Until you sign in with it unticked, or clear it |
+| `bright.remember` (local storage) | Your "remember me" choice while you sign in, without the address | Until the sign-in finishes |
+| `bright.seen` (local storage) | What your Home last showed (your name, email, next step, and skill levels), so it opens at once | Until you sign out or the sign-in ends |
+| `bright.team.` and your account's ID (local storage) | Your place and answers in a course for adults and teams, only when they can't be saved to your account | Until you clear it |
 | `bright.invite` (local storage) | An invitation you open before signing in | Up to an hour |
 | `bright.who` (local storage) | The initial shown at the top of the page, so the bar doesn't shift while your account loads | Until you sign out |
 | `bright.menu` and `bright.hold` (local storage) | The menu's rows and the height of page sections, so the page doesn't shift while it loads | Until you clear them |
 | `bright.roster.view` (local storage) | How a tutor's list of learners is shown | Until you clear it |
-| `bright.practice`, `bright.quiz`, `bright.explore`, and `bright.levels` (session storage) | Your place in a practice set, quiz, or lesson, and the skill levels you last saw | Until the tab closes, you sign out, or someone else signs in |
+| `bright.practice`, `bright.quiz`, `bright.explore`, `bright.guess`, and `bright.levels` (session storage) | Your place in a practice set, quiz, or lesson, your guess, and the skill levels you last saw | Until the tab closes, you sign out, or someone else signs in |
+| `bright.signin` (session storage) | Your email and the sign-in step in progress, so a reload returns to it. The code itself is never saved | 5 minutes, or until the tab closes |
+| `bright.trying` (session storage) | The look you're trying before choosing it | Until you stop trying it, or the tab closes |
 | `bright.person` (session storage) | Your account's ID, so the next person to sign in here doesn't get your unfinished work | Until the tab closes or you sign out |
 
 Any other optional cookie or storage will be listed here and will ask for your consent first.
