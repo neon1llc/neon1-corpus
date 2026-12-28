@@ -8,9 +8,15 @@ pdf: false
 published: "https://neon1.tech/1NEON/"
 origin: neon1-1NEON README.md
 status: adopted
-updated: 2026-11-20
+updated: 2026-12-28
 created: 2026-11-06
-edition: "1.9"
+edition: "1.11"
+row_group: site
+row_order: 5
+row_repo: neon1-1NEON
+row_name: "neon1-1NEON"
+row_license: "MIT"
+row_line: "1NEON, the client portal."
 ---
 
 # 1NEON
