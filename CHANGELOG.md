@@ -6,6 +6,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Added
 
+- Privacy Policy (7.32): what neon1 keeps when it writes to a business first, and how to have website visits deleted.
 - Privacy Policy (7.31), Cookie notice (4.15), and How neon1 monitors (2.11): connecting a browser to an email address.
 - Privacy in bright (1.1), Cookie notice (4.14), and bright (1.9): consent before anything is collected from a child, erasure after 30 days without it, courses for adults and teams, how long each thing is kept, and every item bright saves in the browser.
 - Privacy in 1NEON (1.0): 1NEON's part of the Privacy Policy, on its own page.
@@ -14,6 +15,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- Privacy Policy (7.32), Privacy in 1NEON (1.2), Cookie notice (4.16), and How neon1 monitors (2.13): each line checked against the code and corrected where it differed.
 - Shorter pages across Company, Engagement, FAQ, Case studies, Products, Guides, Standards, and Policies, each up one minor edition. "Where else to get help" is now "Ways to get technology work done", at the same address.
 - FAQ (1.42) and bright (1.10): tutoring hours match working hours. Neo (3.20) offers Pradeep for any business detail the pages leave out.
 - FAQ (1.41): what happens if Pradeep is unavailable partway through a project, and whether neon1 earns anything from what it recommends.

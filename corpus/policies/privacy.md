@@ -10,7 +10,7 @@ type: policy
 status: adopted
 updated: 2026-12-28
 created: 2026-11-06
-edition: "7.31"
+edition: "7.32"
 consumers: [site, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/knowledge/policies/privacy/"
@@ -49,7 +49,7 @@ There are no accounts on neon1.tech. neon1 monitors its public pages to protect 
 - The four optional switches work on their own. With visits off and activity on, a visit is recorded but not counted, and the recording still shows pages and clicks.
 - With visits and activity both off, the page sends nothing about your visit.
 - If you turned off "pages and actions" before, all four stay off.
-- You can connect a browser to your email address with a code sent to it, under **connect this browser** in your privacy choices. neon1 then knows that browser's visits are yours while returns is on. The email, the browser's name, and the date are kept up to 400 days, or until you choose **Turn off**, which deletes them. The code email itself stays in neon1's sent mail.
+- Where your privacy choices show **connect this browser**, you can link a browser to your email address with a code sent to it. neon1 then knows that browser's visits are yours while returns is on. The email, the browser's name, and the date are kept up to 400 days, or until you choose **Turn off**, which deletes them. The code email itself stays in neon1's sent mail.
 - It never records passwords, sign-in codes, payment details, or what you type or paste. Recordings mask typing and leave out Neo's panel and Knowledge Center forms.
 - It doesn't run inside 1NEON, its demo, or its walkthrough.
 
@@ -73,7 +73,7 @@ Closing the notice isn't agreement. neon1 doesn't change what it monitors for a 
 - If requests look like an attack, I may keep their times, addresses, and requests up to a year and report them to their network.
 - To protect the site, I may look up an IP address with services such as IPinfo, ARIN, and AbuseIPDB, which then receive it.
 - I may name the organization behind a visit's network from public registries such as Wikidata and GLEIF, using the network's number and name, never your IP address. A home, mobile, VPN, or hosting network leads only to its provider, never to a person.
-- A form may ask for a short puzzle or an emailed code. Counts of key presses, pointer moves, and touches, and whether your browser is automated, are checked, not stored, and not sent with monitoring off.
+- A form may ask for a short puzzle or an emailed code. Counts of key presses, pointer moves, and touches, and whether your browser is automated, are checked, not stored, and not sent once you've turned monitoring off.
 - Security records are used only for security, and keep addresses and networks as one-way codes unless I block one, log that, or get your review request. Refused by mistake? Email [security@neon1.tech](mailto:security@neon1.tech).
 - Rain display preferences stay on your device.
 
@@ -83,7 +83,7 @@ Closing the notice isn't agreement. neon1 doesn't change what it monitors for a 
 | Form counters, and when a code was last sent | A day |
 | Abuse counters for an address or network | One to two days |
 | A network flag or passed security check | 24 hours |
-| Flood counter (a one-way code of IP and date, whatever you turn off) | About seven days |
+| Flood counter (a one-way code of IP and date, while monitoring sends) | About seven days |
 | Automatic block | 30 days |
 | Confirmed browser, so you aren't asked again | 90 days |
 | A block neon1 sets, with the address | 180 days |
@@ -93,7 +93,7 @@ Closing the notice isn't agreement. neon1 doesn't change what it monitors for a 
 
 | When you | neon1 gets | Where it goes |
 |---|---|---|
-| Send the contact form | Name, email address, organization, message, and how you found neon1 if you say | Emailed through Amazon to hello@neon1.tech, with your address as reply-to; the form saves it nowhere else |
+| Send the contact form | Name, email address, organization, message, your browser's time zone, and how you found neon1 if you say | Emailed through Amazon to hello@neon1.tech, with your address as reply-to; the form saves it nowhere else |
 | Email me | Your email | My business email (Google Workspace), as correspondence |
 | [Report a bug](https://neon1.tech/report-bug/) or give [feedback](https://neon1.tech/feedback/) | What you write, the part of neon1 you pick, your email if given, the page you came from (nothing after "?" or "#"), browser, window size, theme, and up to three screenshots (bugs) | Emailed to me |
 | Book a call | Name, email address, and what you add | Calendly handles it under [its privacy policy](https://calendly.com/legal/privacy-notice); it reaches me and my calendar |
@@ -103,6 +103,14 @@ Closing the notice isn't agreement. neon1 doesn't change what it monitors for a 
 - Screenshots are scanned for malware and attached to the email. Check that they show nothing private.
 - I keep a private list of inquiries and booked calls so none goes unanswered: name, email, subject, dates, and my status and notes, never the message. It's kept while useful for following up, or until you ask me to delete your entry.
 - Messages are kept while useful for our work or required by law, or until you ask me to delete them. Bug screenshots are kept 90 days; the copy on the email is kept as correspondence.
+
+### If I write to you first
+
+I may write to a business I'd like to work with, or to someone referred to me.
+
+- I keep your name, business, public contact details, where I found them, why I'm writing, my notes, and our messages. They sit in neon1's AWS account and its Google mailbox.
+- They're deleted 12 months after the last activity, or sooner if you ask, unless you become a client. Email itself is kept as correspondence.
+- Every email says how to stop them. Your address then stays only as a one-way code, so I don't write again.
 
 ## Using 1NEON
 
@@ -116,20 +124,20 @@ bright (neon1.tech/bright) is neon1's place to learn and be tutored. It's in dev
 
 Neo, the website's assistant, answers from neon1's public pages with a model (Qwen3 Next 80B) in Amazon Bedrock, US East (N. Virginia). Don't type anything sensitive.
 
-- Questions and answers aren't stored. Logs hold timing, length, and errors for 14 days, and Bedrock logging is off.
-- A one-way fingerprint spots repeats (kept ten minutes), and question limits use a one-way code, not your IP address.
+- Questions and answers aren't stored. Logs hold timing, length, and errors for 14 days, and Bedrock's logs hold none of your words.
+- A one-way fingerprint spots repeats (kept about 15 minutes), and question limits use a one-way code, not your IP address.
 - Amazon says Bedrock doesn't train on them, and may keep them for abuse detection depending on model and settings ([Amazon's documentation](https://docs.aws.amazon.com/bedrock/latest/userguide/data-retention.html)).
 
 ## Who else handles it
 
-All in the United States, each only for the purpose listed. Nothing is sold, used for marketing or advertising (except anonymized case studies you've allowed), used to train AI, or used for automated decisions that affect you. I disclose only to them, when the law requires, or to protect people's rights and safety, and I'll list a new one before it receives anything.
+All in the United States, each only for the purpose listed. Nothing is sold, used for advertising, or used to train AI. My only marketing is [writing first](#if-i-write-to-you-first) and anonymized case studies you've allowed. Limits and blocks against abuse are automatic; ask and I'll review one. I disclose only to these providers, to the lookup services and networks named under [logs](#logs-abuse-and-forms), when the law requires, or to protect people's rights and safety, and I'll list a new provider before it receives anything.
 
 | Provider | Does | Receives |
 |---|---|---|
 | Amazon Web Services | Hosting, storage, upload scans, sign-in, email and texts, Neo's models (Bedrock) | Everything in the portal, website requests, contact, bug, and feedback messages, Neo questions |
-| Pushover | Alerts to my phone | Your name, organization, and kind of request or project, never your message |
-| Stripe | Online payments | Payment details (on its page), amount, invoice number, description, email |
-| Google Workspace | Business email and calendar | Your emails, contact, bug, and feedback messages, bookings |
+| Pushover | Alerts to my phone | Your name, organization, kind of request, project or decision title, and payment amount with invoice number, never your message |
+| Stripe | Online payments | Payment details (on its page), amount, invoice number, description, organization, email, and the name of the admin who saves a payment method |
+| Google Workspace | Business email and calendar | Your emails, contact, bug, and feedback messages, bookings, and notices to me from 1NEON, which can include chat messages, requests, and comments |
 | Calendly | Website call booking | What you enter |
 | Cloudflare (Turnstile) | Bot check on 1NEON sign-up | IP address and browser details on that form |
 | LiveKit | Live audio and video in bright, nothing recorded | Audio, video, shared screens, display names |
@@ -149,14 +157,18 @@ Every change is tried on a private copy (dev.neon1.tech) only I can reach, and o
 
 View and update your profile anytime. You can ask me to give you a copy of your information or your organization's, correct or delete it, or stop non-essential emails and texts. Your organization's administrator controls access to its workspace, and I may involve them for project content. I respond within 30 days. Laws such as the GDPR or state privacy laws may give you more rights, and you can complain to your data protection authority.
 
+Where EU or UK law applies, I rely on your consent for website monitoring, on our contract for accounts and client work, on the law for tax records, and on legitimate interests (security, answering you, and offering my services) for the rest. You can withdraw consent or object at any time.
+
 ### Getting a copy or deleting
 
 An organization administrator can get everything from Settings with **Download everything**: billing details and the chat with neon1 included, but not private messages between someone else and me (each person can ask for theirs), nor drafts of options and invoices, or what I wrote on them, before I share them. You can also ask me for a copy in a common format.
 
+**Website visits** carry no name, so tell me how to find yours: the email you connected, the ID your browser saves as `neon1.visitor`, or when and roughly where you visited. I'll delete the visits, recordings, and what was made from them. Security logs and attack evidence stay for the periods above.
+
 - Your organization can ask me to delete its data, or for a fresh start that clears its work and keeps what it names (people, settings, shared files). You can ask me to delete your account.
 - Deletion happens within 30 days, archived and closed until then so a mistake can be undone.
-- I remove it from active use, except records kept for the reasons and periods in this policy and [Privacy in 1NEON](https://neon1.tech/knowledge/policies/privacy-1neon/#how-long-1neon-data-is-kept). Backups, earlier file copies, delivery records, and reserved mobile identifiers expire on schedule.
-- Signatures, issued invoices, and payment records stay seven years; other information only for a stated purpose, a dispute, or a legal obligation.
+- I remove it from active use, except records kept for the reasons and periods in this policy and [Privacy in 1NEON](https://neon1.tech/knowledge/policies/privacy-1neon/#how-long-1neon-data-is-kept). Backups (up to 35 days), earlier file copies, delivery records, and reserved mobile identifiers expire on schedule.
+- Signatures, issued invoices, payment records, and the project record behind them stay seven years; other information only for a stated purpose, a dispute, or a legal obligation.
 - I'll explain what was deleted, what remains, why, and until when.
 
 | After a deletion | Kept |

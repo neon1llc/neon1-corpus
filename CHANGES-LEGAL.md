@@ -2,6 +2,15 @@
 
 Every substantive change to the legal pages, newest first, so a lawyer can review it. The terms of use and privacy policy mirror `apps/web/src/legal/` in the 1NEON repo, and the service agreement mirrors `packages/domain/src/agreement.ts`, so a change here is made there too.
 
+## Privacy 7.32, Privacy in 1NEON 1.2, cookie notice 4.16, and monitoring page 2.13, December 28, 2026: every line checked against the code
+
+- **policies/privacy.md.** Adds what neon1 keeps when it writes to a business first (deleted 12 months after the last activity unless they become a client), how to ask for deletion of website visits, and the grounds relied on where EU or UK law applies. Names what Pushover, Stripe, and Google Workspace also receive, and the lookup services. Says limits against abuse are automatic and can be reviewed. Corrects: the human check's counts stop once monitoring is turned off, the flood counter runs only while monitoring sends, a repeat fingerprint lasts about 15 minutes, the contact form sends a time zone, and the project record behind an invoice is kept seven years with it.
+- **policies/privacy-1neon.md.** Security events hold a rough location, not an IP address. Removes profile photos, which 1NEON doesn't have. Adds the profile time zone, a YES reply, text codes for sign-in where offered, 90 days for what neon1 opens in a free account, and what server logs hold.
+- **policies/cookies.md.** Lists four more saved items, corrects how long the access cookie stays, and says the demo sends a question to Neo.
+- **company/monitoring.md.** Only daily totals are kept longer than 90 days, and the promise about IP addresses covers this monitoring.
+- Needs neon1-amplify's records and expiry change live first for deletion of website visits and the 12 months.
+- For a lawyer: whether legitimate interests covers writing to EU or UK businesses first.
+
 ## Privacy 7.31, cookie notice 4.15, and monitoring page 2.11, December 28, 2026: connecting a browser
 
 - **policies/privacy.md, policies/cookies.md, company/monitoring.md.** Anyone, not only neon1's owner, can link a browser's visits to an email address with a code. Says what is kept, for how long, that it needs returns on, and that Turn off deletes it. Lists the cookie that limits codes. Built on a branch, not on dev or the live site.
