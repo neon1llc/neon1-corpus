@@ -15,8 +15,9 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 - bright is open: its page, the terms, both privacy pages, How neon1 is built, the glossary, and the FAQ say so, and that its AI tools aren't turned on yet.
 - FAQ (1.41): what happens if Pradeep is unavailable partway through a project, and whether neon1 earns anything from what it recommends.
-- Pricing (1.19), Contact (1.23), Capability statement (3.5), Ways to engage (1.2), Where else to get help (2.5), State registration (1.6), AWS CLIP (1.10), Security disclosure (1.8), the BAA guide (1.7), and six service guides open with the Summary box, with dense passages turned into lists. Security disclosure puts reporting first.
+- Pricing (1.19), Contact (1.23), Capability statement (3.5), Ways to engage (1.2), Where else to get help (2.5), State registration (1.7), AWS CLIP (1.10), Security disclosure (1.8), the BAA guide (1.7), and six service guides open with the Summary box, with dense passages turned into lists. Security disclosure puts reporting first.
 - How neon1 uses AI (2.9): Neo and AI credit as short lists. Service agreement: shorter list items and a plainer Summary, with the agreement's words and edition unchanged.
+- Numbered lists keep counting past an indented paragraph, so the service agreement's items match the numbers its sections cite. The wording is unchanged.
 - Shorter lines under the titles of the security baseline (1.1), General tech support (1.2), and three templates. Three posts gain subheadings.
 - About neon1 (2.18), Saga (1.7), AI quality and oversight (1.10), Before you buy a new tool (1.4), and Backups you can trust (1.7) open with the Summary box. The open-source shortlist (1.6) groups its sections.
 - Service agreement, Terms of use, 1NEON help (2.60), How neon1 is built (1.19), and bright (1.8) open with the Summary box, with grouped sections and lists. The agreement and terms keep their editions.

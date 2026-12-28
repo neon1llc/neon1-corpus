@@ -128,19 +128,40 @@ function list(lines, i) {
         i++
       } else break
     }
+    // After a blank line, a paragraph or list indented to the item's text still belongs to the item, so numbering carries on
+    const inside = indent + m[0].length - m[1].length - m[3].length
+    let loose = false
+    while (i < lines.length) {
+      let next = i
+      while (next < lines.length && !lines[next].trim()) next++
+      if (next === i || next === lines.length || lines[next].search(/\S/) < inside) break
+      if (listItem(lines[next])) {
+        const [html, end] = list(lines, next)
+        nested += html
+        i = end
+      } else if (!startsBlock(lines, next)) {
+        const para = []
+        for (i = next; i < lines.length && lines[i].trim() && !startsBlock(lines, i); i++) para.push(lines[i].trim())
+        nested += `<p>${inline(para.join("\n"))}</p>`
+        loose = true
+      } else break
+    }
     // "[ ] " or "[x] " at the start makes a checkbox to tick, on screen or on paper
     const task = text[0].match(/^\[( |x|X)\] +(.*)$/)
     if (task) {
       text[0] = task[2]
       const box = `<input type="checkbox"${task[1] === " " ? "" : " checked"}>`
       items.push(`<li class="task"><label>${box} ${inline(text.join("\n"))}</label>${nested}</li>`)
-    } else items.push(`<li>${inline(text.join("\n"))}${nested}</li>`)
+    } else {
+      const lead = inline(text.join("\n"))
+      items.push(`<li>${loose ? `<p>${lead}</p>` : lead}${nested}</li>`)
+    }
     // A blank line between items keeps the list going
     if (!lines[i]?.trim() && listItem(lines[i + 1] ?? "")?.[1].length === indent) i++
   }
   const tag = ordered ? "ol" : "ul"
   // A numbered list whose every item opens with a bold lead is a run of steps: each lead is the step's name
-  const steps = ordered && items.length > 1 && items.every((li) => /^<li><strong>/.test(li))
+  const steps = ordered && items.length > 1 && items.every((li) => /^<li>(<p>)?<strong>/.test(li))
   return [`<${tag}${steps ? ' class="steps"' : ""}>${items.join("")}</${tag}>`, i]
 }
 
