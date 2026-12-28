@@ -13,6 +13,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- bright is open: its page, the terms, both privacy pages, How neon1 is built, the glossary, and the FAQ say so, and that its AI tools aren't turned on yet.
 - Pricing (1.19), Contact (1.23), Capability statement (3.5), Ways to engage (1.2), Where else to get help (2.5), State registration (1.6), AWS CLIP (1.10), Security disclosure (1.8), the BAA guide (1.7), and six service guides open with the Summary box, with dense passages turned into lists. Security disclosure puts reporting first.
 - How neon1 uses AI (2.9): Neo and AI credit as short lists. Service agreement: shorter list items and a plainer Summary, with the agreement's words and edition unchanged.
 - Shorter lines under the titles of the security baseline (1.1), General tech support (1.2), and three templates. Three posts gain subheadings.

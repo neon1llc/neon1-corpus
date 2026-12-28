@@ -2,6 +2,10 @@
 
 Every substantive change to the legal pages, newest first, so a lawyer can review it. The terms of use and privacy policy mirror `apps/web/src/legal/` in the 1NEON repo, and the service agreement mirrors `packages/domain/src/agreement.ts`, so a change here is made there too.
 
+## bright opens, publish with its first release: Privacy, Privacy in bright 1.2, and Terms
+
+- **policies/privacy.md, policies/privacy-bright.md, policies/terms.md.** No longer say bright is in development. They say its AI tools aren't turned on yet.
+
 ## Privacy in bright 1.1 and cookie notice 4.14, December 28, 2026: what bright holds, for how long
 
 - **policies/privacy-bright.md.** Names who runs bright and how to reach neon1; says nothing is collected from a child before a parent consents, how that consent is given, and that a child's details are erased after 30 days without it; adds team sessions and a table of how long each thing is kept and why.

@@ -8,9 +8,9 @@ short:
   - "1NEON keeps clients' work until they ask to delete it. Free accounts are deleted 30 days after the last change."
 type: policy
 status: adopted
-updated: 2026-12-27
+updated: 2026-12-28
 created: 2026-11-06
-edition: "7.30"
+edition: "7.31"
 consumers: [site, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/knowledge/policies/privacy/"
@@ -109,7 +109,7 @@ Closing the notice isn't agreement. neon1 doesn't change what it monitors for a 
 
 ## bright
 
-bright (neon1.tech/bright) is neon1's place to learn and be tutored. It's in development, not yet open. [Privacy in bright](https://neon1.tech/knowledge/policies/privacy-bright/) is part of this policy.
+bright (neon1.tech/bright) is neon1's place to learn and be tutored. [Privacy in bright](https://neon1.tech/knowledge/policies/privacy-bright/) is part of this policy.
 
 ## Talking to Neo
 

@@ -6,7 +6,7 @@ type: policy
 status: adopted
 updated: 2026-12-28
 created: 2026-12-26
-edition: "1.1"
+edition: "1.2"
 consumers: [knowledge, ai]
 published: "https://neon1.tech/knowledge/policies/privacy-bright/"
 pdf: true
@@ -17,7 +17,7 @@ related: [policy-privacy, policy-terms]
 
 This page is part of neon1's [Privacy and data policy](https://neon1.tech/knowledge/policies/privacy/).
 
-bright (neon1.tech/bright) is neon1's place to learn and be tutored. It's in development, not yet open. It uses your neon1 account, so everything in the [Privacy and data policy](https://neon1.tech/knowledge/policies/privacy/) about accounts, sign-in, providers, storage, and security applies.
+bright (neon1.tech/bright) is neon1's place to learn and be tutored. It uses your neon1 account, so everything in the [Privacy and data policy](https://neon1.tech/knowledge/policies/privacy/) about accounts, sign-in, providers, storage, and security applies.
 
 ## Who can use it
 
@@ -95,6 +95,8 @@ An adult can take these courses alone or lead one live for a team. Joining a liv
 | Backups of the records | To recover from a mistake | 35 days |
 
 ## AI in bright
+
+These tools aren't turned on yet. This is how they work once they are, and a parent's or teen's choice comes first.
 
 - A tutor can have AI draft a recap or message from their notes, with names, emails, and phone numbers removed first, using an Anthropic model on Amazon Bedrock in the United States.
 - Under 13: only if the parent chose it when consenting. Teens: only once a linked parent or guardian allows it in **Family**. The parent can stop it anytime; so can the teen in **Account**, and it stays off until they lift it, even past 18. A parent's choice ends if they leave.

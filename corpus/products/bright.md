@@ -3,25 +3,23 @@ id: product-bright
 title: bright
 summary: "neon1's place to learn and be tutored, for any age."
 short:
-  - "In development, not open yet."
+  - "Open at neon1.tech/bright."
   - "Courses are free; tutoring is arranged and priced before it starts."
   - "It uses the same neon1 account as 1NEON."
 type: page
 consumers: [site, chat, knowledge, ai]
 pdf: false
-stage: "in development, not open yet"
+stage: "open"
 origin: "neon1-bright docs/plan.md"
 status: adopted
 updated: 2026-12-28
 created: 2026-12-21
-edition: "1.9"
+edition: "1.10"
 ---
 
 # bright
 
-*In development, not open yet*
-
-**A place to learn and be tutored, for any age.** bright will live at neon1.tech/bright and uses the same neon1 account as [1NEON](1neon.md).
+**A place to learn and be tutored, for any age.** [bright](https://neon1.tech/bright/) uses the same neon1 account as [1NEON](1neon.md).
 
 | Area | What the learner gets |
 | --- | --- |
@@ -49,7 +47,7 @@ edition: "1.9"
 - **A supporter**, someone an adult learner chooses, sees only what the learner grants, subject by subject. Nothing is shared by default, and the learner can take a grant back.
 - **A teacher or onlooker** sees only the subjects a guardian or an adult learner picks.
 - **A guardian** of anyone under 18 sees sessions, assignments, messages, recaps, and skill levels until the learner turns 18. A guardian can download a teen's data, but a teen with their own account is the one who can delete it.
-- **An assistant** answers adults only, from public course content. Names, email addresses, and phone numbers are removed before a tutor's notes go to an AI model for a draft. For anyone under 18, those drafts stay off until a parent allows them, and a teen can stop them.
+- **An assistant**, not turned on yet, answers adults only, from public course content. Names, email addresses, and phone numbers are removed before a tutor's notes go to an AI model for a draft. For anyone under 18, those drafts stay off until a parent allows them, and a teen can stop them.
 
 ## If you stop studying
 
@@ -61,4 +59,4 @@ Each goal has a goal level, one of five: 0 At rest, 1 Nudge, 2 Rolling, 3 Accele
 
 ## Next step
 
-To ask about tutoring before bright opens, [book a first call](../engagement/contact.md).
+Open [bright](https://neon1.tech/bright/), or, to ask about tutoring, [book a first call](../engagement/contact.md).
