@@ -4,9 +4,9 @@ title: "1NEON guide: overview, names, and addresses"
 summary: "What 1NEON is, how its frame works, every kind of ID and name it shows, and the address of every page."
 type: guide
 status: adopted
-updated: 2026-12-22
+updated: 2026-11-24
 created: 2026-11-10
-edition: "1.21"
+edition: "1.10"
 consumers: [portal, ai]
 audience: "People signed in to 1NEON, and Neo inside it"
 pdf: false
@@ -16,12 +16,7 @@ origin: "neon1-1NEON apps/web/src (routes, Shell, Help, Palette) and packages/do
 
 # 1NEON guide: overview, names, and addresses
 
-1NEON is neon1's client portal at neon1.tech/1NEON, where each client organization runs its projects with neon1. A project moves through four phases, N E O N:
-
-- **Needs:** what's wanted, and the options.
-- **Execute:** the work.
-- **Observe:** results checked against the goals.
-- **Normalize:** handover, training, and care.
+1NEON is neon1's client portal at neon1.tech/1NEON, where each client organization runs its projects with neon1. Every project moves through four layers, N E O N: **Needs** (what's wanted, and the options), **Execute** (the work), **Observe** (results checked against the goals), and **Normalize** (handover, training, and care).
 
 ## Who's who
 
@@ -36,7 +31,7 @@ origin: "neon1-1NEON apps/web/src (routes, Shell, Help, Palette) and packages/do
 |---|---|
 | `N1-0001`, `N1-0002` | A **client ID**, numbered in the order clients joined |
 | `acme-dental` | An organization's **slug**, its handle in addresses (`/1NEON/o/acme-dental/...`) |
-| `FLOW-1`, `CLD-2`, `SUP-1`, `PRJ-3` | A **project key**: a prefix from the project's type (`PRJ` Blank, `APP` Custom software, `FLOW` Workflow automation, `CLD` Cloud, DevOps, and AI, `MOD` Modernization, `NET` Networks, connected devices, and IoT, `SEC` Security readiness and awareness, `SUP` General tech support, or `FIX` Quick fix) and a number counted per organization and prefix, so `FLOW-1` in two organizations are two projects. Projects from earlier types, and a quick fix grown into a project, keep their key (`MIG`, `AI`, `HOME`, `FIX`) |
+| `FLOW-1`, `MIG-2`, `HOME-1`, `PRJ-3` | A **project key**: a prefix from the project's template (`PRJ` Blank, `MIG` Cloud migration, `FLOW` Workflow automation, `NET` Networks, `AI` AI assistant, `SEC` Security readiness, `HOME` Personal or home tech) and a number counted per organization and prefix, so `MIG-1` in two organizations are two projects |
 | `0039`, `0039-r2` | A **proposal number** and one of its **revisions**. Each project has one proposal, and each change is issued as the next revision |
 | `0039-r2-B` | An **option ID**: the revision and the option's letter. A decision names the ID it approved |
 | `INV-0039-01` | An **invoice number**: the proposal's number (or the project key) and the invoice's place in the project. Card statements show `NEON1* INV003901` |
@@ -46,14 +41,13 @@ Items are shown by title. Their IDs only appear in links (`#item-…`).
 ## The frame around every signed-in page
 
 - **Menu** (top left, **Menu** at the bottom on phones) opens every page. Choosing **Mini** on the profile also keeps a slim column of icons.
-- **Organization chooser** at the top of the menu switches organizations. neon1 also sees **All clients**: **Projects** (every client's, read only), **Clients**, and **Settings**.
-- **Search** (the button, Ctrl K or ⌘K) finds pages, projects, work, people, and files, and starts common actions.
+- **Organization chooser** at the top of the menu switches organizations. neon1 also sees **All clients**, read only ("Open a client to make changes").
+- **Search** (the button, Ctrl K or ⌘K, or `/`) jumps to any page or project and starts common actions.
 - **?** (top right) opens help for the page in view, with **Tour this page** (a spotlight tour, where the page has one) and **Full tour**.
 - **The bell** glows when something new happened in the organization and lists what changed and who did it.
-- **Neo** sits at the bottom right, the same everywhere. It answers about neon1 from neon1's public pages and links to them. It can't see your organization's work or change anything.
-- **Neo's Project tab** is in the same window inside an organization that has it, and the one to ask while you work in 1NEON. It answers questions about that organization's projects, items, and pages, and how to do things in 1NEON from this guide and the FAQ. It leans on the project in view, and links to where it found each answer. It can't change anything. Neo and its Project tab are marked AI in the window, so the neon1 tab is the one a person answers. Each person can ask it 40 questions a day, paid from their AI credit.
+- **Neo** sits at the bottom right. It answers questions, links to pages, runs tours, and with the person's go-ahead does things for them.
 
-Themes: Sentinel (**Providence** light, the default, and **Desert of the real** dark) and Matrix (**Awake** light and **Plugged** dark). The menu switches each way.
+Themes: Sentinel (**Providence** light, the default, and **Desert of the real** dark) and Matrix (**Awake** light and **Plugged** dark). **Match my device** follows the device setting.
 
 ## Addresses
 
@@ -63,21 +57,19 @@ Signed-in pages live under `https://neon1.tech/1NEON/`. `{org}` is the organizat
 |---|---|
 | Sign-in | `/1NEON/` |
 | Home | `/1NEON/o/{org}/workspace` |
-| Projects (list, board, and timeline), New project | `/1NEON/o/{org}/projects`, `/1NEON/o/{org}/projects?view=board`, `/1NEON/o/{org}/projects/new` |
-| A project, its Overview and other views | `/1NEON/o/{org}/projects/{KEY}`, `/overview`, `/page`, `/updates`, `/work`, `/plan` |
-| A project's phase | `/1NEON/o/{org}/projects/{KEY}/needs`, `/execute`, `/observe`, or `/normalize` |
+| Board | `/1NEON/o/{org}/workflow` |
+| Projects (list and timeline), New project | `/1NEON/o/{org}/projects`, `/1NEON/o/{org}/projects/new` |
+| A project, Overview | `/1NEON/o/{org}/projects/{KEY}` |
+| A project's layer | `/1NEON/o/{org}/projects/{KEY}/needs`, `/execute`, `/observe`, or `/normalize` |
 | Options, files asked for, invoices, one item | `.../{KEY}/needs#options`, `.../needs#files`, `.../execute#billing`, `.../{layer}#item-{itemId}` |
 | Proposal, one invoice | `.../{KEY}/proposal`, `.../{KEY}/invoices/{invoiceId}` |
-| Status report, closeout record | `.../{KEY}/status-report`, `.../{KEY}/closeout` |
 | The service agreement, to sign | `/1NEON/o/{org}/agreement` |
-| Projects in one phase | `/1NEON/o/{org}/projects?layer=needs` (also `execute`, `observe`, `normalize`) |
-| People, Files, Settings | `/1NEON/o/{org}/people`, `/documents`, `/settings` |
-| Home's charts | `/1NEON/o/{org}/workspace#insights` |
+| One layer across all projects | `/1NEON/o/{org}/layer/needs` (also `execute`, `observe`, `normalize`) |
+| People, Files, Insights, Settings | `/1NEON/o/{org}/people`, `/documents`, `/insights`, `/settings` |
 | Your profile | `/1NEON/me` (two-step verification at `/1NEON/me#security`) |
-| Contact neon1 | `/1NEON/contact` |
-| All clients (neon1 only) | `/1NEON/all/workflow` (Projects), `/1NEON/all/clients`, `/1NEON/all/settings` |
+| All clients (neon1 only) | `/1NEON/all/workflow` |
 | FAQs, public | `/1NEON/faqs` |
-| Guided walkthrough, public | `/1NEON/live` (whole story: `?play=full`. Short ones: `?play=free`, `invite`, `passkey`, `authenticator`, `texts`, `calendar`, `trin`. One chapter: `?play=signin`, `profile`, `team`, `start`, `needs`, `listen`, `propose`, `decide`, `pay`, `build`, `change`, `observe`, `handover`, `final`, `care`, client: `&scenario=harborline`, `quillwork`, or `fenwick`) |
+| Guided walkthrough, public | `/1NEON/live` (whole story: `?play=full`. Short ones: `?play=free`, `invite`, `passkey`, `authenticator`, `texts`, `calendar`. One chapter: `?play=signin`, `profile`, `team`, `start`, `needs`, `listen`, `propose`, `decide`, `pay`, `build`, `change`, `observe`, `handover`, `final`, `care`, client: `&scenario=harborline`, `quillwork`, or `fenwick`) |
 | Sample project, public | `/1NEON/example` (`?scenario=harborline`, `quillwork`, or `fenwick`) |
 | Interactive demo, public | `/1NEON/demo/` |
 | Privacy, terms, cookies, service agreement | `/1NEON/privacy`, `/1NEON/terms`, `/1NEON/cookies`, `/1NEON/agreement` |
@@ -88,11 +80,12 @@ Older links that say `execution` or `next` still work.
 
 Tours point at named spots, which exist only on the page listed and only while on screen.
 
-- **Every page:** `nav-home`, `nav-projects`, `nav-files`, `nav-me`, `nav-contact` (menu entries, with the menu open or Mini on), `menu`, `search`, `help`.
+- **Every page:** `nav-home`, `nav-board`, `nav-projects`, `nav-layers`, `nav-files`, `nav-me` (menu entries, with the menu open or Mini on), `menu`, `search`, `help`.
 - **Organization pages:** `notifications` (the bell).
-- **Home:** `next-step-ask` (only when Next step shows), `needs-you`, `coming-up` (the calendar), `glance`, `weekly` (Finished per week), `get-to-know`, `get-started`, `activity`.
-- **Projects:** `new-project`, `nav-board` (the Board switch), `project-list`, and in the Board view `board-column`, `board-card`. **All clients:** `board-column`, `board-card`.
-- **One project:** `lenses`, `next-step`, `readiness` (Overview, until a decision), `layers` (the NEON path), and on Needs `proposal` (the proposal strip under Options).
-- **New project:** `wizard`.
+- **Home:** `next-step-ask` (only when Next step shows), `needs-you`, `coming-up` (the calendar), `glance`, `get-to-know`, `get-started`, `activity`.
+- **Board, All clients:** `board-column`, `board-card`.
+- **Projects:** `new-project`, `project-list`.
+- **One project:** `next-step`, `readiness` (Overview, until a decision), `stage`, `layers`, and on Needs `proposal` (the proposal strip under Options).
+- **New project:** `wizard`. **One layer across projects:** `layer-list`.
 - **People:** `invite`, `people-list`. **Files:** `upload`.
-- **Settings:** `stages`. **Profile:** `passkey`.
+- **Insights:** `kpis`, `weekly`, `by-layer`. **Settings:** `stages`. **Profile:** `passkey`.
