@@ -35,11 +35,11 @@ There are no accounts on neon1.tech. To protect users, keep its systems secure, 
 | **sources** | The site or campaign that brought you; your IP address, network, and connection fingerprint; approximate location (country, region, and city); and browser and device details such as language, time zone, screen, processor, and memory | 90 days |
 | **returns** | A random ID in your browser to recognize a return visit | Until 90 days after your last visit, or until you turn returns off |
 
-Each choice works on its own. With visits off and activity on, a recording can still show pages and clicks. With visits and activity both off, the page sends no optional monitoring details. You can manage the four choices under **cookies: manage** at the foot of a page or in [privacy settings](https://neon1.tech/#privacy-settings).
+Each choice works on its own. With visits off and activity on, a recording can still show pages and clicks. With visits and activity both off, the page sends no optional monitoring details. You can manage the four choices under **preferences** at the foot of a page or in [privacy settings](https://neon1.tech/#privacy-settings).
 
 In the EU, EEA, UK, Switzerland, and a country that cannot be identified, all four choices start off and stay off until you allow monitoring. In California, or a US state that can't be identified, visits and returns start on. Activity, sources, and finer detail (pointer rests, repeated clicks, field use, copy and paste, idle time) wait until you press **OK** or turn on activity or sources. Where monitoring starts off, the finer detail waits until you press **Allow** or turn on activity or sources, even if you allowed monitoring before this edition. Elsewhere, all four choices start on until you turn them off. Closing the notice does not count as agreement.
 
-neon1 doesn't change what it monitors when your browser sends a Global Privacy Control or Do Not Track signal; use **cookies: manage** instead.
+neon1 doesn't change what it monitors when your browser sends a Global Privacy Control or Do Not Track signal; use **preferences** instead.
 
 A recording stops once you type, paste, or choose a file, and doesn't start again in that tab. Monitoring leaves out typed, pasted, and autofilled words. Boxes you tick can appear. Fields are masked, editable areas are left out, and addresses lose anything after '?', except campaign tags.
 
@@ -195,7 +195,7 @@ Your organization's administrator controls who can access its workspace. If a re
 
 ## Cookies and browser storage
 
-The website's monitoring saves a few items in your browser, one of them a cookie for your choices, and you can turn it off (above). The portal uses only the cookies it needs to sign you in. The [cookie and browser storage notice](https://neon1.tech/1NEON/cookies) lists each cookie and saved item and how long it lasts.
+The website's monitoring saves a few items in your browser, including cookies for your choices and your look, and you can turn it off (above). The portal uses only the cookies it needs to sign you in. The [cookie and browser storage notice](https://neon1.tech/1NEON/cookies) lists each cookie and saved item and how long it lasts.
 
 ## Children
 

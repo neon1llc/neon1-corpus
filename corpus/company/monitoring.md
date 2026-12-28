@@ -26,13 +26,13 @@ neon1 monitors its public website to understand how people use its pages and to 
 | **Sources** | The site or campaign that brought you; your IP address, network, and connection fingerprint; approximate location (country, region, and city); and browser and device details such as language, time zone, screen, processor, and memory | 90 days |
 | **Returns** | A random ID in your browser to recognize a return visit | Until 90 days after your last visit, or until you turn returns off |
 
-The four choices work independently. With Visits off and Activity on, recordings can still show pages and clicks. When Visits and Activity are both off, no optional monitoring details are sent. You can change these choices from [privacy settings](https://neon1.tech/#privacy-settings) or **cookies: manage** at the foot of a page.
+The four choices work independently. With Visits off and Activity on, recordings can still show pages and clicks. When Visits and Activity are both off, no optional monitoring details are sent. You can change these choices from [privacy settings](https://neon1.tech/#privacy-settings) or **preferences** at the foot of a page.
 
 ## When monitoring starts
 
 In the EU, EEA, UK, Switzerland, and a country that cannot be identified, all four choices start off and stay off until you allow monitoring. In California, or a US state that can't be identified, visits and returns start on. Activity, sources, and finer detail (pointer rests, repeated clicks, field use, copy and paste, idle time) wait until you press **OK** or turn on activity or sources. Where monitoring starts off, the finer detail waits until you press **Allow** or turn on activity or sources, even if you allowed monitoring before this edition. Elsewhere, all four choices start on until you turn them off. Closing the notice does not count as agreement.
 
-neon1 doesn't change what it monitors when your browser sends a Global Privacy Control or Do Not Track signal; use **cookies: manage** instead.
+neon1 doesn't change what it monitors when your browser sends a Global Privacy Control or Do Not Track signal; use **preferences** instead.
 
 ## What recordings and events contain
 

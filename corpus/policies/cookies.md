@@ -4,9 +4,9 @@ title: Cookie and browser storage notice
 summary: "The only cookies and browser storage neon1.tech and 1NEON use, and why."
 type: policy
 status: adopted
-updated: 2026-12-27
+updated: 2026-12-28
 created: 2026-11-06
-edition: "2.1"
+edition: "2.2"
 consumers: [site, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/1NEON/cookies"
@@ -15,13 +15,13 @@ origin: neon1-1NEON apps/web/src/legal/cookie-notice.md
 
 # Cookies and browser storage
 
-*Last updated December 27, 2026.* This edition adds the items the website's monitoring saves in your browser.
+*Last updated December 28, 2026.* This edition adds the items the website's monitoring, preferences, and forms save in your browser.
 
-This notice is part of the [privacy and data policy](https://neon1.tech/1NEON/privacy) and lists every cookie and item neon1 saves in your browser. neon1.tech monitors its public pages for security and to see how they're used, as the [privacy policy](https://neon1.tech/1NEON/privacy) says, and you can turn that off with **cookies: manage** at the foot of a page. The 1NEON portal has no analytics, and neither uses advertising.
+This notice is part of the [privacy and data policy](https://neon1.tech/1NEON/privacy) and lists every cookie and item neon1 saves in your browser. neon1.tech monitors its public pages for security and to see how they're used, as the [privacy policy](https://neon1.tech/1NEON/privacy) says, and you can turn that off with **preferences** at the foot of a page. The 1NEON portal has no analytics, and neither uses advertising.
 
 ## neon1.tech
 
-The website's one cookie keeps your monitoring choices. Your browser keeps preferences on your device only. The shared theme and mode choices are listed with the portal storage below.
+The website's cookies keep your monitoring choices and your look. Other items stay on your device. The theme and mode items shared with the portal are listed with its storage below.
 
 | Saved item | What it's for | How long it lasts |
 |---|---|---|
@@ -34,6 +34,11 @@ The website's one cookie keeps your monitoring choices. Your browser keeps prefe
 | `neon1.visit.typed` (session storage) | That you typed, pasted, or autofilled during this visit | Until the tab closes |
 | `neon1.privacy.return-migrated.v1` (local storage) | That your earlier return-visit choice was carried forward | Until you clear it |
 | `neon1_privacy` (cookie) | The same choices, so your browser doesn't drop them after a week away | 400 days after your last visit, or until you clear it |
+| `n1_look` (cookie, on neon1.tech and its subdomains) | Your theme, light, dark or system, size, and motion, so neon1's pages follow one choice. It's read only by neon1's own pages | Up to 400 days, or until you clear it |
+| `neon1.prefs` (local storage) | The same choice, for browsers that don't send the cookie | Until you clear it |
+| `neon1.prefs.` and a product's name (local storage) | Your own choice for that one product, when you turn on **Use here only** | Until you turn it off, or clear it |
+| `neon1.fill.` and a document's id (local storage) | What you write in a Knowledge Center form or template, so it's there when you come back. It never leaves this browser | Until you press **Start over** on that page, or clear it |
+| `neon1.fill.view` (local storage) | That you chose one column for forms and templates on a phone | Until you switch back, or clear it |
 | `neon1.rain` (local storage) | The rain settings you pick: grid or free, the characters, and pause | Until you clear it |
 | `n1.entries` (session storage) | How far down you had scrolled on each page in this tab's history, so Back, Forward, and reload land where you were | Until the tab closes |
 | `neon1.theme.shared` (local storage) | That you picked a look in this browser, so neon1.tech and 1NEON both follow it | Until you clear it |
