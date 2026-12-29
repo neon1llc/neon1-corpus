@@ -4,9 +4,9 @@ title: Glossary
 summary: "The names and technical terms used across neon1's documents, each in a sentence or two."
 type: page
 status: adopted
-updated: 2026-12-28
+updated: 2026-12-29
 created: 2025-08-05
-edition: "1.18"
+edition: "1.19"
 consumers: [ai]
 pdf: true
 origin: "neon1's internal glossary, extended with the terms the standards use"
@@ -24,6 +24,7 @@ related: [company-names, standards-reliability-and-recovery, standards-security-
 | **1NEON** | neon1's client portal at neon1.tech/1NEON, where projects, decisions, files, and invoices live |
 | **bright** | neon1's place to learn and be tutored, at neon1.tech/bright. Always written lowercase, like neon1. See [the names](names.md) |
 | **Neo** | The automated assistant on neon1.tech, answering about neon1 from its public documents |
+| **neon1 account** | One sign-in for 1NEON and bright. A 1NEON account or a bright account is what that person has in each place |
 | **AI credit** | What an account's AI use is paid from: $0.75 free each month, then credit added at cost |
 
 ## Working together

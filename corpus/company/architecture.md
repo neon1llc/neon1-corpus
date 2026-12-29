@@ -13,12 +13,12 @@ origin: "neon1-aws-core, neon1-site, neon1-1NEON, neon1-bright, neon1-chat, neon
 status: adopted
 updated: 2026-12-29
 created: 2026-11-11
-edition: "1.22"
+edition: "1.23"
 repo_rows:
   - "tools | 3 | refmark | refmark | MIT | Flags changed sources your documents cite, for review."
   - "site | 1 | neon1-aws-core | neon1-aws-core | FSL-1.1 code, CC BY-ND 4.0 text | Terraform for neon1.tech on AWS."
   - "site | 2 | neon1-site | neon1-site | FSL-1.1 code, CC BY-ND 4.0 text | The neon1.tech website, its Knowledge Center, and its blog."
-  - "site | 3 | neon1-corpus | neon1-corpus | FSL-1.1 code, CC BY-ND 4.0 text | neon1's public writing, in Markdown, shared by the site, 1NEON, and Neo."
+  - "site | 3 | neon1-corpus | neon1-corpus | FSL-1.1 code, CC BY-ND 4.0 text | neon1's public writing, in Markdown, shared by the site, 1NEON, bright, and Neo."
   - "site | 4 | neon1-chat | neon1-chat | FSL-1.1 code, CC BY-ND 4.0 text | Neo, the site's assistant, answering from neon1's public pages."
 ---
 
