@@ -9,7 +9,7 @@ Every substantive change to the legal pages, newest first, so a lawyer can revie
 
 ## Cookie notice 4.20, December 29, 2026: the last page open in each section
 
-- **policies/cookies.md.** bright remembers the page you last had open in each section until the tab closes or you sign out. bright's scroll spots clear on sign-out too.
+- **policies/cookies.md.** bright and 1NEON remember the page you last had open in each section until the tab closes or you sign out. bright's scroll spots clear on sign-out too.
 - For a lawyer: none.
 
 ## Cookie notice 4.19, December 29, 2026: scroll spots in bright
