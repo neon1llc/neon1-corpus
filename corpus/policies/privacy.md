@@ -159,7 +159,7 @@ Every change is tried on a private copy (dev.neon1.tech) only neon1 can reach, a
 
 ## Your choices and rights
 
-View and update your profile anytime. You can ask neon1 to give you a copy of your information or your organization's, correct or delete it, or stop non-essential emails and texts. Your organization's administrator controls access to its workspace, and neon1 may involve them for project content. neon1 responds within 30 days. Laws such as the GDPR or state privacy laws may give you more rights, and you can complain to your data protection authority.
+View and update your profile anytime. In 1NEON, your profile downloads a copy of your own data and sends neon1 a request to delete your account. You can also ask neon1 to give you a copy of your information or your organization's, correct or delete it, or stop non-essential emails and texts. Your organization's administrator controls access to its workspace, and neon1 may involve them for project content. neon1 responds within 30 days. Laws such as the GDPR or state privacy laws may give you more rights, and you can complain to your data protection authority.
 
 Where EU or UK law applies, neon1 relies on your consent for website monitoring, on our contract for accounts and client work, on the law for tax records, and on legitimate interests (security, answering you, and offering its services) for the rest. You can withdraw consent or object at any time.
 
@@ -169,7 +169,7 @@ An organization administrator can get everything from Settings with **Download e
 
 **Website visits** carry no name, so tell neon1 how to find yours: the email you connected, the ID your browser saves as `neon1.visitor`, or when and roughly where you visited. neon1 will delete the visits, recordings, and what was made from them. Security logs and attack evidence stay for the periods above.
 
-- Your organization can ask neon1 to delete its data, or for a fresh start that clears its work and keeps what it names (people, settings, shared files). You can ask neon1 to delete your account.
+- Your organization can ask neon1 to delete its data, or for a fresh start that clears its work and keeps what it names (people, settings, shared files). You can ask neon1 to delete your account, from your 1NEON profile or by email.
 - Deletion happens within 30 days, archived and closed until then so a mistake can be undone.
 - neon1 removes it from active use, except records kept for the reasons and periods in this policy and [Privacy in 1NEON](https://neon1.tech/knowledge/policies/privacy-1neon/#how-long-1neon-data-is-kept). Backups (up to 35 days), earlier file copies, delivery records, and reserved mobile identifiers expire on schedule.
 - Signatures, issued invoices, payment records, and the project record behind them stay seven years; other information only for a stated purpose, a dispute, or a legal obligation.
@@ -178,7 +178,7 @@ An organization administrator can get everything from Settings with **Download e
 | After a deletion | Kept |
 |---|---|
 | What a delete or reset request clears | Archived, closed, and restorable, then deleted within 30 days |
-| A deleted account's sign-in details, security and audit records, queued notices, unsent requests | Removed with the account; delivery records, logs, and backups follow their own periods |
+| A deleted account's sign-in details, security and audit records, queued notices, unsent requests | Removed with the account; delivery records, logs, backups, and the second audit copy (IDs, no names) follow their own periods |
 | A protected identifier from a deleted account's confirmed mobile number | 30 days, to block immediate reuse; it can't send messages |
 | A record that a deletion happened (when, how much, who asked) | Indefinitely |
 

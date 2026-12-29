@@ -10,7 +10,7 @@ type: policy
 status: adopted
 updated: 2026-12-29
 created: 2026-12-26
-edition: "1.6"
+edition: "1.7"
 consumers: [knowledge, ai]
 published: "https://neon1.tech/knowledge/policies/privacy-1neon/"
 pdf: true
@@ -109,11 +109,13 @@ Clients' projects and files are never deleted on a schedule.
 | Database backups | 35 days |
 | Signatures, issued invoices, payments, and the project record behind them (decisions, updates, proposals, constraints, time, agreements) | Write-protected seven years (neon1's business practice, subject to obligations and legal holds); only an administrator with special permission can shorten it |
 | Audit records of sign-ins and changes, including the names of files added, moved, opened, or deleted | Up to 3 years; sooner if the account or organization is deleted |
+| A second copy of audit records and of account activity, sign-ins included: IDs, action, time, and a fingerprint of the entry, never names | Locked for 90 days and kept one year, even after a deletion |
 | Opens of an invoice, file, agreement, or sensitive-data project, and anything neon1 opens in your organization | Up to 3 years; what neon1 opens in a free account, 90 days |
 | Other opens of projects and items | 90 days |
 | Your browser list | 180 days after last use |
 | Sign-in and sign-out activity, failed tries, and refused requests | 90 days |
 | "This wasn't me" links | 7 days |
+| A request to delete your account, and that you made it | Up to 3 years; sooner if the account is deleted. The email is kept as correspondence |
 | Unfinished authenticator setup | 10 minutes |
 | Email replies to notices | 7 days; the reply stays in the conversation |
 | Email and text delivery records | 30 days |

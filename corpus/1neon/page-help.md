@@ -6,7 +6,7 @@ type: guide
 status: adopted
 updated: 2026-12-29
 created: 2026-11-10
-edition: "1.22"
+edition: "1.23"
 consumers: [portal]
 audience: "People signed in to 1NEON"
 pdf: false
@@ -281,7 +281,8 @@ Your details, preferences, notifications, security, and sign out.
 - **AI credit** shows what's left and your history, and takes more by bank or card.
 - Choose what reaches you by email or text under Notifications.
 - Add a passkey or authenticator app under Two-step verification, or text codes where they're on. Admin actions need one.
-- Under Help, replay the tour or bring back Get to know 1NEON. Sign out is below.
+- Under Help, replay the tour or bring back Get to know 1NEON.
+- Under Account, download your own data, ask neon1 to delete your account, or sign out.
 - Report a bug and Feedback, here, in Settings, and in the menu, open their forms in a new tab.
 
 ### Tour
