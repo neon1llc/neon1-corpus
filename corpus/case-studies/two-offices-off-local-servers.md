@@ -39,11 +39,11 @@ origin: "neon1-site src/app/public/index.html#case-migration"
 
 # Two-site server migration
 
-## The problem
+## Needs
 
 An automotive business ran its application, database, and files on two local servers shared by both offices, and both had to keep working through the move. Their technical lead knew the servers best.
 
-## The work
+## Execute
 
 He led the inventory and dependency discovery. neon1 owned the AWS design, sizing, and migration plan.
 
@@ -52,10 +52,10 @@ He led the inventory and dependency discovery. neon1 owned the AWS design, sizin
 - Sizing came from measured use, not the old hardware.
 - Data was moved ahead of the cutover, with a way back until both offices signed off.
 
-## The results
+## Observe
 
 Both offices moved to AWS without an application rewrite.
 
-## After handover
+## Normalize
 
 The technical lead runs it, with the architecture and operating steps written down.

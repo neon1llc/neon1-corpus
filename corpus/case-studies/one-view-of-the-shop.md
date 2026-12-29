@@ -36,13 +36,13 @@ highlights:
 
 # Operations integration and monitoring
 
-## The problem
+## Needs
 
 A small business ran its point-of-sale and order tracking as two separate systems. To see whether the business was on track, the owner had to be there, or open each system in turn.
 
-The ask: see what's happening, from the floor or from home, without one more screen for staff to look after.
+The owner wanted to see what's happening, from the floor or from home, without one more screen for staff to look after.
 
-## The work
+## Execute
 
 neon1 kept each system as the record for what it does best and added only what joins them.
 
@@ -50,10 +50,10 @@ neon1 kept each system as the record for what it does best and added only what j
 - Wall tablets show the business's state, and the owner sees the same view remotely after signing in.
 - If one system stops answering, the others keep working and the view says what's out of date.
 
-## The results
+## Observe
 
 The owner can see and act on problems without being on site.
 
-## After handover
+## Normalize
 
 neon1 manages the setup remotely, and the owner and staff use it day to day. Computer vision is in progress.

@@ -28,11 +28,11 @@ short_after: "neon1 runs it."
 
 neon1 is the client in this study. It is work neon1 did for itself.
 
-## The problem
+## Needs
 
 neon1 needed a public website, answers for visitors, a place for client work, and one view of its own operations. The same facts appear in many of those places, and they have to agree. Changes have to be tried before anyone depends on them.
 
-## The work
+## Execute
 
 - **One source for public words.** The website, the Knowledge Center, its PDFs, and Neo read [the same files](../company/architecture.md#one-source-for-every-word).
 - **A portal for client work.** [1NEON](../company/architecture.md#inside-1neon) holds projects, approvals, and invoices.
@@ -45,10 +45,10 @@ neon1 needed a public website, answers for visitors, a place for client work, an
 ![Work boards in neon1's private portal, with made-up data](../../images/admin-boards.png "Boards. Made-up data.")
 ![Money in neon1's private portal, with made-up data](../../images/admin-money.png "Money. Made-up data.")
 
-## The results
+## Observe
 
 The website, the [Knowledge Center](https://neon1.tech/knowledge/), [1NEON](https://neon1.tech/1NEON/), and [Neo](../company/architecture.md#asking-neo) are live. A public fact is changed in one file. Releases carry version numbers and changelogs you can read in public, such as the [website's](https://github.com/neon1llc/neon1-site/blob/main/CHANGELOG.md).
 
-## After handover
+## Normalize
 
 There is no handover: neon1 keeps running it. See [how neon1 is built](../company/architecture.md), the [privacy and data policy](../policies/privacy.md), and the public code on [GitHub](https://github.com/neon1llc).

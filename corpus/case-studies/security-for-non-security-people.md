@@ -31,20 +31,20 @@ origin: "neon1-site src/app/public/index.html#case-security"
 
 # Security awareness sessions
 
-## The problem
+## Needs
 
 People knew their accounts, homes, and businesses were exposed, but the advice they'd seen was too technical or too vague to use.
 
-## The work
+## Execute
 
 neon1 leads practical online safety sessions for people with different levels of technical experience.
 
 The sessions cover account security, fraud, home and business networks, privacy, and connected devices. The focus is on steps participants can understand and apply themselves.
 
-## The results
+## Observe
 
 Practical online safety steps, for any level of experience.
 
-## After handover
+## Normalize
 
 Controls and audit preparation are [security readiness](../guides/use-case-security-readiness.md) work. [Contact neon1](../engagement/contact.md) about a session for your group.

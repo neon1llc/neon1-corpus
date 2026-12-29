@@ -38,11 +38,11 @@ origin: "neon1-site src/app/public/index.html#case-dermatology"
 
 # Patient intake portal
 
-## The problem
+## Needs
 
 A dermatology practice with two locations ran intake through one shared inbox. Staff downloaded, tracked, and re-uploaded each document, and anything missing started another round of emails.
 
-## The work
+## Execute
 
 neon1 mapped the process with staff, then built a Terraform-managed serverless portal on AWS. neon1 led the engineering, subcontracted to the firm that held the contract.
 
@@ -50,7 +50,7 @@ neon1 mapped the process with staff, then built a Terraform-managed serverless p
 - Staff see one queue of what's complete and what's missing.
 - The practice's health record system stays the clinical record, and the portal doesn't depend on its vendor's interface.
 
-## The results
+## Observe
 
 | Measure | Before | After |
 |---|---|---|
@@ -60,6 +60,6 @@ neon1 mapped the process with staff, then built a Terraform-managed serverless p
 
 Four weeks before and after, with the same definitions. Some earlier figures come from the old records and a short staff survey.
 
-## After handover
+## Normalize
 
 The partner maintains the portal. Next is a direct interface to the record system.

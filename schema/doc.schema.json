@@ -286,10 +286,10 @@
         "short_after"
       ],
       "sections": [
-        "The problem",
-        "The work",
-        "The results",
-        "After handover"
+        "Needs",
+        "Execute",
+        "Observe",
+        "Normalize"
       ]
     },
     "policy": {

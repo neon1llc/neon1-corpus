@@ -29,11 +29,11 @@ short_after: "The owners run each one."
 
 # Free work for neighbors, schools, and small businesses
 
-## The problem
+## Needs
 
 Before neon1 LLC was formed, its founder helped people whose technology was failing them: a landline alert that no longer worked, records on paper, a lab where machines had died, a register that couldn't keep up.
 
-## The work
+## Execute
 
 | When | Who | What was done |
 |---|---|---|
@@ -55,11 +55,11 @@ Before neon1 LLC was formed, its founder helped people whose technology was fail
 | July 2025 | An independent contractor | Cut weekly bookkeeping reconciliation from hours to minutes |
 | July 2025 | Small businesses | Built self-service client portals |
 
-## The results
+## Observe
 
 Each setup runs on its own, and the people who use it know how it works.
 
-## After handover
+## Normalize
 
 The owners run each setup themselves.
 

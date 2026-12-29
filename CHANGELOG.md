@@ -19,6 +19,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 - 1NEON help lists the Custom software (`APP`) and Modernization (`MOD`) project templates, and says what a suspended account can do and how to ask for it back.
 
 ### Changed
+- Case studies are told in the four phases of every neon1 project: Needs, Execute, Observe, and Normalize.
 
 - 1NEON page help (1.22) and 1NEON help (2.65): text codes are offered only where they're turned on.
 - How neon1 uses AI (2.12): Neo's Project tab in 1NEON and AI credit apply once they're turned on.
