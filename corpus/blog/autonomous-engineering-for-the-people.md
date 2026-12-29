@@ -52,6 +52,18 @@ The [website alone](https://github.com/neon1llc/neon1-site/blob/main/CHANGELOG.m
 
 neon1 calls it autonomous engineering. The work runs by itself between decisions, and the ones that matter stay with a person.
 
+## Being good at AI is one skill
+
+Running AI well is a real skill, and a narrow one. It doesn't show that someone thinks critically, understands how societies work, or has basic morality.
+
+It can even hide the gap. When [Aalto University researchers](https://www.aalto.fi/en/news/ai-use-makes-us-overestimate-our-cognitive-performance) gave people logic problems and ChatGPT, they overrated how well they did. The more they knew about AI, the less accurately they judged their own work.
+
+It can't be overstated how much of humanity's future, survival included, is being left to people whose proven talents are wild promises and raising money. Those talents are no training for decisions that reach every job, classroom, hospital, and home.
+
+That work needs people who understand people: teachers, nurses, historians, social workers, parents, and anyone willing to say no. Most of them have never been asked. AI is within their reach now too, and what they'd build with it is worth more than another promise.
+
+Judge anyone who builds with AI, neon1 included, by what they make, who it helps, and what they refuse to make.
+
 ## The direction it works from
 
 neon1 directs its AI with standing briefs. Here they are, edited and grouped for print.
@@ -127,4 +139,5 @@ If you've been waiting for permission or a budget, start with what you have. Pic
 - [Push It Somewhere Else Patrick](https://knowyourmeme.com/memes/push-it-somewhere-else-patrick), Know Your Meme: the line and its episode, "Sandy, SpongeBob, and the Worm."
 - [How we rebuilt Next.js with AI in one week](https://blog.cloudflare.com/vinext), Cloudflare: one engineer directing AI, what it covered, and how.
 - [Copyright and artificial intelligence, part 2: copyrightability](https://www.copyright.gov/newsnet/2025/1060.html), US Copyright Office: how much a person must contribute for copyright to apply.
+- [AI use makes us overestimate our cognitive performance](https://www.aalto.fi/en/news/ai-use-makes-us-overestimate-our-cognitive-performance), Aalto University: how people judged their own answers with and without ChatGPT.
 - [Website changelog](https://github.com/neon1llc/neon1-site/blob/main/CHANGELOG.md), neon1: every release, with its date.

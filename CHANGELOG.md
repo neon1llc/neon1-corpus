@@ -7,6 +7,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 ### Changed
 
 - Autonomous engineering for the people (1.1): the briefs neon1 directs AI with, in full, one each for creation, engineering, deployment, and calibration.
+- Autonomous engineering for the people (1.1): why skill with AI is no measure of judgment or morality.
 
 ## v0.59.0 - 2026-12-29
 
