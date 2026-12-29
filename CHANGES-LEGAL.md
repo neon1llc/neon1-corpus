@@ -9,7 +9,7 @@ Every substantive change to the legal pages, newest first, so a lawyer can revie
 
 ## Privacy in 1NEON 1.8, December 29, 2026: which opens and sign-outs are recorded
 
-- **policies/privacy-1neon.md 1.8.** Names what is recorded when it's opened (projects, items, files, invoices, and agreements), for neon1 and for everyone else, instead of "anything neon1 opens". Sign-outs recorded on an account are the devices signed out from the profile, not an ordinary sign-out. What 1NEON records hasn't changed.
+- **policies/privacy-1neon.md 1.8.** Names what is recorded when it's opened (projects, items, files, invoices, and agreements), for neon1 and for everyone else, instead of "anything neon1 opens". Files, invoices, and agreements neon1 opens in a free account are kept up to three years like any other; the 90 days is for projects and items. Sign-outs recorded on an account are the devices signed out from the profile, not an ordinary sign-out. What 1NEON records hasn't changed.
 - For a lawyer: none.
 
 ## How neon1 uses AI 2.13, December 29, 2026: AI in every piece of the work
