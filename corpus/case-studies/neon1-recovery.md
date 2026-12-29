@@ -32,7 +32,7 @@ A project in [how neon1 runs itself](neon1-runs-itself.md). neon1 is the client.
 
 For the records and files in [neon1's client portal](neon1-client-portal.md):
 
-| Need | neon1's target |
+| Need | Target |
 |---|---|
 | Recovery point (RPO), the most recent work at risk | About 5 minutes with point-in-time recovery, 1 day from the daily backup |
 | Recovery time (RTO) for damaged data | 4 hours |
