@@ -6,6 +6,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- Visit monitoring with a choice (1.1): says monitoring starts on, except where the law calls for asking first.
 - Privacy Policy (7.34): the contact form saves a message until it is emailed, so a mail outage delays it instead of losing it.
 
 ## v0.58.0 - 2026-12-29
