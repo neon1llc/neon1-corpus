@@ -12,6 +12,11 @@ Every substantive change to the legal pages, newest first, so a lawyer can revie
 - **policies/privacy.md 7.34.** The form saves an encrypted copy before emailing it and removes the copy once the email is handed over. A copy that can't be sent waits until it can. Database backups can hold any contact message for up to 35 days, even after the copy is removed. Built on a branch, not yet live.
 - For a lawyer: none.
 
+## Privacy in bright 1.4, December 29, 2026: the notebook, projects, boards, and portfolio
+
+- **policies/privacy-bright.md.** Names what the notebook holds (notes, words kept from lessons, pages, boards, projects, and portfolio lines), says all of it starts private and can be taken back, and says deleting a note, page, or board removes every earlier version at once, with backups dropping it within 35 days. Ships with the bright release that adds the notebook, not before.
+- For a lawyer: none.
+
 ## How neon1 uses AI 2.12, December 29, 2026: tools that are still off
 
 - **policies/ai-use.md.** Neo's Project tab in 1NEON and AI credit are described as starting when turned on. Neither is on yet.
