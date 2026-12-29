@@ -11,7 +11,7 @@ topic: whats-and-whys
 status: adopted
 updated: 2026-12-29
 created: 2026-12-29
-edition: "1.0"
+edition: "1.1"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Anyone building with AI, hiring someone who does, or doubting the whole thing"
@@ -52,15 +52,71 @@ The [website alone](https://github.com/neon1llc/neon1-site/blob/main/CHANGELOG.m
 
 neon1 calls it autonomous engineering. The work runs by itself between decisions, and the ones that matter stay with a person.
 
-Here is some of the direction neon1 gives its AI, shortened and tidied:
+## Being good at AI is one skill
 
-> **To keep building:** "Unblock yourself every time. Take the most recommended route. Complete, review, revise, and enhance. Stop when the remaining work is less defined than you are comfortable with."
->
-> **To release, one release at a time:** "Don't quit or pause on blockers. Work them, or work around them, until you push through. Ensure consistency is strong."
->
-> **To create:** "Test everything from the smallest thing, like a hover, to entire workflows. Use the simplest code that earns its quality. Build interest, curiosity, and confidence. I'm sure there's stuff I missed."
+Running AI well is a real skill, and a narrow one. It doesn't show that someone thinks critically, understands how societies work, or has basic morality.
 
-The last line matters most. It leaves room for the work to surprise the person who asked for it.
+It can even hide the gap. When [Aalto University researchers](https://www.aalto.fi/en/news/ai-use-makes-us-overestimate-our-cognitive-performance) gave people logic problems and ChatGPT, they overrated how well they did. The more they knew about AI, the less accurately they judged their own work.
+
+It can't be overstated how much of humanity's future, survival included, is being left to people whose proven talents are wild promises and raising money. Those talents are no training for decisions that reach every job, classroom, hospital, and home.
+
+That work needs people who understand people: teachers, nurses, historians, social workers, parents, and anyone willing to say no. Most of them have never been asked. AI is within their reach now too, and what they'd build with it is worth more than another promise.
+
+Judge anyone who builds with AI, neon1 included, by what they make, who it helps, and what they refuse to make.
+
+## The direction it works from
+
+neon1 directs its AI with standing briefs. Here they are, edited and grouped for print.
+
+Each brief answers one question, and each runs as a cycle: create, engineer, deploy, calibrate, and again. What the last one learns decides what the next one tries.
+
+Three lines apply to all of them:
+
+- **Resolve what blocks you.** Find the cause and clear it, or reach the same result by another route.
+- **Commit to a recommendation.** Weigh the options, choose the one you would defend, and act on it.
+- **Stop for the right reason.** Capacity used is not one. Stop when what remains is too loosely defined to do well. Where a sound design can be reasoned out, build a first version that can be improved.
+
+### Autonomous Creation
+
+Find what is worth making, and begin it. A request made more than once points to a need that hasn't been met.
+
+- **Follow your curiosity.** Take on the work already queued, then add what your judgment says the product needs and nobody has asked for.
+- **Learn from the best.** Research what exists, compare it closely, and decide what to reproduce, what to revise, and what to enhance.
+- **Try something new.** Look for the idea that belongs only here, and make a small version to see if it holds.
+- **Give people a reason to explore.** Use motion, imagery, structure, and original ideas to build curiosity, and reliability to build confidence.
+- **Deepen what exists.** Extend the substance of content and features. Put data to further use through visualization, analysis, transformation, and pipelines.
+
+### Autonomous Engineering
+
+Build it to the standard you would hold it to under review.
+
+- **Work in full cycles.** Complete each task, then review, revise, and enhance it before calling it done.
+- **Refine the interface.** Fix defects. Align and unify every element in relation to its neighbors, to the pixel, from one shared design.
+- **Strengthen the foundations.** Review the code, writing, architecture, business structure, brand, and design systems. Remove duplication, apply best practice, and keep names and comments true to their context. Write the least code that delivers sound logic. Complexity has to be earned.
+- **Secure it by standard.** Map security controls to recognized frameworks, such as those from NIST and MITRE.
+- **Test it as people use it.** Put every action through chaos testing, from a single hover to an entire workflow, alongside unit, integration, and real use-case tests.
+
+### Autonomous Deployment
+
+Bring finished work to people. Given for one release at a time.
+
+- **Release when the whole is ready.** Deploy every component together, once the queued work is complete, robust, and reliable, and the decisions behind it are settled.
+- **Leave nothing behind.** Every subcomponent, dependency, and related part belongs to the release.
+- **See it through.** A blocker is part of the work. Resolve it, or find a sound way around it that skips no check, until the release is live.
+- **Keep it consistent.** What ships agrees with everything around it.
+- **Extend the reach.** Develop the marketing, outreach, and sharing that bring the work to more people.
+
+### Autonomous Calibration
+
+Improve the way the work is done, from evidence.
+
+- **Match the effort to the task.** Give each one the model and the depth of reasoning it warrants.
+- **Keep the record current.** The project board and the time log show the true state of the work.
+- **Compare with what you expected.** Set each estimate beside its result, and find the reason for the gap.
+- **Learn from what repeats.** A correction made twice becomes a rule. A rule missed twice becomes a check.
+- **Keep the house in order.** Give each rule one home, and retire what is finished.
+
+Hold to these with discipline, and to what they imply. Treat them as the starting point. Find what they leave out, and act on that too.
 
 ## What a client pays for
 
@@ -83,4 +139,5 @@ If you've been waiting for permission or a budget, start with what you have. Pic
 - [Push It Somewhere Else Patrick](https://knowyourmeme.com/memes/push-it-somewhere-else-patrick), Know Your Meme: the line and its episode, "Sandy, SpongeBob, and the Worm."
 - [How we rebuilt Next.js with AI in one week](https://blog.cloudflare.com/vinext), Cloudflare: one engineer directing AI, what it covered, and how.
 - [Copyright and artificial intelligence, part 2: copyrightability](https://www.copyright.gov/newsnet/2025/1060.html), US Copyright Office: how much a person must contribute for copyright to apply.
+- [AI use makes us overestimate our cognitive performance](https://www.aalto.fi/en/news/ai-use-makes-us-overestimate-our-cognitive-performance), Aalto University: how people judged their own answers with and without ChatGPT.
 - [Website changelog](https://github.com/neon1llc/neon1-site/blob/main/CHANGELOG.md), neon1: every release, with its date.
