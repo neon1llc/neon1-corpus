@@ -54,7 +54,7 @@ neon1 works remotely across the US, and on site by arrangement. Outside the US, 
 ```mermaid
 %% alt: Timeline of a free account. The clock starts at your last change. Reminders come on days 7 and 14, a final notice on day 21, and the account is deleted on day 30. Keep it 30 more days, pressed once, adds 30 days to the deletion date shown.
 flowchart TD
-  s["Your last<br/>change"]:::keep --> r["Days 7 and 14<br/>reminders"]:::step --> f["Day 21<br/>final notice"]:::warn --> d["Day 30<br/>deleted"]:::gone
+  s["Your now last<br/>change"]:::keep --> r["Days 7 and 14<br/>reminders"]:::step --> f["Day 21<br/>final notice"]:::warn --> d["Day 30<br/>deleted"]:::gone
   f -.->|"Keep it 30 more days"| k["Deletion date<br/>moves 30 days"]:::keep
 
   classDef step fill:#e8f5ea,stroke:#246f38,color:#123d1b
