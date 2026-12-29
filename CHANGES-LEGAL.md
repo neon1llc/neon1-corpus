@@ -2,6 +2,11 @@
 
 Every substantive change to the legal pages, newest first, so a lawyer can review it. The terms of use and privacy policy mirror `apps/web/src/legal/` in the 1NEON repo, and the service agreement mirrors `packages/domain/src/agreement.ts`, so a change here is made there too.
 
+## Privacy in bright 1.4, December 29, 2026: the notebook, projects, boards, and portfolio
+
+- **policies/privacy-bright.md.** Names what the notebook holds (notes, words kept from lessons, pages, boards, projects, and portfolio lines), says all of it starts private and can be taken back, and says deleting a note, page, or board removes every earlier version at once, with backups dropping it within 35 days. Ships with the bright release that adds the notebook, not before.
+- For a lawyer: none.
+
 ## How neon1 uses AI 2.12, December 29, 2026: tools that are still off
 
 - **policies/ai-use.md.** Neo's Project tab in 1NEON and AI credit are described as starting when turned on. Neither is on yet.

@@ -4,9 +4,9 @@ title: Privacy in bright
 summary: "What bright holds about learners, who sees it, how long it stays, and the choices parents, teens, and adults have."
 type: policy
 status: adopted
-updated: 2026-12-28
+updated: 2026-12-29
 created: 2026-12-26
-edition: "1.3"
+edition: "1.4"
 consumers: [knowledge, ai]
 published: "https://neon1.tech/knowledge/policies/privacy-bright/"
 pdf: true
@@ -43,7 +43,7 @@ bright (neon1.tech/bright) is neon1's place to learn and be tutored. It uses you
 
 neon1 LLC runs bright and is the only company that collects information in it: 418 Broadway, Ste R, Albany, NY 12207, (424) 326-3661, [privacy@neon1.tech](mailto:privacy@neon1.tech).
 
-- For each learner: name, birth month and year (for age group; a birthday counts once its month is over), signed-in devices, lesson progress, self-checks, practice answers, skill levels, notebook and pages, files, messages, sessions, assignments, and recaps. It's used to teach the learner and keep the account safe.
+- For each learner: name, birth month and year (for age group; a birthday counts once its month is over), signed-in devices, lesson progress, self-checks, practice answers, skill levels, notebook (notes, words kept from lessons, pages, boards, projects, and portfolio lines), files, messages, sessions, assignments, and recaps. It's used to teach the learner and keep the account safe.
 - Under 13: nothing is collected from the child until a parent consents. The parent signs in with a code sent to their email, reads what bright keeps, agrees to each use separately, and gets an email confirming it with a way to withdraw. Each consent is recorded.
 - A parent can see, download, and delete their child's information, and stop any more being collected, at any time. The tutor's own planning notes stay with the tutor. A child never has to give more than an activity needs.
 - If no parent consents, the child's name and birth month are erased 30 days after they were added, with an email 7 days before. The same happens if the parent who consented leaves and no other parent consents.
@@ -54,7 +54,7 @@ neon1 LLC runs bright and is the only company that collects information in it: 4
 
 | Who | Sees |
 |---|---|
-| **You** | Your notebook and pages are private; only what you share is shared. Under 18, what you show your tutor, your parent sees too |
+| **You** | Everything in your notebook starts private; only what you show is shared, and you can take it back. Under 18, what you show your tutor, your parent sees too |
 | **Guardians** (learner under 18) | Sessions, assignments, messages, recaps, skill levels, what the learner shares with the tutor, and an optional weekly email. They can't change a teen's work or read what the teen keeps private. Access ends at 18 |
 | **Tutor** (neon1) | Sessions, assignments, messages, and levels of those taught; for a teen, also their own practice (progress, self-checks, levels, history), which a teen can't hide. Never notes or a page a teen keeps private, or an adult's solo study. To run bright, also the name, age group, and linked parents of everyone who has a learning profile |
 | **A tutor's colleague** (learner 13 to 17) | Nothing until the guardian approves; then only given subjects, no messages or notes, and pages only if the tutor opens them. Never a child under 13 |
@@ -76,6 +76,7 @@ An adult can take these courses alone or lead one live for a team. Joining a liv
 - Asking to erase starts 14 days in which you can change your mind. For a child under 13, keeping the data also takes a parent's consent. Downloads are immediate.
 - Once erasure starts, it can't be stopped. It removes records, the learner's name and birth month in bright, files, device sign-ins, and invitations. The consent record, a note of the erasure, and the security log (sign-ins and changes, no lessons, messages, or notes) stay for three years.
 - A teen with their own account downloads and deletes their data; their guardian can download what they can see, can't delete, and is emailed if the teen asks to. For a child or teen on a parent's code, the parent does both. Parents can also write to [privacy@neon1.tech](mailto:privacy@neon1.tech).
+- Deleting a note, page, or board removes it and every earlier version at once. Backups drop it within 35 days. A project's words go when the learner starts it over.
 
 ## Inactive learners
 
