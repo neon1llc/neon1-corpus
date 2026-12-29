@@ -6,6 +6,8 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- Privacy Policy (7.36) and Privacy in 1NEON (1.6): downloading your own data, asking for deletion from your profile, and the locked audit copy. Release them with the 1NEON version that adds these.
+- 1NEON help (2.67) and the portal's guides: idle sign-out, the files a client account takes, and your own data.
 - 1NEON help (2.66) and Why neon1 exists (1.16): the guided walkthrough takes about four minutes, as measured.
 - Privacy in 1NEON (1.4): failed sign-ins and refused requests are recorded, and how long they are kept.
 - Visit monitoring with a choice (1.1): says monitoring starts on, except where the law calls for asking first.

@@ -2,6 +2,12 @@
 
 Every substantive change to the legal pages, newest first, so a lawyer can review it. The terms of use and privacy policy mirror `apps/web/src/legal/` in the 1NEON repo, and the service agreement mirrors `packages/domain/src/agreement.ts`, so a change here is made there too.
 
+## Privacy 7.36 and Privacy in 1NEON 1.6, December 29, 2026: your own data, and the locked audit copy
+
+- **policies/privacy.md 7.36.** People can download their own 1NEON data and ask for their account's deletion from their profile. Asking by email still works.
+- **policies/privacy-1neon.md 1.6.** Audit and account security records have a second copy that can't be changed: IDs, action, time, and a fingerprint, no names, kept one year even after a deletion. The authenticator secret is encrypted with a key of its own. Built on a branch, not yet live.
+- For a lawyer: none.
+
 ## Privacy 7.35 and Privacy in 1NEON 1.5, December 29, 2026: how long three records stay
 
 - **policies/privacy-1neon.md 1.5.** A deleted file's name leaves storage with its last copy after 90 days, and stays in activity records for up to three years. AI credit records end after seven years, and unused credit a person bought stays on their balance. Built on a branch, not yet live.
