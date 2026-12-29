@@ -11,9 +11,9 @@ consumers: [site, chat, knowledge, ai]
 pdf: true
 origin: "neon1-site src/app/public/index.html#services"
 status: adopted
-updated: 2026-12-28
+updated: 2026-12-29
 created: 2025-09-07
-edition: "2.20"
+edition: "2.21"
 ---
 
 # Services
@@ -33,6 +33,8 @@ neon1 is an independent engineering and technology consulting practice. It asses
 | **General tech support** | Computers, phones, accounts, email, Wi-Fi, printers, backups, and smart-home devices, set up, fixed, and explained | Something stopped working, a new device or account to set up, a family member who needs help, or a question nobody nearby can answer |
 
 Pages: [custom software](../guides/use-case-custom-software.md), [workflow automation](../guides/use-case-workflows.md), [cloud, DevOps, and AI](../guides/use-case-cloud.md), [modernization](../guides/use-case-modernization.md), [networks, connected devices, and IoT](../guides/use-case-networks.md), [security readiness](../guides/use-case-security-readiness.md), [security awareness](../guides/use-case-security-readiness.md#security-awareness), and [general tech support](../guides/use-case-tech-support.md).
+
+neon1 also tutors, one-on-one or in a small group, with [bright](../products/bright.md).
 
 ## Ways to engage
 

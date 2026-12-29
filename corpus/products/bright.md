@@ -14,7 +14,7 @@ origin: "neon1-bright docs/plan.md"
 status: adopted
 updated: 2026-12-29
 created: 2026-12-21
-edition: "1.14"
+edition: "1.15"
 ---
 
 # bright
@@ -45,4 +45,4 @@ Monday to Thursday 6pm to 9pm, Friday 6pm to 8pm, and weekends 8am to 8pm, Easte
 
 ## Next step
 
-Open [bright](https://neon1.tech/bright/) or read the [FAQs](../faq/bright-help.md). To ask about tutoring, [book a first call](../engagement/contact.md).
+Watch a [three-minute walkthrough](https://neon1.tech/bright/live) of a made-up family, open [bright](https://neon1.tech/bright/), or read the [FAQs](../faq/bright-help.md). To ask about tutoring, [book a first call](../engagement/contact.md).

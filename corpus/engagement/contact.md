@@ -11,14 +11,14 @@ consumers: [site, chat, knowledge, ai, portal]
 pdf: false
 origin: "neon1-site src/app/public/index.html#contact"
 status: adopted
-updated: 2026-12-28
+updated: 2026-12-29
 created: 2025-09-07
-edition: "1.25"
+edition: "1.26"
 related: [company-process, forms-intake]
 landing_fit:
   - "availability: Weekday evenings (6pm to 9pm, Friday to 8pm) \\ Weekends (8am to 8pm) \\ Eastern time \\ By appointment"
   - "where: Remote across the US \\ On site by arrangement"
-  - "size: [A week or two up to six weeks](/knowledge/engagement/services/)"
+  - "size: [A few hours to about six weeks](/knowledge/engagement/services/)"
 landing_steps:
   - "First call: Free, 30 minutes, on what you need. [Questions](/knowledge/faq/working-with-neon1/)"
   - "Written proposal: Scope, price, and [options](/knowledge/engagement/ways-to-engage/). Work starts once you approve."
