@@ -31,7 +31,7 @@ export const SHELVES = {
   technology: {
     group: "resources", label: "Technology choices",
     description: "What to check before you buy, hire, or sign, and how to run AI and cloud tools without surprises.",
-    docs: ["guides-before-you-buy", "landscape-where-else-to-get-help", "guides-do-you-need-a-baa", "guides-ai-at-work", "guides-cloud-bills"],
+    docs: ["guides-before-you-buy", "landscape-where-else-to-get-help", "guides-changing-it-providers", "guides-do-you-need-a-baa", "guides-ai-at-work", "guides-cloud-bills"],
   },
   templates: {
     group: "resources", label: "Templates and forms",
