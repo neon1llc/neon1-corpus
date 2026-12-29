@@ -46,6 +46,10 @@ origin: "neon1-site src/app/public/index.html#services"
 
 The full rules are in [`schema/doc.schema.json`](schema/doc.schema.json), whose `x-types` part adds rules per type. A case study keeps its card facts in front matter (`key`, `order`, `stat_key`, `stat`, and one `short_` line for each stage), and may add a drawn figure (`figure_label` and `figure`, two rows written `value | part | part`: before, then after), may name the service it shows (`service`, a service page's `card_key`) and must have the sections Needs, Execute, Observe, and Normalize, in that order. The body is free Markdown inside those sections. Templates and forms mark lines to write on with four or more underscores (`____`) and choices with task items (`- [ ] Option`). An `example` names the blank it fills in (`example_of`) and says whether it's `fictional`. A quote that starts with `[!note]`, `[!tip]`, `[!warning]` or `[!example]` becomes a callout box. Each folder is a shelf in the Knowledge Center, labeled in `tools/corpus.mjs`. A `post` is a blog post: it names its `topic` (`questions`, `whats-and-whys` or `lessons`) and `audience`, its `created` date is the day it's published, and it ends with Sources. Any document can carry `short`, the short version: one to three sentences, 60 words at most, on what the reader should do or know, written as a block list (one `  - "..."` line each) and shown in a box between the page's facts and its text. A `directive` says how a consumer behaves rather than what it says about neon1, such as Neo's voice and rules, so consumers keep it apart from the facts they answer from.
 
+### Its place in the Knowledge Center
+
+A folder sets a document's address, and `SHELVES` in [`tools/corpus.mjs`](tools/corpus.mjs) sets the shelf it shows on, by what a reader came to do. A document can change shelves and keep its address. Add a new Knowledge Center document to a shelf; the lint fails when one is missing, is on two, or when a shelf holds only one.
+
 ## Tools
 
 Node 22, no dependencies.
@@ -97,7 +101,7 @@ The corpus is, with some levity, neon1's context window: everything neon1 has wr
 node tools/export.mjs --target ai --sections standards
 ```
 
-That's about 80,000 characters, roughly 20,000 tokens. The export already drops front matter, and narrowing by shelf saves more. Each release also attaches `standards.bundle.json`.
+That's about 80,000 characters, roughly 20,000 tokens. The export already drops front matter, and narrowing by folder saves more. Each release also attaches `standards.bundle.json`.
 
 ## Contributing
 

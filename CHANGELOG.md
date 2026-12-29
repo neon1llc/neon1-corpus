@@ -2,6 +2,12 @@
 
 neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, and a correction or clarification is a patch (see the [versioning standard](corpus/standards/versioning.md)). Releases up to v0.23.1 are listed with their bundles on GitHub's releases page. From v0.24.1, the release workflow tags each version in this file once it's on main and publishes its bundles.
 
+## Unreleased
+
+### Changed
+
+- The Knowledge Center's shelves go by what a reader came to do: security and accounts, technology choices, templates and forms, services, hiring neon1, case studies, products and help, the practice, and privacy and policies. No shelf holds a single document, and every document keeps its address.
+
 ## v0.58.0 - 2026-12-29
 
 ### Added
