@@ -6,8 +6,9 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- Privacy in 1NEON (1.4): failed sign-ins and refused requests are recorded, and how long they are kept.
 - Visit monitoring with a choice (1.1): says monitoring starts on, except where the law calls for asking first.
-- Privacy Policy (7.35) and Privacy in 1NEON (1.4): how long deleted files' names, AI credit records, and neon1's admin log are kept.
+- Privacy Policy (7.35) and Privacy in 1NEON (1.5): how long deleted files' names, AI credit records, and neon1's admin log are kept.
 - Privacy Policy (7.34): the contact form saves a message until it is emailed, so a mail outage delays it instead of losing it.
 
 ## v0.58.0 - 2026-12-29
