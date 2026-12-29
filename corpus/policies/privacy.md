@@ -8,9 +8,9 @@ short:
   - "1NEON keeps clients' work until they ask to delete it. Free accounts are deleted 30 days after the last change."
 type: policy
 status: adopted
-updated: 2026-12-28
+updated: 2026-12-29
 created: 2026-11-06
-edition: "7.33"
+edition: "7.34"
 consumers: [site, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/knowledge/policies/privacy/"
@@ -93,11 +93,12 @@ Closing the notice isn't agreement. neon1 doesn't change what it monitors for a 
 
 | When you | neon1 gets | Where it goes |
 |---|---|---|
-| Send the contact form | Name, email address, organization, message, your browser's time zone, and how you found neon1 if you say | Emailed through Amazon to hello@neon1.tech, with your address as reply-to; the form saves it nowhere else |
+| Send the contact form | Name, email address, organization, message, your browser's time zone, and how you found neon1 if you say | Emailed through Amazon to hello@neon1.tech, with your address as reply-to. An encrypted copy is saved first and removed once the email is handed over |
 | Email neon1 | Your email | neon1's business email (Google Workspace), as correspondence |
 | [Report a bug](https://neon1.tech/report-bug/) or give [feedback](https://neon1.tech/feedback/) | What you write, the part of neon1 you pick, your email if given, the page you came from (nothing after "?" or "#"), browser, window size, theme, and up to three screenshots (bugs) | Emailed to neon1 |
 | Book a call | Name, email address, and what you add | Calendly handles it under [its privacy policy](https://calendly.com/legal/privacy-notice); it reaches neon1's inbox and calendar |
 
+- If email is down, a contact message waits in that saved copy until it can be sent. Database backups can hold any contact message for up to 35 days, including after the saved copy is removed.
 - These forms count messages per sender with a one-way code of the IP address, not the address.
 - The contact form checks your email address as sign-up does, and may email a code. You can skip it; your message then arrives marked unconfirmed, unless there are signs of abuse.
 - Screenshots are scanned for malware and attached to the email. Check that they show nothing private.
@@ -180,7 +181,7 @@ An organization administrator can get everything from Settings with **Download e
 
 ### Changes, children, and cookies
 
-This edition reorganizes and shortens the policy and gives 1NEON and bright their own pages. It also replaces visit counting with monitoring of the public website (device, connection, approximate location, actions, and session recordings), with a way to turn it off, and security access logs.
+This edition reorganizes and shortens the policy and gives 1NEON and bright their own pages. It also replaces visit counting with monitoring of the public website (device, connection, approximate location, actions, and session recordings), with a way to turn it off, and security access logs. It also says that a contact form message is saved until it's emailed.
 
 When neon1 changes this policy, it updates the date and says what changed here. For a change that matters, such as a new use or provider, neon1 will email portal users before it takes effect.
 

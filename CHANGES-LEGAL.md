@@ -2,6 +2,11 @@
 
 Every substantive change to the legal pages, newest first, so a lawyer can review it. The terms of use and privacy policy mirror `apps/web/src/legal/` in the 1NEON repo, and the service agreement mirrors `packages/domain/src/agreement.ts`, so a change here is made there too.
 
+## Privacy 7.34, December 29, 2026: a contact message is saved until it's emailed
+
+- **policies/privacy.md 7.34.** The form saves an encrypted copy before emailing it and removes the copy once the email is handed over. A copy that can't be sent waits until it can. Database backups can hold any contact message for up to 35 days, even after the copy is removed. Built on a branch, not yet live.
+- For a lawyer: none.
+
 ## How neon1 uses AI 2.12, December 29, 2026: tools that are still off
 
 - **policies/ai-use.md.** Neo's Project tab in 1NEON and AI credit are described as starting when turned on. Neither is on yet.
