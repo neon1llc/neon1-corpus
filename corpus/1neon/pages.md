@@ -4,9 +4,9 @@ title: "1NEON guide: every page, what it shows, and who can do what"
 summary: "Each signed-in 1NEON page: what it's for, what's on it, its states, and the actions on it with the access each one needs."
 type: guide
 status: adopted
-updated: 2026-12-26
+updated: 2026-12-29
 created: 2026-11-10
-edition: "1.34"
+edition: "1.35"
 consumers: [portal, ai]
 audience: "People signed in to 1NEON, and Neo inside it"
 pdf: false
@@ -26,8 +26,8 @@ Home is a grid of cards. It starts with **Needs you**, **Coming up**, and **Proj
 
 - **Visuals** holds the charts, each off until turned on in View: **Projects at a glance**, **Projects by phase**, **Numbers**, **Finished per week** (eight weeks), **Project health**, and **Delivery** (open and overdue work, the on-time rate, days to a decision, and measures at target). Hovering a number says how it's counted. The old Insights address, `/1NEON/o/{org}/insights`, opens Home at these charts. View also offers **Overdue and blocked**, **Away this week**, **Activity log**, and **Quick links**.
 
-- **Needs you** lists what's waiting on you, most pressing first, each with its action: **See and pay** (an invoice due, overdue, or whose bank payment failed, but not one clearing), **Compare options**, **Review and approve** (a change or purchase waiting on the decision maker), **Review and accept**, **Review it** (work handed over with no steps to sign for, until its review date), **Upload file**, or **Open**. neon1 sees invoice drafts with **Check it**. Empty, it says "You're all caught up".
-- **Coming up** is the calendar. It shows a month at a time: work due, targets, and the organization's events. Choose a day to see it. Times are in the organization's time zone, which shows beside each one. Editors add leave, closures, meetings, or care plan dates. Under it are **Past**, **Overdue**, **Upcoming**, and **Repeated**.
+- **Needs you** lists what's waiting on you, most pressing first, each with its action: **See and pay** (an invoice due, overdue, or whose bank payment failed, but not one clearing, for the one person asked to pay it), **Compare options**, **Review and approve** (a change or purchase waiting on the decision maker), **Review and accept**, **Review it** (work handed over with no steps to sign for, until its review date), **Upload file**, or **Open**. neon1 sees invoice drafts with **Check it**. Empty, it says "You're all caught up".
+- **Coming up** is the calendar. It shows a month at a time: work due, targets, invoices someone else is asked to pay, and the organization's events. Choose a day to see it. Times are in the organization's time zone, which shows beside each one. Editors add leave, closures, meetings, or care plan dates. Under it are **Past**, **Overdue**, **Upcoming**, and **Repeated**.
 - **Get started** is a setup checklist that disappears once done: the tour, a first project (editors), inviting the team, and a second step for admin actions (admins).
 - **Your account**, in a free account only, shows the date it's deleted if nothing changes, with **Keep it 30 more days** (once) and **Download a copy**.
 - **Get to know 1NEON**, on in a free account and under View for clients, has **Message neon1**, **A sample project**, **From sign-up to client** (**The guided walkthrough** for clients), **Try the demo**, **FAQs**, and, in a free account, **How accounts work**. View hides it, and the profile's Tutorial setting brings it back.
@@ -56,9 +56,9 @@ How the assessment and outline work is in [how 1NEON accounts work](../guides/fr
 | Action | Who |
 |---|---|
 | Read, comment on items, add a request | Everyone in the organization |
-| Add, edit, tick off, or delete other items. Edit name, summary, outcome, target date. Set health, post a status update, move a project to another lane, archive. Change people (not the decision maker) | Editors and admins |
-| Name or change the decision maker | Client admins, after confirming it's them (in N1-0001 also neon1) |
-| Approve an option, with a typed signature, ask neon1 to refresh a revision past its price check, initial a purchase neon1 buys, check and accept a handover step | The named decision maker, or with none named, a client admin. A sponsor, stakeholder, or tech contact can also approve a change or purchase up to their limit, unless they set its amount. Approving only from an issued revision, within its price check, once the service agreement is signed |
+| Add, edit, tick off, or delete other items. Edit name, summary, outcome, target date. Set health, post a status update, move a project to another lane (neon1 reopens a closed one it worked on), archive. Change people (not who approves) | Editors and admins |
+| Name or change the decision maker, or mark a sponsor, stakeholder, or tech contact as an approver | Client admins, after confirming it's them (in N1-0001 also neon1) |
+| Approve an option, with a typed signature, ask neon1 to refresh a revision past its price check, initial a purchase neon1 buys, check and accept a handover step | The named decision maker or any approver, or with nobody named, a client admin. A sponsor, stakeholder, or tech contact can also approve a change or purchase up to their limit, unless they set its amount. Approving only from an issued revision, within its price check, once the service agreement is signed |
 | Add, share, or withdraw options, issue the proposal or its next revision. Draft, delete a draft, issue, void, or credit an invoice, record a check, Zelle, or wire payment | neon1 only |
 | Add a purchase, attach a receipt, mark it bought, installed, or returned | Editors and admins (neon1 marks its own purchases bought only after initials from the decision maker, or someone whose limit covers it) |
 | Read issued invoices, pay one online | Everyone in the client organization |
