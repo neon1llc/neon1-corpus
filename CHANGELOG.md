@@ -3,13 +3,22 @@
 neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, and a correction or clarification is a patch (see the [versioning standard](corpus/standards/versioning.md)). Releases up to v0.23.1 are listed with their bundles on GitHub's releases page. From v0.24.1, the release workflow tags each version in this file once it's on main and publishes its bundles.
 
 ## v0.59.0 - 2026-12-29
+## Unreleased
 
 ### Added
 
+- How to change IT providers (1.0): a guide on what to check before giving notice, what to ask for, the order to move in, and what to do if the old provider refuses. Ways to get technology work done (2.7) links to it.
 - Autonomous engineering for the people (1.0): a blog post on how neon1 works with AI, what a person decides, and what is worth charging for.
 
 ### Changed
 
+- Privacy in 1NEON (1.9): who downloaded everything and who signed out are recorded. Release it with the 1NEON version that adds this.
+- bright (1.15): links to its walkthrough. bright help (1.2) and 1NEON (1.13): the walkthroughs take about three and four minutes, as measured.
+- Privacy Policy (7.38): when a form or Neo asks for the human check. Release it with the neon1-verify version that adds this.
+- The names (1.10) and Glossary (1.19): how neon1, 1NEON, bright, and Neo fit together, and what a neon1 account is.
+- Services (2.21) and Neo (3.24): tutoring through bright.
+- Contact (1.26) and Cloud, DevOps, and AI (2.9): work runs from a few hours to about six weeks, and larger work is split into parts.
+- Saga (1.10): bright opened on December 28, 2026, and the infrastructure notes link to the repository's current name. How neon1 is built (1.23): bright reads the corpus too.
 - Privacy in 1NEON (1.8): says exactly which opens and sign-outs are recorded.
 - How neon1 uses AI (2.13), Working with neon1 (1.45), About neon1 (2.20), and Neo (3.23): AI has a hand in every piece of neon1's work, and a person directs it.
 - A security baseline for a small office (1.3): a section on which door each step shuts, in four kinds of attack.
@@ -23,6 +32,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 - Privacy Policy (7.35) and Privacy in 1NEON (1.5): how long deleted files' names, AI credit records, and neon1's admin log are kept.
 - Privacy Policy (7.34): the contact form saves a message until it is emailed, so a mail outage delays it instead of losing it.
 - Privacy in bright (1.4), bright (1.14), and bright help (1.1): the notebook, projects, boards, and portfolio.
+- Privacy in bright (1.4), bright (1.14), and bright help (1.1): the notebook, projects, boards, and portfolio. Release these with the bright version that adds them.
 
 ## v0.58.1 - 2026-12-29
 

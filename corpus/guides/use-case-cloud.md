@@ -8,9 +8,9 @@ short:
   - "If a managed platform or existing product does the job for less, neon1 recommends that."
 type: guide
 status: adopted
-updated: 2026-12-28
+updated: 2026-12-29
 created: 2025-09-10
-edition: "2.8"
+edition: "2.9"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 audience: "Engineering leads, technical founders, and businesses running software in the cloud"
@@ -26,7 +26,7 @@ card_when:
 card_facts:
   - "You get: Written findings and options, reviewed changes in your repositories, test and evaluation results, rollback and recovery procedures, and a handover to the engineers who run it."
   - "How it fits your team: The work happens in your repositories and change process, with the team's review agreed up front. The team keeps ownership and on-call."
-  - "Right-sized choices: A managed platform or existing AI product, when it meets the need at lower cost. Larger migrations run in phases you approve one at a time. AI work includes evaluation and access control before it ships."
+  - "Right-sized choices: A managed platform or existing AI product, when it meets the need at lower cost. Larger migrations are split into parts you approve one at a time. AI work includes evaluation and access control before it ships."
 card_related: "[Permission-aware document assistant](/#case-accounting) and [two-site server migration](/#case-migration)."
 card_cta: "Discuss a cloud or AI project"
 ---
