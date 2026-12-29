@@ -1,0 +1,147 @@
+# .github/workflows/deploy.yml - Publishes a version of the documents, started by hand on main. A push deploys nothing.
+# Two runs. The first checks this commit, builds every bundle, publishes nothing, and prints an approval. The second takes that approval
+# and publishes those same files, or stops: it signs them, tags the changelog's version, attaches the bundles to its GitHub release, and
+# asks neon1.tech to publish it. neon1-chat reads chat.bundle.json from the latest release.
+# Start one only on the owner's "deploy". An earlier version goes out again as a new one (release-control.yml).
+
+name: deploy
+run-name: ${{ inputs.approve != '' && 'prod, apply' || 'prod, plan' }}
+
+on:
+  workflow_dispatch:
+    inputs:
+      approve:
+        description: "Empty plans. To publish, paste the approval that run printed"
+        type: string
+        default: ""
+
+permissions:
+  contents: read
+
+# One release at a time, never cancelled halfway
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main' && inputs.approve == ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Which version this is
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: .github/release.sh version
+
+      # neon1.tech's builder has to know how these pages are written before they're released, or parts of them go missing
+      # there. tools/site-needs names the neon1-site commit; a release whose files don't have it needs nothing
+      - name: Check that the site can read these pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          need=$(grep -oE '^[0-9a-f]{40}$' tools/site-needs 2>/dev/null || true)
+          [ -n "$need" ] || { echo "nothing needed"; exit 0; }
+          status=$(gh api "repos/neon1llc/neon1-site/compare/$need...main" --jq .status)
+          case "$status" in
+            ahead | identical) echo "neon1-site main has ${need:0:8}" ;;
+            *) echo "::error::neon1-site main lacks ${need:0:8}. Release the site's code first, then run this again"; exit 1 ;;
+          esac
+
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 22
+      - name: Lint documents
+        run: node tools/lint.mjs
+      # Every mermaid diagram is drawn, has alt text, and no drawing is left over
+      - name: Check diagrams
+        run: node tools/diagrams.mjs check
+
+      - name: Export every bundle
+        run: |
+          mkdir -p assets
+          for t in chat site knowledge ai portal blog; do
+            node tools/export.mjs --target "$t"
+            cp "dist/$t/bundle.json" "assets/$t.bundle.json"
+          done
+          # The standards alone, as context for development work
+          node tools/export.mjs --target ai --sections standards --out dist/standards
+          cp dist/standards/ai/bundle.json assets/standards.bundle.json
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: bundles
+          path: assets
+          if-no-files-found: error
+          retention-days: 14
+
+      - name: Offer the approval
+        run: .github/release.sh offer "$(.github/release.sh files assets)" 0
+      # release-control.yml reads it, for a release the owner confirmed in the admin portal
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: approval
+          path: ${{ runner.temp }}/approval.txt
+          retention-days: 14
+
+  publish:
+    if: github.ref == 'refs/heads/main' && inputs.approve != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      actions: read
+      contents: write
+      # The signed build record
+      id-token: write
+      attestations: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - id: approved
+        env:
+          APPROVE: ${{ inputs.approve }}
+          GH_TOKEN: ${{ github.token }}
+        run: .github/release.sh approved "$APPROVE"
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: bundles
+          path: assets
+          run-id: ${{ steps.approved.outputs.run }}
+          github-token: ${{ github.token }}
+      - name: Check that these are the approved files
+        env:
+          CODE: ${{ steps.approved.outputs.code }}
+        run: |
+          [ "$(.github/release.sh files assets)" = "$CODE" ] || { echo "::error::These aren't the approved files. Plan again"; exit 1; }
+
+      # A signed record of which commit and workflow built these files, in GitHub's public attestation log.
+      # Unsigned files are never published: if signing fails, run this again with the same approval
+      - name: Sign the build record
+        timeout-minutes: 5
+        uses: actions/attest@1e69f48acb82d1966a394da916b4c1698aa569d6 # v4.2.2
+        with:
+          subject-path: assets/*.bundle.json
+
+      # Here the release itself is what goes live, so one that isn't out fails the run
+      - name: Tag the version and publish its bundles
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          .github/release.sh publish assets/*.bundle.json
+          version=$(grep -oE '^## v[0-9]+\.[0-9]+\.[0-9]+' CHANGELOG.md | head -1 | cut -c4-)
+          out=$(gh release view "$version" -R "$GITHUB_REPOSITORY" --json isDraft,assets --jq '"\(.isDraft) \(.assets | length)"')
+          [ "$out" = "false $(find assets -name '*.bundle.json' | wc -l)" ] || { echo "::error::$version isn't out with every bundle. Run this again with the same approval"; exit 1; }
+
+      # neon1.tech builds from the newest release, so it's asked to publish this one now rather than waiting
+      # for its own watch. SITE_DEPLOY_TOKEN is a fine-grained token limited to neon1-site's Actions (read and
+      # write); without it this step only says so, and the site's 15-minute watch picks the release up instead
+      - name: Ask neon1.tech to publish it
+        env:
+          GH_TOKEN: ${{ secrets.SITE_DEPLOY_TOKEN }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then echo "No SITE_DEPLOY_TOKEN; the site's watch will publish it"; exit 0; fi
+          gh workflow run deploy.yml --repo neon1llc/neon1-site --ref main -f content=true
