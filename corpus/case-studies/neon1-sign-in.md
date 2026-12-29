@@ -1,7 +1,7 @@
 ---
 id: case-neon1-sign-in
 title: "Sign-in without passwords"
-summary: "One account for 1NEON and bright, with a code or a passkey."
+summary: "One account for 1NEON and bright, and no password to steal."
 type: case-study
 status: adopted
 client: neon1
