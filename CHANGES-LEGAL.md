@@ -7,10 +7,9 @@ Every substantive change to the legal pages, newest first, so a lawyer can revie
 - **policies/privacy-1neon.md 1.9.** An organization's activity now records who downloaded everything and who signed out, kept up to three years like sign-ins. A person's own account keeps their sign-outs 90 days.
 - For a lawyer: none.
 
-## Privacy 7.38, December 29, 2026: when the human check is asked
+## Privacy 7.38, December 29, 2026: the connect code's email
 
-- **policies/privacy.md 7.38.** A form also asks when the browser's name is a script's or a headless browser's. A form or Neo asks when the security logs show a network scanning or flooding the site, and that network is kept as a one-way code for 24 hours.
-- **The same edition.** Says neon1 keeps no copy of a connect code's email, except when it goes from neon1's Gmail because the mail service failed.
+- **policies/privacy.md 7.38.** Says neon1 keeps no copy of a connect code's email, except when it goes from neon1's Gmail because the mail service failed.
 - For a lawyer: none.
 
 ## Privacy in 1NEON 1.8, December 29, 2026: which opens and sign-outs are recorded

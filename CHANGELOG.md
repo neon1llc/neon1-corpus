@@ -13,12 +13,11 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 - Privacy in 1NEON (1.9): who downloaded everything and who signed out are recorded.
 - bright (1.15): links to its walkthrough. bright help (1.2) and 1NEON (1.13): the walkthroughs take about three and four minutes, as measured.
-- Privacy Policy (7.38): when a form or Neo asks for the human check.
+- Privacy Policy (7.38): neon1 keeps no copy of a connect code's email, except when it goes from neon1's Gmail.
 - The names (1.10) and Glossary (1.19): how neon1, 1NEON, bright, and Neo fit together, and what a neon1 account is.
 - Services (2.21) and Neo (3.24): tutoring through bright.
 - Contact (1.26) and Cloud, DevOps, and AI (2.9): work runs from a few hours to about six weeks, and larger work is split into parts.
 - Saga (1.10): bright opened on December 28, 2026, and the infrastructure notes link to the repository's current name. How neon1 is built (1.23): bright reads the corpus too.
-- Privacy Policy (7.38): when a form or Neo asks for the human check. Release it with the neon1-verify version that adds this.
 - Privacy in 1NEON (1.8): says exactly which opens and sign-outs are recorded.
 - How neon1 uses AI (2.13), Working with neon1 (1.45), About neon1 (2.20), and Neo (3.23): AI has a hand in every piece of neon1's work, and a person directs it.
 - A security baseline for a small office (1.3): a section on which door each step shuts, in four kinds of attack.
