@@ -13,7 +13,7 @@ created: 2026-11-12
 edition: "1.11"
 related: [product-soc-it-2-me, product-phish-out-of-water, product-ready-secure-go, services]
 row_group: guides
-row_order: 4
+row_order: 5
 row_repo: compliance-basics
 row_name: "Compliance basics"
 row_license: "MIT code, CC BY-SA 4.0 text"

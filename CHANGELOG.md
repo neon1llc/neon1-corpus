@@ -7,6 +7,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 ### Changed
 
 - Autonomous engineering for the people (1.1): the three briefs neon1 directs AI with, in full.
+- How neon1 is built (1.24): the repositories in the order they build on each other, with neon1-app-core and neon1-harness added. The security guides on the home page run from home to a SOC 2 audit.
 
 ## v0.59.0 - 2026-12-29
 
