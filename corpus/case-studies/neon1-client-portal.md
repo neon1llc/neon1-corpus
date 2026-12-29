@@ -1,6 +1,6 @@
 ---
 id: case-neon1-client-portal
-title: "neon1's client portal"
+title: "A portal for client work"
 summary: "One place for a client project, from the first call to handover."
 type: case-study
 status: adopted
@@ -24,7 +24,7 @@ short_results: "Live, with a demo anyone can try."
 short_after: "Released from tested code, backed up daily."
 ---
 
-# neon1's client portal
+# A portal for client work
 
 A project in [how neon1 runs itself](neon1-runs-itself.md). neon1 is the client.
 
