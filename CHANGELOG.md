@@ -7,6 +7,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 ### Changed
 
 - Autonomous engineering for the people (1.1): the briefs neon1 directs AI with, in full, one each for creation, engineering, deployment, and calibration, and the cycle each runs in, drawn.
+- Autonomous engineering for the people (1.1): why skill with AI is no measure of judgment or morality.
 - Autonomous engineering for the people (1.1): the three briefs neon1 directs AI with, in full.
 - How neon1 is built (1.25): the repositories in the order they build on each other, with neon1-app-core, neon1-bright, and neon1-harness added. The security guides on the home page run from home to a SOC 2 audit.
 - Autonomous engineering for the people (1.1): the three briefs neon1 directs AI with, in full, and the cycles the work runs in, drawn.
