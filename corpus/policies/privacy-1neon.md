@@ -108,7 +108,7 @@ Clients' projects and files are never deleted on a schedule.
 | Files you delete | Removed at once; earlier copies of deleted or replaced files, and their names in storage, erased after 90 days. Activity records still name them, for the time below |
 | Database backups | 35 days |
 | Signatures, issued invoices, payments, and the project record behind them (decisions, updates, proposals, constraints, time, agreements) | Write-protected seven years (neon1's business practice, subject to obligations and legal holds); only an administrator with special permission can shorten it |
-| Audit records of sign-ins and changes, including the names of files added, moved, or deleted | Up to 3 years; sooner if the account or organization is deleted |
+| Audit records of sign-ins and changes, including the names of files added, moved, opened, or deleted | Up to 3 years; sooner if the account or organization is deleted |
 | Opens of an invoice, file, agreement, or sensitive-data project, and anything neon1 opens in your organization | Up to 3 years; what neon1 opens in a free account, 90 days |
 | Other opens of projects and items | 90 days |
 | Your browser list | 180 days after last use |

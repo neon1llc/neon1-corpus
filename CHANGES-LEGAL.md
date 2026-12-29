@@ -5,7 +5,7 @@ Every substantive change to the legal pages, newest first, so a lawyer can revie
 ## Privacy 7.35 and Privacy in 1NEON 1.4, December 29, 2026: how long three records stay
 
 - **policies/privacy-1neon.md 1.4.** A deleted file's name leaves storage with its last copy after 90 days, and stays in activity records for up to three years. AI credit records end after seven years, and unused credit a person bought stays on their balance. Built on a branch, not yet live.
-- **policies/privacy.md 7.35.** neon1's admin log keeps its sign-ins and sensitive changes, with the address or ID involved, for one year. Built on a branch, not yet live.
+- **policies/privacy.md 7.35.** neon1's protected admin log keeps its sign-ins and sensitive changes, with the address or ID involved, for one year. Built on a branch, not yet live.
 - For a lawyer: none.
 
 ## Privacy 7.34, December 29, 2026: a contact message is saved until it's emailed
