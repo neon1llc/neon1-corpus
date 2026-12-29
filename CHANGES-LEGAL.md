@@ -2,6 +2,11 @@
 
 Every substantive change to the legal pages, newest first, so a lawyer can review it. The terms of use and privacy policy mirror `apps/web/src/legal/` in the 1NEON repo, and the service agreement mirrors `packages/domain/src/agreement.ts`, so a change here is made there too.
 
+## Privacy in 1NEON 1.8, December 29, 2026: which opens and sign-outs are recorded
+
+- **policies/privacy-1neon.md 1.8.** Names what is recorded when it's opened (projects, items, files, invoices, and agreements), for neon1 and for everyone else, instead of "anything neon1 opens". Sign-outs recorded on an account are the devices signed out from the profile, not an ordinary sign-out. What 1NEON records hasn't changed.
+- For a lawyer: none.
+
 ## How neon1 uses AI 2.13, December 29, 2026: AI in every piece of the work
 
 - **policies/ai-use.md.** Says AI has a hand in every piece of neon1's work, drafts words, and writes and checks code, under a person's direction. The rules for confidential, payment, and health information are unchanged.
