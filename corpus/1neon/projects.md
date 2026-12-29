@@ -4,9 +4,9 @@ title: "1NEON guide: projects, phases, lanes, and work"
 summary: "How projects move through phases and lanes, how work is planned, and how options, approvals, hours, purchases, handover, invoices, and payments work."
 type: guide
 status: adopted
-updated: 2026-12-25
+updated: 2026-12-29
 created: 2026-11-10
-edition: "2.37"
+edition: "2.38"
 consumers: [portal, ai]
 audience: "People signed in to 1NEON, and Neo inside it"
 pdf: false
@@ -67,7 +67,7 @@ The **NEON path** under a project's name shows its phase and lane. Tap a phase t
 | Task | Work (counted in Execute) | A piece of work someone can finish. A dated outcome, such as a launch, is a deliverable in Plan | same as requests |
 | Change request | Execute | A change to what was agreed, with its effect on cost and dates | same |
 | Hours | Execute | Time neon1 worked on one day, in quarter hours, and what it went to. Only neon1 adds entries | a record |
-| Purchase | Execute | Something to buy for the approved option, with who buys it and its receipt | Open, Bought, Installed (done), Returned |
+| Purchase | Execute | Something to buy for the approved option, with who buys it and its receipt | Open, Bought, Installed (done), Returned, Cancelled |
 | Invoice | Execute | A bill for work or purchases, numbered when issued | Draft, Issued, Paid, Void |
 | Payment | Execute | Money received against one invoice | a record |
 | Risk | Execute | Something that could prevent the agreed outcome, with likelihood, impact, and mitigation | same as requests |
@@ -81,7 +81,7 @@ An item's title opens its panel: status, owner, due date, details, and comments.
 
 Who may do what:
 
-- Anyone who can read the project, viewers too, may add a **request**, report an **incident**, and comment. Editors and admins add, edit, tick off, and delete other items. Only neon1 writes, shares, and withdraws **options** and makes **proposal revisions**, **invoices**, and **payments**, and issued ones can't be edited or deleted. neon1 can delete an invoice while it's still a draft. A client who wants another option comments or adds a request. An **approved option** and its **decision** can't be edited or deleted. To change course, the decision maker approves a different option.
+- Anyone who can read the project, viewers too, may add a **request**, report an **incident**, and comment. Editors and admins add, edit, tick off, and delete other items. Only neon1 writes, shares, and withdraws **options** and makes **proposal revisions**, **invoices**, and **payments**, and issued ones can't be edited or deleted. neon1 can delete an invoice while it's still a draft. A client who wants another option comments or adds a request. An **approved option** and its **decision** can't be edited or deleted. To change course, the decision maker approves a different option. A change or purchase approved with initials, and an accepted handover step, are kept too: cancel a change or purchase instead of deleting it.
 
 ## Work and Plan
 
@@ -188,7 +188,7 @@ Invoices are in Execute (`#billing`), and every issued one is also listed on Fil
 | Final | Drafted when neon1 records the handover, or at acceptance if none exists: what's left on a fixed price, or the hours worked (never past the high end) less earlier invoices |
 | Purchases at cost | Reimbursement for what neon1 bought, from the receipts |
 | Care plan | The monthly fee for ongoing care |
-| Credit | Reduces an issued invoice it names. The credited amount isn't billed again, even if that invoice is voided. Unless it's marked as a refund, it's a discount: you pay for the work less your discounts. A refund gives back what was asked above that, with its sales tax |
+| Credit | Reduces an issued invoice it names. The credited amount isn't billed again, even if that invoice is voided. Unless it's marked as a refund, it's a discount: you pay for the work less your discounts. A refund gives back what was asked above that, with its sales tax. While a bank payment is on its way, only what it won't cover can be credited |
 
 **Issue** numbers an invoice (**INV-0039-01**: the proposal's number, or the project key, and its place in the project), sets a due date (15 days by default), addresses it to the decision maker or a client admin, fixes its contents with a SHA-256 fingerprint, and tells the client by bell and email. Each invoice has its own page (`/1NEON/o/{org}/projects/{KEY}/invoices/{id}`) with lines, sales tax, total, credits, payments, balance due, terms, and how to pay, ready to print or save as a PDF. If the work comes to less than a deposit paid, neon1 refunds the difference as a credit.
 
