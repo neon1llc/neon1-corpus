@@ -13,13 +13,21 @@ origin: "neon1-aws-core, neon1-site, neon1-1NEON, neon1-bright, neon1-chat, neon
 status: adopted
 updated: 2026-12-29
 created: 2026-11-11
-edition: "1.23"
+edition: "1.24"
 repo_rows:
   - "tools | 3 | refmark | refmark | MIT | Flags changed sources your documents cite, for review."
-  - "site | 1 | neon1-aws-core | neon1-aws-core | FSL-1.1 code, CC BY-ND 4.0 text | Terraform for neon1.tech on AWS."
-  - "site | 2 | neon1-site | neon1-site | FSL-1.1 code, CC BY-ND 4.0 text | The neon1.tech website, its Knowledge Center, and its blog."
-  - "site | 3 | neon1-corpus | neon1-corpus | FSL-1.1 code, CC BY-ND 4.0 text | neon1's public writing, in Markdown, shared by the site, 1NEON, bright, and Neo."
-  - "site | 4 | neon1-chat | neon1-chat | FSL-1.1 code, CC BY-ND 4.0 text | Neo, the site's assistant, answering from neon1's public pages."
+  - "site | 1 | neon1-aws-core | neon1-aws-core | FSL-1.1 code, CC BY-ND 4.0 text | Terraform for neon1.tech on AWS: DNS, delivery, and deploy permissions."
+  - "site | 2 | neon1-app-core | neon1-app-core | FSL-1.1 code, CC BY-ND 4.0 text | The design and the parts that the site and the portals share."
+  - "site | 3 | neon1-corpus | neon1-corpus | FSL-1.1 code, CC BY-ND 4.0 text | neon1's public writing, in Markdown, written once for every page that shows it."
+  - "site | 4 | neon1-site | neon1-site | FSL-1.1 code, CC BY-ND 4.0 text | The neon1.tech website, its Knowledge Center, and its blog."
+  - "site | 5 | neon1-chat | neon1-chat | FSL-1.1 code, CC BY-ND 4.0 text | Neo, the site's assistant, answering from neon1's public pages."
+  - "site | 7 | neon1-harness | neon1-harness | MIT | Signs in test accounts and replays made-up projects from first call to handover."
+# What each repository stands on. A row's list may name only rows above it, so the order tells how neon1 is built
+repo_uses:
+  - "neon1-site | Uses | neon1-aws-core, neon1-app-core, neon1-corpus"
+  - "neon1-chat | Uses | neon1-aws-core, neon1-corpus"
+  - "neon1-1NEON | Uses | neon1-aws-core, neon1-app-core, neon1-corpus"
+  - "neon1-harness | Tests | neon1-site, neon1-1NEON"
 ---
 
 # How neon1 is built
@@ -339,6 +347,7 @@ flowchart TD
 - [neon1-1NEON](https://github.com/neon1llc/neon1-1NEON): the portal, its API, and its infrastructure.
 - [neon1-chat](https://github.com/neon1llc/neon1-chat): Neo.
 - [neon1-corpus](https://github.com/neon1llc/neon1-corpus): every document, and these diagrams.
-- [neon1-app-core](https://github.com/neon1llc/neon1-app-core): the design and parts the portals share.
+- [neon1-app-core](https://github.com/neon1llc/neon1-app-core): the design and parts the site and the portals share.
+- [neon1-harness](https://github.com/neon1llc/neon1-harness): test sign-ins and replays of made-up projects.
 - [Architecture decisions](architecture-decisions.md): why it's built this way.
 - [Privacy and data policy](../policies/privacy.md): what data is kept, and for how long.

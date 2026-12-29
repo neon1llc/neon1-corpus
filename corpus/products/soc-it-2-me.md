@@ -13,7 +13,7 @@ created: 2026-11-12
 edition: "1.10"
 related: [product-phish-out-of-water, product-ready-secure-go, services]
 row_group: guides
-row_order: 2
+row_order: 6
 row_repo: soc-2-readiness
 row_name: "SOC 2 readiness, step by step"
 row_license: "MIT code, CC BY-SA 4.0 text"

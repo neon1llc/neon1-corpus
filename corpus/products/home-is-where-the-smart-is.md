@@ -13,7 +13,7 @@ created: 2026-11-12
 edition: "1.10"
 related: [guides-password-manager-for-family, guides-backups-you-can-trust, product-phish-out-of-water]
 row_group: guides
-row_order: 6
+row_order: 2
 row_repo: household-tech-handbook
 row_name: "Household tech handbook"
 row_license: "MIT code, CC BY-SA 4.0 text"
