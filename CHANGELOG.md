@@ -6,7 +6,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
-- Autonomous engineering for the people (1.1): the three briefs neon1 directs AI with, in full, and the cycles the work runs in, drawn.
+- Autonomous engineering for the people (1.1): the briefs neon1 directs AI with, in full, one each for creation, engineering, deployment, and calibration, and the cycle each runs in, drawn.
 - Documentation (1.9): a `cycles` code fence is drawn as rings of steps.
 
 ## v0.59.0 - 2026-12-29
