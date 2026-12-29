@@ -4,6 +4,10 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ## Unreleased
 
+### Added
+
+- AI will change how we live, ready or not (1.0): a blog post on what AI does for people, its dangers, who gains, and what to ask for.
+
 ### Changed
 
 - Autonomous engineering for the people (1.1): the briefs neon1 directs AI with, in full, one each for creation, engineering, deployment, and calibration, and the cycle each runs in, drawn.

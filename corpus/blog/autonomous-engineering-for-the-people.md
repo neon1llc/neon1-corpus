@@ -15,7 +15,7 @@ edition: "1.1"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Anyone building with AI, hiring someone who does, or doubting the whole thing"
-related: [policy-ai-use, case-neon1-runs-itself, standards-ai-quality, guides-ai-at-work]
+related: [blog-ai-will-change-how-we-live, policy-ai-use, case-neon1-runs-itself, standards-ai-quality, guides-ai-at-work]
 ---
 
 # Autonomous engineering for the people
@@ -62,7 +62,7 @@ It can't be overstated how much of humanity's future, survival included, is bein
 
 That work needs people who understand people: teachers, nurses, historians, social workers, parents, and anyone willing to say no. Most of them have never been asked. AI is within their reach now too, and what they'd build with it is worth more than another promise.
 
-Judge anyone who builds with AI, neon1 included, by what they make, who it helps, and what they refuse to make.
+Judge anyone who builds with AI, neon1 included, by what they make, who it helps, and what they refuse to make. [AI will change how we live, ready or not](ai-will-change-how-we-live.md) covers what's coming and what to ask for.
 
 ## The direction it works from
 
