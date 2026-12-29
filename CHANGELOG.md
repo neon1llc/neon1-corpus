@@ -10,7 +10,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
-- Privacy Policy: a form or Neo also asks for the human check when a browser's name is a script's, or the security logs show a network scanning or flooding the site.
+- Privacy Policy (7.38): when a form or Neo asks for the human check. Release it with the neon1-verify version that adds this.
 - The names (1.10) and Glossary (1.19): how neon1, 1NEON, bright, and Neo fit together, and what a neon1 account is.
 - Services (2.21) and Neo (3.24): tutoring through bright.
 - Contact (1.26) and Cloud, DevOps, and AI (2.9): work runs from a few hours to about six weeks, and larger work is split into parts.
