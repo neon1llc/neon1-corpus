@@ -6,6 +6,9 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- Six pages say neon1 where they said "we" for neon1 alone, and the document check now catches it in every standard.
+- Technology decisions: the link to the Well-Architected pillars works again.
+- A weekly check looks for outside links that no longer open.
 - Autonomous engineering for the people (1.1): the briefs neon1 directs AI with, in full, one each for creation, engineering, deployment, and calibration, and the cycle each runs in, drawn.
 - Autonomous engineering for the people (1.1): why skill with AI is no measure of judgment or morality.
 - Autonomous engineering for the people (1.1): the three briefs neon1 directs AI with, in full.

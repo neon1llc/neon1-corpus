@@ -4,7 +4,7 @@ title: Reliability and recovery
 summary: "How neon1 sets service targets, plans for failure, and tests that backups restore."
 type: standard
 status: adopted
-updated: 2026-12-28
+updated: 2026-12-29
 created: 2025-08-26
 consumers: [ai]
 pdf: true
@@ -34,7 +34,7 @@ A target only counts when the coverage behind it can meet it.
 
 ## Setting a target together
 
-neon1 asks what happens if the task fails for five minutes, an hour, a day, and a weekend, when the busy period is, and how long a manual process is acceptable. Then we price design and coverage against those answers. Targets start few, get a baseline period, and say what happens when missed.
+neon1 asks what happens if the task fails for five minutes, an hour, a day, and a weekend, when the busy period is, and how long a manual process is acceptable. Then it prices design and coverage against those answers. Targets start few, get a baseline period, and say what happens when missed.
 
 ## Recoverable data is more than a schedule
 
@@ -67,7 +67,7 @@ Each incident names who coordinates, who can change the system, and your contact
 
 ## What ongoing care covers
 
-Ongoing care is scheduled attention to a named workflow within an agreed allowance, with response times written into the care plan. If the work regularly outgrows it, we change the scope or price.
+Ongoing care is scheduled attention to a named workflow within an agreed allowance, with response times written into the care plan. If the work regularly outgrows it, the scope or price changes.
 
 ## Sources
 

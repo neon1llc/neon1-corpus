@@ -1,0 +1,44 @@
+# .github/workflows/outside-links.yml - Once a week, opens every outside link and fails if one is gone. It blocks nothing.
+
+name: outside links
+
+on:
+  schedule:
+    - cron: "17 13 * * 1"
+  push:
+    branches-ignore: [main]
+    paths: [.github/workflows/outside-links.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Install lychee
+        env:
+          VERSION: 0.25.0
+          SHA256: 740b9737c542a8fb3f78e1c56542b72963b510c7183c2af15730d6f050d6481f
+        run: |
+          curl -fsSL --retry 3 -o lychee.tgz "https://github.com/lycheeverse/lychee/releases/download/lychee-v$VERSION/lychee-x86_64-unknown-linux-gnu.tar.gz"
+          echo "$SHA256  lychee.tgz" | sha256sum -c -
+          mkdir "$RUNNER_TEMP/lychee"
+          tar -xzf lychee.tgz -C "$RUNNER_TEMP/lychee" --strip-components 1
+      # A refusal or a busy server is not a dead link. The excluded sites answer 404 or nothing to anything but a browser;
+      # links inside the site belong to the document check
+      - name: Open every outside link
+        run: |
+          "$RUNNER_TEMP/lychee/lychee" --no-progress --scheme https --scheme http --root-dir "$PWD" \
+            --accept '200..=299,403,429,500..=599,999' --max-retries 2 --timeout 20 \
+            --exclude '^https?://([^/]+\.)?(ftc\.gov|lean\.org|dos\.ny\.gov|bestbuy\.com)/' \
+            'corpus/**/*.md'

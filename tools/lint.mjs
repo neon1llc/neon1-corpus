@@ -36,6 +36,9 @@ const READER_SIGNS = /^I (confirm|agree|authorize)\b/
 const OWNER_NAME = /\bPradeep\b|\bTathineni\b/i
 const FIRST_PERSON = /\bI\b(?!\/)|\bI['’](m|ve|ll|d)\b|\b([Mm]e|[Mm]y|[Mm]yself|[Mm]ine)\b/
 
+// "We" means neon1 and the client together. A standard says how neon1 works alone, so there it's always a slip
+const TOGETHER = /\b([Ww]e|[Oo]urs?)\b/
+
 // What an origin may not name: private folders and files, or a private guide (name the source in words instead)
 const ORIGIN_PRIVATE = [
   [/(^|[\s"'(])(Documents|Organization|Planning|Research|Core)\/|~\/|\/Users\//, "names a private folder"],
@@ -172,6 +175,7 @@ for (const doc of docs) {
     for (const [where, line] of [...shown, ...doc.body.split("\n").map((l, i) => [`line ${i + 1}`, l])]) {
       if (OWNER_NAME.test(line)) err(`${where}: names the owner; say neon1 (his name is only on About)`)
       if (READER_SIGNS.test(line) || (d.type === "faq" && /^#+ /.test(line)) || (where === "front matter" && line.endsWith("?"))) continue
+      if (d.type === "standard" && TOGETHER.test(line.replace(READER_WORDS, ""))) err(`${where}: says "we" for neon1; say neon1`)
       if (FIRST_PERSON.test(line.replace(READER_WORDS, ""))) err(`${where}: speaks in the first person; say neon1 ("I" is only on About)`)
     }
   }

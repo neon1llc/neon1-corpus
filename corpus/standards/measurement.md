@@ -4,7 +4,7 @@ title: Measurement
 summary: "How neon1 defines success with you, measures it, and reports what the numbers can and can't show."
 type: standard
 status: adopted
-updated: 2026-12-22
+updated: 2026-12-29
 created: 2025-08-26
 consumers: [ai]
 pdf: true
@@ -18,7 +18,7 @@ related: [forms-metric-record, standards-discovery-and-delivery, standards-relia
 
 ## Terms
 
-A **measurement** is one observation. A **metric** is a defined way to measure. A **KPI** is a metric chosen because it matters to an ongoing goal, and "key" should keep the list short. A **baseline** is where things stood before, under stated conditions, and a **target** is the result we're aiming for. A **guardrail** is something that must not get worse while we improve the main result. Publishing a page is a task. People understanding and acting on it is an outcome, and neon1 measures outcomes.
+A **measurement** is one observation. A **metric** is a defined way to measure. A **KPI** is a metric chosen because it matters to an ongoing goal, and "key" should keep the list short. A **baseline** is where things stood before, under stated conditions, and a **target** is the result aimed for. A **guardrail** is something that must not get worse while the main result improves. Publishing a page is a task. People understanding and acting on it is an outcome, and neon1 measures outcomes.
 
 ## Every measure gets a definition
 
@@ -50,7 +50,7 @@ With a handful of clients, a conversation about what worked usually beats a sati
 
 ## What a report from neon1 looks like
 
-One page when possible: the result you wanted, period and sample size, baseline, what we see now, cost and effort, failures, what the numbers can't establish, and whether the change is worth keeping.
+One page when possible: the result you wanted, period and sample size, baseline, what it shows now, cost and effort, failures, what the numbers can't establish, and whether the change is worth keeping.
 
 ## Software and website measures
 
