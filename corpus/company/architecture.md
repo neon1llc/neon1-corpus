@@ -159,7 +159,7 @@ sequenceDiagram
   participant M as Amazon Bedrock
   V->>C: POST a question
   C->>N: forward, with CloudFront's secret header
-  N->>N: check header
+  Note over N: checks the header
   N->>D: count recent questions
   alt over the limit
     D-->>N: too many
@@ -224,7 +224,7 @@ sequenceDiagram
   S-->>C: Stripe's payment page
   C->>S: pays
   S->>X: signed webhook, /1NEON/api/billing/stripe
-  X->>X: check signature, age
+  Note over X: checks the signature and its age
   X->>D: record payment once, mark paid if nothing is left
   X->>R: write-protected copy
   X-->>C: bell and email to the organization
@@ -264,7 +264,7 @@ The website, the Knowledge Center, the blog, 1NEON, bright, and Neo all take the
 
 ```mermaid
 %% alt: Flowchart of the corpus. Markdown documents in neon1-corpus are checked by a linter for front matter, links, and anything private, then released under a version tag. Four readers take their words from the release: neon1.tech with its case studies and blog, the Knowledge Center with its pages and PDFs, Neo, refreshed weekly, and the help and policy pages in 1NEON and bright.
-flowchart TB
+flowchart LR
   md["neon1-corpus<br/>Markdown documents"]:::source --> lint["Lint checks<br/>front matter, links,<br/>nothing private"]:::check
   lint --> tag["Tagged release<br/>vX.Y.Z"]:::step
   tag --> site["neon1.tech<br/>case studies, blog"]:::reader
