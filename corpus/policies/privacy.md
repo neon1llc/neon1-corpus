@@ -41,7 +41,7 @@ There are no accounts on neon1.tech. neon1 monitors its public pages to protect 
 
 | Item | What it covers | Kept |
 |---|---|---|
-| **visits** | Pages viewed and how you reached them, clicks, scrolling, time on a page, loading speed, how quickly a page answers a press, how much it shifts while loading, errors, pointer moves and rests, repeated or unanswered clicks, time away from the tab, idle time, form fields used, for how long, and whether filled in (not what you enter), that a form was sent, that you copied or pasted (not the words), and how much you copied | 90 days |
+| **visits** | Pages viewed and how you reached them, clicks, scrolling, time on a page, loading speed, how quickly a page answers a press, how much it shifts while open, errors, pointer moves and rests, repeated or unanswered clicks, time away from the tab, idle time, form fields used, for how long, and whether filled in (not what you enter), that a form was sent, that you copied or pasted (not the words), and how much you copied | 90 days |
 | **activity** | Session recordings: a replay of pages as you see and use them, to find what's confusing, improve the site, and spot abuse | 30 days |
 | **sources** | The site or campaign you came from, device and browser (operating system, language, time zone, screen and window size, and similar details), IP address, network, connection details, and approximate location (country, region, city) | 90 days |
 | **returns** | A random ID in your browser, so a return visit is recognized | 90 days after your last visit |
