@@ -19,7 +19,7 @@ row_group: site
 row_order: 7
 row_repo: neon1-bright
 row_link: /bright/
-row_name: "bright"
+row_name: "neon1-bright"
 row_license: "Private code"
 row_line: "A place to learn and be tutored, for any age."
 ---
