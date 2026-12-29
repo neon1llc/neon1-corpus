@@ -19,6 +19,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- Cookie notice (4.19): bright keeps your scroll spot on each page until the tab closes.
 - 1NEON help and page help: several approvers on a project, one billing contact asked to pay, a next phase that adds to the first, what an edit does to an approved change, and reporting a problem on a closed project.
 - One voice: every page says neon1, and first person stays on About. The service agreement (2.7) says neon1 throughout, with its terms unchanged. `node tools/lint.mjs` fails on a page that slips back.
 - Privacy Policy (7.32), Privacy in 1NEON (1.2), Cookie notice (4.16), and How neon1 monitors (2.13): each line checked against the code and corrected where it differed.
