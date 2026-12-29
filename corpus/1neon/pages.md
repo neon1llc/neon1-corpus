@@ -6,7 +6,7 @@ type: guide
 status: adopted
 updated: 2026-12-29
 created: 2026-11-10
-edition: "1.36"
+edition: "1.37"
 consumers: [portal, ai]
 audience: "People signed in to 1NEON, and Neo inside it"
 pdf: false
@@ -31,14 +31,14 @@ Home is a grid of cards. It starts with **Needs you**, **Coming up**, and **Proj
 - **Get started** is a setup checklist that disappears once done: the tour, a first project (editors), inviting the team, and a second step for admin actions (admins).
 - **Your account**, in a free account only, shows the date it's deleted if nothing changes, with **Keep it 30 more days** (once) and **Download a copy**.
 - **Get to know 1NEON**, on in a free account and under View for clients, has **Message neon1**, **A sample project**, **From sign-up to client** (**The guided walkthrough** for clients), **Try the demo**, **FAQs**, and, in a free account, **How accounts work**. View hides it, and the profile's Tutorial setting brings it back.
-- **Next step**, for editors and admins (not neon1's own people), is where a project goes from outlined to assessed. A free account always sees it. A client organization sees it while a project is waiting for an assessment, or a request for one is saved.
+- **Next step**, for editors and admins (not neon1's own people), is where a project goes from outlined to its first read. A free account always sees it. A client organization sees it while a project is waiting for a first read, or a request for one is saved.
   - With no projects, it says to outline one (up to three) with **Start a project**.
   - A free account lists each project with a six-segment meter of outline sections written, a tip for what's missing, and **Continue**. A fully outlined project says "Fully outlined" with **Review**. A client organization sees only what was sent and when.
-  - Under the list, a required note of at least 20 characters and a checkbox for each project, up to three. **Request assessment** opens a last look at the projects, the note, and what each could still say. **Submit request** (or **Submit request anyway**) locks the box. **Keep editing** goes back.
-  - A saved request goes to neon1 30 minutes after its last change, and never within an hour of the previous email. Until then **Edit** unlocks it and **Withdraw** stops it. After it goes, the card says "Sent" with the date, and an edit sends neon1 "Assessment request updated". The reply comes by email.
-  - In a free account, **message neon1**, **book a 30-minute call**, or **ask for an email** (a call request with an optional note, once a week). A client organization sees **Message neon1** or **contact neon1**. Neither the call nor the assessment needs the other first.
+  - Under the list, a required note of at least 20 characters and a checkbox for each project, up to three. **Request a first read** opens a last look at the projects, the note, and what each could still say. **Submit request** (or **Submit request anyway**) locks the box. **Keep editing** goes back.
+  - A saved request goes to neon1 30 minutes after its last change, and never within an hour of the previous email. Until then **Edit** unlocks it and **Withdraw** stops it. After it goes, the card says "Sent" with the date, and an edit sends neon1 "First read request updated". The reply comes by email.
+  - In a free account, **message neon1**, **book a 30-minute call**, or **ask for an email** (a call request with an optional note, once a week). A client organization sees **Message neon1** or **contact neon1**. Neither the call nor the first read needs the other first.
 
-How the assessment and outline work is in [how 1NEON accounts work](../guides/free-accounts.md#what-to-write).
+How the first read and outline work is in [how 1NEON accounts work](../guides/free-accounts.md#what-to-write).
 
 ## Projects, the board, and phases
 

@@ -8,9 +8,9 @@ short:
   - "For a system that needs looking after, choose ongoing care."
 type: page
 status: adopted
-updated: 2026-12-28
+updated: 2026-12-29
 created: 2026-12-09
-edition: "1.3"
+edition: "1.4"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 audience: "Owners, managers, and technical leads deciding how to start"
@@ -92,4 +92,4 @@ Choose it when:
 
 A [quick fix](pricing.md#quick-fixes) gets one quote. Assessments, advisory work, and scoped projects each get an estimate, a project in parts is priced part by part, and ongoing care is monthly. [Pricing](pricing.md) has the detail.
 
-An assessment asked for from a [1NEON account](../guides/free-accounts.md) is free and lighter: a written read of your outline, with a likely approach and the first questions to settle.
+A first read, asked for from a [1NEON account](../guides/free-accounts.md), is free: a short written reply to your outline, with a likely approach and the first questions to settle. The assessment above is paid and goes deeper.

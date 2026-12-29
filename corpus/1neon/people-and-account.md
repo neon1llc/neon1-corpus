@@ -6,7 +6,7 @@ type: guide
 status: adopted
 updated: 2026-12-29
 created: 2026-11-10
-edition: "1.29"
+edition: "1.30"
 consumers: [portal, ai]
 audience: "People signed in to 1NEON, and Neo inside it"
 pdf: false
@@ -34,7 +34,7 @@ A free account holds:
 - 10 files, 25 MB each, 50 MB in all.
 - You and up to two more editors, plus up to five viewers.
 
-A free account can sign the service agreement, approve an option neon1 shares, agree to a purchase, initial a change, and accept a handover. Quotes, proposals, invoices, and payments open once neon1 converts it to a client account. A client account takes files up to 100 MB: documents, pictures, audio, video, data files, and archives, but no programs or scripts (a zip file is fine). The assessment, the call, and deletion timing are in [How 1NEON accounts work](../guides/free-accounts.md). **Keep it 30 more days** (once) and **Download a copy** are on Home's **Your account**.
+A free account can sign the service agreement, approve an option neon1 shares, agree to a purchase, initial a change, and accept a handover. Quotes, proposals, invoices, and payments open once neon1 converts it to a client account. A client account takes files up to 100 MB: documents, pictures, audio, video, data files, and archives, but no programs or scripts (a zip file is fine). The first read, the call, and deletion timing are in [How 1NEON accounts work](../guides/free-accounts.md). **Keep it 30 more days** (once) and **Download a copy** are on Home's **Your account**.
 
 An email address can't be changed on the profile. An admin invites the new address and deactivates the old one.
 

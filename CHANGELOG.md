@@ -11,6 +11,8 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 ### Changed
 
 - The names (1.10) and Glossary (1.19): how neon1, 1NEON, bright, and Neo fit together, and what a neon1 account is.
+- The free read of an outline from a 1NEON account is called a first read everywhere, so it no longer shares a name with the paid assessment: the 1NEON guides and help, Ways to engage, Why neon1 exists, Neo, the Cookie Notice, and Privacy in 1NEON. The words change, not what is kept.
+- 1NEON help: work that adds to what's approved is a new piece of work, since a phase is Needs, Execute, Observe, or Normalize.
 - Services (2.21) and Neo (3.24): tutoring through bright.
 - Contact (1.26) and Cloud, DevOps, and AI (2.9): work runs from a few hours to about six weeks, and larger work is split into parts.
 - Saga (1.10): bright opened on December 28, 2026, and the infrastructure notes link to the repository's current name. How neon1 is built (1.23): bright reads the corpus too.

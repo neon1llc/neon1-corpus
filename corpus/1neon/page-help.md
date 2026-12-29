@@ -6,7 +6,7 @@ type: guide
 status: adopted
 updated: 2026-12-29
 created: 2026-11-10
-edition: "1.23"
+edition: "1.24"
 consumers: [portal]
 audience: "People signed in to 1NEON"
 pdf: false
@@ -25,7 +25,7 @@ Page: `home`
 Your starting point: what needs you, and what changed lately.
 
 - Needs you lists what's waiting on you, most pressing first. A waiting decision is also emailed after 3 and 7 business days.
-- With projects waiting for an assessment, ask for one under Next step.
+- With projects waiting for a first read, ask for one under Next step.
 - On the calendar, choose a day to see it. Editors add leave, closures, meetings, and care plan dates.
 - View holds the other cards: To do, Movement, Visuals, and Shortcuts. A count on View means a hidden card holds something.
 - Badges count what a card holds: red is urgent, amber suggested, green to know.
@@ -34,7 +34,7 @@ Your starting point: what needs you, and what changed lately.
 
 ### Tour
 
-- **Next step** `next-step-ask`: Outline a project, then ask for an assessment of up to three. Add a note, then send. You can edit or withdraw it until it goes.
+- **Next step** `next-step-ask`: Outline a project, then ask for a first read of up to three. Add a note, then send. You can edit or withdraw it until it goes.
 - **Needs you** `needs-you`: Things waiting on you: approvals, tasks, and files to send. Open one to act on it.
 - **Calendar** `coming-up`: Work due, targets, and your events. Choose a day to see or add. Past, Overdue, Upcoming, and Repeated open below.
 - **Projects at a glance** `glance`: Each project's lane, health, progress, late work, and what's next.
@@ -45,7 +45,7 @@ Your starting point: what needs you, and what changed lately.
 
 ### On a free account
 
-- Outline up to three projects, then ask for an assessment under Next step.
+- Outline up to three projects, then ask for a first read under Next step.
 - On the calendar, choose a day to see it or add to it.
 - Your account shows how long it's kept, with Keep it 30 more days and Download a copy.
 - View shows or hides any card. Arrange moves and resizes them, and Tidy up repacks them.
@@ -86,7 +86,7 @@ One project, seen the way you work. Overview says what it is and where it stands
 
 - **Ways to look at it** `lenses`: Overview, Page, Updates, Work, Plan, or NEON. Same work, your choice.
 - **Next step** `next-step`: What has to happen now, and who it's waiting on.
-- **Ready for Execute** `readiness`: Before work starts: six outline sections, the assessment, options, and a decision.
+- **Ready for Execute** `readiness`: Before work starts: six outline sections, the first read, options, and a decision.
 - **The NEON path** `layers`: Needs: what's wanted. Execute: the work. Observe: the results. Normalize: making it the normal way you work. The filled phase is where the project is.
 
 ### On a free account

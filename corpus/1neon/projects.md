@@ -6,7 +6,7 @@ type: guide
 status: adopted
 updated: 2026-12-29
 created: 2026-11-10
-edition: "2.38"
+edition: "2.39"
 consumers: [portal, ai]
 audience: "People signed in to 1NEON, and Neo inside it"
 pdf: false
@@ -215,7 +215,7 @@ Issued invoices and payments are permanent. A mistake is fixed with a **credit**
 6. Anyone with open items assigned: "Yours to do: {item}", with **Open it**. Others: "Waiting on {decision maker} to approve: {item}", with **See it**.
 7. After an option is approved at or before Decide: "Next, move the project to {next lane}" (**Move to** for neon1, and clients read that neon1 moves it).
 8. neon1 near Decide: "Add options" when none exist, "Share an option" when none is shared.
-9. Otherwise the lane's goal. neon1 reads "To finish {lane}: {done when}" with **Move to {next lane}** (not past Decide without an approval). A client reads that nothing needs them now and, in plain words, what neon1 is doing. A free account is asked to fill in the outline and request an assessment from Home.
+9. Otherwise the lane's goal. neon1 reads "To finish {lane}: {done when}" with **Move to {next lane}** (not past Decide without an approval). A client reads that nothing needs them now and, in plain words, what neon1 is doing. A free account is asked to fill in the outline and request a first read from Home.
 
 If nothing applies, it says "Nothing needs doing right now." In neon1's own organization, editors get the move as neon1 does.
 
@@ -272,7 +272,7 @@ Until a decision exists, Overview shows **Ready for Execute**: a percent, a bar,
 | Step | Counts for |
 |---|---|
 | **Outline** | 10 for each of six parts, up to 60 |
-| **Assessment** | 10, once the project was sent for assessment from Home's Next step, neon1 moved it past its first lane, or an option has been proposed |
+| **First read** | 10, once the project was sent for a first read from Home's Next step, neon1 moved it past its first lane, or an option has been proposed |
 | **Options** | 10, once an option is proposed or approved |
 | **Decision** | 20, once an option is approved or a decision exists |
 

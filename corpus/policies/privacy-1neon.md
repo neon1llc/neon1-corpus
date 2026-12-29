@@ -10,7 +10,7 @@ type: policy
 status: adopted
 updated: 2026-12-29
 created: 2026-12-26
-edition: "1.8"
+edition: "1.10"
 consumers: [knowledge, ai]
 published: "https://neon1.tech/knowledge/policies/privacy-1neon/"
 pdf: true
@@ -72,7 +72,7 @@ Make one from neon1.tech to describe your projects' needs before we work togethe
 | **Refused addresses** | Kept with when, why, and who. Review requests keep your name, email, and additions a year. bright and invitations are checked the same way |
 | **Bot check** | Cloudflare Turnstile, on the sign-up form only, gets your IP address and browser details to tell people from scripts ([Privacy Addendum](https://www.cloudflare.com/turnstile-privacy-policy/)) |
 | **IP fingerprint** | A one-way code, kept with your sign-up, limits sign-ups; the address isn't stored |
-| **What you add** | Projects, needs, comments, files, and assessment or call requests, which reach neon1 by email |
+| **What you add** | Projects, needs, comments, files, and first read or call requests, which reach neon1 by email |
 
 Only you, people you add, and neon1 see a free account. neon1 uses it to understand your needs, advise, suggest options, and offer to talk. No mailing list. You get sign-in codes and, if nothing changes, check-ins and a final notice.
 
