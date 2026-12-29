@@ -4,7 +4,7 @@ name: conventions
 
 on:
   push:
-    branches: [main]
+    branches: [content-clean, main]
   pull_request:
 
 permissions:
