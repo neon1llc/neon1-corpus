@@ -10,7 +10,7 @@ type: policy
 status: adopted
 updated: 2026-12-29
 created: 2026-12-26
-edition: "1.4"
+edition: "1.5"
 consumers: [knowledge, ai]
 published: "https://neon1.tech/knowledge/policies/privacy-1neon/"
 pdf: true
@@ -105,10 +105,10 @@ Clients' projects and files are never deleted on a schedule.
 | Information | Kept |
 |---|---|
 | Projects, items, comments, uploads, and trashed projects (hidden but kept) | Until your organization asks for deletion, even after our work ends |
-| Files you delete | Removed at once; earlier copies of deleted or replaced files erased after 90 days |
+| Files you delete | Removed at once; earlier copies of deleted or replaced files, and their names in storage, erased after 90 days. Activity records still name them, for the time below |
 | Database backups | 35 days |
 | Signatures, issued invoices, payments, and the project record behind them (decisions, updates, proposals, constraints, time, agreements) | Write-protected seven years (neon1's business practice, subject to obligations and legal holds); only an administrator with special permission can shorten it |
-| Audit records of sign-ins and changes | Up to 3 years; sooner if the account or organization is deleted |
+| Audit records of sign-ins and changes, including the names of files added, moved, opened, or deleted | Up to 3 years; sooner if the account or organization is deleted |
 | Opens of an invoice, file, agreement, or sensitive-data project, and anything neon1 opens in your organization | Up to 3 years; what neon1 opens in a free account, 90 days |
 | Other opens of projects and items | 90 days |
 | Your browser list | 180 days after last use |
@@ -119,7 +119,7 @@ Clients' projects and files are never deleted on a schedule.
 | Email and text delivery records | 30 days |
 | Server logs (time, page or route, IP address, browser, country, network, status, errors, never content) | 90 days, or up to a year after an attack |
 | Chat network-address counters | Two days |
-| AI credit records (date, tool, tokens, cost) | 7 years |
+| AI credit records (date, tool, tokens, cost, payments) | 7 years, then erased within about a month. Credit you bought and haven't used stays yours, as one balance |
 | Information copied from your systems | Deleted when the project ends, unless you ask neon1 to keep it |
 | Unconfirmed sign-up; sign-up counters | One day; two days |
 | Blocked addresses and the list's change record | Until no longer needed, or you ask and neon1 agrees |

@@ -10,7 +10,7 @@ type: policy
 status: adopted
 updated: 2026-12-29
 created: 2026-11-06
-edition: "7.34"
+edition: "7.35"
 consumers: [site, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/knowledge/policies/privacy/"
@@ -88,6 +88,7 @@ Closing the notice isn't agreement. neon1 doesn't change what it monitors for a 
 | Confirmed browser, so you aren't asked again | 90 days |
 | A block neon1 sets, with the address | 180 days |
 | Block logs and review requests | One year |
+| neon1's protected log of its own admin sign-ins and sensitive changes, such as a block it set or visit records it deleted, with the address or ID involved | One year |
 
 ### The contact form and email
 
