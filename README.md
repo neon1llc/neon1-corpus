@@ -52,7 +52,7 @@ A folder sets a document's address, and `SHELVES` in [`tools/corpus.mjs`](tools/
 
 ## Tools
 
-Node 22, no dependencies.
+Node 24, no dependencies.
 
 ```
 node tools/lint.mjs                     # front matter, per-type rules, links, business facts, and anything that looks private

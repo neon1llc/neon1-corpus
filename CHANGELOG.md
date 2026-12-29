@@ -1,6 +1,12 @@
 # Changelog
 
-neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, and a correction or clarification is a patch (see the [versioning standard](corpus/standards/versioning.md)). Releases up to v0.23.1 are listed with their bundles on GitHub's releases page. From v0.24.1, the release workflow tags each version in this file once it's on main and publishes its bundles.
+neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, and a correction or clarification is a patch (see the [versioning standard](corpus/standards/versioning.md)). Releases up to v0.23.1 are listed with their bundles on GitHub's releases page. From v0.24.1, the deploy workflow tags each version in this file and publishes its bundles.
+
+## v0.59.1 - 2026-12-29
+
+### Changed
+
+- Publishing takes two runs of the deploy workflow, started by hand on main: one checks the documents, builds the bundles, and prints an approval, and one publishes those files. A push to main publishes nothing.
 
 ## v0.59.0 - 2026-12-29
 
