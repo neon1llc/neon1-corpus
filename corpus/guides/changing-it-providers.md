@@ -1,7 +1,7 @@
 ---
 id: guides-changing-it-providers
 title: "How to change IT providers"
-summary: "The order to do it in, so nobody loses email, files, or a domain on the way."
+summary: "How a small office moves to a new IT provider without losing its email, files, or domain."
 short:
   - "Before you give notice, make sure the business itself can sign in as an admin to its domain, email, and backups."
   - "Get the records in writing, overlap the two providers by two to four weeks, and remove the old one's access last."
