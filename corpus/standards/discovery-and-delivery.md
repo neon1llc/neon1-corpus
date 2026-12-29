@@ -4,7 +4,7 @@ title: Discovery and delivery
 summary: How a neon1 project moves from your problem to a result you can run, step by step.
 type: standard
 status: adopted
-updated: 2026-12-22
+updated: 2026-12-29
 created: 2025-08-12
 consumers: [ai]
 pdf: true
@@ -28,7 +28,7 @@ neon1 doesn't copy private records into its notes because they were on screen. F
 
 ## Measure the starting point
 
-Before changing anything neon1 times a few real examples, measuring effort, waiting, errors, and exceptions separately. Then we write one outcome, one measure of success, and one guardrail. For example: cut retyping time without increasing wrong customer records.
+Before changing anything neon1 times a few real examples, measuring effort, waiting, errors, and exceptions separately. Then neon1 writes one outcome, one measure of success, and one guardrail. For example: cut retyping time without increasing wrong customer records.
 
 Saved minutes aren't automatically money, and any dollar value on time has its assumption written beside it.
 
@@ -38,7 +38,7 @@ At least four: improve the process, configure what you have, adopt a new service
 
 ## Agree on a bounded result
 
-The scope is small enough to demonstrate at handover: normal cases, exclusions, the data and accounts you'll provide, who approves, and how we'll check it. Uncertain work sits behind a paid discovery step or a spending cap. See the [proposal template](../templates/proposal.md).
+The scope is small enough to demonstrate at handover: normal cases, exclusions, the data and accounts you'll provide, who approves, and how it will be checked. Uncertain work sits behind a paid discovery step or a spending cap. See the [proposal template](../templates/proposal.md).
 
 Anything new goes in a [change request](../forms/change-request.md) with its cost, dates, and effect on acceptance, and nothing extra happens before you approve it.
 
@@ -56,7 +56,7 @@ The handover covers the workflow, who owns each account, recurring costs, routin
 
 ## Check later that it helped
 
-At the agreed review date we check whether the workflow is used and fixed the original problem, counting any upkeep it added. New work comes from a real need, not to fill a care plan.
+At the agreed review date neon1 checks whether the workflow is used and fixed the original problem, counting any upkeep it added. New work comes from a real need, not to fill a care plan.
 
 Permission to do the work isn't permission to publish it. neon1 asks separately before naming or quoting you or showing a screenshot.
 
