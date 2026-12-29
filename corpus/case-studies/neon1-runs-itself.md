@@ -38,7 +38,8 @@ neon1 needed a public website, answers for visitors, a place for client work, an
 - **A portal for client work.** [1NEON holds projects, approvals, and invoices](neon1-client-portal.md).
 - **Infrastructure as code.** It runs on [AWS](../company/architecture.md#the-whole-picture), defined in Terraform.
 - **Dev before live.** A change is [tried on dev](../company/architecture.md#trying-a-change-on-dev-first), then [shipped](../company/architecture.md#how-a-change-ships).
-- **Monitoring with a choice.** neon1 wrote its own [visit monitoring](../company/monitoring.md). Visitors choose what it records.
+- **Sign-in without passwords.** [One account](neon1-sign-in.md) for 1NEON and bright.
+- **Monitoring with a choice.** neon1 wrote its own [visit monitoring](neon1-visit-monitoring.md). Visitors choose what it records.
 - **One view of the business.** A private portal brings visitors, money, and work boards together.
 
 ![Visitors in neon1's private portal, with made-up data](../../images/admin-visitors.png "Visitors. Made-up data.")

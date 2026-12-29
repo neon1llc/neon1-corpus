@@ -6,7 +6,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Added
 
-- How neon1 runs itself (1.0): a case study with neon1 as its own client, with admin screens showing made-up data, and a captioned picture block. Its first project page: neon1's client portal (1.0).
+- How neon1 runs itself (1.0): a case study with neon1 as its own client, with admin screens showing made-up data, and a captioned picture block. Its project pages (1.0): neon1's client portal, sign-in without passwords, and visit monitoring with a choice.
 - bright help (1.0): short answers about courses, accounts, families, and tutoring. bright (1.13) reads as open.
 - Privacy Policy (7.32): what neon1 keeps when it writes to a business first, and how to have website visits deleted.
 - Privacy Policy (7.31), Cookie notice (4.15), and How neon1 monitors (2.11): connecting a browser to an email address.
