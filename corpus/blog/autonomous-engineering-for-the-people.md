@@ -56,6 +56,8 @@ neon1 calls it autonomous engineering. The work runs by itself between decisions
 
 neon1 directs its AI with three standing briefs. Here they are, edited for print.
 
+They run as a loop: engineer, deploy, create, and again. What ships shows what's missing, and what's missing becomes the next piece of work.
+
 ### Autonomous Engineering
 
 Carry the work forward without waiting for instruction, to the standard you would hold it to under review.
