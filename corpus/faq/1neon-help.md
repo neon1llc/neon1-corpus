@@ -10,7 +10,7 @@ type: faq
 status: adopted
 updated: 2026-12-29
 created: 2026-11-07
-edition: "2.63"
+edition: "2.64"
 consumers: [site, chat, knowledge, ai, portal]
 pdf: false
 published: "https://neon1.tech/1NEON/"
@@ -307,7 +307,7 @@ Email [hello@neon1.tech](mailto:hello@neon1.tech) with what happened and when. F
 It's kept as the record of the work unless your organization asks neon1 to delete it. Your organization can stop using 1NEON any time and download everything from Settings first. [Privacy in 1NEON](https://neon1.tech/knowledge/policies/privacy-1neon/) lists how long backups and audit records last.
 
 ### How does Neo help inside 1NEON?
-- Neo answers about neon1 from its published pages, and inside your organization in 1NEON it also answers from your work.
+- Neo answers about neon1 from its published pages, and where the **Project** tab is turned on, it also answers from your organization's work.
 - Open the round button at the bottom right, choose **Project**, and ask about your organization's work (what's stuck, what was decided, what to do next) or how to do something in 1NEON.
 - It answers from your projects, their items, and your pages, and from this FAQ and the 1NEON guide, leans on the project you have open, and links each answer to where it found it.
 - Files, comments, chat, proposals, invoices, and any project flagged for sensitive data stay out of it, and it says where to look instead.

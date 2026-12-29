@@ -8,9 +8,9 @@ short:
   - "Deleted 30 days after your last change. You can [keep it longer](#how-long-it-lasts) once."
 type: guide
 status: adopted
-updated: 2026-12-26
+updated: 2026-12-29
 created: 2026-11-15
-edition: "1.22"
+edition: "1.23"
 consumers: [chat, knowledge, ai, portal]
 pdf: false
 audience: "Anyone with a project in mind who'd rather write it down first"
@@ -47,7 +47,7 @@ neon1 works remotely across the US, and on site by arrangement. Outside the US, 
 | Who sees it | You, invitees, and neon1 | Your team and neon1 |
 
 - **Free file limit:** 10 files, 50 MB in all: PDFs, pictures, text, CSV, Word, Excel, and PowerPoint.
-- **Both can** sign the service agreement, approve an option, initial a change, and accept a handover (free accounts confirm it's you first), message neon1 in the chat, and use Neo's Project tab (free accounts from their free AI credit).
+- **Both can** sign the service agreement, approve an option, initial a change, and accept a handover (free accounts confirm it's you first), message neon1 in the chat, and, where it's turned on, use Neo's Project tab (free accounts from their free AI credit).
 
 ## How long it lasts
 

@@ -1,6 +1,6 @@
 # neon1-corpus
 
-neon1's public information, written once in Markdown. The website, Neo (the chat on neon1.tech), the knowledge area, and its PDF downloads all read from here, so one change reaches all of them.
+neon1's public information, written once in Markdown. The website, Neo (the chat on neon1.tech), the Knowledge Center with its PDF downloads, and the help and policies in 1NEON and bright all come from here, so one change reaches all of them.
 
 From [neon1](https://neon1.tech). *1 is glad to be of service.*
 

@@ -1,19 +1,19 @@
 ---
 id: company-architecture
 title: How neon1 is built
-summary: "Where neon1's site, portal, and assistant run, and how changes reach them."
+summary: "Where neon1's site, portals, and assistant run, and how changes reach them."
 short:
-  - "The site, 1NEON, and Neo run on AWS."
+  - "The site, 1NEON, bright, and Neo run on AWS."
   - "Public words are written once, in neon1-corpus, and shared from there."
   - "Changes are tried on dev before they reach the live site."
 type: page
 consumers: [site, knowledge, ai]
 pdf: false
-origin: "neon1-aws-core, neon1-site, neon1-1NEON, neon1-chat, and neon1-corpus"
+origin: "neon1-aws-core, neon1-site, neon1-1NEON, neon1-bright, neon1-chat, neon1-amplify, neon1-notify, and neon1-corpus"
 status: adopted
-updated: 2026-12-28
+updated: 2026-12-29
 created: 2026-11-11
-edition: "1.21"
+edition: "1.22"
 repo_rows:
   - "tools | 3 | refmark | refmark | MIT | Flags changed sources your documents cite, for review."
   - "site | 1 | neon1-aws-core | neon1-aws-core | FSL-1.1 code, CC BY-ND 4.0 text | Terraform for neon1.tech on AWS."
@@ -24,25 +24,29 @@ repo_rows:
 
 # How neon1 is built
 
-neon1 runs on AWS and scales with use. Everything is defined in code in public [GitHub](https://github.com/neon1llc) repositories.
+neon1 runs on AWS and scales with use. Everything is defined in code, and most of it is public on [GitHub](https://github.com/neon1llc).
 
 ## Overview
 
 ### The whole picture
 
-One CloudFront distribution serves neon1.tech and routes each address to the website, the 1NEON portal and its API, or Neo's API. Buckets are private, and every visit uses HTTPS with strict security headers.
+One CloudFront distribution serves neon1.tech and sends each address to the part that owns it. Buckets are private, and every visit uses HTTPS with strict security headers.
 
 ```mermaid
-%% alt: Overview diagram of AWS us-east-1. A visitor's browser looks up neon1.tech in Route 53 and reaches one CloudFront distribution, secured by an ACM certificate. CloudFront Functions route each request, reading the live site release from a key value store. CloudFront sends each address to its owner: the website's private S3 bucket, the 1NEON portal, or Neo, the chat.
+%% alt: Overview diagram of AWS us-east-1. A visitor's browser looks up neon1.tech in Route 53 and reaches one CloudFront distribution, secured by an ACM certificate. CloudFront Functions route each request, reading the live site release from a key value store. CloudFront sends each address to its owner: the website's private S3 bucket, the 1NEON portal, bright, Neo, the chat, or visit monitoring. 1NEON and bright share one sign-in.
 flowchart TB
   visitor(["Visitor's browser"]):::person --> dns["Route 53<br/>neon1.tech DNS"]:::network
   kvs["Key value store<br/>live site release"]:::storage -.->|read by| fn
   dns --> cf["CloudFront<br/>neon1.tech"]:::network
   acm["ACM certificate<br/>HTTPS"]:::security -.- cf
   fn["CloudFront Functions<br/>routers"]:::compute -.- cf
-  cf -->|"/ and files"| site[("Website<br/>S3 site bucket")]:::storage
-  cf -->|"/1NEON"| portal["1NEON portal<br/>app, API, sign-in"]:::compute
-  cf -->|"/chat/api"| neo["Neo, the chat<br/>API, Lambda, Bedrock"]:::ai
+  cf -->|"/ and files"| site[("Website<br/>S3 bucket")]:::storage
+  cf -->|"/1NEON"| portal["1NEON<br/>app, API"]:::compute
+  cf -->|"/bright"| bright["bright<br/>app, API"]:::compute
+  cf -->|"/chat/api"| neo["Neo<br/>the chat"]:::ai
+  cf -->|"/amplify"| visits["Visits<br/>monitoring"]:::ops
+  portal --> signin["Cognito<br/>one shared sign-in"]:::security
+  bright --> signin
 
   classDef person fill:#ffffff,stroke:#16201a,stroke-width:1.5px,color:#16201a
   classDef network fill:#efe9fb,stroke:#7a4fd0,color:#2b1a52
@@ -56,9 +60,12 @@ flowchart TB
 ```
 
 - **Website.** Plain HTML, CSS, and JavaScript, with no framework and no outside trackers. Its security policy blocks every outside file.
-- **1NEON.** A single-page app with its own API. Sign-in is an emailed code or a passkey through Cognito, with no passwords. Files go from the browser to a private bucket and are scanned for malware. Invoices are paid on Stripe's checkout page, so card and bank details never reach neon1.
+- **1NEON.** A single-page app with its own API. Sign-in is an emailed code or a passkey through Cognito, with no passwords. Admin actions also ask for a passkey or an authenticator app. Files go from the browser to a private bucket and are scanned for malware. Invoices are paid on Stripe's checkout page, so card and bank details never reach neon1.
+- **bright.** Built like 1NEON, with the same sign-in and its own API, records, and private file storage. Interactive lessons run sealed off from the reader's account.
 - **Neo.** A function that answers from neon1's public documents with a model on Amazon Bedrock.
-- **Watching it.** Alarms and monthly budgets flag anything that fails or costs more than expected.
+- **Visits.** neon1's own monitoring, with no outside analytics. [Recording a visit](#recording-a-visit) shows how it works.
+- **Watching it.** Alarms and monthly budgets flag anything that fails or costs more than expected, by email and phone.
+- **Backups.** 1NEON's records and files are backed up every day, with a copy in a separate AWS account.
 
 #### Inside 1NEON
 
@@ -79,16 +86,16 @@ flowchart TB
 ```
 
 ```mermaid
-%% alt: Diagram of what 1NEON connects to. The 1NEON API reads Stripe keys from SSM Parameter Store, opens a checkout with Stripe, sends email through SES, and sends texts through End User Messaging. The browser signs in with Cognito directly, uploads files straight to the S3 documents bucket with a presigned link, where each one is scanned for malware, and pays invoices on Stripe Checkout, which calls the API's webhook at /1NEON/api/billing/stripe through CloudFront.
+%% alt: Diagram of what 1NEON connects to. The 1NEON API reads Stripe keys from SSM Parameter Store, opens a checkout with Stripe, sends email through SES, and checks each sign-in with Cognito. The browser passes Cloudflare Turnstile's check on the sign-up form, uploads files straight to the S3 documents bucket with a presigned link, where each one is scanned for malware, and pays invoices on Stripe Checkout, which calls the API's webhook at /1NEON/api/billing/stripe through CloudFront.
 flowchart LR
-  browser(["Browser"]):::person -.->|sign in| cognito["Cognito<br/>auth.neon1.tech"]:::security
+  browser(["Browser"]):::person -.->|sign up| turnstile["Cloudflare Turnstile<br/>person or script"]:::external
   browser -.->|upload| docs[("S3 documents<br/>malware-scanned")]:::storage
   browser -.->|pay| stripe["Stripe Checkout"]:::external
   stripe -.->|webhook| cf["CloudFront<br/>to the API"]:::network
   api["1NEON API, Lambda<br/>and its outbox"]:::compute -->|checkout| stripe
+  api -->|sign in| cognito["Cognito<br/>codes, passkeys"]:::security
   api -.->|keys| ssm["SSM Parameter Store<br/>Stripe keys"]:::security
   api --> ses["SES<br/>email"]:::comms
-  api --> sms["End User Messaging<br/>texts"]:::comms
 
   classDef person fill:#ffffff,stroke:#16201a,stroke-width:1.5px,color:#16201a
   classDef network fill:#efe9fb,stroke:#7a4fd0,color:#2b1a52
@@ -167,28 +174,30 @@ sequenceDiagram
 
 ### Signing in to 1NEON
 
-The email-code sign-in. A passkey replaces the code with the device's own check, and an authenticator app adds a 6-digit second step.
+The email-code sign-in. A passkey replaces the code with the device's own check, and an authenticator app adds a second step. [bright](https://neon1.tech/bright/) signs in the same way, with the same account.
 
 ```mermaid
-%% alt: Sequence diagram of 1NEON sign-in. The person enters their email in the 1NEON app. The app asks Cognito to start a sign-in. Cognito emails a branded message with an 8-digit code through SES. The person reads the code and enters it. Cognito checks the code and returns tokens. The app calls the 1NEON API through CloudFront with the token, and the API verifies it and returns the person's Home page data from DynamoDB.
+%% alt: Sequence diagram of 1NEON sign-in. The person enters their email in the 1NEON app. The app sends it to the 1NEON API, which asks Cognito to start a sign-in. Cognito emails a branded message with a code through SES. The person reads the code and enters it, and the app passes it to the API. Cognito checks the code and returns tokens to the API, which keeps them in secure cookies that page scripts can't read. The app then asks for Home, and the API checks the cookie, reads the person's records from DynamoDB, and returns the page's data.
 sequenceDiagram
   autonumber
   actor P as Person
   participant A as 1NEON app
+  participant X as 1NEON API
   participant G as Cognito
   participant E as SES
-  participant X as 1NEON API
   participant D as DynamoDB
   P->>A: email, then Continue
-  A->>G: start sign-in
+  A->>X: start sign-in
+  X->>G: start sign-in
   G->>E: email the code
-  E-->>P: "Your 1NEON sign-in code", 8 digits
+  E-->>P: "Your 1NEON sign-in code"
   P->>A: paste the code, Enter
-  A->>G: answer with the code
-  G-->>A: tokens
-  A->>X: GET Home, with the token
-  X->>X: verify token
-  X->>D: read Home records
+  A->>X: the code
+  X->>G: check the code
+  G-->>X: tokens
+  X-->>A: secure cookies
+  A->>X: GET Home, with the cookie
+  X->>D: verify it, read Home records
   D-->>X: records
   X-->>A: Home
   A-->>P: signed in
@@ -199,7 +208,7 @@ sequenceDiagram
 Card and bank details go only to Stripe. 1NEON learns of a payment only from Stripe's signed webhook and records each payment once.
 
 ```mermaid
-%% alt: Sequence diagram of paying an invoice. The client chooses Pay on an issued invoice in the 1NEON app. The app asks the 1NEON API for a checkout. The API reads the restricted Stripe key from SSM Parameter Store, works out what is still owed from DynamoDB, and asks Stripe for a Checkout session for that amount, offering bank transfer first and card. The browser goes to Stripe Checkout, where the client pays. Stripe sends a signed webhook to /1NEON/api/billing/stripe. The API checks the signature with the webhook secret, refuses anything older than five minutes, and records the payment once in DynamoDB, marking the invoice paid when nothing is left. It writes a locked copy to the records bucket and notifies the organization. A bank payment completes days later as its own event, handled the same way.
+%% alt: Sequence diagram of paying an invoice. The client chooses Pay on an issued invoice in the 1NEON app. The app asks the 1NEON API for a checkout. The API reads the restricted Stripe key from SSM Parameter Store, works out what is still owed from DynamoDB, and asks Stripe for a Checkout session for that amount, offering bank transfer first and card. The browser goes to Stripe Checkout, where the client pays. Stripe sends a signed webhook to /1NEON/api/billing/stripe. The API checks the signature with the webhook secret, refuses an old one, and records the payment once in DynamoDB, marking the invoice paid when nothing is left. It writes a locked copy to the records bucket and notifies the organization. A bank payment completes days later as its own event, handled the same way.
 sequenceDiagram
   autonumber
   participant C as Client's browser
@@ -222,21 +231,46 @@ sequenceDiagram
   Note over S,X: A bank (ACH) payment clears days later and arrives as its own signed event
 ```
 
+### Recording a visit
+
+Public pages are monitored with neon1's own code, within [your privacy choices](https://neon1.tech/#privacy-settings). The page checks your choice, and the server checks it again before it keeps anything. 1NEON and bright don't run it.
+
+```mermaid
+%% alt: Flowchart of visit monitoring. A public page checks the visitor's privacy choice. If visits and activity are off, nothing is sent. If either is on, the page sends the visit through CloudFront to neon1's collector, a Lambda function, which checks the choice again and saves the visit to DynamoDB, where records expire on their own. A Step Functions pipeline adds what public lists say about the network and the device, and works out totals. Only neon1's owner can see them.
+flowchart TB
+  page(["A public page"]):::person --> choice{"Your privacy<br/>choice?"}:::decision
+  choice -->|"off"| none["Nothing sent"]:::stop
+  choice -->|"on"| cf["CloudFront<br/>/amplify"]:::network
+  cf --> collect["Collector, Lambda<br/>checks the choice again"]:::compute
+  collect --> table[("DynamoDB<br/>records that expire")]:::storage
+  table <--> pipe["Step Functions<br/>network, device, totals"]:::compute
+  table --> owner(["neon1's owner only"]):::person
+
+  classDef person fill:#ffffff,stroke:#16201a,stroke-width:1.5px,color:#16201a
+  classDef decision fill:#fff8e6,stroke:#d9b44a,color:#3d2f05
+  classDef stop fill:#fdecec,stroke:#c83b3b,color:#4d1010
+  classDef network fill:#efe9fb,stroke:#7a4fd0,color:#2b1a52
+  classDef compute fill:#fff1e3,stroke:#e07b14,color:#4a2700
+  classDef storage fill:#e8f5ea,stroke:#3b8f4a,color:#123d1b
+```
+
+[How neon1 monitors and records activity](monitoring.md) lists what is recorded, for how long, and how to turn it off.
+
 ## How changes reach people
 
 ### One source for every word
 
-The website, the Knowledge Center, 1NEON's guide, and Neo all read from neon1-corpus, a repository of Markdown documents. Each tagged release publishes a bundle for each reader, so one correction reaches all of them.
+The website, the Knowledge Center, the blog, 1NEON, bright, and Neo all take their words from neon1-corpus, a repository of Markdown documents, so one correction reaches all of them.
 
 ```mermaid
-%% alt: Flowchart of the corpus. Markdown documents in neon1-corpus are checked by a linter for front matter, links, and anything private. A tagged release exports a bundle for each reader. The site bundle feeds the case studies and questions on neon1.tech. The knowledge bundle feeds the Knowledge Center and its PDFs. The chat bundle feeds Neo, refreshed weekly. The portal bundle feeds the 1NEON guide that Neo searches inside 1NEON.
+%% alt: Flowchart of the corpus. Markdown documents in neon1-corpus are checked by a linter for front matter, links, and anything private, then released under a version tag. Four readers take their words from the release: neon1.tech with its case studies and blog, the Knowledge Center with its pages and PDFs, Neo, refreshed weekly, and the help and policy pages in 1NEON and bright.
 flowchart TB
   md["neon1-corpus<br/>Markdown documents"]:::source --> lint["Lint checks<br/>front matter, links,<br/>nothing private"]:::check
   lint --> tag["Tagged release<br/>vX.Y.Z"]:::step
-  tag -->|site bundle| site["neon1.tech<br/>case studies,<br/>questions"]:::reader
-  tag -->|knowledge bundle| kc["Knowledge Center<br/>pages and PDFs"]:::reader
-  tag -->|chat bundle| neo["Neo<br/>refreshed weekly"]:::reader
-  tag -->|portal bundle| guide["1NEON guide<br/>for Neo<br/>in the portal"]:::reader
+  tag --> site["neon1.tech<br/>case studies, blog"]:::reader
+  tag --> kc["Knowledge Center<br/>pages and PDFs"]:::reader
+  tag --> neo["Neo<br/>refreshed weekly"]:::reader
+  tag --> guide["1NEON and bright<br/>help and policies"]:::reader
 
   classDef source fill:#e8f5ea,stroke:#3b8f4a,color:#123d1b
   classDef check fill:#fff8e6,stroke:#d9b44a,color:#3d2f05
@@ -246,15 +280,13 @@ flowchart TB
 
 ### Trying a change on dev first
 
-Pushing any branch puts it on dev.neon1.tech, a private copy of the site and 1NEON.
+dev.neon1.tech is a private copy of neon1.tech, with its own 1NEON, bright, Neo, and made-up data. Website branches each get a preview, and finished work gathers on the dev branch until it ships.
 
 ```mermaid
-%% alt: Flowchart of the dev to production workflow. A push to any feature branch builds a private preview of that branch on dev.neon1.tech in about 30 seconds. The dev branch, which follows main, is the dev release at dev.neon1.tech. When a batch looks right and has been reviewed, the work is merged to main. Main runs the full checks, deploys to neon1.tech, and tags vX.Y.Z. After every push to main, main is merged back into the dev branch, so dev always starts from what is live.
+%% alt: Flowchart of the dev to production workflow. A pushed work branch gets its checks, and a website branch also gets its own private preview. Finished work joins the dev branch, which is live at the private dev.neon1.tech. If it doesn't look right, the work goes back to a branch. When it looks right and has been reviewed, it merges to main. Main runs the full checks, deploys to neon1.tech, and tags vX.Y.Z. After that, main is merged back into the dev branch, so dev always starts from what is live.
 flowchart TD
-  branch["Push a feature branch"]:::step --> preview["Private preview<br/>dev.neon1.tech, about 30 seconds"]:::dev
-  dev["dev branch<br/>follows main"]:::step --> devrel["Dev release<br/>dev.neon1.tech"]:::dev
-  preview --> look{"Looks right?"}:::decision
-  devrel --> look
+  branch["Push a work branch<br/>checks, website preview"]:::step --> dev["Join the dev branch<br/>dev.neon1.tech"]:::dev
+  dev --> look{"Looks right?"}:::decision
   look -->|not yet| branch
   look -->|"reviewed"| main["Merge to main"]:::step
   main --> prod["Full checks, deploy to neon1.tech,<br/>tag vX.Y.Z"]:::prod
@@ -268,13 +300,15 @@ flowchart TD
 
 ### How a change ships
 
-A change starts on its own branch, where checks run on every push. Website and 1NEON changes can be seen on dev. Each batch is reviewed, and it goes to production once it passes. It merges to main and the pipeline checks it, deploys, confirms the live version, and tags the release. GitHub Actions signs in to AWS with short-lived OpenID Connect credentials, and each role trusts only its own repository, so no repository holds AWS keys.
+Each batch is reviewed, and it goes to production once it passes. For the website, the Knowledge Center, 1NEON, and Neo, GitHub Actions checks it, deploys, confirms the live version, and tags the release. It signs in to AWS with short-lived OpenID Connect credentials, and each role trusts only its own repository, so no repository holds AWS keys. bright and neon1's internal tools have their own checks and are released by script.
+
+Each product keeps its own Terraform, with separate state for production and dev.
 
 ```mermaid
-%% alt: Flowchart of how any change ships. A change is pushed to a work branch, and checks run on every push. The website and 1NEON can show the branch on dev.neon1.tech. If it isn't ready yet, the work continues on the branch. Once the batch is reviewed, the branch merges to main. Main runs its checks: secret scans, tests, browser and walkthrough checks, and Terraform checks. If any fail, nothing deploys. If they pass, the pipeline gets a short-lived AWS role through OpenID Connect, deploys, and confirms the live version. Once it's confirmed, the release is tagged vX.Y.Z from the changelog. After that, main is merged back into dev.
+%% alt: Flowchart of how a change to the website, 1NEON, or Neo ships. A change is pushed to a work branch, and checks run on every push. It is seen on dev.neon1.tech. If it isn't ready yet, the work continues on the branch. Once the batch is reviewed, it merges to main. Main runs its checks: secret scans, tests, browser and walkthrough checks, and Terraform checks. If any fail, nothing deploys. If they pass, the pipeline gets a short-lived AWS role through OpenID Connect, deploys, and confirms the live version. Once it's confirmed, the release is tagged vX.Y.Z from the changelog, and main is merged back into dev. If it isn't, the earlier release goes back.
 flowchart TD
   push["Push a work branch"]:::step --> ci["Checks on every push"]:::check
-  ci --> devsee["Seen on dev.neon1.tech<br/>website and 1NEON"]:::dev
+  ci --> devsee["Seen on dev.neon1.tech"]:::dev
   devsee --> ready{"Ready to release?"}:::decision
   ready -->|not yet| push
   ready -->|"reviewed"| main["Merge to main"]:::step
@@ -284,7 +318,7 @@ flowchart TD
   oidc --> deploy["Deploy"]:::prod
   deploy --> verify{"Live version<br/>confirmed?"}:::decision
   verify -->|yes| tag["Tag vX.Y.Z<br/>from the changelog"]:::step
-  verify -->|no| back["Roll back by hand"]:::stop
+  verify -->|no| back["Return to the<br/>earlier release"]:::stop
   tag --> sync["Main merged back into dev"]:::dev
 
   classDef step fill:#e8f5ea,stroke:#3b8f4a,color:#123d1b
@@ -305,5 +339,6 @@ flowchart TD
 - [neon1-1NEON](https://github.com/neon1llc/neon1-1NEON): the portal, its API, and its infrastructure.
 - [neon1-chat](https://github.com/neon1llc/neon1-chat): Neo.
 - [neon1-corpus](https://github.com/neon1llc/neon1-corpus): every document, and these diagrams.
+- [neon1-app-core](https://github.com/neon1llc/neon1-app-core): the design and parts the portals share.
 - [Architecture decisions](architecture-decisions.md): why it's built this way.
 - [Privacy and data policy](../policies/privacy.md): what data is kept, and for how long.
