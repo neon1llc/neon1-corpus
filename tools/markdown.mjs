@@ -6,7 +6,7 @@
 // on GitHub (corpus/standards/documentation.md lists them): steps (a numbered list whose every item opens in bold), key figures
 // (> [!figures] over "- **value** label" items), a bar list (> [!bars], the same items drawn to one scale), number columns (right-aligned), and before-and-after tables
 // (a Before and an After column gain a row of paired bars when both values are comparable). Raw HTML in a document is escaped, never passed through.
-// A ```mermaid fence becomes its diagram, drawn ahead of time by tools/diagrams.mjs into diagrams/<key>.svg,
+// A ```cycles fence is a set of cycles, each a name, its steps in order, and what each step covers (cycles below). A ```mermaid fence becomes its diagram, drawn ahead of time by tools/diagrams.mjs into diagrams/<key>.svg,
 // as an image with its alt text; without a drawing it stays a code block. Exports
 // copy the drawings their documents use into <bundle>/diagrams/.
 
@@ -249,6 +249,21 @@ function valueItems(inner) {
 }
 const figuresTitle = (title) => (title ? `<p class="figures-title">${inline(title)}</p>` : "")
 
+// A ```cycles fence: "Name: what it is" over "- Step: what it does | piece, piece" lines, a blank line between cycles. It
+// renders as nested lists, which the site's js/cycles.js draws as rings. A line of any other shape leaves it a code block
+function cycles(lines) {
+  const all = []
+  for (const line of lines.filter((l) => l.trim())) {
+    const step = line.match(/^- ([^:|]+): ([^|]+) \| (.+)$/), name = !step && line.match(/^([^-:|][^:|]*): ([^|]+)$/)
+    if (name) all.push({ name: name[1], line: name[2], steps: [] })
+    else if (step && all.length) all.at(-1).steps.push(step)
+    else return null
+  }
+  if (!all.length || all.some((c) => c.steps.length < 3)) return null
+  const step = ([, word, does, pieces]) => `<li data-step><strong data-word>${inline(word)}</strong>. <span data-does>${inline(does)}</span> <span class="cy-covers">Covers ${pieces.split(", ").map((p) => `<span data-piece>${inline(p)}</span>`).join(", ")}.</span></li>`
+  return `<div class="cy"><details class="cy-list" open><summary>Read as a list</summary><ul>${all.map((c) => `<li data-cycle><strong data-name>${inline(c.name)}</strong>: <span data-line>${inline(c.line)}</span><ol>${c.steps.map(step).join("")}</ol></li>`).join("")}</ul></details></div>`
+}
+
 // "> [!figures] Optional title" over "- **value** label" items: a row of key figures, each a value over its label.
 // Any other line makes it an ordinary callout's list, so nothing is lost
 function figures(inner, title) {
@@ -285,7 +300,7 @@ export function render(markdown) {
       const code = []
       for (i++; i < lines.length && !isFence(lines[i]); i++) code.push(lines[i])
       i++
-      const drawn = lang === "mermaid" ? diagram(code.join("\n")) : null
+      const drawn = lang === "mermaid" ? diagram(code.join("\n")) : lang === "cycles" ? cycles(code) : null
       out.push(drawn ?? `<pre><code${lang ? ` class="language-${attr(lang)}"` : ""}>${escape(code.join("\n"))}</code></pre>`)
     } else if (isHeading(line)) {
       const [, hashes, text] = line.trim().match(/^(#+) +(.*?)( +#+)?$/)

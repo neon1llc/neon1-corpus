@@ -58,6 +58,54 @@ neon1 directs its AI with three standing briefs. Here they are, edited for print
 
 They run as a loop: engineer, deploy, create, and again. What ships shows what's missing, and what's missing becomes the next piece of work.
 
+Each one is a cycle of its own, and a fourth, calibration, is how the AI setup itself gets better.
+
+```cycles
+Engineering: How a piece of work gets built.
+- Research: See how it's been solved before, and what limits apply here. | Prior art, Open source, Context, Constraints
+- Design: Decide how it looks, reads, and leads from one place to the next. | UI/UX, Structure, Design system, Contextual pathways, Accessibility
+- Plan: Settle what's in, what done means, and what it takes. | Scope, Acceptance criteria, Estimates, Dependencies
+- Reproduce: Start from something proven, and get it working here. | Open source, Shared parts, Licenses
+- Integrate: Connect it to a complete path someone can use. | Architecture, Data, Dependencies, Contextual pathways
+- Develop: Build what's missing, and no more than that. | Least code, Naming, Comments, Security controls
+- Test: Try to break it, from one hover to a whole workflow. | Unit tests, Integration tests, Static checks, Chaos tests, Simulation, Every action, Zero-pixel tolerance
+- Review: Look again with fresh eyes, against the goal. | Second opinion, Use cases, Consistency, Security controls
+- Revise: Fix the cause, then every place it occurs. | Root cause, Same fault elsewhere, Deduplication
+- Enhance: Make it richer, clearer, and more useful. | Features, Content, Data, Motion
+- Unify: Bring it into line with everything around it. | Design system, Shared parts, Structure, Consistency, Deduplication
+
+Deployment: How finished work reaches people.
+- Gather: Collect everything that's ready, and all it depends on. | Finished work, Dependencies, Infrastructure
+- Test: Run the whole release together. | Integration tests, Static checks, Every action, Performance
+- Review: Check the final version, not an earlier one. | Second opinion, Security controls, Consistency
+- Approve: A person says yes to this release. | A person's decision, Scope, Rollback
+- Release: Ship the exact version tested, in the right order. | Exact version, Dependencies, Infrastructure
+- Verify: Open it live, as a visitor would. | Every action, Phone and desktop
+- Observe: Watch how it holds up. | Monitoring, Performance, Cost
+- Record: Write down what shipped and how long it took. | Changelog, Time log, Project board
+
+Creation: How new work is found.
+- Listen: Notice what's asked for, above all more than once. | Repeated requests, Use cases
+- Observe: See what people use and where they stop. | Monitoring, Data
+- Research: Learn what others tried, and what's still missing. | Prior art, Open source, Context
+- Imagine: Come up with something worth making. | Original ideas, Curiosity, Use cases
+- Design: Give the idea a shape. | UI/UX, Structure, Design system, Imagery, Motion
+- Prototype: Make a small version that works. | Shared parts, Least code, Simulation
+- Test: Use it the way people would. | Every action, Use cases, Chaos tests
+- Review: Decide if it earns its place. | A person's decision, Second opinion
+- Share: Put it where people can find it. | Content, Reach
+
+Calibration: How the AI setup itself gets better.
+- Record: Keep what was done, by what, and how long it took. | Logs, Time log, Cost, Project board
+- Measure: Count what worked first time and what came back. | Success rate, Repeated requests, Speed, Cost
+- Review: Set the estimate beside the result. | Estimates, Second opinion
+- Diagnose: Find why, before changing anything. | Root cause, Context
+- Adjust: Change the model, the effort, the rule, or the tool. | Model choice, Reasoning depth, Rules, Tools, Determinism
+- Test: Prove the change on real work. | Success rate, Simulation
+- Unify: Keep each rule in one place. | Rules, Naming, Consistency, Deduplication
+- Tidy: Retire what's finished, and update the rest. | Finished work, READMEs, Project board, Logs
+```
+
 ### Autonomous Engineering
 
 Carry the work forward without waiting for instruction, to the standard you would hold it to under review.
