@@ -12,6 +12,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 - Privacy Policy (7.35) and Privacy in 1NEON (1.5): how long deleted files' names, AI credit records, and neon1's admin log are kept.
 - Privacy Policy (7.34): the contact form saves a message until it is emailed, so a mail outage delays it instead of losing it.
 - Privacy in bright (1.4), bright (1.14), and bright help (1.1): the notebook, projects, boards, and portfolio. Release these with the bright version that adds them.
+- Privacy Policy (7.36): Microsoft Azure holds a second, encrypted copy of portal backups and server logs. Publish only with the release that turns the copy on.
 
 ## v0.58.0 - 2026-12-29
 
