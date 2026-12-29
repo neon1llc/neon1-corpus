@@ -103,7 +103,7 @@
     },
     "featured": {
       "type": "boolean",
-      "description": "True to show it in the Knowledge Center's featured row, for the most useful documents to a newcomer."
+      "description": "One of the most useful documents to a newcomer. The order of cards on a shelf comes from SHELVES in tools/corpus.mjs."
     },
     "edition": {
       "type": "string",

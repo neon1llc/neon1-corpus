@@ -13,7 +13,7 @@
 import { writeFileSync, mkdirSync, rmSync, copyFileSync } from "node:fs"
 import { join, resolve, relative } from "node:path"
 import { createHash } from "node:crypto"
-import { root, load, SECTIONS, SHELVES, GROUPS, SHELF_GROUP } from "./corpus.mjs"
+import { root, load, SHELVES, GROUPS } from "./corpus.mjs"
 import { render as toHtml, sections, inline, useDiagrams, diagramKey, PICTURE } from "./markdown.mjs"
 import { loadDiagrams } from "./diagrams.mjs"
 
@@ -145,7 +145,7 @@ function json(doc) {
 const drawn = loadDiagrams()
 useDiagrams(drawn)
 
-// --sections narrows a bundle to some shelves, such as only the standards as context for development work
+// --sections narrows a bundle to some folders, such as only the standards as context for development work
 const only = option("--sections", "").split(",").filter(Boolean)
 const docs = load().filter((d) => ["adopted", "draft"].includes(d.data.status) && d.data.consumers.includes(target) && (!only.length || only.includes(d.section)))
 rmSync(outDir, { recursive: true, force: true })
@@ -179,7 +179,7 @@ const files = docs.map((doc, order) => {
 const manifest = {
   target,
   groups: Object.fromEntries(Object.entries(GROUPS).map(([k, [label, description]]) => [k, { label, description }])),
-  shelves: Object.fromEntries(SECTIONS.filter((s) => files.some((f) => f.entry.section === s)).map((s) => [s, { label: SHELVES[s][0], description: SHELVES[s][1], group: SHELF_GROUP[s] }])),
+  shelves: Object.fromEntries(Object.entries(SHELVES).map(([k, s]) => [k, { ...s, docs: s.docs.filter((id) => files.some((f) => f.entry.id === id)) }]).filter(([, s]) => s.docs.length)),
   digest: "sha256:" + sha(files.map((f) => f.entry.sha256).join("\n")),
   chars: files.reduce((n, f) => n + f.entry.chars, 0),
   files: files.map((f) => f.entry),

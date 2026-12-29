@@ -61,3 +61,20 @@ test("export writes a complete bundle and refuses an unknown target without chan
     rmSync(output, { recursive: true, force: true });
   }
 });
+
+test("every Knowledge Center document is on one shelf, and a shelf of one is refused", async () => {
+  const { load, shelfProblems, SHELVES } = await import("./corpus.mjs");
+  const docs = load();
+  assert.deepEqual(shelfProblems(docs), []);
+
+  const { security, ...rest } = SHELVES;
+  const [first, ...others] = security.docs;
+  const without = shelfProblems(docs, { ...rest, security: { ...security, docs: others } });
+  assert.deepEqual(without, [`${first} is on no shelf; add it to SHELVES in tools/corpus.mjs`]);
+
+  const alone = shelfProblems(docs, { ...rest, security: { ...security, docs: others }, lone: { ...security, docs: [first] } });
+  assert.deepEqual(alone, ["shelf lone shows 1 document(s); put them on a shelf with others"]);
+
+  const twice = shelfProblems(docs, { ...SHELVES, technology: { ...SHELVES.technology, docs: [...SHELVES.technology.docs, first] } });
+  assert.deepEqual(twice, [`${first} is on two shelves, security and technology`]);
+});

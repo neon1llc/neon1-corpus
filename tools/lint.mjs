@@ -7,7 +7,7 @@
 
 import { readFileSync, existsSync } from "node:fs"
 import { join, dirname, resolve } from "node:path"
-import { root, load, SECTIONS } from "./corpus.mjs"
+import { root, load, SECTIONS, shelfProblems } from "./corpus.mjs"
 import { sections, safeHref } from "./markdown.mjs"
 import { checkText, checkRequired } from "./facts.mjs"
 import { shape } from "./shape.mjs"
@@ -194,6 +194,9 @@ for (const doc of docs) {
     else if (!["template", "form"].includes(blank.data.type)) err(`example_of ${d.example_of} is a ${blank.data.type}, not a template or form`)
   }
 }
+
+// Every Knowledge Center document sits on one shelf, and no shelf holds only one
+errors.push(...shelfProblems(docs.filter((d) => d.data)))
 
 // Documents that must state a business fact in so many words
 errors.push(...checkRequired(docs))
