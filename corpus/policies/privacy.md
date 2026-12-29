@@ -49,7 +49,7 @@ There are no accounts on neon1.tech. neon1 monitors its public pages to protect 
 - The four optional switches work on their own. With visits off and activity on, a visit is recorded but not counted, and the recording still shows pages and clicks.
 - With visits and activity both off, the page sends nothing about your visit.
 - If you turned off "pages and actions" before, all four stay off.
-- Where your privacy choices show **connect this browser**, you can link a browser to your email address with a code sent to it. neon1 then knows that browser's visits are yours while returns is on. The email, the browser's name, and the date are kept up to 400 days, or until you choose **Turn off**, which deletes them. The code email itself stays in neon1's sent mail.
+- Where your privacy choices show **connect this browser**, you can link a browser to your email address with a code sent to it. neon1 then knows that browser's visits are yours while returns is on. The email, the browser's name, and the date are kept up to 400 days, or until you choose **Turn off**, which deletes them. neon1 keeps no copy of the code email, unless its mail service fails and the code goes from neon1's Gmail, where it stays in sent mail.
 - It never records passwords, sign-in codes, payment details, or what you type or paste. Recordings mask typing and leave out Neo's panel and Knowledge Center forms.
 - It doesn't run inside 1NEON, its demo, or its walkthrough.
 

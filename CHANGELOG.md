@@ -18,6 +18,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 - Services (2.21) and Neo (3.24): tutoring through bright.
 - Contact (1.26) and Cloud, DevOps, and AI (2.9): work runs from a few hours to about six weeks, and larger work is split into parts.
 - Saga (1.10): bright opened on December 28, 2026, and the infrastructure notes link to the repository's current name. How neon1 is built (1.23): bright reads the corpus too.
+- Privacy Policy (7.38): when a form or Neo asks for the human check. Release it with the neon1-verify version that adds this.
 - Privacy in 1NEON (1.8): says exactly which opens and sign-outs are recorded.
 - How neon1 uses AI (2.13), Working with neon1 (1.45), About neon1 (2.20), and Neo (3.23): AI has a hand in every piece of neon1's work, and a person directs it.
 - A security baseline for a small office (1.3): a section on which door each step shuts, in four kinds of attack.
@@ -30,7 +31,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 - Visit monitoring with a choice (1.1): says monitoring starts on, except where the law calls for asking first.
 - Privacy Policy (7.35) and Privacy in 1NEON (1.5): how long deleted files' names, AI credit records, and neon1's admin log are kept.
 - Privacy Policy (7.34): the contact form saves a message until it is emailed, so a mail outage delays it instead of losing it.
-- Privacy in bright (1.4), bright (1.14), and bright help (1.1): the notebook, projects, boards, and portfolio.
+- Privacy in bright (1.4), bright (1.14), and bright help (1.1): the notebook, projects, boards, and portfolio, and that a parent sees practice time and results.
 
 ## v0.58.1 - 2026-12-29
 

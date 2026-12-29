@@ -84,7 +84,7 @@ With a code, a card to scan, or a PIN that you make. They need no email or passw
 
 ### What can a parent see?
 
-Sessions, messages, assignments, and skill levels until the learner turns 18. [Watch it](https://neon1.tech/bright/live?play=report).
+Sessions, messages, assignments, skill levels, and practice time and results until the learner turns 18. [Watch it](https://neon1.tech/bright/live?play=report).
 
 ### Can the other parent join?
 

@@ -4,12 +4,13 @@ Every substantive change to the legal pages, newest first, so a lawyer can revie
 
 ## Privacy in 1NEON 1.9, December 29, 2026: downloads of everything, and sign-outs
 
-- **policies/privacy-1neon.md 1.9.** An organization's activity now records who downloaded everything and who signed out, kept up to three years like sign-ins. A person's own account keeps their sign-outs 90 days. Release it with the 1NEON version that adds these.
+- **policies/privacy-1neon.md 1.9.** An organization's activity now records who downloaded everything and who signed out, kept up to three years like sign-ins. A person's own account keeps their sign-outs 90 days.
 - For a lawyer: none.
 
 ## Privacy 7.38, December 29, 2026: when the human check is asked
 
 - **policies/privacy.md 7.38.** A form also asks when the browser's name is a script's or a headless browser's. A form or Neo asks when the security logs show a network scanning or flooding the site, and that network is kept as a one-way code for 24 hours.
+- **The same edition.** Says neon1 keeps no copy of a connect code's email, except when it goes from neon1's Gmail because the mail service failed.
 - For a lawyer: none.
 
 ## Privacy in 1NEON 1.8, December 29, 2026: which opens and sign-outs are recorded
@@ -53,7 +54,8 @@ Every substantive change to the legal pages, newest first, so a lawyer can revie
 
 ## Privacy in bright 1.4, December 29, 2026: the notebook, projects, boards, and portfolio
 
-- **policies/privacy-bright.md.** Names what the notebook holds (notes, words kept from lessons, pages, boards, projects, and portfolio lines), says all of it starts private and can be taken back, and says deleting a note, page, or board removes every earlier version at once, with backups dropping it within 35 days. Ships with the bright release that adds the notebook, not before.
+- **policies/privacy-bright.md.** Names what the notebook holds (notes, words kept from lessons, pages, boards, projects, and portfolio lines), says all of it starts private and can be taken back, and says deleting a note, page, or board removes every earlier version at once, with backups dropping it within 35 days.
+- **The same edition.** The table of who sees what names practice time and results among what a guardian sees. The report has shown them since bright opened.
 - For a lawyer: none.
 
 ## How neon1 uses AI 2.12, December 29, 2026: tools that are still off

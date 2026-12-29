@@ -55,7 +55,7 @@ neon1 LLC runs bright and is the only company that collects information in it: 4
 | Who | Sees |
 |---|---|
 | **You** | Everything in your notebook starts private; only what you show is shared, and you can take it back. Under 18, what you show your tutor, your parent sees too |
-| **Guardians** (learner under 18) | Sessions, assignments, messages, recaps, skill levels, what the learner shares with the tutor, and an optional weekly email. They can't change a teen's work or read what the teen keeps private. Access ends at 18 |
+| **Guardians** (learner under 18) | Sessions, assignments, messages, recaps, skill levels, practice time and results, what the learner shares with the tutor, and an optional weekly email. They can't change a teen's work or read what the teen keeps private. Access ends at 18 |
 | **Tutor** (neon1) | Sessions, assignments, messages, and levels of those taught; for a teen, also their own practice (progress, self-checks, levels, history), which a teen can't hide. Never notes or a page a teen keeps private, or an adult's solo study. To run bright, also the name, age group, and linked parents of everyone who has a learning profile |
 | **A tutor's colleague** (learner 13 to 17) | Nothing until the guardian approves; then only given subjects, no messages or notes, and pages only if the tutor opens them. Never a child under 13 |
 | **Supporters** an adult chooses | Only what's granted, by subject; revocable |
