@@ -2,12 +2,18 @@
 
 neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, and a correction or clarification is a patch (see the [versioning standard](corpus/standards/versioning.md)). Releases up to v0.23.1 are listed with their bundles on GitHub's releases page. From v0.24.1, the release workflow tags each version in this file once it's on main and publishes its bundles.
 
+## Unreleased
+
+### Changed
+
+- Autonomous engineering for the people (1.1): the three briefs neon1 directs AI with, in full.
+
 ## v0.59.0 - 2026-12-29
 
 ### Added
 
 - How to change IT providers (1.0): a guide on what to check before giving notice, what to ask for, the order to move in, and what to do if the old provider refuses. Ways to get technology work done (2.7) links to it.
-- Autonomous engineering for the people (1.1): a blog post on how neon1 works with AI, the three briefs it directs AI with, what a person decides, and what is worth charging for.
+- Autonomous engineering for the people (1.0): a blog post on how neon1 works with AI, what a person decides, and what is worth charging for.
 
 ### Changed
 
