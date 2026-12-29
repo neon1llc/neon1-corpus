@@ -7,6 +7,11 @@ Every substantive change to the legal pages, newest first, so a lawyer can revie
 - **policies/ai-use.md.** Neo's Project tab in 1NEON and AI credit are described as starting when turned on. Neither is on yet.
 - For a lawyer: none.
 
+## Cookie notice 4.21, December 29, 2026: bright's lamp and walkthroughs
+
+- **policies/cookies.md.** Lists four items bright saves: the lamp's switch, the walkthrough and place being watched, the page its Exit returns to, and the playing speed.
+- For a lawyer: none.
+
 ## Cookie notice 4.20, December 29, 2026: the last page open in each section
 
 - **policies/cookies.md.** bright and 1NEON remember the page you last had open in each section until the tab closes or you sign out. bright's scroll spots clear on sign-out too.
