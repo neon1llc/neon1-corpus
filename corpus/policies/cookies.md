@@ -4,9 +4,9 @@ title: Cookie and browser storage notice
 summary: "The only cookies and browser storage neon1.tech and 1NEON use, and why."
 type: policy
 status: adopted
-updated: 2026-12-28
+updated: 2026-12-29
 created: 2026-11-06
-edition: "4.18"
+edition: "4.19"
 consumers: [site, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/1NEON/cookies"
@@ -154,6 +154,7 @@ These cookies are strictly necessary. All but `__Secure-bright_in` can only be r
 | `bright.practice`, `bright.quiz`, `bright.explore`, `bright.guess`, and `bright.levels` (session storage) | Your place in a practice set, quiz, or lesson, your guess, and the skill levels you last saw | Until the tab closes, you sign out, or someone else signs in |
 | `bright.signin` (session storage) | Your email and the sign-in step in progress, so a reload returns to it. The code itself is never saved | 5 minutes, or until the tab closes |
 | `bright.trying` (session storage) | The look you're trying before choosing it | Until you stop trying it, or the tab closes |
+| `neon1.bright.entries` (session storage) | How far down you had scrolled on each page in this tab's history, so Back, Forward, and reload land where you were | Until the tab closes |
 | `bright.person` (session storage) | Your account's ID, so the next person to sign in here doesn't get your unfinished work | Until the tab closes or you sign out |
 
 Any other optional cookie or storage will be listed here and will ask for your consent first.

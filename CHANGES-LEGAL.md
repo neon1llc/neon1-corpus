@@ -2,6 +2,11 @@
 
 Every substantive change to the legal pages, newest first, so a lawyer can review it. The terms of use and privacy policy mirror `apps/web/src/legal/` in the 1NEON repo, and the service agreement mirrors `packages/domain/src/agreement.ts`, so a change here is made there too.
 
+## Cookie notice 4.19, December 29, 2026: scroll spots in bright
+
+- **policies/cookies.md.** bright keeps how far down you had scrolled on each page until the tab closes, as neon1.tech and 1NEON do.
+- For a lawyer: none.
+
 ## Terms 1.19 and cookie notice 4.18, December 28, 2026: bright opens
 
 - **policies/terms.md.** Section 8 no longer says bright isn't open. A guardian also sees what a teen shares with the tutor, and the AI tools aren't turned on yet.
