@@ -13,7 +13,7 @@ origin: "neon1-aws-core, neon1-site, neon1-1NEON, neon1-bright, neon1-chat, neon
 status: adopted
 updated: 2026-12-29
 created: 2026-11-11
-edition: "1.24"
+edition: "1.25"
 repo_rows:
   - "tools | 3 | refmark | refmark | MIT | Flags changed sources your documents cite, for review."
   - "site | 1 | neon1-aws-core | neon1-aws-core | FSL-1.1 code, CC BY-ND 4.0 text | Terraform for neon1.tech on AWS: DNS, delivery, and deploy permissions."
@@ -21,13 +21,14 @@ repo_rows:
   - "site | 3 | neon1-corpus | neon1-corpus | FSL-1.1 code, CC BY-ND 4.0 text | neon1's public writing, in Markdown, written once for every page that shows it."
   - "site | 4 | neon1-site | neon1-site | FSL-1.1 code, CC BY-ND 4.0 text | The neon1.tech website, its Knowledge Center, and its blog."
   - "site | 5 | neon1-chat | neon1-chat | FSL-1.1 code, CC BY-ND 4.0 text | Neo, the site's assistant, answering from neon1's public pages."
-  - "site | 7 | neon1-harness | neon1-harness | MIT | Signs in test accounts and replays made-up projects from first call to handover."
+  - "site | 8 | neon1-harness | neon1-harness | MIT | Signs in test accounts and replays made-up projects from first call to handover."
 # What each repository stands on. A row's list may name only rows above it, so the order tells how neon1 is built
 repo_uses:
   - "neon1-site | Uses | neon1-aws-core, neon1-app-core, neon1-corpus"
   - "neon1-chat | Uses | neon1-aws-core, neon1-corpus"
   - "neon1-1NEON | Uses | neon1-aws-core, neon1-app-core, neon1-corpus"
-  - "neon1-harness | Tests | neon1-site, neon1-1NEON"
+  - "neon1-bright | Uses | neon1-aws-core, neon1-app-core, neon1-corpus"
+  - "neon1-harness | Tests | neon1-site, neon1-1NEON, neon1-bright"
 ---
 
 # How neon1 is built

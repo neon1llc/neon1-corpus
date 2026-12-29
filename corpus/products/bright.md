@@ -14,7 +14,14 @@ origin: "neon1-bright docs/plan.md"
 status: adopted
 updated: 2026-12-29
 created: 2026-12-21
-edition: "1.15"
+edition: "1.16"
+row_group: site
+row_order: 7
+row_repo: neon1-bright
+row_link: /bright/
+row_name: "bright"
+row_license: "Private code"
+row_line: "A place to learn and be tutored, for any age."
 ---
 
 # bright

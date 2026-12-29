@@ -256,6 +256,7 @@
     "row_group": { "type": "string", "enum": ["tools", "guides", "site"], "description": "Product page: which group of the landing's products list its row sits in." },
     "row_order": { "type": "integer", "description": "Product page: the row's place in its group, from 1." },
     "row_repo": { "type": "string", "description": "Product page: the repository's name under github.com/neon1llc." },
+    "row_link": { "type": "string", "pattern": "^/", "description": "Product page: the site address the row opens instead of its repository, for a product whose code is private." },
     "row_name": { "type": "string", "description": "Product page: the name the row shows." },
     "row_license": { "type": "string", "description": "Product page: the license as the row states it, code first." },
     "row_line": { "type": "string", "description": "Product page: the row's one line." },
