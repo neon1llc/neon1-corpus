@@ -10,7 +10,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
-- Privacy in 1NEON (1.9) and the portal's guide to people and accounts (1.30): who downloaded everything and who signed out are recorded. Release them with the 1NEON version that adds this.
+- Privacy in 1NEON (1.9): who downloaded everything and who signed out are recorded. Release it with the 1NEON version that adds this.
 - Privacy in 1NEON (1.8): says exactly which opens and sign-outs are recorded.
 - How neon1 uses AI (2.13), Working with neon1 (1.45), About neon1 (2.20), and Neo (3.23): AI has a hand in every piece of neon1's work, and a person directs it.
 - A security baseline for a small office (1.3): a section on which door each step shuts, in four kinds of attack.

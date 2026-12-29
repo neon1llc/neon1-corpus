@@ -33,7 +33,7 @@ For people neon1 or an organization's admin invite, and [free accounts](https://
 | **Your browsers** | Name, rough location, first and last use, random ID: to warn of a new one and sign it out, never linked to website monitoring |
 | **Project content** | Requirements, decisions, tasks, metrics, comments, files. Uploads are malware-scanned (Amazon GuardDuty) before download, and a failed file is blocked |
 | **Signatures** | Agreement (with case-study and naming choices and later changes), option approvals, handovers (with your words and whether neon1 may quote them): name, email, time, IP address, browser, fingerprint of what you signed |
-| **Activity** | Who changed what, who opened a project, item, file, invoice, or agreement, who downloaded everything, who signed in or out, what was refused, and when, including handovers, reviews, disputes, reminders, pauses, and endings. Admins get it in **Download everything** |
+| **Activity** | Who changed what, who opened a project, item, file, invoice, or agreement, who downloaded everything (noted once an hour for each sign-in), who signed in or out, what was refused, and when, including handovers, reviews, disputes, reminders, pauses, and endings. Admins get it in **Download everything** |
 
 **This wasn't me** on a sign-in tells your admins and neon1.
 
