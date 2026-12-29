@@ -9,9 +9,9 @@ short:
 type: post
 topic: whats-and-whys
 status: adopted
-updated: 2026-12-28
+updated: 2026-12-29
 created: 2026-11-15
-edition: "1.15"
+edition: "1.16"
 landing_read: 1
 consumers: [chat, blog, ai]
 pdf: false
@@ -39,7 +39,7 @@ This blog carries answers to questions clients ask, like [what a federal securit
 
 Anyone can open a [free 1NEON account](../guides/free-accounts.md), the portal where neon1 runs every client project, and outline what their projects need in their own words. From the account you can ask for an assessment of up to three projects, or book a call, and neon1 will have read what you wrote before the call.
 
-To see the portal first, the [guided walkthrough](https://neon1.tech/1NEON/live) plays a made-up project in about three minutes.
+To see the portal first, the [guided walkthrough](https://neon1.tech/1NEON/live) plays a made-up project in about four minutes.
 
 ## Sources
 

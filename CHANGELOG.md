@@ -2,6 +2,36 @@
 
 neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, and a correction or clarification is a patch (see the [versioning standard](corpus/standards/versioning.md)). Releases up to v0.23.1 are listed with their bundles on GitHub's releases page. From v0.24.1, the release workflow tags each version in this file once it's on main and publishes its bundles.
 
+## v0.59.0 - 2026-12-29
+
+### Added
+
+- How to change IT providers (1.0): a guide on what to check before giving notice, what to ask for, the order to move in, and what to do if the old provider refuses. Ways to get technology work done (2.7) links to it.
+- Autonomous engineering for the people (1.0): a blog post on how neon1 works with AI, what a person decides, and what is worth charging for.
+
+### Changed
+
+- Privacy in 1NEON (1.9): who downloaded everything and who signed out are recorded.
+- bright (1.15): links to its walkthrough. bright help (1.2) and 1NEON (1.13): the walkthroughs take about three and four minutes, as measured.
+- Privacy Policy (7.38): neon1 keeps no copy of a connect code's email, except when it goes from neon1's Gmail.
+- The names (1.10) and Glossary (1.19): how neon1, 1NEON, bright, and Neo fit together, and what a neon1 account is.
+- Services (2.21) and Neo (3.24): tutoring through bright.
+- Contact (1.26) and Cloud, DevOps, and AI (2.9): work runs from a few hours to about six weeks, and larger work is split into parts.
+- Saga (1.10): bright opened on December 28, 2026, and the infrastructure notes link to the repository's current name. How neon1 is built (1.23): bright reads the corpus too.
+- Privacy in 1NEON (1.8): says exactly which opens and sign-outs are recorded.
+- How neon1 uses AI (2.13), Working with neon1 (1.45), About neon1 (2.20), and Neo (3.23): AI has a hand in every piece of neon1's work, and a person directs it.
+- A security baseline for a small office (1.3): a section on which door each step shuts, in four kinds of attack.
+- Privacy Policy (7.37) and Privacy in 1NEON (1.7): downloading your own data, asking for deletion from your profile, and the locked audit copy.
+- 1NEON help (2.67) and the portal's guides: idle sign-out, the files a client account takes, your own data, and security keys needing a PIN.
+- Privacy Policy (7.36) and Privacy in 1NEON (1.6): how long an address neon1 blocks from sign-up, or lets in after a review, is kept.
+- 1NEON guide: projects (2.38): approved changes and purchases and accepted steps can't be deleted, and a credit waits for a bank payment on its way.
+- 1NEON help (2.66) and Why neon1 exists (1.16): the guided walkthrough takes about four minutes, as measured.
+- Privacy in 1NEON (1.4): failed sign-ins and refused requests are recorded, and how long they are kept.
+- Visit monitoring with a choice (1.1): says monitoring starts on, except where the law calls for asking first.
+- Privacy Policy (7.35) and Privacy in 1NEON (1.5): how long deleted files' names, AI credit records, and neon1's admin log are kept.
+- Privacy Policy (7.34): the contact form saves a message until it is emailed, so a mail outage delays it instead of losing it.
+- Privacy in bright (1.4), bright (1.14), and bright help (1.1): the notebook, projects, boards, and portfolio, and that a parent sees practice time and results.
+
 ## v0.58.1 - 2026-12-29
 
 ### Changed

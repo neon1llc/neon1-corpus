@@ -7,9 +7,9 @@ consumers: [site, chat, knowledge, ai]
 pdf: false
 origin: "neon1-bright apps/web/src and docs, v0.1.0"
 status: adopted
-updated: 2026-12-28
+updated: 2026-12-29
 created: 2026-12-28
-edition: "1.0"
+edition: "1.2"
 ---
 
 # FAQs
@@ -22,7 +22,7 @@ A place to learn and be tutored, for any age, at [neon1.tech/bright](https://neo
 
 ### Can I see it before signing up?
 
-Yes. There is [a two-minute walkthrough](https://neon1.tech/bright/live) and [the full story](https://neon1.tech/bright/live?play=full), from sign-up to a weekly report.
+Yes. There is [a three-minute walkthrough](https://neon1.tech/bright/live) and [the full story](https://neon1.tech/bright/live?play=full), from sign-up to a weekly report.
 
 ### What can I use without signing in?
 
@@ -30,7 +30,7 @@ Every [course](https://neon1.tech/bright/courses/), unit, worksheet, and lesson,
 
 ### What does signing in add?
 
-Saved levels and notes, quizzes, unit tests, course challenges, Review, and tutoring if you're taking it.
+Saved levels, a notebook with projects and a portfolio, quizzes, unit tests, course challenges, Review, and tutoring if you're taking it.
 
 ## Courses and practice
 
@@ -49,6 +49,14 @@ In Math, Electromagnetism, The invisible world, Robots, and Security, each skill
 ### Can I print a lesson's questions?
 
 Yes. Each unit with graded questions has a **Worksheet**.
+
+### Who can see my notebook?
+
+Only you, until you show something. Your tutor sees what you show them, and so does your parent if you're under 18. You can make it private again at any time.
+
+### What is a unit's project?
+
+One thing to make with what the unit taught: a few steps, things to have, and how to tell it's finished. A finished project can go in your portfolio with one line about what you can do now.
 
 ## Accounts and signing in
 
@@ -76,7 +84,7 @@ With a code, a card to scan, or a PIN that you make. They need no email or passw
 
 ### What can a parent see?
 
-Sessions, messages, assignments, and skill levels until the learner turns 18. [Watch it](https://neon1.tech/bright/live?play=report).
+Sessions, messages, assignments, skill levels, and practice time and results until the learner turns 18. [Watch it](https://neon1.tech/bright/live?play=report).
 
 ### Can the other parent join?
 
