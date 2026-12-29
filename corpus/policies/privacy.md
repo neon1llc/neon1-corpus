@@ -176,7 +176,7 @@ An organization administrator can get everything from Settings with **Download e
 | After a deletion | Kept |
 |---|---|
 | What a delete or reset request clears | Archived, closed, and restorable, then deleted within 30 days |
-| A deleted account's sign-in details, security and audit records, queued notices, unsent requests | Removed with the account; delivery records, logs, backups, and the locked audit copy (IDs, no names) follow their own periods |
+| A deleted account's sign-in details, security and audit records, queued notices, unsent requests | Removed with the account; delivery records, logs, backups, and the second audit copy (IDs, no names) follow their own periods |
 | A protected identifier from a deleted account's confirmed mobile number | 30 days, to block immediate reuse; it can't send messages |
 | A record that a deletion happened (when, how much, who asked) | Indefinitely |
 
