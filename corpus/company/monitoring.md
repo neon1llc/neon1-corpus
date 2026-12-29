@@ -32,7 +32,7 @@ neon1 monitors and records activity across its website and related services to p
 
 | Category | What it includes | Kept for |
 |---|---|---|
-| Visits | Pages viewed, clicks, scrolling, time on a page, load speed, how quickly a page answers a press, how much it shifts while loading, errors, pointer movement, repeated or unanswered clicks, time away from the tab, idle time, that something was copied or pasted and how much was copied, which form fields were used, for how long, and whether they were filled in, and that a form was sent | 90 days |
+| Visits | Pages viewed, clicks, scrolling, time on a page, load speed, how quickly a page answers a press, how much it shifts while open, errors, pointer movement, repeated or unanswered clicks, time away from the tab, idle time, that something was copied or pasted and how much was copied, which form fields were used, for how long, and whether they were filled in, and that a form was sent | 90 days |
 | Activity (session recordings) | A replay of the pages as you use them, to find what's confusing, improve the site, and spot abuse | 30 days |
 | Device | Browser, operating system, language, time zone, screen and window size, the site or campaign that brought you, and similar details | 90 days |
 | Network and location | IP address, network, connection details including a technical signature of your browser's connection, and country, region, and city | 90 days |

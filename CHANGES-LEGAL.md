@@ -11,29 +11,29 @@ Every substantive change to the legal pages, newest first, so a lawyer can revie
 
 - **policies/privacy.md 7.37.** People can download their own 1NEON data and ask for their account's deletion from their profile. Asking by email still works.
 - **policies/privacy.md 7.37.** Security records keep an address as it is, not as a one-way code, when requests from it look like an attack. It's kept for the time the security row already gives.
-- **policies/privacy-1neon.md 1.7.** Audit records and account activity, sign-ins included, have a second copy: IDs, action, time, and a fingerprint, no names, locked for 90 days and kept one year even after a deletion. Built on a branch, not yet live.
+- **policies/privacy-1neon.md 1.7.** Audit records and account activity, sign-ins included, have a second copy: IDs, action, time, and a fingerprint, no names, locked for 90 days and kept one year even after a deletion.
 - For a lawyer: none.
 
 ## Privacy 7.36 and Privacy in 1NEON 1.6, December 29, 2026: addresses blocked from sign-up, or let in
 
 - **policies/privacy-1neon.md 1.6.** The record of changes to the blocked list, and an address let in after a review, are kept one year.
-- **policies/privacy.md 7.36.** An email address neon1 blocks from sign-up and its forms is kept until neon1 lifts the block. An address let in after a review request is kept a year, like the request. Built on a branch, not yet live.
+- **policies/privacy.md 7.36.** An email address neon1 blocks from sign-up and its forms is kept until neon1 lifts the block. An address let in after a review request is kept a year, like the request.
 - For a lawyer: none.
 
 ## Privacy 7.35 and Privacy in 1NEON 1.5, December 29, 2026: how long three records stay
 
-- **policies/privacy-1neon.md 1.5.** A deleted file's name leaves storage with its last copy after 90 days, and stays in activity records for up to three years. AI credit records end after seven years, and unused credit a person bought stays on their balance. Built on a branch, not yet live.
-- **policies/privacy.md 7.35.** neon1's protected admin log keeps its sign-ins and sensitive changes, with the address or ID involved, for one year. Built on a branch, not yet live.
+- **policies/privacy-1neon.md 1.5.** A deleted file's name leaves storage with its last copy after 90 days, and stays in activity records for up to three years. AI credit records end after seven years, and unused credit a person bought stays on their balance.
+- **policies/privacy.md 7.35.** neon1's protected admin log keeps its sign-ins and sensitive changes, with the address or ID involved, for one year.
 - For a lawyer: none.
 
 ## Privacy in 1NEON 1.4, December 29, 2026: failed sign-ins and refused requests
 
-- **policies/privacy-1neon.md 1.4.** 1NEON records how often signing in to an account failed, wrong confirmation codes, and requests an account isn't allowed: counted by day and kept 90 days, for the organization's admins and in the person's own activity. An address with no account is never kept. Built on a branch, not yet live.
+- **policies/privacy-1neon.md 1.4.** 1NEON records how often signing in to an account failed, wrong confirmation codes, and requests an account isn't allowed: counted by day and kept 90 days, for the organization's admins and in the person's own activity. An address with no account is never kept.
 - For a lawyer: none.
 
 ## Privacy 7.34, December 29, 2026: a contact message is saved until it's emailed
 
-- **policies/privacy.md 7.34.** The form saves an encrypted copy before emailing it and removes the copy once the email is handed over. A copy that can't be sent waits until it can. Database backups can hold any contact message for up to 35 days, even after the copy is removed. Built on a branch, not yet live.
+- **policies/privacy.md 7.34.** The form saves an encrypted copy before emailing it and removes the copy once the email is handed over. A copy that can't be sent waits until it can. Database backups can hold any contact message for up to 35 days, even after the copy is removed.
 - For a lawyer: none.
 
 ## Privacy in bright 1.4, December 29, 2026: the notebook, projects, boards, and portfolio
