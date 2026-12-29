@@ -10,7 +10,7 @@ type: policy
 status: adopted
 updated: 2026-12-29
 created: 2026-11-06
-edition: "7.37"
+edition: "7.38"
 consumers: [site, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/knowledge/policies/privacy/"
