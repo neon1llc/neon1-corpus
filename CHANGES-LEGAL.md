@@ -2,6 +2,11 @@
 
 Every substantive change to the legal pages, newest first, so a lawyer can review it. The terms of use and privacy policy mirror `apps/web/src/legal/` in the 1NEON repo, and the service agreement mirrors `packages/domain/src/agreement.ts`, so a change here is made there too.
 
+## How neon1 uses AI 2.12, December 29, 2026: tools that are still off
+
+- **policies/ai-use.md.** Neo's Project tab in 1NEON and AI credit are described as starting when turned on. Neither is on yet.
+- For a lawyer: none.
+
 ## Cookie notice 4.19, December 29, 2026: scroll spots in bright
 
 - **policies/cookies.md.** bright keeps how far down you had scrolled on each page until the tab closes, as neon1.tech and 1NEON do.
