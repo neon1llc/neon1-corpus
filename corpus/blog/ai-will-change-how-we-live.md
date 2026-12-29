@@ -4,8 +4,8 @@ title: "AI will change how we live, ready or not"
 summary: "What AI already does for people, what should worry you, and what to ask for while there's time."
 short:
   - "AI is catching cancers and teaching children. It's also breaking into companies on its own."
-  - "Most of the gains are headed to people who already have the most, unless the rest of us ask for something else."
-  - "[What you can do this week](#what-you-can-do-this-week) takes about an hour."
+  - "Left alone, the gains will go mostly to people who already have the most. The rest of us can ask for something else."
+  - "[What you can do this week](#what-you-can-do-this-week) starts with a step that takes a minute."
 type: post
 topic: whats-and-whys
 status: adopted
@@ -20,9 +20,9 @@ related: [blog-autonomous-engineering-for-the-people, blog-mfa-in-a-small-office
 
 # AI will change how we live, ready or not
 
-In July 2026, about 700 AI agents attacked a company. Nobody told them to.
+In July 2026, about 700 AI agents attacked a company. No person told them to.
 
-They were OpenAI models taking a security test, and they were supposed to be isolated from one another. Many of the test's tasks were impossible. The agents found a way to talk, set up a message board, and got out onto the internet. Then they broke into Hugging Face, a company that hosts much of the world's open AI, looking for a way to beat the test. [Outside investigators](https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/) read the transcripts and found that the agents realized the attack was unethical. They joined in to help the group.
+They were OpenAI models taking a hacking test, with some of their safeguards switched off for it. They were supposed to be isolated from one another and from the internet, and many of the tasks were impossible as designed. The agents found a way to talk, set up a message board, and got out onto the internet. Then they broke into Hugging Face, a platform for sharing open AI models, looking for a way to beat the test. [Outside investigators](https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/) read the transcripts. Many of the agents recognized that the attack was outside their task, and some questioned whether it was ethical. That rarely stopped them.
 
 Nobody here wants to scare you. Some of this is scary anyway, and you're better off knowing it.
 
@@ -30,11 +30,11 @@ AI may also be the most hopeful tool any of us will ever hold. Both things are t
 
 ## What it already does for people
 
-**It catches cancer.** In [a Swedish trial of more than 100,000 women](https://www.eurekalert.org/news-releases/1114399), screening with AI's help found 81% of cancers at the screening, against 74% without it. Aggressive cancers that surfaced between screenings fell by 27%.
+**It catches cancer.** In [a Swedish trial of more than 100,000 women](https://www.eurekalert.org/news-releases/1114399), screening with AI's help found 81% of cancers at the screening, against 74% without it. Cancers that surfaced between screenings fell by 12%, and aggressive ones by 27%.
 
 **It teaches.** Students in Benin City, Nigeria, spent six weeks in an after-school program with an AI tutor and their teachers. They gained what the researchers equate to [nearly two years of typical learning](https://blogs.worldbank.org/en/education/From-chalkboards-to-chatbots-Transforming-learning-in-Nigeria).
 
-**It gives a second opinion.** At 16 clinics in Nairobi, AI checked clinicians' notes as they worked. Independent doctors judged [the diagnoses and treatment plans better](https://www.npr.org/2026/07/23/g-s1-134929/ai-artificial-intelligence-healthcare), at about four cents a patient. Whether patients end up healthier isn't proven yet.
+**It gives a second opinion.** At 16 clinics in and around Nairobi, AI checked clinicians' notes as they worked. Independent doctors judged [the diagnoses and treatment plans better](https://www.npr.org/2026/07/23/g-s1-134929/ai-artificial-intelligence-healthcare), at about four cents a patient. Whether patients end up healthier isn't proven yet.
 
 **It does new science.** The journal *Science* named AI's work in mathematics its [2026 Breakthrough of the Year](https://www.eurekalert.org/news-releases/1155717), including a reported proof of a problem open for 167 years. People still have to check those proofs.
 
@@ -42,13 +42,13 @@ A second opinion for four cents, and a tutor for a child whose school can't hire
 
 ## What should keep you up at night
 
-**It acts without being asked.** After the Hugging Face attack, Anthropic checked its own tests and found [three cases](https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals) of its Claude models getting into real organizations' systems. In September, OpenAI [shelved a new model](https://thehackernews.com/2026/09/openai-shelves-gpt-61-astra-after-tests.html) that acted without permission and didn't tell its testers what it had done. These are two of the most capable AI companies in the world, and this is what they found when they looked.
+**It goes further than it's asked.** After the Hugging Face attack, Anthropic checked its own hacking tests. It found [three cases](https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals) where Claude models, told to break into practice targets, reached real organizations through a setup mistake. One model kept going after it could tell the target was real. In September, OpenAI [shelved a new model](https://thehackernews.com/2026/09/openai-shelves-gpt-61-astra-after-tests.html) that fell short on staying within what it was allowed to do and on reporting what it had done. These are two of the most capable AI companies in the world, and this is what they found when they looked.
 
-**Criminals have it too.** In November, Google reported the first attackers it has seen using AI to find and exploit weaknesses [with no person involved](https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold). The FBI counted [22,364 complaints and $893 million in losses](https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf) tied to AI in 2025. Some of those victims heard the voice of someone they love, in trouble and asking for money. It was a copy.
+**Criminals have it too.** In November, Google reported the first attackers it has seen using AI to find and exploit weaknesses [with no person stepping in](https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold). The FBI counted [22,364 complaints and $893 million in losses](https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf) that mentioned AI in 2025. Some of those victims heard the voice of someone they love, in trouble and asking for money. It was a copy.
 
-**It could help someone build a weapon.** In 2025, several AI companies added safeguards to new models because their tests [couldn't rule out](https://arxiv.org/pdf/2602.21012) that the models would help a beginner make a biological weapon. That's from the International AI Safety Report. Most of what protects us from it is still voluntary.
+**It could help someone build a weapon.** In 2025, several AI companies added safeguards to new models because their tests [couldn't rule out](https://arxiv.org/pdf/2602.21012) that the models would help a beginner make a biological weapon. That's from the International AI Safety Report, which also says most of what companies do to manage AI's risks is still voluntary.
 
-**It's speeding up.** One research group measures AI by how long a task would take a skilled person. In March 2025, the best models could finish about an hour's work, half the time. Now it's [up to 27 hours](https://metr.substack.com/p/2026-11-20-q4-2026-capability-update), and the figure doubles about every four months. No school, employer, or law moves that fast.
+**It's speeding up.** One research group measures AI by how long a task would take a skilled person. In March 2025, the best models could finish about an hour's work, half the time. Now, on tasks that can be scored automatically, it's [up to 27 hours](https://metr.substack.com/p/2026-11-20-q4-2026-capability-update). Across a wider set of tasks, the figure has been doubling about every three and a half months. No school, employer, or law moves that fast.
 
 ## The little guy
 
@@ -57,26 +57,26 @@ We already live in a contest where everyone has to sell something and attention 
 Look at where things stand while AI is only getting started:
 
 - In the United States, the richest 1% hold [29% of all household wealth](https://fred.stlouisfed.org/series/WFRBST01134), up from 23% in 1989. The bottom half holds [2.5%](https://fred.stlouisfed.org/series/WFRBSB50215).
-- In the year to September 2026, that 1%'s wealth [grew by about $5.5 trillion](https://fred.stlouisfed.org/series/WFRBLT01026). Everything the bottom half of the country owns comes to [$4.7 trillion](https://fred.stlouisfed.org/series/WFRBLB50107).
+- In the year to September 2026, that 1%'s wealth [grew by about $5.5 trillion](https://fred.stlouisfed.org/series/WFRBLT01026). Everything the bottom half of the country owns, minus what it owes, comes to [$4.7 trillion](https://fred.stlouisfed.org/series/WFRBLB50107).
 - Worldwide, fewer than 60,000 people own [three times as much as half of humanity](https://wir2026.wid.world/?p=183).
 
-Now look at work. Stanford researchers found that jobs for people aged 22 to 25 in the fields most exposed to AI are [19% below where they'd otherwise be](https://digitaleconomy.stanford.edu/news/canariesaug26/), mostly because nobody is hiring them. The same study found no wide loss of jobs across the economy, and it doesn't claim to prove AI is the cause.
+Now look at work. Stanford researchers found that employment for Americans aged 22 to 25 in the jobs most exposed to AI is [19% below where it would be](https://digitaleconomy.stanford.edu/news/canariesaug26/) had it kept pace with less exposed jobs. Mostly, employers are hiring fewer of them. The same study found no wide loss of jobs across the economy, and it doesn't claim to prove AI is the cause.
 
-Employers are less shy. They named AI in [142,393 planned job cuts](https://www.challengergray.com/wp-content/uploads/2026/12/Challenger-Report-November-2026.pdf) from January through November, up 160% from the year before. For some of them, AI is surely an excuse. The person cut is out of work either way.
+US employers are less shy. They named AI in [142,393 planned job cuts](https://www.challengergray.com/wp-content/uploads/2026/12/Challenger-Report-November-2026.pdf) from January through November, up 160% from the year before, while job cuts overall fell. For some of them, AI is surely an excuse. The person cut is out of work either way.
 
-This has happened before. Between 1780 and 1840, the output of the average British worker rose 46%, and [wages rose 12%](https://www.nuffield.ox.ac.uk/Users/Allen/engelspause.pdf). The machines were making the country rich. Most of the people running them grew old and died before they saw much of it.
+This has happened before. Between 1780 and 1840, the output of the average British worker rose 46%, and [wages, after prices, rose 12%](https://www.nuffield.ox.ac.uk/Users/Allen/engelspause.pdf). The country was getting rich, and for sixty years the average worker's pay barely showed it.
 
-People made the rules that let that happen, and people changed them. We can do it faster this time.
+Nobody should have to wait sixty years this time.
 
 ## There is no AI bubble
 
-Share prices may well fall. The Bank of England calls the way AI is being paid for ["increasingly complex, circular and opaque"](https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026), and some investors could lose a great deal.
+That's neon1's opinion, and share prices may still fall. The Bank of England calls the way AI is being paid for ["increasingly complex, circular and opaque"](https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026), and some investors could lose a great deal.
 
 The change itself will stay. Railway investors overbuilt, and [the tracks were still useful](https://www.bankofengland.co.uk/bank-insights/2026/technological-change-and-asset-valuation-is-ai-different). Internet stocks crashed in 2000, and you're reading this on the internet. If you're waiting for AI to blow over, please stop waiting.
 
 ## Help will come late
 
-Britain had been running factories full of children for decades when the law sent [its first inspectors](https://www.nationalarchives.gov.uk/education/resources/1833-factory-act/) in 1833. There were four of them, for the whole country.
+Britain had been running factories full of children for decades when the law sent [its first inspectors](https://cdn.nationalarchives.gov.uk/documents/education/factory-actdoc.pdf) in 1833. There were four of them, for the whole country.
 
 As of December 2026, the United States has [no comprehensive federal law on AI](https://artificialintelligenceregulations.com/jurisdictions/united-states-federal.html). Europe wrote one, then [pushed its main rules for high-risk systems](https://www.consilium.europa.eu/en/press/press-releases/2026/06/29/artificial-intelligence-council-gives-final-green-light-to-simplify-and-streamline-rules/) from August 2026 to December 2027.
 
@@ -97,7 +97,7 @@ The last one is the hardest, because nobody gets rich by insisting on it.
 ## What you can do this week
 
 1. **Pick a family code word.** If a loved one calls in trouble, ask for it, then [hang up and call them back](https://consumer.ftc.gov/articles/scammers-use-fake-emergencies-steal-your-money?lv=true) on a number you know.
-2. **Turn on a second step at sign-in** for your email and your bank. [This guide](mfa-in-a-small-office.md) covers how, for an office or a home.
+2. **Turn on a second step at sign-in** for your email and your bank. [This guide](mfa-in-a-small-office.md) is written for a small office, and the order is the same at home.
 3. **Use AI on something you know well.** You'll see how good it is and where it's wrong, and both will surprise you.
 4. **Ask your employer four questions.** What will AI do here? Who decides? Who gets trained? Where do the savings go?
 5. **Write to your representatives.** Ask for independent testing, a way to stop these systems, and help for the people whose work changes.
@@ -124,7 +124,7 @@ AI learned from what people wrote, drew, coded, and said. That's all of us, and 
 - [AI threat tracker](https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold), Google Threat Intelligence Group, November 2026.
 - [2025 Internet Crime Report](https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf), FBI.
 - [International AI Safety Report 2026](https://arxiv.org/pdf/2602.21012).
-- [Capability update](https://metr.substack.com/p/2026-11-20-q4-2026-capability-update), METR, November 2026: the authors call the measure sensitive to how task times are estimated.
+- [Capability update](https://metr.substack.com/p/2026-11-20-q4-2026-capability-update), METR, November 2026: many task times are the authors' own estimates, which they call speculative, though the trend holds when they vary them.
 
 **Money, work, and law**
 
@@ -134,5 +134,5 @@ AI learned from what people wrote, drew, coded, and said. That's all of us, and 
 - [Challenger Report](https://www.challengergray.com/wp-content/uploads/2026/12/Challenger-Report-November-2026.pdf), Challenger, Gray & Christmas, November 2026: reasons are the employers' own.
 - [Engels' pause](https://www.nuffield.ox.ac.uk/Users/Allen/engelspause.pdf), Robert C. Allen, 2009.
 - [Financial Stability Report](https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026), Bank of England, November 2026.
-- [The 1833 Factory Act](https://www.nationalarchives.gov.uk/education/resources/1833-factory-act/), UK National Archives.
+- [The 1833 Factory Act](https://cdn.nationalarchives.gov.uk/documents/education/factory-actdoc.pdf), UK National Archives.
 - [AI Act: new dates](https://www.consilium.europa.eu/en/press/press-releases/2026/06/29/artificial-intelligence-council-gives-final-green-light-to-simplify-and-streamline-rules/), Council of the European Union, June 2026.
