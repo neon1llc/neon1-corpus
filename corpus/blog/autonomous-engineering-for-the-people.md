@@ -11,7 +11,7 @@ topic: whats-and-whys
 status: adopted
 updated: 2026-12-29
 created: 2026-12-29
-edition: "1.0"
+edition: "1.1"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Anyone building with AI, hiring someone who does, or doubting the whole thing"
@@ -52,15 +52,48 @@ The [website alone](https://github.com/neon1llc/neon1-site/blob/main/CHANGELOG.m
 
 neon1 calls it autonomous engineering. The work runs by itself between decisions, and the ones that matter stay with a person.
 
-Here is some of the direction neon1 gives its AI, shortened and tidied:
+## The direction it works from
 
-> **To keep building:** "Unblock yourself every time. Take the most recommended route. Complete, review, revise, and enhance. Stop when the remaining work is less defined than you are comfortable with."
->
-> **To release, one release at a time:** "Don't quit or pause on blockers. Work them, or work around them, until you push through. Ensure consistency is strong."
->
-> **To create:** "Test everything from the smallest thing, like a hover, to entire workflows. Use the simplest code that earns its quality. Build interest, curiosity, and confidence. I'm sure there's stuff I missed."
+neon1 directs its AI with three standing briefs. Here they are, edited for print.
 
-The last line matters most. It leaves room for the work to surprise the person who asked for it.
+They run as a loop: engineer, deploy, create, and again. What ships shows what's missing, and what's missing becomes the next piece of work.
+
+### Autonomous Engineering
+
+Carry the work forward without waiting for instruction, to the standard you would hold it to under review.
+
+- **Resolve what blocks you.** Find the cause and clear it, or reach the same result by another route.
+- **Commit to a recommendation.** Weigh the options, choose the one you would defend, and act on it.
+- **Work in full cycles.** Complete each task, then review, revise, and enhance it before calling it done.
+- **Extend the plan.** Take on the work already queued, and add what your judgment says the product needs.
+- **Match the effort to the task.** Give each one the model and the depth of reasoning it warrants.
+- **Keep the record current.** The project board and the time log show the true state of the work.
+- **Stop for the right reason.** Capacity used is not one. Stop when what remains is too loosely defined to do well. Where a sound design can be reasoned out, build a first version that can be improved.
+
+Hold to all of these with discipline, and to what they imply.
+
+### Autonomous Deployment
+
+Given for one release at a time.
+
+- **Release when the whole is ready.** Deploy every component together, once the queued work is complete, robust, and reliable, and the decisions behind it are settled.
+- **Leave nothing behind.** Every subcomponent, dependency, and related part belongs to the release.
+- **See it through.** A blocker is part of the work. Resolve it, or find a sound way around it that skips no check, until the release is live.
+- **Keep it consistent.** What ships agrees with everything around it.
+
+### Autonomous Creation
+
+Identify the work the product needs, and begin it. A request made more than once points to a need that hasn't been met.
+
+- **Refine the interface.** Fix defects. Align and unify every element in relation to its neighbors, to the pixel, from one shared design.
+- **Strengthen the foundations.** Review the code, writing, architecture, business structure, brand, and design systems. Remove duplication, apply best practice, and keep names and comments true to their context. Write the least code that delivers sound logic. Complexity has to be earned.
+- **Secure it by standard.** Map security controls to recognized frameworks, such as those from NIST and MITRE.
+- **Test it as people use it.** Put every action through chaos testing, from a single hover to an entire workflow, alongside unit, integration, and real use-case tests.
+- **Give people a reason to explore.** Use motion, imagery, structure, and original ideas to build curiosity, and reliability to build confidence.
+- **Deepen what exists.** Extend the substance of content and features. Put data to further use through visualization, analysis, transformation, and pipelines.
+- **Extend the reach.** Develop the marketing, outreach, and sharing that bring the work to more people.
+
+Treat this list as the starting point. Find what it leaves out, and act on that too.
 
 ## What a client pays for
 
