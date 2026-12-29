@@ -10,11 +10,11 @@
 // bundle.json holds the manifest and every Markdown text in one file, for a consumer that takes the whole set
 // in one download, such as neon1-chat's refresh. Tagged releases attach it as <target>.bundle.json.
 
-import { writeFileSync, mkdirSync, rmSync } from "node:fs"
+import { writeFileSync, mkdirSync, rmSync, copyFileSync } from "node:fs"
 import { join, resolve, relative } from "node:path"
 import { createHash } from "node:crypto"
 import { root, load, SECTIONS, SHELVES, GROUPS, SHELF_GROUP } from "./corpus.mjs"
-import { render as toHtml, sections, inline, useDiagrams, diagramKey } from "./markdown.mjs"
+import { render as toHtml, sections, inline, useDiagrams, diagramKey, PICTURE } from "./markdown.mjs"
 import { loadDiagrams } from "./diagrams.mjs"
 
 
@@ -50,6 +50,7 @@ const confirmed = (v) => typeof v === "string" && v.trim() !== "" && v.trim() !=
 // independent projects, reconstructed demonstrations, and fictional examples
 const KINDS = {
   neon1: "neon1 engagement",
+  own: "neon1 as its own client",
   partner: "neon1 subcontracted engagement",
   employment: "Founder's previous employment",
   founder: "Personal or volunteer work",
@@ -66,7 +67,7 @@ const shown = (d, key) => (confirmed(d[key]) ? d[key] : UNCONFIRMED[key])
 // A neon1 or subcontracted engagement's role is left to the label, which already says it (Client work assumes neon1)
 const caseLine = (d) => {
   const label = KINDS[d.kind] ?? KINDS.founder
-  return d.kind === "neon1" || d.kind === "partner" || d.kind === "community" ? `${label}, ${shown(d, "when")}` : `${label}: ${shown(d, "role")}, ${shown(d, "when")}`
+  return ["neon1", "partner", "own", "community"].includes(d.kind) ? `${label}, ${shown(d, "when")}` : `${label}: ${shown(d, "role")}, ${shown(d, "when")}`
 }
 
 // What a type keeps in front matter, written out as Markdown so the .md file reads whole on its own
@@ -155,6 +156,12 @@ const used = new Set(docs.flatMap((d) => [...d.body.matchAll(/^ {0,3}```mermaid\
 for (const key of used) if (drawn[key]) {
   mkdirSync(join(outDir, "diagrams"), { recursive: true })
   writeFileSync(join(outDir, "diagrams", `${key}.svg`), drawn[key])
+}
+
+// And the pictures
+for (const name of new Set(docs.flatMap((d) => d.body.split("\n").map((l) => l.trim().match(PICTURE)?.[2]).filter(Boolean)))) {
+  mkdirSync(join(outDir, "images"), { recursive: true })
+  copyFileSync(join(root, "images", name), join(outDir, "images", name))
 }
 
 const files = docs.map((doc, order) => {

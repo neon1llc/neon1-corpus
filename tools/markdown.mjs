@@ -11,6 +11,7 @@
 // copy the drawings their documents use into <bundle>/diagrams/.
 
 import { createHash } from "node:crypto"
+import { existsSync, readFileSync } from "node:fs"
 
 
 // Escaping for text and attribute values
@@ -59,6 +60,21 @@ function diagram(source) {
 }
 
 
+// --- Pictures ---
+
+// A line holding only ![alt](../../images/name.png "Caption") is a picture from images/; lines in a row share one
+// group, side by side where there is room. Served beside the diagrams, with its size read from the PNG so the page
+// doesn't shift as it loads
+export const PICTURE = /^!\[([^\]]+)\]\((?:\.\.\/)*images\/([a-z0-9-]+\.png) "([^"]+)"\)$/
+function picture([, alt, name, caption]) {
+  const file = new URL(`../images/${name}`, import.meta.url)
+  if (!existsSync(file)) return `<p>${escape(alt)}</p>`
+  const head = readFileSync(file)
+  const src = DIAGRAM_BASE.replace(/diagrams\/$/, "images/") + name
+  return `<figure class="shot"><a href="${src}"><img src="${src}" width="${head.readUInt32BE(16)}" height="${head.readUInt32BE(20)}" alt="${attr(alt)}" loading="lazy" decoding="async"></a><figcaption>${escape(caption)}</figcaption></figure>`
+}
+
+
 // Lowercase words joined by hyphens, used for heading ids and section keys
 const slug = (text) =>
   text
@@ -103,7 +119,7 @@ const listItem = (line) => line.match(/^( *)([-*+]|\d+[.)]) +(.*)$/)
 const isTableStart = (lines, i) => /^\s*\|/.test(lines[i]) && /^\s*\|?\s*:?-+:?\s*(\|\s*:?-+:?\s*)*\|?\s*$/.test(lines[i + 1] ?? "")
 const cells = (line) => line.trim().replace(/^\||\|$/g, "").split("|").map((c) => c.trim())
 const startsBlock = (lines, i) =>
-  isRule(lines[i]) || isFence(lines[i]) || isHeading(lines[i]) || isQuote(lines[i]) || listItem(lines[i]) || isTableStart(lines, i)
+  PICTURE.test(lines[i].trim()) || isRule(lines[i]) || isFence(lines[i]) || isHeading(lines[i]) || isQuote(lines[i]) || listItem(lines[i]) || isTableStart(lines, i)
 
 
 // A list starting at line i, nested lists taken from deeper-indented items. Returns [html, next line]
@@ -276,6 +292,10 @@ export function render(markdown) {
       const html = inline(text)
       out.push(`<h${hashes.length} id="${slug(html)}">${html}</h${hashes.length}>`)
       i++
+    } else if (PICTURE.test(line.trim())) {
+      const shots = []
+      for (; i < lines.length && PICTURE.test(lines[i].trim()); i++) shots.push(picture(lines[i].trim().match(PICTURE)))
+      out.push(`<div class="kc-shots">${shots.join("")}</div>`)
     } else if (isRule(line)) {
       out.push("<hr>")
       i++
