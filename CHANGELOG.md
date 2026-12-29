@@ -3,7 +3,6 @@
 neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, and a correction or clarification is a patch (see the [versioning standard](corpus/standards/versioning.md)). Releases up to v0.23.1 are listed with their bundles on GitHub's releases page. From v0.24.1, the release workflow tags each version in this file once it's on main and publishes its bundles.
 
 ## v0.59.0 - 2026-12-29
-## Unreleased
 
 ### Added
 
@@ -12,9 +11,9 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
-- Privacy in 1NEON (1.9): who downloaded everything and who signed out are recorded. Release it with the 1NEON version that adds this.
+- Privacy in 1NEON (1.9): who downloaded everything and who signed out are recorded.
 - bright (1.15): links to its walkthrough. bright help (1.2) and 1NEON (1.13): the walkthroughs take about three and four minutes, as measured.
-- Privacy Policy (7.38): when a form or Neo asks for the human check. Release it with the neon1-verify version that adds this.
+- Privacy Policy (7.38): when a form or Neo asks for the human check.
 - The names (1.10) and Glossary (1.19): how neon1, 1NEON, bright, and Neo fit together, and what a neon1 account is.
 - Services (2.21) and Neo (3.24): tutoring through bright.
 - Contact (1.26) and Cloud, DevOps, and AI (2.9): work runs from a few hours to about six weeks, and larger work is split into parts.
@@ -32,7 +31,6 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 - Privacy Policy (7.35) and Privacy in 1NEON (1.5): how long deleted files' names, AI credit records, and neon1's admin log are kept.
 - Privacy Policy (7.34): the contact form saves a message until it is emailed, so a mail outage delays it instead of losing it.
 - Privacy in bright (1.4), bright (1.14), and bright help (1.1): the notebook, projects, boards, and portfolio.
-- Privacy in bright (1.4), bright (1.14), and bright help (1.1): the notebook, projects, boards, and portfolio. Release these with the bright version that adds them.
 
 ## v0.58.1 - 2026-12-29
 
