@@ -56,6 +56,7 @@ node tools/facts.mjs <file>             # the same business facts over another r
 node tools/export.mjs --target site     # writes dist/site/. Also chat, knowledge, ai, portal or blog
 node tools/diagrams.mjs check           # every diagram is drawn and has alt text
 node tools/drift.mjs --root <dir>       # sentences in the other repos, checked out side by side in <dir>, that copy the corpus by hand
+node tools/sources.mjs                  # pages about how neon1 is built whose files have changed; after checking one, sources.mjs accept <page>
 node --test tools/*.test.mjs            # the tools' own tests
 ```
 
