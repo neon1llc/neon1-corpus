@@ -98,7 +98,7 @@ Closing the notice isn't agreement. neon1 doesn't change what it monitors for a 
 | [Report a bug](https://neon1.tech/report-bug/) or give [feedback](https://neon1.tech/feedback/) | What you write, the part of neon1 you pick, your email if given, the page you came from (nothing after "?" or "#"), browser, window size, theme, and up to three screenshots (bugs) | Emailed to neon1 |
 | Book a call | Name, email address, and what you add | Calendly handles it under [its privacy policy](https://calendly.com/legal/privacy-notice); it reaches neon1's inbox and calendar |
 
-- If email is down, a contact message waits in that saved copy until it can be sent. Database backups can hold it for up to 35 days.
+- If email is down, a contact message waits in that saved copy until it can be sent. Database backups can hold any contact message for up to 35 days, including after the saved copy is removed.
 - These forms count messages per sender with a one-way code of the IP address, not the address.
 - The contact form checks your email address as sign-up does, and may email a code. You can skip it; your message then arrives marked unconfirmed, unless there are signs of abuse.
 - Screenshots are scanned for malware and attached to the email. Check that they show nothing private.

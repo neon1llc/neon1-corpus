@@ -4,7 +4,7 @@ Every substantive change to the legal pages, newest first, so a lawyer can revie
 
 ## Privacy 7.34, December 29, 2026: a contact message is saved until it's emailed
 
-- **policies/privacy.md 7.34.** The form saves an encrypted copy before emailing it and removes the copy once the email is handed over. A copy that can't be sent waits until it can; database backups can hold it for up to 35 days. Built on a branch, not yet live.
+- **policies/privacy.md 7.34.** The form saves an encrypted copy before emailing it and removes the copy once the email is handed over. A copy that can't be sent waits until it can. Database backups can hold any contact message for up to 35 days, even after the copy is removed. Built on a branch, not yet live.
 - For a lawyer: none.
 
 ## How neon1 uses AI 2.12, December 29, 2026: tools that are still off
