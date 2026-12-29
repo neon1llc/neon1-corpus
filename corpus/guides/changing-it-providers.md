@@ -54,7 +54,7 @@ Ask for passwords through a shared vault, never by email.
 2. **Give notice in writing.** Name the last day and what you expect by then. Plan two to four weeks when both have access.
 3. **Move the licenses.** Email or software bought through the old provider has to move to the new one, or to you, before the old one cancels it. Google says a Workspace transfer doesn't affect your data or interrupt service. Ask the same question about everything else.
 4. **Swap one system at a time.** Start with something small. Leave email for a quiet day, never the one before payroll. If the domain is already in an account you control, it can stay where it is.
-5. **Start new backups before the old ones stop,** and restore a file from them.
+5. **Start new backups before the old ones stop.** Restore a file from them to be sure.
 6. **Remove the old provider last.** Use the list below, on the agreed day.
 
 ## Remove the old provider's access
