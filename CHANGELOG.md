@@ -6,6 +6,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Added
 
+- How to change IT providers (1.0): a guide on what to check before giving notice, what to ask for, the order to move in, and what to do if the old provider refuses. Ways to get technology work done (2.7) links to it.
 - Autonomous engineering for the people (1.0): a blog post on how neon1 works with AI, what a person decides, and what is worth charging for.
 
 ### Changed
