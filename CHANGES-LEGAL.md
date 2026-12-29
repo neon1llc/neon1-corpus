@@ -10,6 +10,7 @@ Every substantive change to the legal pages, newest first, so a lawyer can revie
 ## Privacy 7.37 and Privacy in 1NEON 1.7, December 29, 2026: your own data, and the locked audit copy
 
 - **policies/privacy.md 7.37.** People can download their own 1NEON data and ask for their account's deletion from their profile. Asking by email still works.
+- **policies/privacy.md 7.37.** Security records keep an address as it is, not as a one-way code, when requests from it look like an attack. It's kept for the time the security row already gives.
 - **policies/privacy-1neon.md 1.7.** Audit records and account activity, sign-ins included, have a second copy: IDs, action, time, and a fingerprint, no names, locked for 90 days and kept one year even after a deletion. Built on a branch, not yet live.
 - For a lawyer: none.
 
