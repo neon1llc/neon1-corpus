@@ -6,6 +6,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- A security baseline for a small office (1.3): a section on which door each step shuts, in four kinds of attack.
 - Privacy Policy (7.37) and Privacy in 1NEON (1.7): downloading your own data, asking for deletion from your profile, and the locked audit copy. Release them with the 1NEON version that adds these.
 - 1NEON help (2.67) and the portal's guides: idle sign-out, the files a client account takes, your own data, and security keys needing a PIN.
 - Privacy Policy (7.36) and Privacy in 1NEON (1.6): how long an address neon1 blocks from sign-up, or lets in after a review, is kept.
