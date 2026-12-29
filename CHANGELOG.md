@@ -6,6 +6,8 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- Privacy Policy (7.36) and Privacy in 1NEON (1.6): how long an address neon1 blocks from sign-up, or lets in after a review, is kept.
+- 1NEON guide: projects (2.38): approved changes and purchases and accepted steps can't be deleted, and a credit waits for a bank payment on its way.
 - 1NEON help (2.66) and Why neon1 exists (1.16): the guided walkthrough takes about four minutes, as measured.
 - Privacy in 1NEON (1.4): failed sign-ins and refused requests are recorded, and how long they are kept.
 - Visit monitoring with a choice (1.1): says monitoring starts on, except where the law calls for asking first.
