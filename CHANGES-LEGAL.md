@@ -2,6 +2,11 @@
 
 Every substantive change to the legal pages, newest first, so a lawyer can review it. The terms of use and privacy policy mirror `apps/web/src/legal/` in the 1NEON repo, and the service agreement mirrors `packages/domain/src/agreement.ts`, so a change here is made there too.
 
+## Privacy 7.38, December 29, 2026: the connect code's email
+
+- **policies/privacy.md 7.38.** Says neon1 keeps no copy of a connect code's email, except when it goes from neon1's Gmail because the mail service failed.
+- For a lawyer: none.
+
 ## Privacy in 1NEON 1.8, December 29, 2026: which opens and sign-outs are recorded
 
 - **policies/privacy-1neon.md 1.8.** Names what is recorded when it's opened (projects, items, files, invoices, and agreements), for neon1 and for everyone else, instead of "anything neon1 opens". Files, invoices, and agreements neon1 opens in a free account are kept up to three years like any other; the 90 days is for projects and items. Sign-outs recorded on an account are the devices signed out from the profile, not an ordinary sign-out. What 1NEON records hasn't changed.
