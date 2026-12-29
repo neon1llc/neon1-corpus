@@ -5,6 +5,7 @@ Every substantive change to the legal pages, newest first, so a lawyer can revie
 ## Privacy 7.38, December 29, 2026: when the human check is asked
 
 - **policies/privacy.md 7.38.** A form also asks when the browser's name is a script's or a headless browser's. A form or Neo asks when the security logs show a network scanning or flooding the site, and that network is kept as a one-way code for 24 hours.
+- **The same edition.** Says neon1 keeps no copy of a connect code's email, except when it goes from neon1's Gmail because the mail service failed.
 - For a lawyer: none.
 
 ## Privacy in 1NEON 1.8, December 29, 2026: which opens and sign-outs are recorded
