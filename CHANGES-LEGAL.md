@@ -2,6 +2,11 @@
 
 Every substantive change to the legal pages, newest first, so a lawyer can review it. The terms of use and privacy policy mirror `apps/web/src/legal/` in the 1NEON repo, and the service agreement mirrors `packages/domain/src/agreement.ts`, so a change here is made there too.
 
+## How neon1 uses AI 2.13, December 29, 2026: AI in every piece of the work
+
+- **policies/ai-use.md.** Says AI has a hand in every piece of neon1's work, drafts words, and writes and checks code, under a person's direction. The rules for confidential, payment, and health information are unchanged.
+- For a lawyer: none.
+
 ## Privacy 7.37 and Privacy in 1NEON 1.7, December 29, 2026: your own data, and the locked audit copy
 
 - **policies/privacy.md 7.37.** People can download their own 1NEON data and ask for their account's deletion from their profile. Asking by email still works.

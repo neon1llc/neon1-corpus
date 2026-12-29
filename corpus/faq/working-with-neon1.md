@@ -10,9 +10,9 @@ consumers: [site, chat, knowledge, ai, portal]
 pdf: true
 origin: "neon1-site src/app/public/index.html#faq"
 status: adopted
-updated: 2026-12-28
+updated: 2026-12-29
 created: 2026-11-07
-edition: "1.44"
+edition: "1.45"
 home:
   - "Can I start without a call?"
   - "How do you treat our data and accounts?"
@@ -61,7 +61,7 @@ neon1 uses only the access the job needs, keeps your information confidential, a
 
 ## Do you use AI?
 
-Yes. It helps with research, polish, review, and building, under a person's direction. A person makes the decisions and approves every release. [How neon1 uses AI](../policies/ai-use.md) has the detail.
+Yes, in every piece of the work: research, design, writing, code, and tests. A person directs it, makes the decisions, and approves every release. Your confidential information stays out of AI services unless you approve one in writing. [How neon1 uses AI](../policies/ai-use.md) has the detail.
 
 ## What if a project needs a specialist?
 

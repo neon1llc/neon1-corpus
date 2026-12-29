@@ -3,30 +3,30 @@ id: policy-ai-use
 title: How neon1 uses AI
 summary: "Where the line sits between the tools and the person responsible."
 short:
-  - "A person decides what neon1 says, builds, and ships. AI helps do it faster."
+  - "AI has a hand in every piece of neon1's work. A person decides what it says, builds, and ships."
   - "Your confidential information, passwords, and payment details stay out of AI services unless you approve one in writing."
   - "[AI credit](#ai-credit) costs what the use costs neon1, with no markup."
 type: policy
 status: adopted
 updated: 2026-12-29
 created: 2026-11-09
-edition: "2.12"
+edition: "2.13"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/knowledge/policies/ai-use/"
-related: [standards-ai-quality, standards-development, standards-security-and-data, neo-chat, guides-ai-at-work]
+related: [blog-autonomous-engineering-for-the-people, standards-ai-quality, standards-development, standards-security-and-data, neo-chat, guides-ai-at-work]
 ---
 
 # How neon1 uses AI
 
-AI helps neon1 research, polish, review, and build faster. A person makes the decisions: what neon1 says, how its systems are built, and what ships.
+AI has a hand in every piece of neon1's work: research, planning, design, writing, code, tests, and operations. A person directs it and makes the decisions: what neon1 says, how its systems are built, and what ships.
 
 - **Research.** AI is the main tool for broad research. Facts, figures, and sources are checked against the original before they're used.
-- **Writing.** The ideas are neon1's own. AI reviews and polishes the writing.
-- **Building.** AI does much of the writing and checking of code, under a person's direction. Automated tests and scans run on every change.
+- **Writing.** The ideas are neon1's own. AI drafts, reviews, and polishes the words.
+- **Building.** AI writes and checks the code, under a person's direction. Automated tests and scans run on every change.
 - **Releases.** Nothing reaches production without a person's approval.
 
-The [AI quality and oversight](../standards/ai-quality.md) standard sets how AI is tested and where a person stays in charge.
+The [AI quality and oversight](../standards/ai-quality.md) standard sets how AI is tested and where a person stays in charge. [Autonomous engineering for the people](../blog/autonomous-engineering-for-the-people.md) is neon1's opinion on all of it, with some of the direction it gives.
 
 ## Neo
 
