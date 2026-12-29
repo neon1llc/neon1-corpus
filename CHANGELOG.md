@@ -4,6 +4,20 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ## Unreleased
 
+## v0.57.0 - 2026-12-28
+
+### Changed
+
+- bright is open at neon1.tech/bright. Its page (1.10), How neon1 is built (1.21), the glossary (1.18), and the FAQ say so, and that its AI tools aren't turned on yet.
+- Privacy in bright (1.2): what bright holds, who sees it, and how long each thing is kept.
+- Terms of use (1.18) match the ones 1NEON shows, with the section on bright.
+- Cookie notice (4.18) matches the one 1NEON shows, with everything bright saves in a browser.
+- Privacy and data policy (5.1) covers bright and links to its own page.
+
+## v0.56.0 - 2026-12-28
+
+The Privacy Policy, cookie notice, monitoring page, and 1NEON help stay as released until 1NEON's next release.
+
 ### Added
 
 - bright help (1.0): short answers about courses, accounts, families, and tutoring. bright (1.13) reads as open.

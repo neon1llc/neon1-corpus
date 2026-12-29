@@ -118,7 +118,7 @@ neon1 may write to a business it would like to work with, or to someone referred
 
 ## bright
 
-bright (neon1.tech/bright) is neon1's place to learn and be tutored. It's in development, not yet open. [Privacy in bright](https://neon1.tech/knowledge/policies/privacy-bright/) is part of this policy.
+bright (neon1.tech/bright) is neon1's place to learn and be tutored. [Privacy in bright](https://neon1.tech/knowledge/policies/privacy-bright/) is part of this policy.
 
 ## Talking to Neo
 

@@ -38,6 +38,12 @@ Every substantive change to the legal pages, newest first, so a lawyer can revie
 - **company/monitoring.md.** Removes the line saying security logs can hold a tag from the page you came from. They don't record the referring page.
 - For a lawyer: none.
 
+## v0.57.0, December 28, 2026: bright opens
+
+- **policies/privacy-bright.md 1.2.** No longer says bright is in development. Names who runs bright; says nothing is collected from a child before a parent consents, how consent is given, and that a child's details are erased after 30 days without it. Only parents and the tutor see a child under 13. The consent record, the note of an erasure, and the security log are kept three years. A birthday counts once its month is over. Adds a table of how long each thing is kept.
+- **policies/terms.md 1.18, policies/cookies.md 4.18.** The Knowledge Center's copies now match the ones 1NEON shows, with bright's section in each.
+- **policies/privacy.md 5.1.** Covers bright, and links to its own page.
+
 ## Privacy 7.30 and cookie notice 4.12, December 27, 2026: what waits for a yes
 
 - **policies/privacy.md, policies/cookies.md, company/monitoring.md.** Carries the v0.55.0 release's facts into the dev text: sources wait with recordings and finer detail; turning on activity or sources counts as the yes; an earlier off stays off; three more saved items are listed.
