@@ -65,7 +65,7 @@ flowchart TB
 - **Neo.** A function that answers from neon1's public documents with a model on Amazon Bedrock.
 - **Visits.** neon1's own monitoring, with no outside analytics. [Recording a visit](#recording-a-visit) shows how it works.
 - **Watching it.** Alarms and monthly budgets flag anything that fails or costs more than expected, by email and phone.
-- **Backups.** 1NEON's records and files are backed up every day, with a copy in a separate AWS account.
+- **Backups.** 1NEON's records and files, and bright's records, are backed up every day, with a copy in a separate AWS account.
 
 #### Inside 1NEON
 
