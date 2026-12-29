@@ -6,13 +6,15 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- Privacy Policy (7.36) and Privacy in 1NEON (1.6): how long an address neon1 blocks from sign-up, or lets in after a review, is kept.
+- 1NEON guide: projects (2.38): approved changes and purchases and accepted steps can't be deleted, and a credit waits for a bank payment on its way.
 - 1NEON help (2.66) and Why neon1 exists (1.16): the guided walkthrough takes about four minutes, as measured.
 - Privacy in 1NEON (1.4): failed sign-ins and refused requests are recorded, and how long they are kept.
 - Visit monitoring with a choice (1.1): says monitoring starts on, except where the law calls for asking first.
 - Privacy Policy (7.35) and Privacy in 1NEON (1.5): how long deleted files' names, AI credit records, and neon1's admin log are kept.
 - Privacy Policy (7.34): the contact form saves a message until it is emailed, so a mail outage delays it instead of losing it.
 - Privacy in bright (1.4), bright (1.14), and bright help (1.1): the notebook, projects, boards, and portfolio. Release these with the bright version that adds them.
-- Privacy Policy (7.36): Microsoft Azure holds a second, encrypted copy of portal backups and server logs. Publish only with the release that turns the copy on.
+- Privacy Policy (7.37): Microsoft Azure holds a second, encrypted copy of portal backups and server logs. Publish only with the release that turns the copy on.
 
 ## v0.58.0 - 2026-12-29
 

@@ -2,9 +2,15 @@
 
 Every substantive change to the legal pages, newest first, so a lawyer can review it. The terms of use and privacy policy mirror `apps/web/src/legal/` in the 1NEON repo, and the service agreement mirrors `packages/domain/src/agreement.ts`, so a change here is made there too.
 
-## Privacy 7.36: Microsoft Azure holds a second encrypted copy
+## Privacy 7.37: Microsoft Azure holds a second encrypted copy
 
-- **policies/privacy.md 7.36.** Portal backups and chosen server logs get a second, encrypted copy with Microsoft Azure. Portal users are emailed before it takes effect. Built on a branch, not yet live.
+- **policies/privacy.md 7.37.** Portal backups and chosen server logs get a second, encrypted copy with Microsoft Azure. Portal users are emailed before it takes effect. Built on a branch, not yet live.
+- For a lawyer: none.
+
+## Privacy 7.36 and Privacy in 1NEON 1.6, December 29, 2026: addresses blocked from sign-up, or let in
+
+- **policies/privacy-1neon.md 1.6.** The record of changes to the blocked list, and an address let in after a review, are kept one year.
+- **policies/privacy.md 7.36.** An email address neon1 blocks from sign-up and its forms is kept until neon1 lifts the block. An address let in after a review request is kept a year, like the request. Built on a branch, not yet live.
 - For a lawyer: none.
 
 ## Privacy 7.35 and Privacy in 1NEON 1.5, December 29, 2026: how long three records stay
