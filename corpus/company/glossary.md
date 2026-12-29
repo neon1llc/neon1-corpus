@@ -22,7 +22,7 @@ related: [company-names, standards-reliability-and-recovery, standards-security-
 | **neon1** | The name neon1 LLC does business under. See [the names](names.md) |
 | **N1 Supply LLC** | A company owned by neon1 LLC, for product experiments |
 | **1NEON** | neon1's client portal at neon1.tech/1NEON, where projects, decisions, files, and invoices live |
-| **bright** | neon1's place to learn and be tutored, at neon1.tech/bright, in development. Always written lowercase, like neon1. See [the names](names.md) |
+| **bright** | neon1's place to learn and be tutored, at neon1.tech/bright. Always written lowercase, like neon1. See [the names](names.md) |
 | **Neo** | The automated assistant on neon1.tech, answering about neon1 from its public documents |
 | **AI credit** | What an account's AI use is paid from: $0.75 free each month, then credit added at cost |
 

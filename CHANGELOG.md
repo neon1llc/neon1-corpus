@@ -6,6 +6,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Added
 
+- bright help (1.0): short answers about courses, accounts, families, and tutoring. bright (1.13) reads as open.
 - Privacy Policy (7.32): what neon1 keeps when it writes to a business first, and how to have website visits deleted.
 - Privacy Policy (7.31), Cookie notice (4.15), and How neon1 monitors (2.11): connecting a browser to an email address.
 - Privacy in bright (1.1), Cookie notice (4.14), and bright (1.9): consent before anything is collected from a child, erasure after 30 days without it, courses for adults and teams, how long each thing is kept, and every item bright saves in the browser.

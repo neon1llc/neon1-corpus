@@ -3,24 +3,23 @@ id: product-bright
 title: bright
 summary: "neon1's place to learn and be tutored, for any age."
 short:
+  - "Open at neon1.tech/bright."
   - "Courses are free; tutoring is arranged and priced before it starts."
   - "It uses the same neon1 account as 1NEON."
 type: page
 consumers: [site, chat, knowledge, ai]
 pdf: false
-stage: "in development"
+stage: "open"
 origin: "neon1-bright docs/plan.md"
 status: adopted
 updated: 2026-12-28
 created: 2026-12-21
-edition: "1.12"
+edition: "1.13"
 ---
 
 # bright
 
-*In development*
-
-**A place to learn and be tutored, for any age,** with the same neon1 account as [1NEON](1neon.md).
+**A place to learn and be tutored, for any age.** [bright](https://neon1.tech/bright/) uses the same neon1 account as [1NEON](1neon.md).
 
 | Area | What the learner gets |
 | --- | --- |
@@ -45,4 +44,4 @@ Monday to Thursday 6pm to 9pm, Friday 6pm to 8pm, and weekends 8am to 8pm, Easte
 
 ## Next step
 
-To ask about tutoring, [book a first call](../engagement/contact.md).
+Open [bright](https://neon1.tech/bright/) or read the [FAQs](../faq/bright-help.md). To ask about tutoring, [book a first call](../engagement/contact.md).
