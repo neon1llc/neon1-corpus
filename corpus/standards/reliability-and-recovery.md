@@ -4,11 +4,11 @@ title: Reliability and recovery
 summary: "How neon1 sets service targets, plans for failure, and tests that backups restore."
 type: standard
 status: adopted
-updated: 2026-12-22
+updated: 2026-12-28
 created: 2025-08-26
 consumers: [ai]
 pdf: true
-edition: "1.8"
+edition: "1.9"
 order: 13
 origin: "neon1's internal handbook, reliability and recovery"
 related: [forms-service-and-recovery-profile, forms-incident-and-restore, standards-measurement]
@@ -30,7 +30,7 @@ A service profile names the task that matters, operating hours, users, dependenc
 > - **43 min** 99.9%
 > - **4 min** 99.99%
 
-Someone unavailable until the weekend can't meet 99.9% for anything a human must fix, so neon1 doesn't sell targets the coverage can't back.
+A target only counts when the coverage behind it can meet it.
 
 ## Setting a target together
 

@@ -19,6 +19,7 @@ concurrency:
 jobs:
   check:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -34,6 +35,12 @@ jobs:
       # Every mermaid diagram is drawn, has alt text, and no drawing is left over
       - name: Check diagrams
         run: node tools/diagrams.mjs check
+      # A warning on pages about how neon1 is built when the files behind them change; it never fails the check
+      - name: Look behind the architecture pages
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node tools/sources.mjs
       # The changelog's top entry names the version the release workflow will tag
       - name: Check the release number
         run: |
@@ -45,6 +52,7 @@ jobs:
 
   secrets:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:

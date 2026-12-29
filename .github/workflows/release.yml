@@ -19,6 +19,9 @@ on:
 
 permissions:
   contents: write
+  # The signed build record
+  id-token: write
+  attestations: write
 
 # One release at a time, never cancelled halfway
 concurrency:
@@ -28,6 +31,7 @@ concurrency:
 jobs:
   release:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
@@ -46,6 +50,8 @@ jobs:
             git merge-base --is-ancestor "$commit" origin/main || { echo "::error::$commit is not on main"; exit 1; }
           elif [ "$GITHUB_REF_TYPE" = "tag" ]; then
             version="${GITHUB_REF_NAME#v}"; commit="$GITHUB_SHA"
+            # A tag can name any commit; only one that main already holds is released
+            git merge-base --is-ancestor "$commit" origin/main || { echo "::error::tag $GITHUB_REF_NAME is not on main"; exit 1; }
           else
             version=$(sed -n 's/^## v\([0-9][0-9.]*[0-9a-z.-]*\).*/\1/p' CHANGELOG.md | head -1)
             commit="$GITHUB_SHA"
@@ -58,6 +64,21 @@ jobs:
           fi
           echo "VERSION=$version" >> "$GITHUB_ENV"
           echo "COMMIT=$commit" >> "$GITHUB_ENV"
+
+      # neon1.tech's builder has to know how these pages are written before they're released, or parts of them go missing
+      # there. tools/site-needs names the neon1-site commit; a release whose files don't have it needs nothing
+      - name: Check that the site can read these pages
+        if: env.VERSION != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          need=$(git show "$COMMIT:tools/site-needs" 2>/dev/null | grep -oE '^[0-9a-f]{40}$' || true)
+          [ -n "$need" ] || { echo "nothing needed"; exit 0; }
+          status=$(gh api "repos/neon1llc/neon1-site/compare/$need...main" --jq .status)
+          case "$status" in
+            ahead | identical) echo "neon1-site main has ${need:0:8}" ;;
+            *) echo "::error::neon1-site main lacks ${need:0:8}. Release the site's code first, then run this again"; exit 1 ;;
+          esac
 
       # The tag first, annotated, on the release's own commit (a hand-pushed tag is already there)
       - name: Tag
@@ -96,6 +117,19 @@ jobs:
           # The standards alone, as context for development work
           node tools/export.mjs --target ai --sections standards --out dist/standards
           cp dist/standards/ai/bundle.json assets/standards.bundle.json
+
+      # A signed record of which commit and workflow built these files, in GitHub's public attestation log.
+      # A release never waits on the signing service: an outage there leaves the files unsigned, nothing more
+      - name: Sign the build record
+        id: sign
+        if: env.VERSION != ''
+        continue-on-error: true
+        timeout-minutes: 5
+        uses: actions/attest@1e69f48acb82d1966a394da916b4c1698aa569d6 # v4.2.2
+        with:
+          subject-path: assets/*.bundle.json
+      - if: steps.sign.outcome == 'failure'
+        run: echo "::warning::The build record was not signed. The release goes on without it"
 
       - name: Publish the release
         if: env.VERSION != ''

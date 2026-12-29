@@ -6,7 +6,7 @@ type: policy
 status: adopted
 updated: 2026-12-28
 created: 2026-12-26
-edition: "1.2"
+edition: "1.3"
 consumers: [knowledge, ai]
 published: "https://neon1.tech/knowledge/policies/privacy-bright/"
 pdf: true

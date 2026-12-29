@@ -4,11 +4,11 @@ title: Operating principles
 summary: "The habits behind every neon1 engagement, and what each one means in practice."
 type: standard
 status: adopted
-updated: 2026-12-22
+updated: 2026-12-28
 created: 2025-08-12
 consumers: [ai]
 pdf: true
-edition: "2.7"
+edition: "2.8"
 order: 3
 origin: "neon1's internal handbook, operating principles"
 related: [company-charter, standards-discovery-and-delivery]
@@ -34,7 +34,7 @@ neon1 keeps apart what was observed, what someone remembers, what was estimated,
 
 ## Match promises to coverage
 
-A system can run around the clock while neon1 works by appointment, so every service says who responds to a failure, and when. An alert isn't a staffed response.
+Every service says who responds to a failure, and when.
 
 ## Prefer the smallest solution that lasts
 
@@ -46,13 +46,11 @@ neon1 explains choices in terms of your task, shows the routine, has you do it, 
 
 ## Make failure recoverable
 
-Before a change, neon1 knows how to undo it, recover the data, and keep the business going meanwhile. When a job needs faster response or deeper expertise than neon1 has, neon1 helps you find someone.
+Before a change, neon1 knows how to undo it, recover the data, and keep the business going meanwhile.
 
 ## Choosing engagements
 
 A project fits when the problem repeats, success can be described, the data is yours to share, the work fits the calendar, and there's a manual fallback. neon1 talks with the person who pays and the people who use it.
-
-[When someone else fits better](customers.md#when-someone-else-fits-better) says what neon1 hands to a specialist.
 
 ## Commercial basics
 

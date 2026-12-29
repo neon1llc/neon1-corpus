@@ -2,6 +2,62 @@
 
 Every substantive change to the legal pages, newest first, so a lawyer can review it. The terms of use and privacy policy mirror `apps/web/src/legal/` in the 1NEON repo, and the service agreement mirrors `packages/domain/src/agreement.ts`, so a change here is made there too.
 
+## How neon1 uses AI 2.12, December 29, 2026: tools that are still off
+
+- **policies/ai-use.md.** Neo's Project tab in 1NEON and AI credit are described as starting when turned on. Neither is on yet.
+- For a lawyer: none.
+
+## Cookie notice 4.21, December 29, 2026: bright's lamp and walkthroughs
+
+- **policies/cookies.md.** Lists four items bright saves: the lamp's switch, the walkthrough and place being watched, the page its Exit returns to, and the playing speed.
+- For a lawyer: none.
+
+## Cookie notice 4.20, December 29, 2026: the last page open in each section
+
+- **policies/cookies.md.** bright and 1NEON remember the page you last had open in each section until the tab closes or you sign out. bright's scroll spots clear on sign-out too.
+- For a lawyer: none.
+
+## Cookie notice 4.19, December 29, 2026: scroll spots in bright
+
+- **policies/cookies.md.** bright keeps how far down you had scrolled on each page until the tab closes, as neon1.tech and 1NEON do.
+- For a lawyer: none.
+
+## Terms 1.19 and cookie notice 4.18, December 28, 2026: bright opens
+
+- **policies/terms.md.** Section 8 no longer says bright isn't open. A guardian also sees what a teen shares with the tutor, and the AI tools aren't turned on yet.
+- **policies/cookies.md.** Adds bright's five-minute passkey cookie, more exact durations for three saved items, and what **sessions** and **preferences** do in bright.
+- For a lawyer: none.
+
+## Privacy in bright 1.2, December 28, 2026: how long the consent record stays
+
+- **policies/privacy-bright.md.** The record of consent and of an erasure, and the security log, are kept three years. The page said only that they are kept. The code already does this.
+- For a lawyer: none.
+
+## Privacy 7.32, Privacy in 1NEON 1.2, cookie notice 4.16, and monitoring page 2.13, December 28, 2026: every line checked against the code
+
+- **policies/privacy.md.** Adds what neon1 keeps when it writes to a business first (deleted 12 months after the last activity unless they become a client), how to ask for deletion of website visits, and the grounds relied on where EU or UK law applies. Names what Pushover, Stripe, and Google Workspace also receive, and the lookup services. Says limits against abuse are automatic and can be reviewed. Corrects: the human check's counts stop once monitoring is turned off, the flood counter runs only while monitoring sends, a repeat fingerprint lasts about 15 minutes, the contact form sends a time zone, and the project record behind an invoice is kept seven years with it.
+- **policies/privacy-1neon.md.** Security events hold a rough location, not an IP address. Removes profile photos, which 1NEON doesn't have. Adds the profile time zone, a YES reply, text codes for sign-in where offered, 90 days for what neon1 opens in a free account, and what server logs hold.
+- **policies/cookies.md.** Lists four more saved items, corrects how long the access cookie stays, and says the demo sends a question to Neo.
+- **company/monitoring.md.** Only daily totals are kept longer than 90 days, and the promise about IP addresses covers this monitoring.
+- Needs neon1-amplify's records and expiry change live first for deletion of website visits and the 12 months.
+- For a lawyer: whether legitimate interests covers writing to EU or UK businesses first.
+
+## Privacy 7.31, cookie notice 4.15, and monitoring page 2.11, December 28, 2026: connecting a browser
+
+- **policies/privacy.md, policies/cookies.md, company/monitoring.md.** Anyone, not only neon1's owner, can link a browser's visits to an email address with a code. Says what is kept, for how long, that it needs returns on, and that Turn off deletes it. Lists the cookie that limits codes. Built on a branch, not on dev or the live site.
+- For a lawyer: whether linking visits to an email on request needs its own consent wording.
+
+## Privacy in bright 1.1 and cookie notice 4.14, December 28, 2026: what bright holds, for how long
+
+- **policies/privacy-bright.md.** Names who runs bright and how to reach neon1; says nothing is collected from a child before a parent consents, how that consent is given, and that a child's details are erased after 30 days without it; adds team sessions and a table of how long each thing is kept and why.
+- **policies/cookies.md.** Lists one more bright cookie and eight more items bright saves in the browser.
+
+## Cookie notice 4.13 and monitoring page 2.10, December 28, 2026: four saved items, and referring pages
+
+- **policies/cookies.md.** Lists four display items already saved: the theme before the Matrix pill, Home card positions, and each project's layout and view.
+- **company/monitoring.md.** Removes the line saying security logs can hold a tag from the page you came from. They don't record the referring page.
+- For a lawyer: none.
+
 ## v0.57.0, December 28, 2026: bright opens
 
 - **policies/privacy-bright.md 1.2.** No longer says bright is in development. Names who runs bright; says nothing is collected from a child before a parent consents, how consent is given, and that a child's details are erased after 30 days without it. Only parents and the tutor see a child under 13. The consent record, the note of an erasure, and the security log are kept three years. A birthday counts once its month is over. Adds a table of how long each thing is kept.

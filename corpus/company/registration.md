@@ -1,13 +1,17 @@
 ---
 id: company-registration
 title: State registration
-summary: "neon1 LLC's public record with the New York Department of State: ID, status, filings, registered agent, assumed name, and how to check it yourself."
+summary: "neon1 LLC's public record with the New York Department of State, and how to check it."
+short:
+  - "neon1 LLC is an active New York limited liability company, formed July 24, 2025. Its DOS ID is 7668765."
+  - "You can [look it up yourself](#check-the-live-record), and the state's live record wins if anything differs."
+  - "neon1 can request a certificate of status or filed copies for you."
 type: page
 status: adopted
-updated: 2026-12-22
+updated: 2026-12-28
 created: 2026-11-11
 reviewed: 2026-11-11
-edition: "1.5"
+edition: "1.8"
 consumers: [knowledge, ai]
 pdf: true
 audience: "Clients, partners, and anyone confirming that neon1 LLC is a registered, active business"
@@ -47,19 +51,20 @@ Copied from the state's public record. If the two differ, the [live record](#che
 
 - **Registered agent.** Registered Agents Inc., 418 Broadway, Ste R, Albany, NY 12207.
 - **Service of process.** When the Secretary of State is served on neon1 LLC's behalf, the state mails a copy to the same agent and address.
-- **Electronic service.** Not permitted on this record, so papers arrive by mail.
 
 ## Check the live record
 
-Search the [New York Department of State's public inquiry](https://apps.dos.ny.gov/publicInquiry/) for `neon1 LLC` as an entity name (limited liability companies), or by DOS ID `7668765`, and open **NEON1 LLC** in the results. The database has no links to single records.
+Search the [New York Department of State's public inquiry](https://apps.dos.ny.gov/publicInquiry/) for `neon1 LLC` as an entity name (limited liability companies), or by DOS ID `7668765`, and open **NEON1 LLC** in the results.
 
 ## Official proof
 
-Search results aren't a certified document. When a bank, agency, or client needs proof, the Department of State issues a **certificate of status** (good standing), requested in writing for $25, and copies of filed documents, plain or certified. neon1 can request either one for you. Ask through [contact](../engagement/contact.md) and say who needs it.
+When a bank, agency, or client needs proof, the Department of State issues a **certificate of status** (good standing) and **copies of filed documents**. neon1 can request either one for you: ask through [contact](../engagement/contact.md) and say who needs it.
 
 ## Sources
 
-- [Public inquiry](https://apps.dos.ny.gov/publicInquiry/), New York Department of State, Division of Corporations: the live record for DOS ID 7668765, including its entity display, name, filing, merger, and assumed name history.
-- [Biennial statements for business corporations and limited liability companies](https://dos.ny.gov/biennial-statements-business-corporations-and-limited-liability-companies), New York Department of State: when the statement is due and what happens when it's late.
-- [Certificate of assumed name for domestic and foreign limited liability companies](https://dos.ny.gov/certificate-assumed-name-domestic-and-foreign-limited-liability-companies-0), New York Department of State: how an LLC registers a name it does business under, as General Business Law section 130 requires.
-- [Certificate of status](https://dos.ny.gov/certificate-status) and [copies of corporation or business entity documents](https://dos.ny.gov/copies-corporation-or-business-entity-documents), New York Department of State: how to order official proof and copies.
+All from the New York Department of State.
+
+- [Public inquiry](https://apps.dos.ny.gov/publicInquiry/): the live record, with its name, filing, and merger history.
+- [Biennial statements](https://dos.ny.gov/biennial-statements-business-corporations-and-limited-liability-companies): when one is due and what happens when it's late.
+- [Certificate of assumed name](https://dos.ny.gov/certificate-assumed-name-domestic-and-foreign-limited-liability-companies-0): how an LLC registers a name it does business under, as General Business Law section 130 requires.
+- [Certificate of status](https://dos.ny.gov/certificate-status) and [copies of filed documents](https://dos.ny.gov/copies-corporation-or-business-entity-documents): how to order them.

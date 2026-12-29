@@ -4,11 +4,11 @@ title: Partners
 summary: "How neon1 works with other firms, vendors, and referrals, and how responsibilities and fees are disclosed."
 type: standard
 status: adopted
-updated: 2026-12-22
+updated: 2026-12-28
 created: 2025-08-12
 consumers: [ai]
 pdf: true
-edition: "1.6"
+edition: "1.7"
 order: 17
 origin: "neon1's internal handbook, operating principles (service and partnership boundaries)"
 related: [policy-service-agreement, standards-operating-principles]
@@ -18,22 +18,19 @@ related: [policy-service-agreement, standards-operating-principles]
 
 ## Before any shared work
 
-neon1 fills in a [partner responsibilities](../engagement/service-agreement.md#partner-responsibilities) sheet and share it with the client.
+neon1 fills in a [partner responsibilities](../engagement/service-agreement.md#partner-responsibilities) sheet and shares it with the client.
 
 ## Fees and incentives
 
-neon1 discloses any referral fee or benefit for recommending a vendor before you decide. neon1 doesn't recommend tools for affiliate programs, and recommends free or built-in options when they fit.
+neon1 discloses any referral fee or benefit for recommending a vendor before you decide.
 
 ## Accurate titles
 
-- Working with an AWS Partner, Microsoft partner, or any other program member doesn't make neon1 one.
-- A certification Pradeep holds personally doesn't certify the business.
-- Building on a platform doesn't imply the platform endorses the work.
-- Before naming a relationship or using a partner's logo, neon1 checks it's current and permitted.
+Before naming a relationship or using a partner's logo, neon1 checks it's current and permitted.
 
 ## Vendors
 
-Vendors bill you directly when possible, under your account, so you keep the relationship and data if neon1 steps away. neon1 reads their terms on data, export, and pricing before recommending them, and tells you what it found.
+Vendors bill you directly when possible, under your account, so you keep the relationship and data. neon1 reads their terms on data, export, and pricing before recommending them, and tells you what it found.
 
 ## Subcontracting
 

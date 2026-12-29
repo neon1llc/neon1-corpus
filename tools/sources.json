@@ -1,0 +1,30 @@
+{
+  "corpus/company/architecture.md": {
+    "neon1-aws-core/site/main.tf": "f39b4bb0bcecfa3aeebc7a8795a894c93ef1b026",
+    "neon1-aws-core/site/bright.tf": "b7e9c27273cc0d7f3fe21b36a7201b6849a494dd",
+    "neon1-1NEON/infra/modules": "df876833cb21b239c229373cb90c909cf3a97b42",
+    "neon1-1NEON/infra/envs/prod/main.tf": "d4883cfa152a5c6dd2ce29bfa6562548b4cf5336",
+    "neon1-chat/infra/main.tf": "f15dc104101a49abd093127b50c76fc99bf4c0c5",
+    "neon1-site/.github/workflows/deploy.yml": "c0436d8445000d476b7ade69ab3ce614843b0308",
+    "neon1-1NEON/.github/workflows/deploy.yml": "0396acc6faadf6cbbef24daa6295d09fff08d44d",
+    "neon1-chat/.github/workflows/deploy.yml": "ee546a9b3dfcc1efaebc5839f256d5262e0e7ffc"
+  },
+  "corpus/company/architecture-decisions.md": {
+    "neon1-aws-core/site/main.tf": "f39b4bb0bcecfa3aeebc7a8795a894c93ef1b026",
+    "neon1-1NEON/infra/modules": "df876833cb21b239c229373cb90c909cf3a97b42"
+  },
+  "corpus/company/how-it-works.md": {
+    "neon1-aws-core/site/main.tf": "f39b4bb0bcecfa3aeebc7a8795a894c93ef1b026",
+    "neon1-1NEON/infra/envs/prod/variables.tf": "4e1706aac576d29f35c62b3fcc84f18bbd33509b"
+  },
+  "corpus/guides/free-accounts.md": {
+    "neon1-1NEON/infra/envs/prod/variables.tf": "4e1706aac576d29f35c62b3fcc84f18bbd33509b"
+  },
+  "corpus/faq/1neon-help.md": {
+    "neon1-1NEON/infra/envs/prod/variables.tf": "4e1706aac576d29f35c62b3fcc84f18bbd33509b"
+  },
+  "corpus/standards/version-control.md": {
+    "neon1-site/.github/workflows/deploy.yml": "c0436d8445000d476b7ade69ab3ce614843b0308",
+    "neon1-site/.github/workflows/dev.yml": "4b4c41d583f4af50acc85b26cb15a89da4b9fbe6"
+  }
+}

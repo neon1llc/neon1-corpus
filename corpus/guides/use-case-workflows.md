@@ -1,12 +1,16 @@
 ---
 id: guides-use-case-workflows
 title: "Workflow automation"
-summary: "Integrating business systems, automating processes, and building the software in between: when it's worth it, what you get, how the tool is picked."
+summary: "How to tell when automation is worth it, and what neon1 does and hands over."
+short:
+  - "Worth doing when systems disagree, a sync breaks quietly, or people copy and reconcile data by hand."
+  - "You get the lightest tool that works: a built-in integration first, then a platform, and custom code only for the rest."
+  - "Your systems of record stay in place, and your accounts and data stay yours."
 type: guide
 status: adopted
-updated: 2026-12-22
+updated: 2026-12-28
 created: 2025-09-10
-edition: "2.6"
+edition: "2.7"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 audience: "Businesses and organizations whose systems need to work together, and the people who run them"

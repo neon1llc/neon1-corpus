@@ -7,11 +7,11 @@ status: adopted
 client: small local business
 area: workflows
 kind: neon1
-role: "As neon1, my first business client"
+role: "As neon1"
 when: "2025"
-updated: 2026-12-23
+updated: 2026-12-28
 created: 2025-09-22
-edition: "2.7"
+edition: "2.9"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 key: business
@@ -36,24 +36,24 @@ highlights:
 
 # Operations integration and monitoring
 
-## The problem
+## Needs
 
-A small business ran its point-of-sale and order tracking as two systems that didn't know about each other. To see whether the business was on track, the owner had to be there, or open each system in turn.
+A small business ran its point-of-sale and order tracking as two separate systems. To see whether the business was on track, the owner had to be there, or open each system in turn.
 
-The ask: see what's happening, from the floor or from home, without one more screen for staff to look after.
+The owner wanted to see what's happening, from the floor or from home, without one more screen for staff to look after.
 
-## The work
+## Execute
 
-I kept each system as the record for what it does best and added only what joins them.
+neon1 kept each system as the record for what it does best and added only what joins them.
 
 - Both systems moved to the cloud, joined by small AWS services that tie their events together.
 - Wall tablets show the business's state, and the owner sees the same view remotely after signing in.
 - If one system stops answering, the others keep working and the view says what's out of date.
 
-## The results
+## Observe
 
 The owner can see and act on problems without being on site.
 
-## After handover
+## Normalize
 
-neon1 manages the setup remotely, and the owner and staff use it day to day. Computer vision is in progress, and it gets tested before anyone relies on it.
+neon1 manages the setup remotely, and the owner and staff use it day to day. Computer vision is in progress.

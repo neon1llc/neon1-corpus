@@ -28,6 +28,14 @@ const PRIVATE = [
   [/[A-Za-z0-9._%+-]+@(?!neon1\.tech\b)[A-Za-z0-9.-]+\.[a-z]{2,}/, "email address outside neon1.tech"],
 ]
 
+// Whose voice a page speaks in: the owner's name and first person belong on About. Everywhere else it's neon1.
+// The reader's own words stay: headings of an faq, questions, quotes, titles, button names, and a statement they sign
+const FIRST_PERSON_PAGES = new Set(["company/about.md"])
+const READER_WORDS = /^\s*#+ .*\?\s*$|"[^"]*"|\*[^*]+\*|[Rr]emember me\b|`[^`]*`|\]\([^)]*\)/g
+const READER_SIGNS = /^I (confirm|agree|authorize)\b/
+const OWNER_NAME = /\bPradeep\b|\bTathineni\b/i
+const FIRST_PERSON = /\bI\b(?!\/)|\bI['’](m|ve|ll|d)\b|\b([Mm]e|[Mm]y|[Mm]yself|[Mm]ine)\b/
+
 // What an origin may not name: private folders and files, or a private guide (name the source in words instead)
 const ORIGIN_PRIVATE = [
   [/(^|[\s"'(])(Documents|Organization|Planning|Research|Core)\/|~\/|\/Users\//, "names a private folder"],
@@ -157,6 +165,16 @@ for (const doc of docs) {
     const text = line.replace(/\(tel:\+?\d+[^)]*\)/g, "")
     for (const [re, why] of PRIVATE) if (re.test(withoutPublic(text))) err(`line ${i + 1}: ${why}`)
   })
+
+  // Voice: front matter the reader sees, then the body
+  if (!FIRST_PERSON_PAGES.has(doc.path)) {
+    const shown = [d.title, d.summary, ...[d.short, d.section_notes, d.home].flat()].filter((x) => typeof x === "string").map((x) => ["front matter", x])
+    for (const [where, line] of [...shown, ...doc.body.split("\n").map((l, i) => [`line ${i + 1}`, l])]) {
+      if (OWNER_NAME.test(line)) err(`${where}: names the owner; say neon1 (his name is only on About)`)
+      if (READER_SIGNS.test(line) || (d.type === "faq" && /^#+ /.test(line)) || (where === "front matter" && line.endsWith("?"))) continue
+      if (FIRST_PERSON.test(line.replace(READER_WORDS, ""))) err(`${where}: speaks in the first person; say neon1 ("I" is only on About)`)
+    }
+  }
 
   // The business facts every page states the same way (tools/facts.mjs)
   for (const p of checkText(doc.body)) err(p)

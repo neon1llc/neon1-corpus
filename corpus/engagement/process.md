@@ -7,16 +7,16 @@ consumers: [site, chat, knowledge, ai, portal]
 pdf: true
 origin: "neon1-site src/app/public/index.html#process"
 status: adopted
-updated: 2026-12-23
+updated: 2026-12-28
 created: 2025-08-08
-edition: "1.6"
+edition: "1.7"
 ---
 
 # How a project runs
 
 A project moves through four phases, N.E.O.N.
 
-1. **Needs.** First, listening: the goal, the systems and people involved, the constraints, and who will own the result. It starts with a 30-minute call, and anything you've written in a 1NEON account is read first. Then comes a recommendation, or options when there's a real choice, each with scope, acceptance criteria, cost to build and run, and alternatives considered. You approve the scope and price. Sometimes the answer is a setting, an existing product, or leaving things as they are.
+1. **Needs.** First, listening: the goal, the systems and people involved, the constraints, and who will own the result. It starts with a 30-minute call. Then comes a recommendation, or options when there's a real choice, each with scope, acceptance criteria, cost to build and run, and alternatives considered. You approve the scope and price.
 2. **Execute.** Reviewable changes, tested against the acceptance criteria, including failure and rollback. Scope changes need your approval.
 3. **Observe.** Evidence that it meets the criteria, and what the results show.
 4. **Normalize.** Documentation and a walkthrough for whoever runs it, so it becomes the normal way you work. Ongoing care is optional.

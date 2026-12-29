@@ -4,11 +4,11 @@ title: Security and data
 summary: How neon1 handles your accounts, access, and information, and the baseline every project starts from.
 type: standard
 status: adopted
-updated: 2026-12-22
+updated: 2026-12-28
 created: 2025-08-26
 consumers: [ai]
 pdf: true
-edition: "1.9"
+edition: "1.10"
 order: 10
 origin: "neon1's internal handbook, security and data"
 related: [standards-ai-quality, standards-reliability-and-recovery, policy-privacy, templates-business-associate-agreement]
@@ -16,7 +16,7 @@ related: [standards-ai-quality, standards-reliability-and-recovery, policy-priva
 
 # Security and data
 
-Security starts with who owns what and who can get in, then adds controls to match the data and stakes. A tool or scan doesn't make a system secure, so neon1 never says it does.
+Security starts with who owns what and who can get in, then adds controls to match the data and stakes.
 
 ## Frameworks
 
@@ -48,7 +48,7 @@ For each project neon1 sketches what's built, where information changes hands, a
 
 Code follows the [development](development.md) standard. A leaked secret is revoked or rotated and the old one confirmed dead, because deleting the visible copy isn't enough. A scan of a live system can change data, so its scope is agreed first.
 
-For a vulnerability neon1 asks whether the affected part is present, reachable, being exploited, and what it would expose. A severity score sorts the list but doesn't describe your risk. If something urgent needs a faster response than neon1 can give, neon1 arranges someone who can first.
+For a vulnerability neon1 asks whether the affected part is present, reachable, being exploited, and what it would expose. A severity score sorts the list but doesn't describe your risk.
 
 neon1's promises and a vendor's are kept apart. The right agreements for your data and location come before work starts, such as a [business associate agreement](../templates/business-associate-agreement.md) for health information. A vendor's compliance badge doesn't cover a custom setup or how neon1 handles the data. Real customer information never appears in a public demo, forum post, or code issue, and screenshots, file names, logs, comments, and revision history are scrubbed.
 

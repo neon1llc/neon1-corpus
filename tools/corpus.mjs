@@ -7,7 +7,7 @@ import { parse } from "./front-matter.mjs"
 
 
 export const root = join(dirname(fileURLToPath(import.meta.url)), "..")
-export const corpusDir = join(root, "corpus")
+const corpusDir = join(root, "corpus")
 
 // Export order, so bundles read like the site: who, what, how, proof, products, then the paperwork and fine print.
 // Each folder is also a shelf in the Knowledge Center, with the label and one-line description below
@@ -26,7 +26,7 @@ export const SHELF_GROUP = {
 
 export const SHELVES = {
   company: ["The practice", "Who does the work, how the systems are built, and the state record."],
-  engagement: ["Engagement", "Working with neon1: what I offer, what it costs, how a project runs, how to get in touch, and the agreement."],
+  engagement: ["Engagement", "Working with neon1: what neon1 offers, what it costs, how a project runs, how to get in touch, and the agreement."],
   standards: ["How neon1 works", "How each engagement is run, from the first conversation to handover."],
   guides: ["Guides", "How-tos and typical engagements, for owners, teams, and families."],
   faq: ["Questions", "Common questions about working with neon1 and using 1NEON."],

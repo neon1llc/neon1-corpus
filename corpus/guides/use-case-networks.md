@@ -1,12 +1,16 @@
 ---
 id: guides-use-case-networks
 title: "Networks, connected devices, and IoT"
-summary: "Designing and integrating networks, devices, and connected spaces: when it's worth doing, what you get, and how installers and trades fit in."
+summary: "When a network or connected devices need proper design, what you get, and who does which part."
+short:
+  - "For offices, second locations, cameras, sensors, and home networks that need separating, connecting, or documenting."
+  - "neon1 designs and configures. Qualified installers handle cabling, electrical, and alarm work."
+  - "You get a diagram, an inventory, recovery steps, and a record of who has admin access."
 type: guide
 status: adopted
-updated: 2026-12-22
+updated: 2026-12-28
 created: 2025-09-10
-edition: "1.6"
+edition: "1.8"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 audience: "Businesses with sites, devices, or cameras to connect, and households that want their network built properly"
@@ -21,7 +25,7 @@ card_when:
   - "A home network or lab needs a higher standard, with local storage and private recording."
 card_facts:
   - "You get: A network diagram, an asset inventory, the configuration with ownership and admin access recorded, access boundaries, recovery steps, and a maintenance schedule."
-  - "Who does what: neon1 designs and configures. A qualified installer handles cabling and physical installation, and a licensed installer handles electrical or alarm work, arranged per project around the design. A managed service provider pairs well for a help desk or on-call device management."
+  - "Who does what: neon1 designs and configures. A qualified installer handles cabling and physical installation, and a licensed installer handles electrical or alarm work, arranged per project around the design."
 card_related: "The separate device network in [operations integration and monitoring](/#case-business), and the site-to-site VPN in the [two-site server migration](/#case-migration)."
 card_cta: "Discuss a network project"
 ---
@@ -47,14 +51,25 @@ card_cta: "Discuss a network project"
 
 ## What you get
 
-A network diagram, an asset inventory, the configuration with its ownership and admin access recorded, access boundaries, recovery steps, and a maintenance schedule.
+- A network diagram and an asset inventory.
+- The configuration, with its ownership and admin access recorded.
+- Access boundaries.
+- Recovery steps and a maintenance schedule.
 
 ## What it needs from you
 
-Access to the current equipment and accounts, the ISP details, and a decision on who administers the network afterward.
+- Access to the current equipment and accounts.
+- The ISP details.
+- A decision on who administers the network afterward.
 
 ## Who does what
 
-neon1 designs and configures the network. A qualified installer handles cabling and physical installation, and a licensed installer handles electrical or alarm-system work, arranged per project, with the design and configuration built around their side. For a help desk or on-call device management, a managed service provider pairs well with the design handed over. On-site work is by arrangement.
+| Who | Does |
+|---|---|
+| **neon1** | Designs and configures the network, on site by arrangement |
+| **Qualified installer** | Cabling and physical installation |
+| **Licensed installer** | Electrical or alarm-system work |
+
+neon1 arranges the installers around the design.
 
 [Book a call](../engagement/contact.md) with the sites, devices, and what has to stay running.

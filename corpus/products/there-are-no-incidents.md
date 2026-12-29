@@ -8,9 +8,9 @@ pdf: false
 stage: "public, first release"
 origin: "neon1-site src/app/public/index.html#products"
 status: adopted
-updated: 2026-12-22
+updated: 2026-12-28
 created: 2026-11-12
-edition: "1.9"
+edition: "1.10"
 related: [product-soc-it-2-me, product-phish-out-of-water, product-ready-secure-go, guides-first-hour]
 row_group: guides
 row_order: 3
@@ -32,10 +32,6 @@ row_line: "A runbook, playbooks, tabletop exercises, and templates."
 - **Templates:** a one-page response plan, a contact sheet, an incident log, a notification worksheet, an after-action report, and a tabletop record.
 - **Notification rules:** example deadlines from named U.S. federal and New York rules, including the FTC Safeguards Rule, HIPAA, Regulation S-P, 23 NYCRR 500, and New York's 30-day breach notice, each linked to the rule's text.
 - **Licenses:** code under MIT, written material under CC BY-SA 4.0, and the names reserved.
-
-## Current limits
-
-Notification rules cover U.S. federal requirements and New York. Other states are linked through the NCSL list rather than summarized. Requirements vary by jurisdiction, sector, and contract.
 
 ## Next step
 

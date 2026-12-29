@@ -1,22 +1,26 @@
 ---
 id: product-aws-clip
 title: AWS CLIP
-summary: "AWS CLI Plus: account guards and approval checks around the AWS CLI, for people who juggle several AWS profiles."
+summary: "Account guards and approval checks around the AWS CLI, for people with several AWS profiles."
+short:
+  - "See which account you're in, and confirm before a risky command runs."
+  - "It's a safety prompt, not access control. IAM still decides what's allowed."
+  - "Public under the MIT license."
 type: page
 consumers: [site, chat, knowledge, ai]
 pdf: false
 stage: "public, early release"
 origin: "neon1-site src/app/public/index.html#products; aws-clip README.md at v0.2.1"
 status: adopted
-updated: 2026-12-09
+updated: 2026-12-28
 created: 2026-09-13
-edition: "1.9"
+edition: "1.11"
 row_group: tools
 row_order: 1
 row_repo: aws-clip
 row_name: "AWS CLIP"
 row_license: "MIT"
-row_line: "AWS CLI Plus: account checks and approval prompts around the AWS CLI. A safety prompt, not access control."
+row_line: "AWS CLI Plus: account checks and approval prompts around the AWS CLI."
 ---
 
 # AWS CLIP
@@ -25,7 +29,7 @@ row_line: "AWS CLI Plus: account checks and approval prompts around the AWS CLI.
 
 **AWS CLI Plus.** Account guards and approval checks around the AWS CLI, which still handles sign-in, credentials, requests, and output.
 
-- **Available now:** the [code](https://github.com/neon1llc/aws-clip) is public under the MIT license. Install with `go install` or a macOS or Linux binary from the releases page. It's early software (v0.x), so commands and settings may change before v1.0.
+- **Available now:** the [code](https://github.com/neon1llc/aws-clip) is public under the MIT license. Install with `go install` or a macOS or Linux binary from the releases page. Commands may change before v1.0.
 - **Who it helps:** people with several AWS profiles who want to see which account they're in and confirm before anything risky runs.
 
 ## What it does
@@ -38,9 +42,8 @@ For example, `aws-clip --profile production exec -- ec2 terminate-instances ...`
 
 ## Current limits
 
-- **AWS output isn't filtered.** What the AWS CLI prints, on screen or in logs, can contain sensitive service data. Protect it as you would plain AWS CLI output.
-- **Account checks depend on how it's used.** Reviewed workflows always check your identity with AWS before the first step. A single command checks the account only when the profile is bound to an account, a policy lists allowed accounts, or you pass `--approve-account`. Otherwise it runs without that check.
-- **Classification goes by operation name**, not by what an argument value would do. IAM, service control policies, and your own change process still decide what's allowed.
+- **AWS output isn't filtered.** It can contain sensitive service data, so protect it as you would plain AWS CLI output.
+- **A single command checks the account** only when the profile is bound to one, a policy lists allowed accounts, or you pass `--approve-account`. Reviewed workflows always check.
 
 ## Next step
 

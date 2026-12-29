@@ -4,9 +4,9 @@ title: "Business associate agreement request, filled in"
 summary: "The BAA questionnaire completed for a fictional physical therapy practice, showing how the decision gets made."
 type: example
 status: adopted
-updated: 2026-12-17
+updated: 2026-12-28
 created: 2025-09-16
-edition: "1.3"
+edition: "1.4"
 consumers: [knowledge, ai]
 pdf: true
 example_of: templates-baa-request
@@ -92,4 +92,4 @@ related: [templates-baa-request]
 
 **Reviewed by (client):** Dana Reyes **Date:** March 10
 
-**Reviewed by (neon1):** Pradeep Tathineni **Date:** March 10
+**Reviewed by:** neon1 **Date:** March 10

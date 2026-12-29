@@ -1,22 +1,22 @@
 ---
 id: product-deploy-ops
 title: DeployOps
-summary: "Deploy pipelines with checks, approvals, and rollback: a local developer preview, not production-supported."
+summary: "Deploy pipelines with checks, approvals, and rollback."
 type: page
 consumers: [site, chat, knowledge, ai]
 pdf: false
 stage: "local developer preview, not production-supported"
 origin: "neon1-site src/app/public/index.html#products"
 status: adopted
-updated: 2026-12-22
+updated: 2026-12-28
 created: 2026-11-03
-edition: "1.13"
+edition: "1.14"
 row_group: tools
 row_order: 2
 row_repo: deploy-ops
 row_name: "DeployOps"
 row_license: "Apache-2.0"
-row_line: "A local developer preview of deploys with checks, approvals, and rollback."
+row_line: "Deploys with checks, approvals, and rollback."
 ---
 
 # DeployOps
@@ -30,10 +30,9 @@ row_line: "A local developer preview of deploys with checks, approvals, and roll
 
 ## What's been run
 
-- **On your machine:** build, deploy, app-only release, promotion, and an HTTP check run end to end, in the demo and in CI. Rollback has local tests. Docker Compose and a kind Kubernetes cluster were also checked. Windows isn't qualified.
-- **AWS:** run live for CloudFormation create, update, and deletion of a private S3 bucket it owns, and for delivery to an existing ECS Fargate service, including an app-only image update. Not yet run live: a public HTTP check, publishing an image, a CDK stack, or a Terraform or OpenTofu apply.
-- **Azure:** run live for Bicep and ARM provisioning and a Container Apps image update, with revision health and logs. There's no ingress HTTP check yet, and DeployOps can't delete ARM resources itself.
-- **Google Cloud:** Cloud Run has passed only command fixtures and offline validation. Nothing has been deployed live.
+- **On your machine:** build, deploy, app-only release, promotion, and an HTTP check, end to end in the demo and in CI.
+- **AWS:** CloudFormation, and delivery to an existing ECS Fargate service.
+- **Azure:** Bicep and ARM provisioning, and a Container Apps image update.
 
 ## Try the demo
 
@@ -44,10 +43,6 @@ python3 -m venv .venv && source .venv/bin/activate && python -m pip install -r r
 deploy-ops demo ../deploy-ops-demo
 ```
 
-## Current limits
-
-Commands and settings may change before a stable release.
-
 ## Next step
 
-Production deploy pipelines today are [cloud, DevOps, and AI](../engagement/index.md) work with the tools you already use. [Contact neon1](../engagement/contact.md).
+The [README](https://github.com/neon1llc/deploy-ops#readme) lists what each target supports. For a production pipeline with the tools you already use, [contact neon1](../engagement/contact.md).

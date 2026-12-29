@@ -1,13 +1,17 @@
 ---
 id: guides-free-accounts
 title: "How 1NEON accounts work"
-summary: "Start before we talk: make a 1NEON account, outline up to three projects, then ask for an assessment. The 30-minute call is the other way in."
+summary: "Start a project in 1NEON, neon1's client portal, before any call."
+short:
+  - "Free, no payment card. Write down your project and get back a likely approach and first questions."
+  - "Room for 3 projects, with 50 open items each and files up to 25 MB."
+  - "Deleted 30 days after your last change. You can [keep it longer](#how-long-it-lasts) once."
 type: guide
 status: adopted
-updated: 2026-11-24
+updated: 2026-12-29
 created: 2026-11-15
-edition: "1.14"
-consumers: [knowledge, ai, portal]
+edition: "1.23"
+consumers: [chat, knowledge, ai, portal]
 pdf: false
 audience: "Anyone with a project in mind who'd rather write it down first"
 related: [product-1neon, faq-working-with-neon1, policy-terms, policy-privacy]
@@ -15,57 +19,64 @@ related: [product-1neon, faq-working-with-neon1, policy-terms, policy-privacy]
 
 # How 1NEON accounts work
 
-[1NEON](https://neon1.tech/1NEON/) is the portal my clients use. You can start in it before we talk: outline your project, then ask for an assessment of up to three projects, or book the first call. I read what you wrote first. No card, no password.
-
 [Create an account](https://neon1.tech/1NEON/?signup=1)
 
 ## How it goes
 
-1. **Sign up** with your email, your name, which describes you best, and your organization's name if you have one. A website or location is optional. A code emailed to you finishes it.
-2. **Outline a project.** **Next step** on Home and the project's **Overview** show six optional parts to write, with a tip for each missing one. [What to write](#what-to-write) shows what a good answer looks like.
-3. **Ask for an assessment** from **Next step**: choose one to three projects and add a required note of a sentence or two. I reply by email with a likely approach and the first questions to settle. It isn't a design, a proposal, or the paid [assessment](../engagement/index.md) with costed next steps. It goes to me 30 minutes after your last change, so you can edit or withdraw it until then.
-4. **We talk,** if you like. Message me any time in the chat (the round Neo button, then **neon1**), or talk for 30 minutes: book from **Next step**, ask me to email you, or use **Contact neon1** in the menu. Options come afterward, in writing.
+1. **Sign up** with your email, your name, and which describes you best. A code emailed to you finishes it.
+   - Organization name unless you're an individual (optional for "Something else"), and, if you like, a website or location.
+   - You agree to the [terms](https://neon1.tech/1NEON/terms) and must be at least 18.
+2. **Outline a project.** **Next step** on Home and the project's **Overview** show [six optional parts](#what-to-write), with a tip for each one missing.
+3. **Ask for an assessment** from **Next step**: choose one to three projects and add a note of a sentence or two.
+   - The reply comes by email. It isn't a design, a proposal, or the paid [assessment](../engagement/index.md) with costed next steps.
+   - neon1 gets your request 30 minutes after your last change, so you can edit or withdraw it until then.
+4. **Talk,** if you like: message neon1 in the chat (the round Neo button, then **neon1**), or book a call from **Next step** ([other ways and hours](../engagement/contact.md)). Options come afterward, in writing.
 5. **If it fits,** we agree on the work and your account becomes a client account. Everything you wrote stays, and the outline becomes the plan.
 
-I work remotely across the US, and on site within about 30 miles of Queens, NY. Outside the US, ask.
-
-## What to write
-
-An outline is what you write down about a project before I assess it. Every part is optional, and a short answer is enough. A part counts when it holds real words, about a dozen characters or more, and an unanswered starter question doesn't count. A project is outlined with the first three parts and fully outlined with all six.
-
-| Part | Write | Where it goes once the work starts |
-| --- | --- | --- |
-| **What it is** | The project in a sentence or two: the summary on the Overview. | The scope in the proposal. |
-| **How it works today** | One real example of how it works today, answered in Needs. | The starting point Observe measures against. |
-| **What done looks like** | What will be true when it's done: the outcome on the Overview. | The checks in Verify that say it's finished. |
-| **Who and what it touches** | Who does this work and the tools it touches: an answered question or a system added in Needs. | The handover in Normalize: accounts, access, and training. |
-| **How we'll know it worked** | A measure with where it is now, added in Observe. | Tracked in Observe, before and after. |
-| **Timing and limits** | A target date, or limits such as budget or must-nots. | The proposal's schedule and constraints. |
-
-### What a good answer looks like
-
-These are made up, for a building-supply yard.
-
-- **What it is:** "Turn phone and email quote requests into one queue, so none are missed."
-- **How it works today:** "On Tuesday a contractor's email for 40 sheets of drywall sat unseen for three days."
-- **What done looks like:** "Every request gets a quote within one business day."
-- **Who and what it touches:** "Two counter staff and the owner. Email, the phone line, and the inventory spreadsheet."
-- **How we'll know it worked:** "Quote time, now about 2 days."
-- **Timing and limits:** "Before the spring rush, with nothing that changes the till."
+neon1 works remotely across the US, and on site by arrangement. Outside the US, ask.
 
 ## What it holds
 
-| | Free account | Client account |
+| | Free | Client |
 | --- | --- | --- |
-| Projects | 3 | No set limit |
-| Needs and notes in a project | 50 | No set limit |
-| Files | 10 files, 10 MB each, 50 MB total | Up to 100 MB each |
-| Inviting your team, proposals, approvals, and invoices | Once we work together | Yes |
-| Message me in the chat | Yes | Yes |
-| Who sees it | You and me | Your team and me |
+| Projects | 3 | No limit |
+| Open items per project | 50 | No limit |
+| Largest file | 25 MB | 100 MB |
+| People | You, 2 editors, 5 viewers | Your whole team |
+| Proposals and invoices | Once we work together | Yes |
+| Who sees it | You, invitees, and neon1 | Your team and neon1 |
+
+- **Free file limit:** 10 files, 50 MB in all: PDFs, pictures, text, CSV, Word, Excel, and PowerPoint.
+- **Both can** sign the service agreement, approve an option, initial a change, and accept a handover (free accounts confirm it's you first), message neon1 in the chat, and, where it's turned on, use Neo's Project tab (free accounts from their free AI credit).
 
 ## How long it lasts
 
-Home shows the date your account is kept until. If nothing changes, you get reminders at 7 and 14 days, a final notice at 21, and at 30 days the account and what's in it are deleted. **Keep it 30 more days** on Home (once) if you need more time, and **Download a copy** any time. While an outline is unfinished and nothing is waiting for me, you also get outline tips by email about 3 and 7 days after your last change. Turn them off under Outline tips in your profile's Notifications.
+```mermaid
+%% alt: Timeline of a free account. The clock starts at your last change. Reminders come on days 7 and 14, a final notice on day 21, and the account is deleted on day 30. Keep it 30 more days, pressed once, adds 30 days to the deletion date shown.
+flowchart TD
+  s["Your last<br/>change"]:::keep --> r["Days 7 and 14<br/>reminders"]:::step --> f["Day 21<br/>final notice"]:::warn --> d["Day 30<br/>deleted"]:::gone
+  f -.->|"Keep it 30 more days"| k["Deletion date<br/>moves 30 days"]:::keep
 
-Section 3 of the [terms of use](https://neon1.tech/1NEON/terms) covers these accounts, and the [privacy and data policy](https://neon1.tech/1NEON/privacy) covers what sign-up collects, including Cloudflare's invisible check that you're a person. I don't add you to a mailing list.
+  classDef step fill:#e8f5ea,stroke:#246f38,color:#123d1b
+  classDef warn fill:#fff1e3,stroke:#e07b14,color:#4a2700
+  classDef gone fill:#ffffff,stroke:#16201a,stroke-width:1.5px,color:#16201a
+  classDef keep fill:#ffffff,stroke:#246f38,stroke-dasharray:4 3,color:#123d1b
+```
+
+- **Any change** starts the clock again. Home shows the date your account is kept until, with **Keep it 30 more days** (once), which adds 30 days to that date. **Download a copy** any time.
+- **Outline tips** come by email about 3 and 7 days after your last change, while an outline is unfinished and nothing is waiting on neon1. Turn them off under Outline tips in your profile's Notifications.
+
+## What to write
+
+Every part is optional, and a short answer is enough: about a dozen real characters counts, an unanswered starter question doesn't. The first three parts make a project outlined, all six fully outlined. The examples are made up, for a building-supply yard.
+
+| Part | Write | Example | Later becomes |
+| --- | --- | --- | --- |
+| **What it is** | The project in a sentence or two: the summary on the Overview. | "Turn phone and email quote requests into one queue, so none are missed." | The proposal's scope. |
+| **How it works today** | One real example, answered in Needs. | "On Tuesday a contractor's email for 40 sheets of drywall sat unseen for three days." | The starting point Observe measures against. |
+| **What done looks like** | What will be true: the outcome on the Overview. | "Every request gets a quote within one business day." | The checks in Verify. |
+| **Who and what it touches** | The people and tools: an answered question or a system added in Needs. | "Two counter staff and the owner. Email, the phone line, and the inventory spreadsheet." | The handover in Normalize: accounts, access, and training. |
+| **How we'll know it worked** | A measure and where it is now, added in Observe. | "Quote time, now about 2 days." | Tracked in Observe, before and after. |
+| **Timing and limits** | A target date, budget, or must-nots. | "Before the spring rush, with nothing that changes the till." | The proposal's schedule and constraints. |
+
+Section 3 of the [terms of use](https://neon1.tech/1NEON/terms) covers these accounts, and the [privacy and data policy](https://neon1.tech/knowledge/policies/privacy-1neon/#free-accounts) covers what sign-up collects, including Cloudflare's invisible check that you're a person. Signing up doesn't add you to a mailing list.

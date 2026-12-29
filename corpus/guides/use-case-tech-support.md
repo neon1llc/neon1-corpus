@@ -1,12 +1,12 @@
 ---
 id: guides-use-case-tech-support
 title: "General tech support"
-summary: "Help with the computers, phones, accounts, Wi-Fi, and smart-home devices a person, family, or small office runs on: what's covered and what you keep."
+summary: "Help with the devices, accounts, and Wi-Fi a person, family, or small office runs on."
 type: guide
 status: adopted
-updated: 2026-12-22
+updated: 2026-12-28
 created: 2026-12-08
-edition: "1.1"
+edition: "1.3"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 audience: "People, families, and small offices with technology that needs setting up, fixing, or explaining"
@@ -21,7 +21,7 @@ card_when:
   - "A family member or colleague needs patient help with their own devices."
 card_facts:
   - "You get: The fix or the setup, recovery details and backups checked, and a short note of what changed. When you can do it yourself, you're shown how."
-  - "Where: Remote by default, or on site by arrangement. Bigger needs, such as a new network or cameras, become a networks project."
+  - "Where: Remote by default, or on site by arrangement."
 card_related: "[Home technology and account security](/knowledge/case-studies/cameras-to-grandmas-email/) and the [household tech handbook](/#products)."
 card_cta: "Ask for help"
 ---

@@ -1,15 +1,15 @@
 ---
 id: templates-proposal
 title: Proposal
-summary: "The proposal neon1 sends after discovery: your problem, the result, options with what's in and out and honest hours, who does what, price, and acceptance."
+summary: "The proposal neon1 sends after discovery, with options, hours, and a price you can compare."
 type: template
 status: adopted
-updated: 2026-12-22
+updated: 2026-12-28
 created: 2025-09-26
 consumers: [knowledge, ai]
 pdf: true
 featured: true
-edition: "2.2"
+edition: "2.4"
 origin: "neon1's November 2026 planning notes, working templates, and past proposals (structure only)"
 related: [examples-proposal-options, examples-proposal, policy-service-agreement, forms-change-request, forms-discovery, templates-decision-review]
 ---
@@ -25,7 +25,7 @@ related: [examples-proposal-options, examples-proposal, policy-service-agreement
 
 **Valid until:** ____
 
-**Prepared by:** Pradeep Tathineni, neon1 **Prepared for:** ____
+**Prepared by:** neon1 **Prepared for:** ____
 
 ## Your problem
 
@@ -152,7 +152,7 @@ After handover, you review the work against these checks within 10 business days
 | | For the client | For neon1 LLC |
 |---|---|---|
 | Signature | ____ | ____ |
-| Name | ____ | Pradeep Tathineni |
+| Name | ____ | ____ |
 | Title | ____ | Owner |
 | Date | ____ | ____ |
 

@@ -4,9 +4,9 @@ title: "Proposal with options, filled in"
 summary: "A complete neon1 proposal with three options for a fictional retailer whose stock counts disagree, from discovery to the agreement."
 type: example
 status: adopted
-updated: 2026-12-22
+updated: 2026-12-28
 created: 2026-11-11
-edition: "4.2"
+edition: "4.3"
 consumers: [knowledge, ai]
 pdf: true
 featured: true
@@ -27,7 +27,7 @@ related: [templates-proposal, policy-service-agreement, examples-proposal, forms
 
 **Valid until:** October 31
 
-**Prepared by:** Pradeep Tathineni, neon1 **Prepared for:** Priya Raman, operations director
+**Prepared by:** neon1 **Prepared for:** Priya Raman, operations director
 
 ## Discovery
 
@@ -214,7 +214,7 @@ The work is accepted when these checks pass in front of you and you record your 
 
 **Approved in 1NEON** with the condition "Nothing changes at checkout until after the holiday weeks." Option C was declined.
 
-**For neon1 LLC:** Pradeep Tathineni **Date:** October 3
+**For neon1 LLC:** signed by its owner **Date:** October 3
 
 ## How it turned out
 

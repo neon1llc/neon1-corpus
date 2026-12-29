@@ -21,7 +21,7 @@ export function words(text) {
 }
 
 // Common corpus-wide phrases contribute no evidence that a surface copied a particular sentence.
-export function shingles(text) {
+function shingles(text) {
   const tokens = words(text)
   const result = new Set()
   for (let i = 0; i + 4 <= tokens.length; i += 1) result.add(tokens.slice(i, i + 4).join(" "))
@@ -29,7 +29,7 @@ export function shingles(text) {
 }
 
 // Remove generated blocks, comments, and markup while retaining text from accessible labels.
-export function clean(source, file = "") {
+function clean(source, file = "") {
   let text = source.replace(/\r\n?/g, "\n")
   if (basename(file) === "index.html") text = text.replace(GENERATED_BLOCK, (block) => "\n".repeat((block.match(/\n/g) ?? []).length))
   text = text.replace(/^---\n[\s\S]*?\n---\s*\n/, "")
@@ -56,6 +56,7 @@ export function sentences(source, label, file = "") {
 // Read configured files and directories without following symlinks into other checkouts.
 function consumerFiles(repoRoot, entry) {
   const files = new Set()
+  // A listed file that no longer exists is skipped, since each consumer moves its files on its own
   const add = (path) => {
     const absolute = resolve(repoRoot, path)
     if (!absolute.startsWith(`${resolve(repoRoot)}/`)) throw new Error(`consumer path escapes repository: ${path}`)

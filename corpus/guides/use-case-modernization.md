@@ -1,12 +1,16 @@
 ---
 id: guides-use-case-modernization
 title: "Modernization"
-summary: "Greenfield, migrate, retrofit, upgrade, or repair: from a full redesign to a targeted fix, one approach or several."
+summary: "Five ways to renew an aging system, from a full redesign to a targeted repair."
+short:
+  - "Worth doing when support is ending, costs keep rising, or only one person knows how the system works."
+  - "Only what earns the change is changed. What works stays as it is."
+  - "Every step is checked and has a way back."
 type: guide
 status: adopted
-updated: 2026-12-22
+updated: 2026-12-28
 created: 2025-09-10
-edition: "1.2"
+edition: "1.3"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 audience: "Businesses and organizations running systems that are aging, fragile, costly, or hard to change"
