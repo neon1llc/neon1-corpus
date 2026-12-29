@@ -2,7 +2,7 @@
 
 neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, and a correction or clarification is a patch (see the [versioning standard](corpus/standards/versioning.md)). Releases up to v0.23.1 are listed with their bundles on GitHub's releases page. From v0.24.1, the release workflow tags each version in this file once it's on main and publishes its bundles.
 
-## Unreleased
+## v0.59.0 - 2026-12-29
 
 ### Added
 
@@ -12,7 +12,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 - How neon1 uses AI (2.13), Working with neon1 (1.45), About neon1 (2.20), and Neo (3.23): AI has a hand in every piece of neon1's work, and a person directs it.
 - A security baseline for a small office (1.3): a section on which door each step shuts, in four kinds of attack.
-- Privacy Policy (7.37) and Privacy in 1NEON (1.7): downloading your own data, asking for deletion from your profile, and the locked audit copy. Release them with the 1NEON version that adds these.
+- Privacy Policy (7.37) and Privacy in 1NEON (1.7): downloading your own data, asking for deletion from your profile, and the locked audit copy.
 - 1NEON help (2.67) and the portal's guides: idle sign-out, the files a client account takes, your own data, and security keys needing a PIN.
 - Privacy Policy (7.36) and Privacy in 1NEON (1.6): how long an address neon1 blocks from sign-up, or lets in after a review, is kept.
 - 1NEON guide: projects (2.38): approved changes and purchases and accepted steps can't be deleted, and a credit waits for a bank payment on its way.
@@ -21,7 +21,8 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 - Visit monitoring with a choice (1.1): says monitoring starts on, except where the law calls for asking first.
 - Privacy Policy (7.35) and Privacy in 1NEON (1.5): how long deleted files' names, AI credit records, and neon1's admin log are kept.
 - Privacy Policy (7.34): the contact form saves a message until it is emailed, so a mail outage delays it instead of losing it.
-- Privacy in bright (1.4), bright (1.14), and bright help (1.1): the notebook, projects, boards, and portfolio. Release these with the bright version that adds them.
+- Privacy in bright (1.4), bright (1.14), and bright help (1.1): the notebook, projects, boards, and portfolio.
+
 ## v0.58.1 - 2026-12-29
 
 ### Changed
