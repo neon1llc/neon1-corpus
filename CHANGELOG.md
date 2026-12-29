@@ -20,6 +20,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- 1NEON page help (1.22), 1NEON help (2.65), and How neon1 uses AI (2.12): text codes and Neo's Project tab are described as on only where they're turned on.
 - How neon1 is built (1.22): bright, visit monitoring, backups, and the shared sign-in join the page. The sign-in, sign-up, corpus, dev, and release diagrams match how they work today.
 - How neon1.tech works (1.32): adds bright, and drops text-message codes, which aren't on.
 - How 1NEON accounts work (1.23) and the 1NEON FAQ (2.64): Neo's Project tab is described as there where it's turned on.

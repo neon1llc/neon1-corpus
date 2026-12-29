@@ -8,9 +8,9 @@ short:
   - "[AI credit](#ai-credit) costs what the use costs neon1, with no markup."
 type: policy
 status: adopted
-updated: 2026-12-28
+updated: 2026-12-29
 created: 2026-11-09
-edition: "2.11"
+edition: "2.12"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/knowledge/policies/ai-use/"
@@ -37,7 +37,7 @@ Neo, the chat on neon1.tech (and the first tab of the round button in 1NEON), is
 
 ### Neo inside 1NEON
 
-Neo's Project tab inside 1NEON is an automated assistant too.
+Where it's turned on, Neo's Project tab inside 1NEON is an automated assistant too.
 
 - **What it does:** it answers questions about your organization's own projects, items, and pages, and how to use 1NEON from its guide and FAQ, with a link to where it found each answer.
 - **What it doesn't:** it suggests, can't change anything, and keeps neither your questions nor its answers.

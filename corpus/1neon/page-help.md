@@ -6,7 +6,7 @@ type: guide
 status: adopted
 updated: 2026-12-29
 created: 2026-11-10
-edition: "1.21"
+edition: "1.22"
 consumers: [portal]
 audience: "People signed in to 1NEON"
 pdf: false
@@ -280,13 +280,13 @@ Your details, preferences, notifications, security, and sign out.
 - Most changes save by themselves. Phone and text settings have their own Save.
 - **AI credit** shows what's left and your history, and takes more by bank or card.
 - Choose what reaches you by email or text under Notifications.
-- Add a passkey, authenticator app, or text codes under Two-step verification. Admin actions need one.
+- Add a passkey or authenticator app under Two-step verification, or text codes where they're on. Admin actions need one.
 - Under Help, replay the tour or bring back Get to know 1NEON. Sign out is below.
 - Report a bug and Feedback, here, in Settings, and in the menu, open their forms in a new tab.
 
 ### Tour
 
-- **Two-step verification** `passkey`: Add a passkey, authenticator app, or text codes. Admins need one to manage people and settings.
+- **Two-step verification** `passkey`: Add a passkey or authenticator app, or text codes where they're on. Admins need one to manage people and settings.
 
 ## Contact
 

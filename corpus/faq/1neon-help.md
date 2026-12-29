@@ -10,7 +10,7 @@ type: faq
 status: adopted
 updated: 2026-12-29
 created: 2026-11-07
-edition: "2.64"
+edition: "2.65"
 consumers: [site, chat, knowledge, ai, portal]
 pdf: false
 published: "https://neon1.tech/1NEON/"
@@ -205,7 +205,7 @@ Once texts are on. Add your mobile number on your profile, agree to texts, save,
 - You won't be asked again for 12 hours in that sign-in. [Watch it](https://neon1.tech/1NEON/live?play=passkey).
 - Approvals, signatures, and payment changes need one from the last 10 minutes: your passkey, or an emailed code if you have none.
 - Lost it?
-- Use your authenticator app or a text code to remove it, or email [security@neon1.tech](mailto:security@neon1.tech).
+- Use your authenticator app to remove it, or a text code if you set one up. Or email [security@neon1.tech](mailto:security@neon1.tech).
 
 ### Can I use an authenticator app?
 Yes. On your profile, choose **Set up** next to Authenticator app, scan the code with Google Authenticator, Microsoft Authenticator, 1Password, Authy, or similar, and type the 6-digit code. [Watch it](https://neon1.tech/1NEON/live?play=authenticator).
