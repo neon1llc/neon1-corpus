@@ -39,7 +39,7 @@ A project in [how neon1 runs itself](neon1-runs-itself.md). neon1 is the client.
 
 neon1 built [sign-in on Amazon Cognito](../company/architecture.md#signing-in-to-1neon), behind its own API.
 
-- An emailed code gets anyone in.
+- Anyone with an account can sign in with a code sent to their email.
 - A passkey uses the device's face, fingerprint, or PIN instead, and works only on the real site.
 - An authenticator app can add a second step.
 - Under **Your devices**, a person signs out one device or all of them.
