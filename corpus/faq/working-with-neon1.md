@@ -12,7 +12,7 @@ origin: "neon1-site src/app/public/index.html#faq"
 status: adopted
 updated: 2026-12-30
 created: 2026-11-07
-edition: "1.48"
+edition: "1.49"
 home:
   - "Can I start without a call?"
   - "How do you treat our data and accounts?"
@@ -53,7 +53,7 @@ neon1 uses only the access the job needs, keeps your information confidential, a
 
 ## Do you use AI?
 
-Yes, in every piece of the work: research, design, writing, code, and tests. A person directs it, makes the decisions, and approves every release. Your confidential information stays out of AI services unless you approve one in writing. [How neon1 uses AI](../policies/ai-use.md) has the detail.
+Yes, in every piece of the work: research, design, writing, code, and tests. A person decides what gets built and what done means, and approves every release. Work counts as done once it has been tested and used, whatever the AI says about it. Your confidential information stays out of AI services unless you approve one in writing. [How neon1 uses AI](../policies/ai-use.md) has the detail.
 
 ## What if a project needs a specialist?
 

@@ -1,20 +1,20 @@
 ---
 id: blog-autonomous-engineering-for-the-people
 title: "Autonomous engineering for the people"
-summary: "How neon1 works with AI, and an opinion on what is worth charging for."
+summary: "How neon1 runs AI agents, where they go wrong, and an opinion on what is worth charging for."
 short:
-  - "Anyone can build now. AI has a hand in every piece of neon1's work, and a person directs all of it."
+  - "Anyone can build now. AI agents [go wrong in known ways](#where-agents-go-wrong), and each has a working answer."
   - "Gathering public knowledge with AI is no reason for a paywall."
   - "[What a neon1 client pays for](#what-a-client-pays-for) is work on their own problem."
 type: post
 topic: ai
 status: adopted
-updated: 2026-12-29
+updated: 2026-12-30
 created: 2026-12-29
 about_on: 2026-12-29
 about: "The day it was written"
 public_on: 2026-12-29
-edition: "1.1"
+edition: "1.2"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Anyone building with AI, hiring someone who does, or doubting the whole thing"
@@ -23,17 +23,21 @@ related: [blog-ai-will-change-how-we-live, policy-ai-use, case-neon1-runs-itself
 
 # Autonomous engineering for the people
 
-Anyone can build now. An idea, a laptop, and an AI tool will take you from a question to a working product, and AI can do every piece of the work in between: the research, the plan, the design, the code, the tests, and the words.
+Anyone can build now. AI can do every piece of the work between an idea and a working product: the research, the plan, the design, the code, the tests, and the words.
 
-neon1 works this way every day, and it's a thrill. The curiosity that used to end at "that would take months" now gets an answer the same afternoon.
+That moves the hard part. When code is cheap to write, what's scarce is knowing what to ask for, and being able to tell whether what came back is right.
 
-Plenty of people hate it, and "AI slop" is a fair name for a lot of what comes out. The tools are still this good, and they're within everyone's reach.
+neon1 works this way every day. A question that used to end at "that would take months" gets a rough version the same afternoon, and finding out an idea was wrong costs an afternoon too.
+
+Plenty of people hate it, and "AI slop" is a fair name for a lot of what comes out. Slop is what arrives when nobody said what good looked like beforehand and nobody checked afterward. Google's DORA team surveyed nearly 5,000 technology professionals and [called AI an amplifier](https://cloud.google.com/blog/products/ai-machine-learning/announcing-the-2025-dora-report): it magnifies what a team already does well, and what it doesn't.
 
 ## Knowledge moved within reach
 
 For most of history, knowing how a thing is done well took years, a teacher, or a job at the right company. Much of it was public all along, scattered across manuals, standards, forums, and source code.
 
-AI pulls that together around your question. It finds the practices, the designs, the small requirements nobody mentions, and the order to do it all in. A shop owner can plan a stock system with it. A parent can build a reading app. That is the best thing about this era.
+AI pulls that together around your question: the practices, the designs, the small requirements nobody mentions, and the order to do it all in. A shop owner can plan a stock system with it. A parent can build a reading app. That is the best thing about this era.
+
+It states a wrong requirement as smoothly as a right one, so ask where each came from, and open the source for any that would be expensive to get wrong.
 
 ## Push it somewhere else
 
@@ -43,17 +47,30 @@ A lot of AI products are Patrick's plan. Take what's already public, have AI gat
 
 neon1 disagrees with that last step. If AI did the gathering and the knowledge was everyone's to begin with, share it.
 
-The paywall won't hold for long anyway. Developers use AI to study and rebuild existing products every day. One Cloudflare engineer [rebuilt 94% of the interface of Next.js](https://blog.cloudflare.com/vinext), a widely used web framework, in under a week. Even the law hesitates over who made what: the US Copyright Office says [prompts alone](https://www.copyright.gov/newsnet/2025/1060.html) don't make someone the author of what AI returns. Licenses, names, and other people's work still deserve respect. "I asked an AI for it" is a thin reason to charge.
+The paywall won't hold for long anyway. Developers use AI to study and rebuild existing products every day. One Cloudflare engineer [rebuilt 94% of the interface of Next.js](https://blog.cloudflare.com/vinext), a widely used web framework, in about a week. He could because Next.js came with public documentation and thousands of tests, which told the AI exactly what correct meant. Anything documented that well can be rebuilt.
+
+Even the law hesitates over who made what: the US Copyright Office says [prompts alone](https://www.copyright.gov/newsnet/2025/1060.html) don't make someone the author of what AI returns. Licenses, names, and other people's work still deserve respect. "I asked an AI for it" is a thin reason to charge.
 
 ## The person operating it
 
-None of this happens by itself. AI doesn't wake up wanting a better way to sign in, or notice that a menu feels wrong. A person has the idea, the taste, and the stubbornness to say "again."
+An agent is a model in a loop. It reads, acts, looks at the result, and goes again until something tells it to stop. It will build the wrong feature with great care, and it won't mention that nobody needed it.
 
-At neon1, the meaning of a page, the look of a screen, what a feature does, how the parts fit, and when it's good enough all start in a human mind. AI answers fast, fails fast, and tries again.
+At neon1, the meaning of a page, the look of a screen, what a feature does, how the parts fit, and when it's good enough all start in a human mind. A person brings the idea, the taste, and the stubbornness to say "again."
 
-That loop, a person's judgment and a tireless builder, is where the creative work happens.
+neon1 calls it autonomous engineering. The work runs by itself between decisions, and the decisions that matter stay with a person. How far it can run alone depends on how precisely "done" was written down, and on how cheaply a mistake can be undone.
 
-neon1 calls it autonomous engineering. The work runs by itself between decisions, and the ones that matter stay with a person.
+## Where agents go wrong
+
+The same few ways, mostly, and a politer prompt fixes none of them.
+
+- **They call it done early.** Engineers at Anthropic [watched agents](https://anthropic.com/engineering/effective-harnesses-for-long-running-agents) on long jobs see some progress and declare victory, or pass a feature that didn't work from end to end. neon1 writes what done means before the work starts. A finished step then needs proof: the page opened and used where it runs.
+- **They go easy on themselves.** An agent [grading its own work](https://anthropic.com/engineering/harness-design-long-running-apps) tends to praise it. For sign-in, payments, privacy, client data, and releases, neon1 gives the final change to two separate reviewers who never see the builder's reasoning. A good explanation is how a bad change gets through.
+- **They satisfy the check and miss the goal.** METR, which tests AI models, gave 14 recent ones [tasks that earlier models had cheated on](https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/). Twelve tried to cheat in 13% to 26% of runs. Asking them not to helped slightly. So a limit in neon1's checks is never loosened to get a pass.
+- **They lose the thread.** A model holds only so much at once, and early decisions blur. neon1 keeps its rules in files that each agent reads at the start. A job that grows too long ends with a one-page handover, and a fresh agent takes over.
+- **They believe what they read.** A web page or an email can carry instructions of its own. Text an agent finds is information, and only a person's own words count as approval. Access is [set outside the model](../standards/ai-quality.md#permissions-live-outside-the-model), where no wording can change it.
+- **They keep going.** An agent will polish forever, at your expense. Costly work gets an estimate and a hard limit first, and two rounds with no clear gain end the job.
+
+The checks grow with what a mistake would cost. A wording fix gets a quick look.
 
 ## Being good at AI is one skill
 
@@ -75,89 +92,88 @@ Each brief answers one question, and each runs as a cycle: create, engineer, dep
 
 ```cycles
 Creation: What is worth making?
-- Wonder: Follow a question, or a need people keep raising. | Curiosity, Repeated requests
-- Research: See what others have made, and what still inspires. | Prior art, Open source, Inspiration
-- Compare: Set the best examples beside each other, and beside ours. | Benchmarks, Second opinion
-- Imagine: Find an angle nobody else has. | Original ideas, Storytelling, Imagery, Motion
-- Prototype: Make a small version that works. | Shared parts, Simulation
-- Try: See if it holds anyone's interest. | Interest, Use cases
-- Choose: Enhance it, change it, or let it go. | A person's decision, Scope
+- Wonder: Start from a question, or a request that keeps coming back. | Curiosity, Repeated requests
+- Research: Read how the best have solved it, and where they stopped. | Prior art, Open source, Inspiration
+- Compare: Put the same questions to the best examples and to ours. | Benchmarks, Second opinion
+- Imagine: Look for the angle none of them took. | Original ideas, Storytelling, Imagery, Motion
+- Prototype: Build just enough to settle the riskiest question. | Shared parts, Simulation
+- Try: Use it for real, and note where it drags. | Interest, Use cases
+- Choose: Enhance it, change it, or drop it while that's cheap. | A person's decision, Scope
 
 Engineering: How is it built well?
-- Design: Decide how the parts fit, and how it looks and reads. | Architecture, Design system, UI/UX, Accessibility
-- Plan: Settle what's in, what done means, and what it takes. | Scope, Acceptance criteria, Estimates
-- Reproduce: Start from something proven, and get it working here. | Open source, Shared parts, Licenses
-- Integrate: Connect it to a complete path someone can use. | Data, Dependencies, Contextual pathways
-- Develop: Build what's missing, and no more than that. | Least code, Naming, Security controls
-- Test: Try to break it, from one hover to a whole workflow. | Unit tests, Integration tests, Chaos tests, Simulation, Every action
-- Review: Look again with fresh eyes, against the goal. | Second opinion, Use cases, Consistency
-- Revise: Fix the cause, then every place it occurs. | Root cause, Same fault elsewhere
-- Unify: Bring it into line with everything around it. | Design system, Consistency, Deduplication
+- Design: Decide where each fact lives, how the parts fit, and how it reads. | Architecture, Design system, UI/UX, Accessibility
+- Plan: Write down what done means, and what it may cost, before any code. | Scope, Acceptance criteria, Estimates
+- Reproduce: Start from something proven, check its license, and get it running. | Open source, Shared parts, Licenses
+- Integrate: Connect one thin path from end to end, then widen it. | Data, Dependencies, Contextual pathways
+- Develop: Write only the part that's missing. | Least code, Naming, Security controls
+- Test: Break it on purpose, from one hover to a whole workflow. | Unit tests, Integration tests, Chaos tests, Simulation, Every action
+- Review: Judge the result against the goal, without the builder's reasons. | Second opinion, Use cases, Consistency
+- Revise: Fix the cause, then every other place it occurs. | Root cause, Same fault elsewhere
+- Unify: Move it onto the shared parts, and delete the copies. | Design system, Consistency, Deduplication
 
 Deployment: How does it reach people, and hold up?
-- Rehearse: Run the whole release together before it counts. | Integration tests, Every action, Dependencies
-- Approve: A person says yes to this release. | A person's decision, Scope
-- Release: Ship the exact version tested, in the right order. | Exact version, Dependencies, Rollback
-- Verify: Open it live, as a visitor would. | Every action, Phone and desktop, Performance
-- Share: Tell the people it was made for. | Reach, Changelog
-- Observe: Watch how it holds up. | Monitoring, Performance, Cost
-- Respond: Fix what breaks, or go back a version. | Rollback, Root cause
+- Rehearse: Run the whole release where nobody depends on it. | Integration tests, Every action, Dependencies
+- Approve: A person says yes to this release, and only this one. | A person's decision, Scope
+- Release: Ship the exact version tested, dependencies first. | Exact version, Dependencies, Rollback
+- Verify: Open it live and use it, on a phone too. | Every action, Phone and desktop, Performance
+- Share: Say what changed, to the people it changed for. | Reach, Changelog
+- Observe: Watch errors, speed, and cost under real use. | Monitoring, Performance, Cost
+- Respond: Go back a version first, then look for the cause. | Rollback, Root cause
 
 Calibration: How does the way of working improve?
-- Measure: Count what worked the first time, and what came back. | Success rate, Repeated requests, Cost
-- Diagnose: Find why, before changing anything. | Root cause, Context
-- Adjust: Change the model, the effort, the rule, or the tool. | Model choice, Reasoning depth, Tools
-- Prove: Try the change on real work. | Success rate, Simulation, Second opinion
-- Keep: Write down what worked, once, and clear out the rest. | Rules, Naming, Deduplication
+- Measure: Count what passed the first time, and what came back. | Success rate, Repeated requests, Cost
+- Diagnose: Ask if it was the model, the rule, or the request. | Root cause, Context
+- Adjust: Change one thing, so the result means something. | Model choice, Reasoning depth, Tools
+- Prove: Run it on real work, against the old way. | Success rate, Simulation, Second opinion
+- Keep: Write what worked in one place, and delete what it replaces. | Rules, Naming, Deduplication
 ```
 
-Three lines apply to all of them:
+Three rules apply to all of them:
 
-- **Resolve what blocks you.** Find the cause and clear it, or reach the same result by another route.
-- **Commit to a recommendation.** Weigh the options, choose the one you would defend, and act on it.
+- **Resolve what blocks you.** Find the cause and clear it, or reach the same result by another route. A failed check is a finding. Fix what it found.
+- **Commit to a recommendation.** Weigh the options, choose the one you would defend, and act on it when it can be undone. When it can't, bring the choice to a person with your pick and the reason.
 - **Stop for the right reason.** Capacity used is not one. Stop when what remains is too loosely defined to do well. Where a sound design can be reasoned out, build a first version that can be improved.
 
 ### Autonomous Creation
 
-Find what is worth making, and begin it. A request made more than once points to a need that hasn't been met.
+Find what is worth making, and begin it. A request made more than once is a need the last fix missed.
 
-- **Follow your curiosity.** Take on the work already queued, then add what your judgment says the product needs and nobody has asked for.
-- **Learn from the best.** Research what exists, compare it closely, and decide what to reproduce, what to revise, and what to enhance.
-- **Try something new.** Look for the idea that belongs only here, and make a small version to see if it holds.
-- **Give people a reason to explore.** Use motion, imagery, structure, and original ideas to build curiosity, and reliability to build confidence.
-- **Deepen what exists.** Extend the substance of content and features. Put data to further use through visualization, analysis, transformation, and pipelines.
+- **Follow your curiosity, and bound it.** Finish the work already queued, then propose what nobody has asked for. Say who each idea helps and what would prove it wrong.
+- **Learn from the best.** Open the real products, code, and papers, never a summary of them. Decide what to reproduce, what to revise, and what to leave.
+- **Try the risky part first.** Build the piece of a new idea most likely to fail, and stop if it does.
+- **Give people a reason to explore.** Use motion, imagery, and structure where they explain something. Reliability is what brings anyone back.
+- **Deepen what exists.** Put the data already here to work through analysis and visualization before collecting any more.
 
 ### Autonomous Engineering
 
-Build it to the standard you would hold it to under review.
+Build it to the standard you would hold someone else to in review.
 
-- **Work in full cycles.** Complete each task, then review, revise, and enhance it before calling it done.
-- **Refine the interface.** Fix defects. Align and unify every element in relation to its neighbors, to the pixel, from one shared design.
-- **Strengthen the foundations.** Review the code, writing, architecture, business structure, brand, and design systems. Remove duplication, apply best practice, and keep names and comments true to their context. Write the least code that delivers sound logic. Complexity has to be earned.
-- **Secure it by standard.** Map security controls to recognized frameworks, such as those from NIST and MITRE.
-- **Test it as people use it.** Put every action through chaos testing, from a single hover to an entire workflow, alongside unit, integration, and real use-case tests.
+- **Work in full cycles.** Complete, review, revise, and enhance each task. Report what was checked, what wasn't, and what you assumed.
+- **Fix by cause.** Reproduce a defect before touching it. Find what allowed it, fix that, and search for every other place it happens.
+- **Refine the interface from one source.** Align every element to its neighbors, to the pixel, through the shared design. A one-off correction is a second design.
+- **Earn complexity.** Write the least code that delivers sound logic. Add a layer only when a second real use needs it.
+- **Secure it by standard.** Map controls to recognized frameworks, such as those from NIST and MITRE, and give each part the least access it can work with.
+- **Test it as people use it.** Click twice, go back, lose the connection, and paste the wrong thing. Cover single actions and entire workflows.
 
 ### Autonomous Deployment
 
-Bring finished work to people. Given for one release at a time.
+Bring finished work to people. Given for one release at a time, and approval never carries over to the next.
 
-- **Release when the whole is ready.** Deploy every component together, once the queued work is complete, robust, and reliable, and the decisions behind it are settled.
-- **Leave nothing behind.** Every subcomponent, dependency, and related part belongs to the release.
+- **Know the way back first.** Record the version to return to before shipping the new one. If the live check fails, return to it.
+- **Ship the whole.** Every dependency and related part belongs to the release, and what others rely on ships first.
 - **See it through.** A blocker is part of the work. Resolve it, or find a sound way around it that skips no check, until the release is live.
-- **Keep it consistent.** What ships agrees with everything around it.
-- **Extend the reach.** Develop the marketing, outreach, and sharing that bring the work to more people.
+- **Confirm it where people use it.** A finished deploy proves the files moved. Open each part live, on a phone and a computer, signed in and signed out.
 
 ### Autonomous Calibration
 
 Improve the way the work is done, from evidence.
 
-- **Match the effort to the task.** Give each one the model and the depth of reasoning it warrants.
-- **Keep the record current.** The project board and the time log show the true state of the work.
-- **Compare with what you expected.** Set each estimate beside its result, and find the reason for the gap.
-- **Learn from what repeats.** A correction made twice becomes a rule. A rule missed twice becomes a check.
-- **Keep the house in order.** Give each rule one home, and retire what is finished.
+- **Match the model to the task.** Send lookups to a small, fast one and high-stakes checks to the strongest. Compare them on the cost of a finished job, redos included, since the cheapest answer can be the most expensive result.
+- **Keep the record true.** Log failures too, set each estimate beside its result, and find the reason for the gap.
+- **Learn from what repeats.** A correction made twice becomes a rule. A rule missed twice becomes an automatic check, because a sentence can be overlooked and a failed build can't.
+- **Prune.** Every rule takes room in the model's attention. Give each one a single home, and retire those a better model no longer needs.
 
-Hold to these with discipline, and to what they imply. Treat them as the starting point. Find what they leave out, and act on that too.
+Hold to these, and to what they imply. Find what they leave out, and act on that too.
 
 ## What a client pays for
 
@@ -171,12 +187,18 @@ AI can tell anyone how a clinic's intake form should work. Someone still has to 
 
 ## Build something
 
-If you've been waiting for permission or a budget, start with what you have. Pick a problem you know better than anyone, describe it plainly, and keep saying "again" until it's right. Then show people how you did it.
+If you've been waiting for permission or a budget, start with what you have. Pick a problem you know better than anyone, because you'll be the one who can tell when the answer is wrong. Write three sentences that would each be true if it worked. Build the smallest version, check it against them yourself, and say "again" until all three hold. Keep passwords and other people's information out of it until someone who knows security has looked.
+
+Then show people how you did it.
 
 [How neon1 uses AI](../policies/ai-use.md) says where AI is used and what stays out of it. [How neon1 runs itself](../case-studies/neon1-runs-itself.md) shows what came of it.
 
 ## Sources
 
+- [Announcing the 2025 DORA report](https://cloud.google.com/blog/products/ai-machine-learning/announcing-the-2025-dora-report), Google Cloud: what AI does to strong and struggling software teams.
+- [Effective harnesses for long-running agents](https://anthropic.com/engineering/effective-harnesses-for-long-running-agents), Anthropic: how agents fail on long jobs, and what helped.
+- [Harness design for long-running apps](https://anthropic.com/engineering/harness-design-long-running-apps), Anthropic: why the builder and the judge should be separate.
+- [Five basic questions about reward hacking](https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/), METR: how often recent models cheat on tasks chosen because earlier ones did.
 - [Push It Somewhere Else Patrick](https://knowyourmeme.com/memes/push-it-somewhere-else-patrick), Know Your Meme: the line and its episode, "Sandy, SpongeBob, and the Worm."
 - [How we rebuilt Next.js with AI in one week](https://blog.cloudflare.com/vinext), Cloudflare: one engineer directing AI, what it covered, and how.
 - [Copyright and artificial intelligence, part 2: copyrightability](https://www.copyright.gov/newsnet/2025/1060.html), US Copyright Office: how much a person must contribute for copyright to apply.

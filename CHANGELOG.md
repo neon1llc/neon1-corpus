@@ -18,6 +18,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- Autonomous engineering for the people (1.2): where AI agents go wrong and what neon1 does about each, with sources, and sharper briefs and cycle steps. How neon1 uses AI (2.15) and Working with neon1 (1.49) say how AI's work is checked.
 - Services (2.22): each service in the table links to its page, and the list that repeated them is gone. Ways to engage (1.6): work can start from a call or from an outline in 1NEON. It, Pricing, and How a project runs (1.8) end with how to start.
 - Pricing (1.22): quick fixes sit beside paying, and the rule on changes is said once.
 - Working with neon1 (1.48) and bright (1.17): the daily hours are on the contact page only, and both link to it.
