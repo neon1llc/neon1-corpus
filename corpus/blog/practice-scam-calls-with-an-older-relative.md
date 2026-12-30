@@ -7,7 +7,7 @@ short:
   - "Agree on a family code word and one sentence for hanging up."
   - "[Run the four rehearsals](#four-rehearsals) together, and again in a few months."
 type: post
-topic: whats-and-whys
+topic: community
 status: adopted
 updated: 2026-12-29
 created: 2026-12-29

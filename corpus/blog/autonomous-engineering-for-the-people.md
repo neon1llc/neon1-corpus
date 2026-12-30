@@ -7,7 +7,7 @@ short:
   - "Gathering public knowledge with AI is no reason for a paywall."
   - "[What a neon1 client pays for](#what-a-client-pays-for) is work on their own problem."
 type: post
-topic: whats-and-whys
+topic: ai
 status: adopted
 updated: 2026-12-29
 created: 2026-12-29

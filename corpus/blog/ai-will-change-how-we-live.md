@@ -7,7 +7,7 @@ short:
   - "Left alone, the gains will go mostly to people who already have the most. The rest of us can ask for something else."
   - "[What you can do this week](#what-you-can-do-this-week) starts with a step that takes a minute."
 type: post
-topic: whats-and-whys
+topic: ai
 status: adopted
 updated: 2026-12-29
 created: 2026-12-29

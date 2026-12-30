@@ -7,7 +7,7 @@ short:
   - "From July 19, 2027, you have 15 days to answer a patient's request for records. Check how fast your vendors must respond."
   - "[Six questions to ask](#what-to-ask-before-they-log-in) before anyone gets access."
 type: post
-topic: questions
+topic: office
 status: adopted
 updated: 2026-12-29
 created: 2026-11-12

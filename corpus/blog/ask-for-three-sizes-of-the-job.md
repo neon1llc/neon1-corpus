@@ -7,7 +7,7 @@ short:
   - "Ask what each size includes, what it leaves out, and what it won't fix."
   - "[Copy the request](#what-to-send) for your next vendor."
 type: post
-topic: whats-and-whys
+topic: hiring
 status: adopted
 updated: 2026-12-29
 created: 2026-11-12

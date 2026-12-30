@@ -7,7 +7,7 @@ short:
   - "Upload each release to its own folder, then change one value to make it live."
   - "[The same value](#going-back) takes you back when a release is wrong."
 type: post
-topic: lessons
+topic: websites
 status: adopted
 updated: 2026-12-29
 created: 2026-11-12

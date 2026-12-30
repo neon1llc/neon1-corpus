@@ -182,11 +182,13 @@
     },
     "topic": {
       "enum": [
-        "questions",
-        "whats-and-whys",
-        "lessons"
+        "office",
+        "hiring",
+        "ai",
+        "community",
+        "websites"
       ],
-      "description": "Post: which of the blog's three kinds it is. questions answers a real question from local clients, whats-and-whys explains a neon1 choice, and lessons shares what building neon1's public repositories taught."
+      "description": "Post: what a reader comes for. office is running a small office, hiring is getting technical help, ai is AI and automation, community is family and neighbors, and websites is building a website."
     },
     "role": {
       "type": "string",

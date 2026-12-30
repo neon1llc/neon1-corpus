@@ -7,7 +7,7 @@ short:
   - "If knowing how you do something would let a stranger in, fix the lock."
   - "[Sort your own list](#sort-your-own-list) in ten minutes."
 type: post
-topic: whats-and-whys
+topic: office
 status: adopted
 updated: 2026-12-29
 created: 2026-11-12

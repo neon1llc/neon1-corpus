@@ -7,7 +7,7 @@ short:
   - "You can find most of it yourself by following one order, one patient, or one file from start to finish."
   - "You can write down what you need in a free 1NEON account, whenever you have the time. [Start one](#when-you-want-help)."
 type: post
-topic: whats-and-whys
+topic: hiring
 status: adopted
 updated: 2026-12-29
 created: 2026-11-12
