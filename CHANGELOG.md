@@ -30,6 +30,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 - The free read of an outline from a 1NEON account is called a first read everywhere, so it no longer shares a name with the paid assessment: the 1NEON guides and help, Ways to engage, Working with neon1, Why neon1 exists, Neo, the Cookie Notice, and Privacy in 1NEON. The words change, not what is kept.
 - Working with neon1 (1.47): what happens to a project if neon1 becomes unavailable partway through.
 - How 1NEON accounts work (1.25): a free account sends up to 10 invitations a day and 30 a month. 1NEON help (2.70): "This wasn't me" also removes a phone number for texts added in the last 7 days.
+- 1NEON help (2.71): who can reopen a closed project, and how long a proposal's price holds.
 - 1NEON's projects guide (2.42): anyone who can edit can add a sensitive-data flag, and only an admin or neon1 can clear it. From 2.41: neon1 reopens a client's closed project, and a free account reopens its own. Prices hold until the day neon1 sets, up to a year, 30 days unless it picks another.
 - The blank services agreement (2.3): its words had said neon1 instead of "I" since December 29 under edition 2.2. It has its own edition and date now, and the document check fails when its words change without a new one.
 - The proposal template (2.5) and its two examples (2.4 and 4.4) say who is working: "Say when neon1 is working and what it will do".
