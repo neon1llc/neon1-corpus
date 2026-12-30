@@ -2,6 +2,16 @@
 
 Every substantive change to the legal pages, newest first, so a lawyer can review it. The terms of use and privacy policy mirror `apps/web/src/legal/` in the 1NEON repo, and the service agreement mirrors `packages/domain/src/agreement.ts`, so a change here is made there too.
 
+## Drafts for approval as one set, December 30, 2026: wording brought in line with what the systems do
+
+Not released. Each line below replaces a sentence that said more, or less, than the code does. The 1NEON copies (`apps/web/src/legal/` and `packages/domain/src/agreement.ts`) follow once the set is approved.
+
+- **policies/cookies.md 4.24.** Adds `n1.edge-pan`. The first read request and the chat draft are kept per organization, not per person, and a chat draft is also cleared at sign-out. With sessions off, a new check cookie lasts 10 minutes, and bright's sign-in and the connected-browser cookies don't follow the switch.
+- **policies/terms.md 1.20.** An emailed code confirms an approval only on an account with no passkey. Download everything works while the organization is open and leaves out other people's private messages and unshared drafts. A paused project, a care plan, or an invoice still owing holds the 60-day count. The age of 18 is for 1NEON, since bright takes teens.
+- **engagement/service-agreement.md 2.8, blank agreement 2.4.** An invoice is due on the day it names, 15 days after issue unless agreed otherwise. neon1 sends data on request when a portal organization is suspended or closed. A deletion leaves a record that it was made, and backup copies are gone within 35 days.
+- **policies/privacy.md 7.40.** The copy on Microsoft Azure is of portal data and files, not of the AWS backups. Logs are decrypted on the temporary server while they are searched.
+- For a lawyer: the two agreement sentences on data when money is owed, and on deletion.
+
 ## Cookie notice 4.23, December 30, 2026: two items kept until the tab closes
 
 - **policies/cookies.md 4.23.** Lists `neon1.retried:`, which notes that a form or template page was already loaded again once, and bright's `bright.firstrun`, which keeps a new learner's place in the first questions on Home.

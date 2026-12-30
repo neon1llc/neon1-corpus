@@ -138,7 +138,7 @@ All in the United States, each only for the purpose listed. Nothing is sold, use
 | Provider | Does | Receives |
 |---|---|---|
 | Amazon Web Services | Hosting, storage, upload scans, sign-in, email and texts, Neo's models (Bedrock) | Everything in the portal, website requests, contact, bug, and feedback messages, Neo questions |
-| Microsoft (Azure) | An extra, encrypted copy of portal backups and server logs, US East | Portal data and files, and server logs with email and IP addresses removed, all stored encrypted with a key Microsoft doesn't have. To search the logs, neon1 may briefly open them on a temporary Azure server it then deletes |
+| Microsoft (Azure) | An extra, encrypted copy of portal data and server logs, US East | Portal data and files, and server logs with email and IP addresses removed, stored encrypted with a key Microsoft doesn't have. To search the logs, neon1 may briefly decrypt them on a temporary Azure server it then deletes |
 | Pushover | Alerts to neon1's phone | Your name, organization, kind of request, project or decision title, and payment amount with invoice number, never your message |
 | Stripe | Online payments | Payment details (on its page), amount, invoice number, description, organization, email, and the name of the admin who saves a payment method |
 | Google Workspace | Business email and calendar | Your emails, contact, bug, and feedback messages, bookings, and notices to neon1 from 1NEON, which can include chat messages, requests, and comments |
@@ -151,7 +151,7 @@ All in the United States, each only for the purpose listed. Nothing is sold, use
 - Portal data and files: AWS US East (N. Virginia), encrypted in transit and at rest.
 - Each organization is kept separate, and the server checks every request against your access. neon1 tests that one can't reach another.
 - neon1's admin access uses multi-factor sign-in; keys and passwords sit in a secure store, never in code.
-- Backups and an audit trail are kept. A second copy of portal backups is kept on Microsoft Azure (East US), encrypted before it leaves AWS, for 35 days. Copied server logs are kept there up to 90 days. Files that haven't passed the malware scan aren't copied.
+- Backups and an audit trail are kept. A second copy of portal data and files is kept on Microsoft Azure (East US), encrypted before it leaves AWS, for 35 days. Copied server logs are kept there up to 90 days. Files that haven't passed the malware scan aren't copied.
 
 neon1 takes reasonable measures, but no system can guarantee absolute security. If someone got to your information who shouldn't have, neon1 will tell you promptly what happened and what it is doing, and give any notice the law requires. See the [security disclosure policy](https://neon1.tech/knowledge/policies/security/).
 
@@ -184,7 +184,7 @@ An organization administrator can get everything from Settings with **Download e
 
 ### Changes, children, and cookies
 
-This edition reorganizes and shortens the policy and gives 1NEON and bright their own pages. It also replaces visit counting with monitoring of the public website (device, connection, approximate location, actions, and session recordings), with a way to turn it off, and security access logs. It also says that a contact form message is saved until it's emailed, and adds Microsoft as a provider, for a second copy of portal backups and server logs.
+This edition reorganizes and shortens the policy and gives 1NEON and bright their own pages. It also replaces visit counting with monitoring of the public website (device, connection, approximate location, actions, and session recordings), with a way to turn it off, and security access logs. It also says that a contact form message is saved until it's emailed, and adds Microsoft as a provider, for a second copy of portal data and server logs.
 
 When neon1 changes this policy, it updates the date and says what changed here. For a change that matters, such as a new use or provider, neon1 will email portal users before it takes effect.
 
