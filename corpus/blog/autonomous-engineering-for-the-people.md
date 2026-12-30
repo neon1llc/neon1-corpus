@@ -93,10 +93,10 @@ Each brief answers one question, and each runs as a cycle: create, engineer, dep
 ```cycles
 Creation: What is worth making?
 - Question: Start from curiosity, or a request that keeps coming back. | Curiosity, Repeated requests
-- Research: Read how the best have solved it, and where they stopped. | Prior art, Open source, Inspiration
+- Research: Read how the best have solved it, and where they stopped. | Prior art, Open source
 - Compare: Put the same questions to the best examples and to ours. | Benchmarks, Second opinion
-- Prototype: Build the piece most likely to fail. | Original ideas, Imagery, Motion, Simulation
-- Test: Use it for real, and note where it drags. | Interest, Use cases | Prototype
+- Prototype: Build the piece most likely to fail. | Original ideas, Imagery, Motion
+- Test: Use it for real, and note where it drags. | Use cases, Interest | Prototype
 - Decide (a person): Reproduce it, revise it, enhance it, or drop it. | Scope, Priorities
 
 Engineering: How is it built well?
@@ -107,23 +107,23 @@ Engineering: How is it built well?
 - Integrate: Connect one thin path from end to end, then widen it. | Data, Dependencies, Contextual pathways
 - Develop: Write only the part that's missing. | Least code, Naming, Security controls
 - Test: Break it on purpose, from one hover to a whole workflow. | Unit tests, Integration tests, Chaos tests, Every action | Develop
-- Review: Judge the result against the plan, without the builder's reasons. | Second opinion, Use cases, Consistency | Plan
+- Review: Judge the result against the plan, without the builder's reasons. | Second opinion, Use cases | Plan
 - Revise: Fix the cause, then every other place it occurs. | Root cause, Same fault elsewhere
 - Enhance: Improve what works, and move it onto the shared parts. | Unification, Deduplication, Consistency
 
 Deployment: How does it reach people?
-- Plan: Name what ships, in what order, and the way back. | Dependencies, Rollback, Changelog
-- Test: Run the whole release where nobody depends on it. | Integration tests, Every action, Performance | Engineering
+- Plan: Name what ships, in what order, and the way back. | Dependencies, Rollback
+- Test: Run the whole release where nobody depends on it. | Integration tests, Every action | Engineering
 - Approve (a person): Say yes to this release, and only this one. | Evidence, Scope
 - Deploy: Ship the exact version tested, dependencies first. | Exact version, Dependencies
 - Verify: Open it live and use it, on a phone too. | Every action, Phone and desktop | Deploy, with the last good version
 - Observe: Watch errors, speed, and cost under real use. | Monitoring, Performance, Cost
-- Revise: Fix what broke at its cause, and release again. | Root cause, Reported problems
+- Revise: Fix what broke at its cause, and release again. | Root cause, Changelog
 
 Calibration: How does the work improve?
-- Measure: Count what passed the first time, and what came back. | Time, Cost, Success rate, Repeated requests
+- Measure: Count what passed the first time, and what came back. | Success rate, Cost, Repeated requests
 - Review: Ask if it was the model, the rule, or the request. | Root cause, Context
-- Revise: Change one thing, so the result means something. | Model choice, Reasoning depth, Tools, Rules
+- Revise: Change one thing, so the result means something. | Model choice, Reasoning depth, Tools
 - Test: Run it on real work, against the old way. | Success rate, Simulation | Revise
 - Document: Write what worked in one place, and delete what it replaces. | Rules, Naming, Housekeeping
 ```
