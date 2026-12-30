@@ -46,7 +46,7 @@ Report crimes to the FBI at [ic3.gov](https://www.ic3.gov/). CISA also takes rep
 
 ## Try the first hour
 
-Four mornings, by the clock. At each moment, decide what you would do before you read on. On this clock, a move that isn't the guide's costs twenty minutes.
+Four mornings, by the clock. At each moment, decide what you would do before you read on. On this clock, each tempting move costs twenty minutes.
 
 ### Money sent to a scammer
 
@@ -70,10 +70,10 @@ Four mornings, by the clock. At each moment, decide what you would do before you
 
 | When | What you see | What to do first | Tempting instead |
 |---|---|---|---|
-| 6:40 PM | Someone on your staff calls from a train. Their work laptop is gone, and it was signed in to email and the shared drive. | Step 4: From another device, change their passwords and sign out every session. That cuts the laptop off even if someone opens it. | Wait until morning in case it turns up. It stays signed in all night. |
-| 6:45 PM | The sessions are closed. They can't say for sure which stop they last had it at. | Step 3: Write down when and where it was last seen, and what was on it. Whether this is a lost machine or lost client data depends on those answers. | Leave the details for tomorrow. The insurer and the police report both need them, and memory fades overnight. |
-| 6:55 PM | Nobody is sure the disk was encrypted. | Step 5: Call your IT help, then your insurer. IT can check the encryption and may be able to lock the laptop from afar. | Assume it was encrypted and close the matter. If it wasn't, the files on it may mean a notice is due. |
-| 7:10 PM | It held a spreadsheet of client names and account numbers. | Step 6: Speak to your lawyer before you tell those clients. Whether a notice is due, and what it says, depends on your state and on the encryption. | Email the clients tonight to be safe. A notice that proves wrong is harder to fix than a short wait. |
+| 7:40 AM | Someone on your staff calls from the morning train. Their work laptop is gone, and it was signed in to email and the shared drive. | Step 4: From another device, change their passwords and sign out every session. That cuts the laptop off even if someone opens it. | Wait until tonight in case it turns up. It stays signed in all day. |
+| 7:45 AM | The sessions are closed. They can't say for sure which stop they last had it at. | Step 3: Write down when and where it was last seen, and what was on it. Whether this is a lost machine or lost client data depends on those answers. | Leave the details for later. The insurer and the police report both need them, and memory fades by the hour. |
+| 7:55 AM | Nobody is sure the disk was encrypted. | Step 5: Call your IT help, then your insurer. IT can check the encryption and may be able to lock the laptop from afar. | Assume it was encrypted and close the matter. If it wasn't, the files on it may mean a notice is due. |
+| 8:10 AM | It held a spreadsheet of client names and account numbers. | Step 6: Speak to your lawyer before you tell those clients. Whether a notice is due, and what it says, depends on your state and on the encryption. | Email the clients this morning to be safe. A notice that proves wrong is harder to fix than a short wait. |
 
 ### Someone in a mailbox
 
