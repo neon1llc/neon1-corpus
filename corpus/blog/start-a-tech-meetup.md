@@ -9,11 +9,11 @@ short:
 type: post
 topic: community
 status: adopted
-updated: 2026-12-29
+updated: 2026-12-30
 created: 2026-12-08
 about_on: 2025-12-02
 about: "GivingTuesday"
-edition: "1.0"
+edition: "1.1"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "People who want to learn or talk about technology locally, in any line of work"
@@ -36,7 +36,7 @@ Go to somebody else's meetup before you plan your own, and notice what made it e
 |---|---|---|
 | [Queens Public Library](https://www.nyc.gov/employment/programs/qpl-technology-training) | Technology workshops and one-on-one help | Open to every skill level |
 | [Permacomputing NYC](https://nyc.permacomputing.net/) | Making computers last longer and use less energy | Second Tuesday of the month in Ridgewood, Queens, with no experience needed |
-| [NY Tech Alliance](https://www.nytech.org/events) | Runs the NY Tech Meetup, a night of demos | Check the page for dates |
+| [NY Tech Alliance](https://www.nytech.org/events) | Runs the NY Tech Meetup | Check the page for dates |
 | [Cornell Learning Machines Seminar](https://lmss.tech.cornell.edu/) | Research talks on machine learning at Cornell Tech | Reserve a seat ahead |
 
 Somewhere else? Start with your public library's calendar.

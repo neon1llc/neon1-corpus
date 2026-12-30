@@ -9,11 +9,11 @@ short:
 type: post
 topic: earth
 status: adopted
-updated: 2026-12-29
+updated: 2026-12-30
 created: 2026-12-29
 about_on: 2026-11-02
 about: "26 years of people living on the space station"
-edition: "1.0"
+edition: "1.1"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Anyone who looks up, and anyone who teaches someone who does"
@@ -42,7 +42,7 @@ On the outside of the station is an instrument called ECOSTRESS that measures th
 
 The same instrument sees heat in cities. Researchers in Los Angeles used it to check whether a gray coating on streets would cool the neighborhood around them. It did, by about two degrees Fahrenheit.
 
-Inside, the American section can recycle [up to 98 percent of its water](https://www.nasa.gov/missions/station/iss-research/25-year-of-scientific-discovery-aboard-international-space-station), including sweat and breath. Yesterday's coffee is tomorrow's coffee.
+Inside, the American section can recycle [up to 98 percent of its water](https://www.nasa.gov/missions/station/iss-research/25-year-of-scientific-discovery-aboard-international-space-station). Yesterday's coffee is tomorrow's coffee.
 
 ## What happens next
 

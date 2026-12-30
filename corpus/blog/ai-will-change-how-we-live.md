@@ -13,7 +13,7 @@ updated: 2026-12-30
 created: 2026-12-29
 about_on: 2026-12-18
 about: "The Federal Reserve updated its wealth figures"
-edition: "1.1"
+edition: "1.2"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Anyone who will live through the next ten years"
@@ -80,7 +80,7 @@ The change itself will stay. Railway investors overbuilt, and [the tracks were s
 
 Britain had been running factories full of children for decades when the law sent [its first inspectors](https://cdn.nationalarchives.gov.uk/documents/education/factory-actdoc.pdf) in 1833. There were four of them, for the whole country.
 
-As of December 2026, the United States has [no comprehensive federal law on AI](https://artificialintelligenceregulations.com/jurisdictions/united-states-federal.html). Europe wrote one, then [pushed its main rules for high-risk systems](https://www.consilium.europa.eu/en/press/press-releases/2026/06/29/artificial-intelligence-council-gives-final-green-light-to-simplify-and-streamline-rules/) from August 2026 to December 2027.
+As of December 2026, the United States has [no comprehensive federal law on AI](https://artificialintelligenceregulations.com/jurisdictions/united-states-federal.html). Europe wrote one, then [pushed its main rules for high-risk systems](https://www.consilium.europa.eu/en/press/press-releases/2026/06/29/artificial-intelligence-council-gives-final-green-light-to-simplify-and-streamline-rules/) from August 2026 to December 2027, and to August 2028 for systems built into other products.
 
 neon1's guess is that governments will act, hard and all at once, after something goes badly enough. Work, taxes, schools, and safety rules will all be rewritten in a hurry. The people who show up before then will have the most say in how.
 

@@ -8,11 +8,11 @@ short:
   - "New York LLC, formed in July 2025, working remotely across the US."
 type: page
 status: adopted
-updated: 2026-12-28
+updated: 2026-12-30
 created: 2025-08-05
 consumers: [chat, knowledge, ai]
 pdf: true
-edition: "3.7"
+edition: "3.8"
 audience: "Business buyers, partners, and procurement offices that ask for a capability statement before talking"
 related: [company-mission, company-registration, company-contact, services, company-charter]
 ---
@@ -58,7 +58,7 @@ neon1 is an independent engineering and technology consulting practice. Its [own
 | **New York DOS ID** | 7668765, active ([state registration](../company/registration.md)) |
 | **Business address** | 418 Broadway, Ste R, Albany, NY 12207 |
 | **Service area** | Remote across the US, or on site by arrangement. Outside the US, ask |
-| **Credentials** | AWS Certified Cloud Practitioner (renewed November 2025), and a postgraduate program in AI and machine learning, University of Texas at Austin (completed October 2026) |
+| **Credentials** | AWS Certified Cloud Practitioner (renewed November 2025), and a postgraduate program in AI and machine learning, University of Texas at Austin (completed 2026) |
 | **Email** | hello@neon1.tech |
 | **Phone** | [(424) 32-neon1](tel:+14243263661), that's (424) 326-3661 |
 | **Website** | [neon1.tech](https://neon1.tech) |

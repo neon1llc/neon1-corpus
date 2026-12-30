@@ -9,11 +9,11 @@ short:
 type: post
 topic: learning
 status: adopted
-updated: 2026-12-29
+updated: 2026-12-30
 created: 2026-12-29
 about_on: 2027-02-09
 about: "Safer Internet Day"
-edition: "1.0"
+edition: "1.1"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Parents and guardians of children in New York public schools"
@@ -39,7 +39,7 @@ New York's student privacy law, [Education Law section 2-d](https://www.nysenate
 
 A federal law adds [a right to see your child's records](https://www.law.cornell.edu/cfr/text/34/99.10), within 45 days of asking.
 
-New York City posts [its company list](https://www.schools.nyc.gov/about-us/policies/data-privacy-and-security-policies/supplemental-information-for-parents-about-doe-agreements-with-outside-entities/vendors-i-q) and says plainly that the list isn't complete. For what your own school uses, it tells you to ask the principal.
+New York City posts [its company list](https://www.schools.nyc.gov/about-us/policies/data-privacy-and-security-policies/supplemental-information-for-parents-about-doe-agreements-with-outside-entities/vendors-i-q) and says it isn't a full list of approved vendors. For what your own school uses, it tells you to ask the principal.
 
 ## Where the promise is thinner
 

@@ -9,12 +9,12 @@ short:
 type: post
 topic: office
 status: adopted
-updated: 2026-12-28
+updated: 2026-12-30
 created: 2026-11-12
 about_on: 2026-11-12
 about: "The blog opened"
 public_on: 2026-11-12
-edition: "1.14"
+edition: "1.15"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Owners of small tax, bookkeeping, and accounting offices"
@@ -33,7 +33,7 @@ The Federal Trade Commission [names tax preparation services](https://www.ecfr.g
 
 The Gramm-Leach-Bliley Act requires financial institutions to protect customers' personal information, and for most businesses outside banking the FTC enforces it through [16 CFR Part 314](https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-314).
 
-The FTC [rewrote the rule in 2021](https://www.federalregister.gov/documents/2021/12/09/2021-25736/standards-for-safeguarding-customer-information), mostly effective June 9, 2023, and a [later amendment](https://www.federalregister.gov/documents/2023/11/13/2023-24412/standards-for-safeguarding-customer-information) added a duty to report certain breaches, starting May 13, 2024.
+The FTC [rewrote the rule in 2021](https://www.federalregister.gov/documents/2021/12/09/2021-25736/standards-for-safeguarding-customer-information), mostly effective June 9, 2023 after [a six-month delay](https://www.federalregister.gov/documents/2022/11/23/2022-25201/standards-for-safeguarding-customer-information), and a [later amendment](https://www.federalregister.gov/documents/2023/11/13/2023-24412/standards-for-safeguarding-customer-information) added a duty to report certain breaches, starting May 13, 2024.
 
 ## What the rule asks for
 
@@ -52,7 +52,7 @@ If you keep information on [fewer than 5,000 consumers](https://www.ecfr.gov/cur
 
 ## The 30-day clock
 
-Since May 13, 2024, if unencrypted information on 500 or more people is taken, you must tell the FTC through its online form within 30 days of finding out. Encrypted data counts as unencrypted if the key was taken too, and the FTC can publish these reports. New York's [breach notification law](https://ag.ny.gov/resources/organizations/data-breach-reporting) applies on top, with notices to the people affected and to the state. A stolen laptop with an encrypted disk means a police report. Without encryption, it can mean a federal filing and letters to every client on it.
+Since May 13, 2024, if unencrypted information on 500 or more people is taken, you must tell the FTC through its online form within 30 days of finding out. Encrypted data counts as unencrypted if the key was taken too, and the FTC can publish these reports. New York's [breach notification law](https://www.nysenate.gov/legislation/laws/GBS/899-AA) applies on top, with notices to the people affected, within 30 days of finding the breach, and to the state. A stolen laptop with an encrypted disk means a police report. Without encryption, it can mean a federal filing and letters to every client on it.
 
 ## What the IRS asks
 
@@ -98,4 +98,6 @@ It takes a few evenings. A sensible order for your office:
 - [Publication 5708, Creating a Written Information Security Plan for your Tax and Accounting Practice](https://www.irs.gov/pub/irs-pdf/p5708.pdf), IRS and the Security Summit: the sample WISP for small practices.
 - [Publication 4557, Safeguarding Taxpayer Data](https://www.irs.gov/pub/irs-pdf/p4557.pdf), IRS: the security guide and checklists for tax professionals.
 - [Security Summit releases new data security plan to help tax professionals](https://www.irs.gov/newsroom/security-summit-releases-new-data-security-plan-to-help-tax-professionals-new-wisp-simplifies-complex-area), IRS: why the sample WISP was written for smaller practices.
-- [New York information security breach and notification law](https://ag.ny.gov/resources/organizations/data-breach-reporting), New York State Attorney General: the state's breach notice duties.
+- [General Business Law section 899-aa](https://www.nysenate.gov/legislation/laws/GBS/899-AA), New York State Senate: who must be told of a breach, and by when.
+- [Data breach reporting](https://ag.ny.gov/resources/organizations/data-breach-reporting), New York State Attorney General: where to file the state's notice.
+- [Standards for safeguarding customer information, delay of effective date](https://www.federalregister.gov/documents/2022/11/23/2022-25201/standards-for-safeguarding-customer-information), Federal Trade Commission, November 2022: the move from December 9, 2022 to June 9, 2023.
