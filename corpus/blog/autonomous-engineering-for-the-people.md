@@ -168,7 +168,7 @@ Exploration: What's worth trying next?
 + Chaos runs (practice): Double clicks, reused codes, and odd orders have to end where a careful visit does. | 1NEON, bright
 + axe (tool): Finds missing labels, weak contrast, and other things that shut people out. | Website, 1NEON, bright, Operations
 + Blind review (practice): For sensitive changes and releases, separate reviewers judge the work without the builder's reasons. | Everything
-+ OWASP ASVS (standard): The list of requirements a security review reads an application against. | Everything
++ OWASP ASVS (standard): The list of requirements a security review reads an application against. | Website, 1NEON, bright, Neo, Operations, Shared parts
 + MITRE ATT&CK (standard): A catalog of how real break-ins happen, for asking which could happen here. | Everything
 + Fix every case (practice): One fault starts a search for the same mistake in every other part. | Everything
 + Dependabot (tool): Proposes the update when a library has a newer or safer version. | Everything
@@ -190,7 +190,7 @@ Exploration: What's worth trying next?
 + Lighthouse (tool): Measures how quickly a page becomes usable. | Website, Knowledge Center
 + Timing log (practice): Each step records how long it took and whether it passed, failures included. | Agent rules
 + Request cards (practice): Each request gets a card, which closes when the result has been seen working. | Operations
-+ NIST AI RMF (standard): Asks who answers for an AI's mistakes, before anyone relies on it. | Neo, 1NEON, bright
++ NIST AI RMF (standard): Asks who answers for an AI's mistakes, before anyone relies on it. | 1NEON, Neo, Agent rules
 + Rule files (practice): Every agent reads the same written rules before it starts. | Agent rules
 + Model matching (practice): Each task goes to the model that fits it, and high-stakes checks go to the strongest. | Agent rules
 + Short handovers (practice): A job that grows long ends in one page, and a fresh agent starts from it. | Agent rules
