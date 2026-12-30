@@ -173,6 +173,8 @@ const files = docs.map((doc, order) => {
   writeFileSync(join(outDir, jsonFile), data)
   const { id, type, title } = doc.data
   const entry = { file, order, id, type, section: doc.section, title, source: `corpus/${doc.path}`, sha256: sha(text), chars: text.length, json: jsonFile, jsonSha256: sha(data) }
+  // Neo shows a post as a short card, so it needs the date without the text
+  if (type === "post") entry.created = doc.data.created
   return { entry, text, published: doc.data.published }
 })
 
