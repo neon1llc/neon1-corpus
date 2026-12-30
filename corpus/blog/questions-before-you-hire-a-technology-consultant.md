@@ -1,0 +1,90 @@
+---
+id: blog-questions-before-you-hire-a-technology-consultant
+title: "Seven questions to ask before you hire a technology consultant"
+summary: "What to get in writing before you sign, and what a good answer looks like, for a consultant of any size."
+short:
+  - "Meet the person who will do the work, and agree on what you'll be able to test at each stage."
+  - "Ask what else they considered, what it costs to run, and who owns the accounts, code, and data."
+  - "[Copy the seven questions](#copy-the-questions) into an email."
+type: post
+topic: questions
+status: adopted
+updated: 2026-12-29
+created: 2026-12-15
+edition: "1.0"
+consumers: [chat, blog, ai]
+pdf: false
+audience: "Business owners and managers choosing a consultant or consultancy"
+related: [templates-proposal, examples-proposal-options, guides-own-your-accounts, guides-changing-it-providers]
+---
+
+# Seven questions to ask before you hire a technology consultant
+
+The person who wins your trust in the sales meeting may not be the person who does the work. You find out in week three, when someone new asks you to explain the problem again.
+
+A good consultant can answer these seven questions in writing before you sign. You don't need a technical background to ask them, or to notice when an answer goes around the question.
+
+## About the work
+
+**1. Who will do it?** Ask for names, and talk with whoever will make the technical decisions. 18F, a former US government team that helped agencies hire software companies, [recommended the same](https://guides.18f.org/derisking-government-tech/buying-development-services/): have the lead people answer questions about their approach in a live conversation, without a presentation.
+
+*A good answer* names people and says what happens if one of them leaves.
+
+**2. What will work at the end of each stage, and how do I test it?** Judge progress by [seeing the thing work](https://guides.18f.org/derisking-government-tech/vendor-management/), rather than by reading reports about it. Status meetings can go well for months while nothing changes for the people who need the system.
+
+*A good answer* is something you can try yourself: "By the end of the month, a customer can book online and it appears on your calendar."
+
+**3. Where do the hours go?** Ask for the tasks and the hours for each. An hourly rate alone can't tell you whether a price is fair, because a cheaper hour may come with more hours.
+
+*A good answer* is a short list you could compare with someone else's.
+
+## About the choice
+
+**4. What else did you consider, including keeping what I have?** Sometimes the slow computers are a backup running at 8 a.m., and nobody needs a new server.
+
+*A good answer* gives you at least one smaller option and says what it won't fix.
+
+**5. What will this cost to run once you're gone?** Include subscriptions, cloud bills, and someone's time to look after it.
+
+*A good answer* is a yearly figure, with whatever could make it grow.
+
+## About afterward
+
+**6. What will I depend on?** Some dependence is worth having. The UK government tells its own departments that the advantages of being tied to a cloud provider [can often outweigh the disadvantages](https://www.gov.uk/guidance/managing-technical-lock-in-in-the-cloud), since there's less for them to run. The time to weigh that is before you commit.
+
+*A good answer* names the products you'd be tied to, and what leaving would take.
+
+**7. Who holds the accounts, the code, and the data, and how would someone else take over?** The accounts and the data should be yours from the first day, in your business's name. The same UK guidance tells departments to keep ownership of what's built for them, and of their data, wherever it's held.
+
+*A good answer* is "you do," along with written instructions another engineer could follow.
+
+## Large firm or small
+
+A large firm is the right choice when you need several specialties at once, cover around the clock, or contract terms only a large company can carry. That capacity costs money to keep ready, and it's a fair thing to pay for when you'll use it.
+
+A small firm or a single consultant suits a problem where you want to deal directly with the person solving it. Ask who covers when they're away.
+
+If nobody can explain the problem yet, buy a small piece of discovery first from either one. Ask for the findings in writing, clear enough that a different company could continue from them.
+
+## Copy the questions
+
+> [!example]
+> Before we sign, could you answer these in writing?
+>
+> 1. Who will do the work, and when can we talk with them?
+> 2. What will be working at the end of each stage, and how will we test it?
+> 3. What are the tasks, and how many hours is each?
+> 4. What else did you consider, including keeping what we have?
+> 5. What will it cost each year to run after you finish?
+> 6. What will we depend on, and what would it take to leave?
+> 7. Who holds the accounts, code, and data, and how would someone else take over?
+
+A vague answer isn't always a warning. Ask once more, plainly. How someone takes that second question tells you something about how they'll bring you bad news.
+
+neon1's [proposal template](../templates/proposal.md) has a place for each of these answers, and you can hand it to anyone you're considering. The [filled-in example](../examples/proposal-options.md) shows what complete answers look like. neon1 should be asked all seven, too.
+
+## Sources
+
+- [De-risking guide: buying custom software](https://guides.18f.org/derisking-government-tech/buying-development-services/), 18F: naming key people and interviewing them about their approach. Its authors were federal employees until 2025 and now publish it independently.
+- [De-risking guide: vendor management](https://guides.18f.org/derisking-government-tech/vendor-management/), 18F: measuring progress by regular demonstrations of working software.
+- [Managing technical lock-in in the cloud](https://www.gov.uk/guidance/managing-technical-lock-in-in-the-cloud), UK government: when depending on a provider is worth it, and keeping ownership of what's built and of your data.

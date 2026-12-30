@@ -1,0 +1,78 @@
+---
+id: blog-before-you-automate-a-task
+title: "Four checks before you automate a task"
+summary: "What to settle before software or AI takes over a job someone does by hand today."
+short:
+  - "Decide where the odd cases go, what the automation may touch, how you'll check its answers, and which decisions stay with a person."
+  - "Use ordinary software where the rules are clear, and AI where the input is messy language or images."
+  - "[Start with one task](#start-with-one-task) this week."
+type: post
+topic: whats-and-whys
+status: adopted
+updated: 2026-12-29
+created: 2026-12-18
+edition: "1.0"
+consumers: [chat, blog, ai]
+pdf: false
+audience: "Anyone building, buying, or working beside automation and AI"
+related: [standards-ai-quality, guides-ai-at-work, guides-before-you-buy, policy-ai-use]
+---
+
+# Four checks before you automate a task
+
+An email arrives at a busy front desk: "Can I come in sometime Thursday afternoon? Same as last time." Someone reads it, opens the calendar, looks up what last time was, types it all into a second system, and writes back. Then they do it forty more times.
+
+Nobody took that job to copy text between windows. Handing it to a machine gives a person their afternoon back, and the tools to do it are better than they have ever been.
+
+Two kinds of tool can share the work. Ordinary software is best where the rules are clear: a calendar knows if 2 p.m. is open. AI is best where the input is messy, like "sometime Thursday afternoon." Many good automations use both, and give AI the smaller part.
+
+Before you build one or buy one, settle four things.
+
+## 1. Where the odd cases go
+
+The usual case is the easy part. Ask what happens when the same message arrives twice, when two people want the same slot, or when the connection drops halfway through.
+
+There should be one place where a person sees everything the automation couldn't handle. Without it, you learn about the failures from the people it failed.
+
+## 2. What it's allowed to touch
+
+Treat the automation like a new hire on the first day. It gets its own account, access to what the job needs and nothing else, and a record of what it does. A program that prepares invoices has no reason to be able to move money.
+
+AI needs one more limit. Whoever writes an email to your office is also writing to the AI that reads it, and they can slip in instructions of their own. Security people call that prompt injection, and it's first again on this year's [OWASP list](https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/) of risks in AI applications.
+
+The list's authors have [plain advice](https://www.helpnetsecurity.com/2026/08/06/owasp-2026-llm-top-10-released/): "Stop trying to build a model that cannot be fooled. Build the system around it, so that when the model is fooled, and it will be, nothing important breaks."
+
+So have a person approve anything that spends, sends, or deletes until you've seen it get the job right many times. Keep the switch that turns it off somewhere everyone can find.
+
+## 3. How you'll check its answers
+
+Take thirty real examples from last month, including the strange ones, with names taken out if the tool belongs to another company. Write down the right answer for each before the automation sees them. Then compare.
+
+If it answers questions from your documents, ask it to show the passage it used, and read the passage. A real document can be cited for something it doesn't say. Try a question your documents can't answer, too. It should tell you it doesn't know.
+
+Run the same thirty again whenever the tool or your documents change.
+
+## 4. What stays with a person
+
+Software can sort the mail and draft the reply. It shouldn't be the one deciding who gets a job, a home, a loan, or medical care.
+
+The [OECD's AI principles](https://oecd.ai/en/dashboards/ai-principles/P7) call for giving the people an AI decision hurts enough information to challenge it. For that to mean anything, someone has to hear the challenge, with the time to look into it and the authority to change the outcome.
+
+Name that person before you turn the system on.
+
+## Start with one task
+
+1. **Ask the people who do the work.** Which task would they hand over first? They know which one is dull and which one only looks dull.
+2. **Time it for a week.** You'll want the number later, to know whether this helped.
+3. **Run the automation beside them.** For another week, a person still does the job. Compare the two.
+4. **Hand it over.** Do it once the odd cases have somewhere to go, and agree on what the saved hours are for.
+
+That last agreement deserves a real conversation. People help an automation succeed when they know what they're getting back.
+
+[AI quality and oversight](../standards/ai-quality.md) is the full method neon1 follows, and [Using AI tools at work](../guides/ai-at-work.md) has one-page rules to copy for a team.
+
+## Sources
+
+- [OWASP Top 10 for LLM applications, 2026](https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/), OWASP GenAI Security Project, August 2026: the main risks in applications built on AI models.
+- [OWASP 2026 LLM Top 10: "The model will be fooled"](https://www.helpnetsecurity.com/2026/08/06/owasp-2026-llm-top-10-released/), Help Net Security, August 2026: prompt injection still first, and the authors' advice.
+- [Transparency and explainability](https://oecd.ai/en/dashboards/ai-principles/P7), OECD AI Principles: helping people understand and challenge what an AI system decides.

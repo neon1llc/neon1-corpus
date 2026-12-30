@@ -6,10 +6,14 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Added
 
+- Does your dental office's IT person need to sign a BAA? (1.0): a blog post on who needs an agreement, what to ask first, and the 15-day records rule.
+- Seven questions to ask before you hire a technology consultant (1.0): a blog post with what a good answer looks like and a list to copy.
+- Four checks before you automate a task (1.0): a blog post on odd cases, access, checking answers, and what stays with a person.
 - AI will change how we live, ready or not (1.0): a blog post on what AI does for people, its dangers, who gains, and what to ask for.
 
 ### Changed
 
+- Do you need a business associate agreement? (1.8): how fast a vendor must send records, under the 15-day limit that starts July 19, 2027.
 - Six pages say neon1 where they said "we" for neon1 alone, and the document check now catches it in every standard.
 - Technology decisions: the link to the Well-Architected pillars works again.
 - A weekly check looks for outside links that no longer open.
