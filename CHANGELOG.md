@@ -2,13 +2,22 @@
 
 neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, and a correction or clarification is a patch (see the [versioning standard](corpus/standards/versioning.md)). Releases up to v0.23.1 are listed with their bundles on GitHub's releases page. From v0.24.1, the deploy workflow tags each version in this file and publishes its bundles.
 
-## Unreleased
+## v0.60.0 - 2026-12-30
 
 ### Added
 
 - What neon1 gives away, and why (1.0): what costs nothing, what is paid, and the reasoning behind the line.
 - Why bright exists (1.0): why it was built, why the courses cost nothing, where they come from, and what an account is for.
 - Why 1NEON exists (1.0): why it was built, what costs nothing, and why it needs a sign-in.
+- Does your dental office's IT person need to sign a BAA? (1.0): a blog post on who needs an agreement, what to ask first, and the 15-day records rule.
+- Seven questions to ask before you hire a technology consultant (1.0): a blog post with what a good answer looks like and a list to copy.
+- Four checks before you automate a task (1.0): a blog post on odd cases, access, checking answers, and what stays with a person.
+- AI will change how we live, ready or not (1.0): a blog post on what AI does for people, its dangers, who gains, and what to ask for.
+- How clients should send tax documents, what to do when an office server runs Windows Server 2016, and how to practice a scam call with someone you love (1.0): three blog posts, each with steps to follow and words to copy.
+- Ask for three sizes of the same job, What should stay secret in a small business, How to make a website run only its own code, How to update a whole website at once, and You don't have to be the expert to start a tech meetup (1.0): five blog posts.
+- Your old computer probably has years left, How much water and power does AI use, Can a blind patient book an appointment with you, A school laptop needs internet to be useful, How to use AI for homework without losing the learning, Test your backup in half an hour, What the space station gave back to Earth, and What do school apps know about your child (1.0): eight blog posts.
+- Keep your whole tax refund, Farm tools for a garden the size of a parking space, How to get some of the stars back, and What to do when a public website shuts you out (1.0): four blog posts for February to April 2027.
+- Products: Tally, which records how long coding sessions, commands, and deploys took.
 
 ### Changed
 
@@ -17,7 +26,6 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 - 1NEON help (2.75) and the 1NEON guide's projects, pages, and page help: checked line by line against the portal. Who can ask for a change or approve, what holds the inactivity clock, when a saved card is held or retried, invoice states, who an invoice is addressed to, and when a client can archive a project now read as the portal works.
 - How neon1 is built (1.27): a payment by check, Zelle, or wire is entered by hand, and alarms are described as what they watch. Recovery, timed and tested (1.2): which target covers records and which covers files, and when the clock starts.
 - bright (1.18), 1NEON (1.15), About neon1 (2.23), Working with neon1 (1.51), 1NEON help (2.74), bright help (1.4), and the two AI posts link the new pages. Working with neon1 answers why so much is free.
-
 - Modernization (1.4): the home page card names the five approaches in plain words.
 - How neon1 prices its work (1.23): says there are no standing discounts and that any adjustment is agreed in the proposal.
 - Services (2.23): says neon1 doesn't repair hardware and who does.
@@ -32,23 +40,6 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 - Proposal, filled in (2.5): the acceptance checks are open, since the work hasn't started when a proposal is signed.
 - Wording in four standards: Design and accessibility, Measurement, Security and data, and Writing say what neon1 does.
 - Corrections: how the contact form saves a message (How neon1.tech works, 1.33), bright in the Saga (1.12), and what neon1 does where a client needs round-the-clock cover (How to change IT providers, 1.1, and Reliability and recovery, 1.10). Version control (3.2), Testing and review (2.8), AWS CLIP (1.12), and About neon1 (2.22) have smaller wording fixes.
-
-## v0.60.0 - 2026-12-30
-
-### Added
-
-- Does your dental office's IT person need to sign a BAA? (1.0): a blog post on who needs an agreement, what to ask first, and the 15-day records rule.
-- Seven questions to ask before you hire a technology consultant (1.0): a blog post with what a good answer looks like and a list to copy.
-- Four checks before you automate a task (1.0): a blog post on odd cases, access, checking answers, and what stays with a person.
-- AI will change how we live, ready or not (1.0): a blog post on what AI does for people, its dangers, who gains, and what to ask for.
-- How clients should send tax documents, what to do when an office server runs Windows Server 2016, and how to practice a scam call with someone you love (1.0): three blog posts, each with steps to follow and words to copy.
-- Ask for three sizes of the same job, What should stay secret in a small business, How to make a website run only its own code, How to update a whole website at once, and You don't have to be the expert to start a tech meetup (1.0): five blog posts.
-- Your old computer probably has years left, How much water and power does AI use, Can a blind patient book an appointment with you, A school laptop needs internet to be useful, How to use AI for homework without losing the learning, Test your backup in half an hour, What the space station gave back to Earth, and What do school apps know about your child (1.0): eight blog posts.
-- Keep your whole tax refund, Farm tools for a garden the size of a parking space, How to get some of the stars back, and What to do when a public website shuts you out (1.0): four blog posts for February to April 2027.
-- Products: Tally, which records how long coding sessions, commands, and deploys took.
-
-### Changed
-
 - Autonomous engineering for the people (1.2): where AI agents go wrong and what neon1 does about each, with sources, and sharper briefs and cycle steps. How neon1 uses AI (2.15) and Working with neon1 (1.49) say how AI's work is checked.
 - Privacy Policy (7.39): Microsoft Azure holds a second, encrypted copy of portal backups and server logs. Publish and email portal users before the copy is turned on.
 - How neon1 is built (1.26), Versioning and releases (1.13), and Version control (3.1): a merge to main ships nothing, and every release is two runs started by hand, one that checks and builds and one that ships those files. Two diagrams show it.
