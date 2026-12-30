@@ -11,6 +11,8 @@ topic: office
 status: adopted
 updated: 2026-12-29
 created: 2026-11-12
+about_on: 2026-01-28
+about: "Data Privacy Day"
 edition: "1.0"
 consumers: [chat, blog, ai]
 pdf: false

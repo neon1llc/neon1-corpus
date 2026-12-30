@@ -11,6 +11,8 @@ topic: community
 status: adopted
 updated: 2026-12-29
 created: 2026-12-29
+about_on: 2026-06-15
+about: "World Elder Abuse Awareness Day"
 covers: "September 2025 onward"
 edition: "1.0"
 consumers: [chat, blog, ai]
@@ -69,9 +71,9 @@ Say this first: "These people do it for a living, and I'm glad you told me." Som
 
 Then move quickly. Call the bank and ask it to stop or reverse the payment. Change the password on the email account. Report it at [ic3.gov](https://www.ic3.gov/). Anyone 60 or older who wants help with the report can call the Justice Department's hotline at [833-372-8311](tel:+18333728311).
 
-## Do it again in spring
+## Do it again in a few months
 
-Skills fade, so choose a date now. The free [household tech handbook](../products/home-is-where-the-smart-is.md) has a checklist for the rest of a visit, and the [phishing awareness kit](../products/phish-out-of-water.md) has a page to leave by the phone. neon1 has led sessions on this for [schools, families, and teams](../case-studies/security-for-non-security-people.md) since September 2025. [Ask for one](../engagement/contact.md) for your group, building, or community center.
+Skills fade, so choose a date now. June 15, World Elder Abuse Awareness Day, is an easy one to remember. The free [household tech handbook](../products/home-is-where-the-smart-is.md) has a checklist for the rest of a visit, and the [phishing awareness kit](../products/phish-out-of-water.md) has a page to leave by the phone. neon1 has led sessions on this for [schools, families, and teams](../case-studies/security-for-non-security-people.md) since September 2025. [Ask for one](../engagement/contact.md) for your group, building, or community center.
 
 ## Sources
 

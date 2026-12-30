@@ -11,6 +11,8 @@ topic: hiring
 status: adopted
 updated: 2026-12-29
 created: 2026-12-08
+about_on: 2025-12-30
+about: "New York City audited its MyCity website"
 edition: "1.0"
 consumers: [chat, blog, ai]
 pdf: false
@@ -30,7 +32,7 @@ A good consultant can answer these seven questions in writing before you sign. Y
 
 *A good answer* names people and says what happens if one of them leaves.
 
-**2. What will work at the end of each stage, and how do I test it?** Judge progress by [seeing the thing work](https://guides.18f.org/derisking-government-tech/vendor-management/), rather than by reading reports about it. Status meetings can go well for months while nothing changes for the people who need the system.
+**2. What will work at the end of each stage, and how do I test it?** Judge progress by [seeing the thing work](https://guides.18f.org/derisking-government-tech/vendor-management/), rather than by reading reports about it. On December 30, 2025, New York City's comptroller [published an audit of MyCity](https://comptroller.nyc.gov/reports/audit-report-on-the-new-york-city-office-of-technology-and-innovations-mycity-system/), a website meant to put every city benefit in one place. After four years and $100 million, people still couldn't apply for them through a single form.
 
 *A good answer* is something you can try yourself: "By the end of the month, a customer can book online and it appears on your calendar."
 
@@ -85,6 +87,7 @@ neon1's [proposal template](../templates/proposal.md) has a place for each of th
 
 ## Sources
 
+- [Audit of the MyCity system](https://comptroller.nyc.gov/reports/audit-report-on-the-new-york-city-office-of-technology-and-innovations-mycity-system/), New York City Comptroller, December 30, 2025: what the city spent and what people could do with it.
 - [De-risking guide: buying custom software](https://guides.18f.org/derisking-government-tech/buying-development-services/), 18F: naming key people and interviewing them about their approach. Its authors were federal employees until 2025 and now publish it independently.
 - [De-risking guide: vendor management](https://guides.18f.org/derisking-government-tech/vendor-management/), 18F: measuring progress by regular demonstrations of working software.
 - [Managing technical lock-in in the cloud](https://www.gov.uk/guidance/managing-technical-lock-in-in-the-cloud), UK government: when depending on a provider is worth it, and keeping ownership of what's built and of your data.

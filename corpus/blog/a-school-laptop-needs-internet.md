@@ -1,0 +1,67 @@
+---
+id: blog-a-school-laptop-needs-internet
+title: "A school laptop needs internet to be useful"
+summary: "How a New York City family can get a student online at home, in the order worth trying."
+short:
+  - "If your child has a school laptop or tablet and no internet at home, tell the school in writing. It can add a data plan."
+  - "If you get SNAP, Medicaid, or school lunch benefits, state law caps some home plans at $15 or $20 a month."
+  - "[Copy the note to the school](#ask-the-school-first)."
+type: post
+topic: learning
+status: adopted
+updated: 2026-12-29
+created: 2026-12-29
+about_on: 2026-08-27
+about: "New York City ended its student internet deal"
+edition: "1.0"
+consumers: [chat, blog, ai]
+pdf: false
+audience: "Families with children in New York City schools, and the people who help them"
+related: [product-bright, product-home-is-where-the-smart-is, blog-ai-for-homework]
+---
+
+# A school laptop needs internet to be useful
+
+On August 27, 2026, two weeks before school began, New York City [canceled the internet service](https://www.chalkbeat.org/newyork/2026/08/27/mamdani-cancels-adams-laptop-internet-plan-citing-waste/) on 350,000 student Chromebooks. It would end that Monday.
+
+The city had a reason. It was paying about $3.5 million a month whether anyone went online or not, and one Brooklyn principal had dozens of the laptops sitting in a storage room. At a Manhattan high school, though, about one student in five used theirs to get online at home.
+
+One plan couldn't fit both schools. The new arrangement might, but a family that needs the connection has to ask for it. Here's how.
+
+## Ask the school first
+
+The Education Department says [any student with a school-issued device](https://www.schools.nyc.gov/internet) can get a data plan on it through the school. It can only do that for students it knows about, so write to the parent coordinator and the main office. Your message can be short:
+
+> My child, [name], is in [class] and has a school [laptop or iPad]. We don't have internet at home. Please add data service to the device, and tell me when it will work. If someone else handles this, please send me their name.
+
+Send it in the language you're most comfortable in. If a week goes by, call and ask for the date your request went in.
+
+## Lower the bill at home
+
+A plan on the laptop covers one child. The rest of the house still needs to look for work, see a doctor, and call family.
+
+- **You live in NYCHA housing.** [Big Apple Connect](https://access.nyc.gov/programs/big-apple-connect/?print=1) brings home internet and basic cable down to as little as $0 in many developments. If you already pay Optimum or Spectrum there, call and ask why.
+- **Someone at home gets SNAP, Medicaid, school lunch benefits, or a senior or disability rent freeze.** New York's [Affordable Broadband Act](https://access.nyc.gov/programs/affordable-broadband-act/) makes large internet companies offer you a plan at $15 a month or less, or a faster one at $20 or less, with taxes and equipment included. Ask for it by the law's name, because the regular sales page may not mention it.
+- **Your child qualifies for school lunch, SNAP, or EBT.** The Education Department also lists [T-Mobile's Project 10Million](https://www.schools.nyc.gov/internet), a free hotspot with a yearly amount of data. Check that it's still taking applications.
+
+If you can't tell which one fits, call 311 and say "low-cost internet."
+
+## For tonight
+
+Every New York Public Library branch has [free Wi-Fi](https://www.schools.nyc.gov/internet). Teachers can usually let a student download the week's work on Friday or take it home on paper. Ask early in the year, before a missed assignment turns into a grade.
+
+A phone can share its connection as a hotspot. Watch the data, since one video lesson can use up a small plan.
+
+## If you're the one who can help
+
+Homework is only part of this. The city's own plan says home internet in the Bronx averages [about $76 a month](https://www.nyc.gov/main/internet-affordability-and-adoption-plan), and that by a federal yardstick it's out of reach for nearly half the borough's households.
+
+If you run a shop, a clinic waiting room, or a community space, put up your guest Wi-Fi password where people can see it, and let kids sit. If you work in a school, ask every family about home internet on the September form, and ask again in January. If you're good with bills, spend an hour at a library or senior center helping people call their provider.
+
+## Sources
+
+- [Eric Adams inked a $200 million internet deal for student Chromebooks. Mamdani is canceling it.](https://www.chalkbeat.org/newyork/2026/08/27/mamdani-cancels-adams-laptop-internet-plan-citing-waste/), Chalkbeat, August 27, 2026: the cost, the end date, and the two schools.
+- [Free and low-cost internet options](https://www.schools.nyc.gov/internet), New York City Public Schools: data service on school devices, and Project 10Million.
+- [Affordable Broadband Act](https://access.nyc.gov/programs/affordable-broadband-act/), ACCESS NYC: who qualifies, the prices, and the speeds.
+- [Big Apple Connect](https://access.nyc.gov/programs/big-apple-connect/?print=1), ACCESS NYC: internet for NYCHA residents.
+- [Preliminary Internet Affordability and Adoption Plan](https://www.nyc.gov/main/internet-affordability-and-adoption-plan), City of New York: average prices by borough, and how many households they're out of reach for.
