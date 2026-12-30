@@ -33,7 +33,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 - How neon1 is built (1.25): the repositories in the order they build on each other, with neon1-app-core, neon1-bright, and neon1-harness added. The security guides on the home page run from home to a SOC 2 audit.
 - Autonomous engineering for the people (1.1): the three briefs neon1 directs AI with, in full, and the cycles the work runs in, drawn.
 - Cookie notice (4.22): lists the cookie that keeps a bright sign-up to one browser.
-- Documentation (1.9): a `cycles` code fence is drawn as rings of steps.
+- Documentation (1.9): a `cycles` code fence is drawn as one loop of steps, and its list reads without a repeated label.
 
 ### Removed
 

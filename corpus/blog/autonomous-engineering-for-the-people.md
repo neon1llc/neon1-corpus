@@ -73,48 +73,40 @@ Each brief answers one question, and each runs as a cycle: create, engineer, dep
 
 ```cycles
 Creation: What is worth making?
-- Wonder: Follow a question, or a need people keep raising. | Curiosity, Repeated requests, Use cases
-- Research: See what others have made, and what still inspires. | Prior art, Open source, Context, Inspiration
-- Compare: Set the best examples beside each other, and beside ours. | Benchmarks, Strengths and gaps, Second opinion
+- Wonder: Follow a question, or a need people keep raising. | Curiosity, Repeated requests
+- Research: See what others have made, and what still inspires. | Prior art, Open source, Inspiration
+- Compare: Set the best examples beside each other, and beside ours. | Benchmarks, Second opinion
 - Imagine: Find an angle nobody else has. | Original ideas, Storytelling, Imagery, Motion
-- Sketch: Give the idea a shape. | UI/UX, Contextual pathways, Content
-- Prototype: Make a small version that works. | Shared parts, Simulation, Features
-- Try: See if it holds anyone's interest. | Interest, Use cases, Phone and desktop
-- Enhance: Make it richer, more useful, and more its own. | Features, Content, Data, Motion
-- Choose: Build it, change it, or let it go. | A person's decision, Scope, Reach
+- Prototype: Make a small version that works. | Shared parts, Simulation
+- Try: See if it holds anyone's interest. | Interest, Use cases
+- Choose: Enhance it, change it, or let it go. | A person's decision, Scope
 
 Engineering: How is it built well?
-- Design: Decide how the parts fit, and how it looks and reads. | Architecture, Structure, Design system, UI/UX, Accessibility
-- Plan: Settle what's in, what done means, and what it takes. | Scope, Acceptance criteria, Estimates, Constraints
+- Design: Decide how the parts fit, and how it looks and reads. | Architecture, Design system, UI/UX, Accessibility
+- Plan: Settle what's in, what done means, and what it takes. | Scope, Acceptance criteria, Estimates
 - Reproduce: Start from something proven, and get it working here. | Open source, Shared parts, Licenses
 - Integrate: Connect it to a complete path someone can use. | Data, Dependencies, Contextual pathways
-- Develop: Build what's missing, and no more than that. | Least code, Naming, Comments, Security controls
-- Test: Try to break it, from one hover to a whole workflow. | Unit tests, Integration tests, Static checks, Chaos tests, Simulation, Every action, Zero-pixel tolerance
-- Review: Look again with fresh eyes, against the goal. | Second opinion, Use cases, Consistency, Security controls
-- Revise: Fix the cause, then every place it occurs. | Root cause, Same fault elsewhere, Least code
-- Unify: Bring it into line with everything around it. | Design system, Shared parts, Consistency, Deduplication
+- Develop: Build what's missing, and no more than that. | Least code, Naming, Security controls
+- Test: Try to break it, from one hover to a whole workflow. | Unit tests, Integration tests, Chaos tests, Simulation, Every action
+- Review: Look again with fresh eyes, against the goal. | Second opinion, Use cases, Consistency
+- Revise: Fix the cause, then every place it occurs. | Root cause, Same fault elsewhere
+- Unify: Bring it into line with everything around it. | Design system, Consistency, Deduplication
 
 Deployment: How does it reach people, and hold up?
-- Gather: Collect everything that's ready, and all it depends on. | Finished work, Dependencies, Infrastructure
-- Rehearse: Run the whole release together before it counts. | Integration tests, Static checks, Every action, Second opinion
-- Approve: A person says yes to this release. | A person's decision, Scope, Rollback
-- Release: Ship the exact version tested, in the right order. | Exact version, Dependencies, Infrastructure
+- Rehearse: Run the whole release together before it counts. | Integration tests, Every action, Dependencies
+- Approve: A person says yes to this release. | A person's decision, Scope
+- Release: Ship the exact version tested, in the right order. | Exact version, Dependencies, Rollback
 - Verify: Open it live, as a visitor would. | Every action, Phone and desktop, Performance
-- Share: Tell the people it was made for. | Reach, Content, Changelog
+- Share: Tell the people it was made for. | Reach, Changelog
 - Observe: Watch how it holds up. | Monitoring, Performance, Cost
-- Respond: Fix what breaks, or go back a version. | Rollback, Root cause, Monitoring
-- Record: Write down what shipped and how long it took. | Changelog, Time log, Project board
+- Respond: Fix what breaks, or go back a version. | Rollback, Root cause
 
 Calibration: How does the way of working improve?
-- Log: Keep what was done, by what, and how long it took. | Logs, Time log, Cost
-- Measure: Count what worked the first time and what came back. | Success rate, Repeated requests, Speed, Cost
-- Compare: Set the result beside the estimate. | Estimates, Benchmarks
+- Measure: Count what worked the first time, and what came back. | Success rate, Repeated requests, Cost
 - Diagnose: Find why, before changing anything. | Root cause, Context
-- Adjust: Change the model, the effort, the rule, or the tool. | Model choice, Reasoning depth, Tools, Determinism
+- Adjust: Change the model, the effort, the rule, or the tool. | Model choice, Reasoning depth, Tools
 - Prove: Try the change on real work. | Success rate, Simulation, Second opinion
-- Document: Write the lesson where the next job will look. | Rules, READMEs, Context
-- Unify: Keep each rule in one place. | Rules, Naming, Consistency, Deduplication
-- Tidy: Retire what's finished, and update the rest. | Finished work, Project board, Logs
+- Keep: Write down what worked, once, and clear out the rest. | Rules, Naming, Deduplication
 ```
 
 Three lines apply to all of them:

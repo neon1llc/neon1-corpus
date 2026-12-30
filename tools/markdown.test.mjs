@@ -89,6 +89,6 @@ test("a cycles fence is nested lists the site draws as rings, and any other shap
   const html = render("```cycles\nBuild: How it's made.\n- Plan: Settle it. | Scope, Cost\n- Make: Do it. | Code\n- Check: Try it. | Tests\n```")
   assert.match(html, /^<div class="cy"><details class="cy-list" open>/)
   assert.equal(html.match(/data-step/g).length, 3)
-  assert.match(html, /<span data-piece>Scope<\/span>, <span data-piece>Cost<\/span>\./)
+  assert.match(html, /<span data-piece>Scope<\/span>, <span data-piece>Cost<\/span><\/small>/)
   assert.match(render("```cycles\nBuild: How.\n- Plan without its pieces\n```"), /^<pre><code class="language-cycles">/)
 })

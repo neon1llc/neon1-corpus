@@ -260,8 +260,8 @@ function cycles(lines) {
     else return null
   }
   if (!all.length || all.some((c) => c.steps.length < 3)) return null
-  const step = ([, word, does, pieces]) => `<li data-step><strong data-word>${inline(word)}</strong>. <span data-does>${inline(does)}</span> <span class="cy-covers">Covers ${pieces.split(", ").map((p) => `<span data-piece>${inline(p)}</span>`).join(", ")}.</span></li>`
-  return `<div class="cy"><details class="cy-list" open><summary>Read as a list</summary><ul>${all.map((c) => `<li data-cycle><strong data-name>${inline(c.name)}</strong>: <span data-line>${inline(c.line)}</span><ol>${c.steps.map(step).join("")}</ol></li>`).join("")}</ul></details></div>`
+  const step = ([, word, does, pieces]) => `<li data-step><strong data-word>${inline(word)}</strong>. <span data-does>${inline(does)}</span> <small class="cy-covers">${pieces.split(", ").map((p) => `<span data-piece>${inline(p)}</span>`).join(", ")}</small></li>`
+  return `<div class="cy"><details class="cy-list" open><summary>Every step in words</summary><ul>${all.map((c) => `<li data-cycle><strong data-name>${inline(c.name)}</strong>: <span data-line>${inline(c.line)}</span><ol>${c.steps.map(step).join("")}</ol></li>`).join("")}</ul></details></div>`
 }
 
 // "> [!figures] Optional title" over "- **value** label" items: a row of key figures, each a value over its label.
