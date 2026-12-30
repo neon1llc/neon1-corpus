@@ -249,18 +249,19 @@ function valueItems(inner) {
 }
 const figuresTitle = (title) => (title ? `<p class="figures-title">${inline(title)}</p>` : "")
 
-// A ```cycles fence: "Name: what it is" over "- Step: what it does | piece, piece" lines, a blank line between cycles. It
+// A ```cycles fence: "Name: what it is" over "- Step: what it does | piece, piece" lines, a blank line between cycles. "Step (a person)"
+// marks a person's decision, and a third part, "| Step", is where the work goes back to when the step fails. It
 // renders as nested lists, which the site's js/cycles.js draws as rings. A line of any other shape leaves it a code block
 function cycles(lines) {
   const all = []
   for (const line of lines.filter((l) => l.trim())) {
-    const step = line.match(/^- ([^:|]+): ([^|]+) \| (.+)$/), name = !step && line.match(/^([^-:|][^:|]*): ([^|]+)$/)
+    const step = line.match(/^- ([^:|(]+?)( \(a person\))?: ([^|]+) \| ([^|]+?)(?: \| ([^|]+))?$/), name = !step && line.match(/^([^-:|][^:|]*): ([^|]+)$/)
     if (name) all.push({ name: name[1], line: name[2], steps: [] })
     else if (step && all.length) all.at(-1).steps.push(step)
     else return null
   }
   if (!all.length || all.some((c) => c.steps.length < 3)) return null
-  const step = ([, word, does, pieces]) => `<li data-step><strong data-word>${inline(word)}</strong>. <span data-does>${inline(does)}</span> <small class="cy-covers">${pieces.split(", ").map((p) => `<span data-piece>${inline(p)}</span>`).join(", ")}</small></li>`
+  const step = ([, word, person, does, pieces, back]) => `<li data-step${person ? " data-person" : ""}${back ? ` data-back="${attr(back)}"` : ""}><strong data-word>${inline(word)}</strong>. <span data-does>${inline(does)}</span>${person ? " A person decides." : ""}${back ? ` If it fails, back to ${inline(back)}.` : ""} <small class="cy-covers">${pieces.split(", ").map((p) => `<span data-piece>${inline(p)}</span>`).join(", ")}</small></li>`
   return `<div class="cy"><details class="cy-list" open><summary>Every step in words</summary><ul>${all.map((c) => `<li data-cycle><strong data-name>${inline(c.name)}</strong>: <span data-line>${inline(c.line)}</span><ol>${c.steps.map(step).join("")}</ol></li>`).join("")}</ul></details></div>`
 }
 
