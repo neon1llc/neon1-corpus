@@ -60,12 +60,12 @@ export const SHELVES = {
   products: {
     group: "about", label: "Products and help",
     description: "The client portal, bright (learning and tutoring), an open-source tool, a security guide, and help using them.",
-    docs: ["product-1neon", "faq-1neon-help", "guides-free-accounts", "product-bright", "faq-bright-help", "product-aws-clip", "product-ready-secure-go"],
+    docs: ["product-1neon", "product-1neon-why", "faq-1neon-help", "guides-free-accounts", "product-bright", "product-bright-why", "faq-bright-help", "product-aws-clip", "product-ready-secure-go"],
   },
   company: {
     group: "about", label: "The practice",
-    description: "Who is behind neon1, how its systems are built, how it checks AI, and the state record.",
-    docs: ["company-about", "company-history", "company-architecture", "standards-ai-quality", "company-registration"],
+    description: "Who is behind neon1, what it gives away and why, how its systems are built, how it checks AI, and the state record.",
+    docs: ["company-about", "company-history", "company-gives-away", "company-architecture", "standards-ai-quality", "company-registration"],
   },
   policies: {
     group: "about", label: "Privacy and policies",

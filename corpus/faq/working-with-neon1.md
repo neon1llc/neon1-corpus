@@ -12,7 +12,7 @@ origin: "neon1-site src/app/public/index.html#faq"
 status: adopted
 updated: 2026-12-30
 created: 2026-11-07
-edition: "1.50"
+edition: "1.51"
 ---
 
 # Working with neon1
@@ -28,6 +28,10 @@ Rather talk? [Book a call](https://calendly.com/book-neon1/initial).
 By the hours the work needs. You get a written estimate with the hours behind it and approve it before anything starts, and any change to it. A fix of a few hours gets one quote instead.
 
 [Pricing](../engagement/pricing.md) covers how a price is set, invoices, and payment methods.
+
+## Why is so much of neon1 free?
+
+Because most of it was built by AI from knowledge that was already public, and neon1 doesn't think that is worth a paywall. What's paid is a person's time on your own problem. [What neon1 gives away, and why](../company/what-neon1-gives-away.md) has the list and the reasoning.
 
 ## How long does a project take?
 

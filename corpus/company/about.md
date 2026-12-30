@@ -12,7 +12,7 @@ pdf: false
 status: adopted
 updated: 2026-12-30
 created: 2025-09-07
-edition: "2.22"
+edition: "2.23"
 ---
 
 # About neon1
@@ -37,5 +37,6 @@ When work calls for a contractor or specialist, I can help source and vet the be
 
 ## More about neon1
 
+- [What neon1 gives away, and why](what-neon1-gives-away.md): what costs nothing, what is paid, and the reasoning
 - [Capability statement](../engagement/capabilities.md): services, experience, and credentials on one page
 - [How neon1 is built](architecture.md): the systems behind this site and 1NEON

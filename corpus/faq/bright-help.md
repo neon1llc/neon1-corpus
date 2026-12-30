@@ -9,7 +9,7 @@ origin: "neon1-bright apps/web/src and docs, v0.1.0"
 status: adopted
 updated: 2026-12-30
 created: 2026-12-28
-edition: "1.3"
+edition: "1.4"
 ---
 
 # FAQs
@@ -22,7 +22,7 @@ A place to learn and be tutored, for any age, at [neon1.tech/bright](https://neo
 
 ### What does it cost?
 
-The courses are free. Tutoring is priced with you before it starts.
+The courses are free. Tutoring is priced with you before it starts. [Why bright exists](https://neon1.tech/knowledge/products/why-bright/) has the reasons.
 
 ### Can I see it before signing up?
 

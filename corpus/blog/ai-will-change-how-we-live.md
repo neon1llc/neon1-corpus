@@ -9,11 +9,11 @@ short:
 type: post
 topic: ai
 status: adopted
-updated: 2026-12-29
+updated: 2026-12-30
 created: 2026-12-29
 about_on: 2026-12-18
 about: "The Federal Reserve updated its wealth figures"
-edition: "1.0"
+edition: "1.1"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Anyone who will live through the next ten years"
@@ -107,7 +107,7 @@ The last one is the hardest, because nobody gets rich by insisting on it.
 
 AI learned from what people wrote, drew, coded, and said. That's all of us, and it gives us a right to a say in where this goes. It also gives us a duty to use it.
 
-[Autonomous engineering for the people](autonomous-engineering-for-the-people.md) shows how neon1 works with AI, and who stays in charge of it.
+[Autonomous engineering for the people](autonomous-engineering-for-the-people.md) shows how neon1 works with AI, and who stays in charge of it. [What neon1 gives away, and why](../company/what-neon1-gives-away.md) says what it shares.
 
 ## Sources
 
