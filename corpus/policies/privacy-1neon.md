@@ -10,7 +10,7 @@ type: policy
 status: adopted
 updated: 2026-12-30
 created: 2026-12-26
-edition: "1.11"
+edition: "1.12"
 consumers: [knowledge, ai]
 published: "https://neon1.tech/knowledge/policies/privacy-1neon/"
 pdf: true
@@ -88,6 +88,10 @@ Much of neon1's work happens in your accounts, not in 1NEON:
 ## Regulated data
 
 The portal and standard services aren't designed for health records, payment card data, or similar regulated data. neon1 takes such work only after the right agreement is signed, such as a [business associate agreement](https://neon1.tech/knowledge/templates/business-associate-agreement/).
+
+## Monitoring inside the portal
+
+neon1's website monitoring also runs in the signed-in portal, to find what's confusing or broken and to protect it. It keeps only the shape of a screen: the kind of screen, presses, scrolling, time on it, and a recording in which every word, name, image, and record ID is left out. It isn't linked to your account. Your [privacy choices](https://neon1.tech/#privacy-settings) turn it off. It stays off in the EU, EEA, UK, Switzerland, California, and where the country or region can't be told. [The Privacy Policy](https://neon1.tech/knowledge/policies/privacy/#visiting-neon1-tech) says how long it's kept.
 
 ## How neon1 uses your information
 

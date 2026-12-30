@@ -6,9 +6,9 @@ short:
   - "neon1.tech monitors and records visits to its public pages, with its own code. You can turn it off in your privacy choices, linked from the foot of a page."
 type: page
 status: adopted
-updated: 2026-12-29
+updated: 2026-12-30
 created: 2026-12-26
-edition: "2.13"
+edition: "2.14"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 origin: "neon1-site, neon1-amplify, and neon1-aws-core source code"
@@ -24,15 +24,16 @@ neon1 monitors and records activity across its website and related services to p
 | Where | What happens |
 |---|---|
 | neon1.tech public pages, including the Knowledge Center | Monitoring and recording, as below. Knowledge Center forms are left out of session recordings |
-| 1NEON, its demo, and its walkthrough | None of this monitoring. Servers keep security logs, and the portal keeps the records the Privacy Policy lists |
+| The signed-in 1NEON portal | Only the shape of a screen, as below. It stays off in the EU, EEA, UK, Switzerland, California, and unknown places |
+| 1NEON's demo and walkthrough | None of this monitoring |
 | bright | Its pages don't run this monitoring |
-| Neo | Its panel is left out of recordings and clicks. The Privacy Policy covers what Neo keeps |
+| Neo | That it was opened, asked, or answered. Its panel is left out of recordings and clicks. The Privacy Policy covers what Neo keeps |
 
 ## What is recorded
 
 | Category | What it includes | Kept for |
 |---|---|---|
-| Visits | Pages viewed, clicks, scrolling, time on a page, load speed, how quickly a page answers a press, how much it shifts while open, errors, pointer movement, repeated or unanswered clicks, time away from the tab, idle time, that something was copied or pasted and how much was copied, which form fields were used, for how long, and whether they were filled in, and that a form was sent | 90 days |
+| Visits | Pages viewed, clicks, scrolling, time on a page, load speed, how quickly a page answers a press, how much it shifts while open, errors, pointer movement, repeated or unanswered clicks, time away from the tab, idle time, that something was copied or pasted and how much was copied, which form fields were used, for how long, and whether they were filled in, that a form was sent, and that you searched and how many pages matched | 90 days |
 | Activity (session recordings) | A replay of the pages as you use them, to find what's confusing, improve the site, and spot abuse | 30 days |
 | Device | Browser, operating system, language, time zone, screen and window size, the site or campaign that brought you, and similar details | 90 days |
 | Network and location | IP address, network, connection details including a technical signature of your browser's connection, and country, region, and city | 90 days |
@@ -55,9 +56,9 @@ Daily totals are kept longer than the records above.
 
 ## What is never recorded
 
-- What you type. Recording stops for the rest of the visit in that tab when you start typing, pasting, choosing a file, or searching. Autofilled words are left out too.
+- What you type, paste, or search for, and the names of files you choose. Once you do, the recording keeps only pointer, scrolling, and window size on that page, and later pages in that tab are recorded with every word hidden. Autofilled words are left out too.
 - Passwords, sign-in codes, and payment details.
-- Client, learner, and chat content. This monitoring doesn't run inside 1NEON or bright, and leaves out Neo's panel.
+- Client, learner, and chat content. Inside 1NEON every word, name, image, and record ID is left out. This monitoring doesn't run inside bright, and leaves out Neo's panel.
 - Coordinates or postal codes. Location stops at the city.
 
 Form fields and menu choices are masked, editable areas are left out, and page addresses are recorded without anything after a "?", apart from campaign tags (utm_). Boxes you tick can show, in recordings and in the record of clicks.
@@ -68,7 +69,8 @@ Each has an automated test, and a release fails if one breaks.
 
 | Promise | How it's kept |
 |---|---|
-| What you type is never recorded | Recording stops at your first keystroke, paste, or dropped file, and no field's contents are sent |
+| What you type is never recorded | From your first keystroke, paste, or dropped file the page sends no words, and no field's contents are sent |
+| Inside 1NEON only shapes are kept | The page hides every word, name, image, and record ID, and the server strips them again from events |
 | With returns off, a visit is never linked to another | No shared ID or connection is used to join it |
 | In the EU, EEA, UK, Switzerland, and unknown countries, nothing is kept before a yes | Your browser sends no activity, and the server refuses it. Security logs and the human check on forms are separate |
 | In California and unknown regions, no recording or finer detail before a yes | These and sources wait until you press OK or turn on activity or sources. Visit statistics are on |

@@ -6,7 +6,7 @@ type: policy
 status: adopted
 updated: 2026-12-30
 created: 2026-11-06
-edition: "4.23"
+edition: "4.24"
 consumers: [site, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/1NEON/cookies"
@@ -17,7 +17,7 @@ origin: neon1-1NEON apps/web/src/legal/cookie-notice.md
 
 Your theme, light or dark, size, and motion are one choice, kept in **preferences** and shared by neon1.tech, 1NEON, the admin, and bright. A product can keep its own with **Use here only**. Older theme preferences remain readable during migration.
 
-This notice is part of the [privacy and data policy](https://neon1.tech/knowledge/policies/privacy/) and lists every cookie and item neon1 saves in your browser. Neither neon1.tech nor the 1NEON portal uses advertising or third-party tracking. The portal has no analytics. neon1.tech monitors its public pages unless you turn that off.
+This notice is part of the [privacy and data policy](https://neon1.tech/knowledge/policies/privacy/) and lists every cookie and item neon1 saves in your browser. Neither neon1.tech nor the 1NEON portal uses advertising or third-party tracking. neon1 monitors its public pages, and the shape of screens in the portal, with its own code, unless you turn that off.
 
 ## neon1.tech
 
@@ -30,7 +30,7 @@ neon1.tech monitors its public pages for security and to see how they're used, a
 | `neon1.privacy` and `neon1.privacy.seen` (local storage) | Your choice about monitoring, and when you closed the notice. The notice shows again after 6 months | Until you clear it |
 | `neon1.privacy.ok` (local storage) | That you pressed OK or Allow, or turned on activity or sources, for recordings and finer detail | Until you turn monitoring off or clear it |
 | `neon1.privacy.skip` (local storage) | The parts of monitoring you turned off | Until you change it or clear it |
-| `neon1.visit.typed` (session storage) | That you typed, pasted, or autofilled during this visit | Until the tab closes |
+| `neon1.visit.typed` (session storage) | That you typed, pasted, or autofilled during this visit, so words on later pages are hidden | Until the tab closes |
 | `neon1.privacy.return-migrated.v1` (local storage) | That your earlier return-visit choice was carried forward | Until you clear it |
 | `neon1_privacy` (cookie) | The same choices, so your browser doesn't drop them after a week away | 400 days after your last visit, or until you clear it |
 | `n1_keep` (cookie, on neon1.tech and its subdomains) | Whether you've switched off **sessions** or **preferences** | 400 days |

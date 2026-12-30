@@ -10,7 +10,7 @@ type: policy
 status: adopted
 updated: 2026-12-30
 created: 2026-11-06
-edition: "7.39"
+edition: "7.40"
 consumers: [site, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/knowledge/policies/privacy/"
@@ -41,7 +41,7 @@ There are no accounts on neon1.tech. neon1 monitors its public pages to protect 
 
 | Item | What it covers | Kept |
 |---|---|---|
-| **visits** | Pages viewed and how you reached them, clicks, scrolling, time on a page, loading speed, how quickly a page answers a press, how much it shifts while open, errors, pointer moves and rests, repeated or unanswered clicks, time away from the tab, idle time, form fields used, for how long, and whether filled in (not what you enter), that a form was sent, that you copied or pasted (not the words), and how much you copied | 90 days |
+| **visits** | Pages viewed and how you reached them, clicks, scrolling, time on a page, loading speed, how quickly a page answers a press, how much it shifts while open, errors, pointer moves and rests, repeated or unanswered clicks, time away from the tab, idle time, form fields used, for how long, and whether filled in (not what you enter), that a form was sent, that you searched and how many pages matched (not the words), that you opened Neo, asked it, or got an answer (not what was said), that you copied or pasted (not the words), and how much you copied | 90 days |
 | **activity** | Session recordings: a replay of pages as you see and use them, to find what's confusing, improve the site, and spot abuse | 30 days |
 | **sources** | The site or campaign you came from, device and browser (operating system, language, time zone, screen and window size, and similar details), IP address, network, connection details, and approximate location (country, region, city) | 90 days |
 | **returns** | A random ID in your browser, so a return visit is recognized | 90 days after your last visit |
@@ -50,8 +50,8 @@ There are no accounts on neon1.tech. neon1 monitors its public pages to protect 
 - With visits and activity both off, the page sends nothing about your visit.
 - If you turned off "pages and actions" before, all four stay off.
 - Where your privacy choices show **connect this browser**, you can link a browser to your email address with a code sent to it. neon1 then knows that browser's visits are yours while returns is on. The email, the browser's name, and the date are kept up to 400 days, or until you choose **Turn off**, which deletes them. neon1 keeps no copy of the code email, unless its mail service fails and the code goes from neon1's Gmail, where it stays in sent mail.
-- It never records passwords, sign-in codes, payment details, or what you type or paste. Recordings mask typing and leave out Neo's panel and Knowledge Center forms.
-- It doesn't run inside 1NEON, its demo, or its walkthrough.
+- It never records passwords, sign-in codes, payment details, or what you type or paste. Recordings mask typing and leave out Neo's panel and Knowledge Center forms. Once you type, the recording keeps only your pointer, scrolling, and window size on that page, and later pages in that tab are recorded with every word on them hidden.
+- Inside the 1NEON portal it keeps only the shape of a screen: the kind of screen, presses, scrolling, time, and a recording with every word, name, image, and record ID left out. It isn't linked to your 1NEON account. It stays off there in the EU, EEA, UK, Switzerland, California, and where the country or region can't be told, and doesn't run in the demo or walkthroughs.
 
 [How neon1 monitors and records activity](https://neon1.tech/knowledge/company/monitoring/) explains it.
 
