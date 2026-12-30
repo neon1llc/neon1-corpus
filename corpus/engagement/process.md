@@ -7,9 +7,9 @@ consumers: [site, chat, knowledge, ai, portal]
 pdf: true
 origin: "neon1-site src/app/public/index.html#process"
 status: adopted
-updated: 2026-12-28
+updated: 2026-12-30
 created: 2025-08-08
-edition: "1.7"
+edition: "1.8"
 ---
 
 # How a project runs
@@ -22,3 +22,5 @@ A project moves through four phases, N.E.O.N.
 4. **Normalize.** Documentation and a walkthrough for whoever runs it, so it becomes the normal way you work. Ongoing care is optional.
 
 [Walk through a fictional project](https://neon1.tech/1NEON/live) in 1NEON.
+
+To start one, [book a call](contact.md) or write it down in a [1NEON account](https://neon1.tech/1NEON/?signup=1).

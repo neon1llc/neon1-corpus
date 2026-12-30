@@ -1,7 +1,7 @@
 ---
 id: company-pricing
 title: How neon1 prices its work
-summary: "How a price is set, what it includes, when it can change, and how you pay."
+summary: "What a project costs, what the price includes, when it can change, and how you pay."
 short:
   - "You get a written estimate, with the hours behind it, and approve it before work starts."
   - "If the work takes fewer hours, you pay for fewer. It never passes the high end without your approval."
@@ -10,7 +10,7 @@ type: page
 status: adopted
 updated: 2026-12-30
 created: 2026-11-13
-edition: "1.21"
+edition: "1.22"
 consumers: [knowledge, chat, ai]
 pdf: true
 featured: true
@@ -77,3 +77,7 @@ A fix of a few hours gets one quote instead of a proposal: a capped estimate or 
 - **Saved card or bank account.** An invoice other than a deposit is charged three business days after it's issued, unless you pay it another way first.
 
 The [service agreement](service-agreement.md) sets this out.
+
+## Next step
+
+[Book a call](contact.md) or write it down in a [1NEON account](https://neon1.tech/1NEON/?signup=1).

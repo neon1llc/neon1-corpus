@@ -10,7 +10,7 @@ type: page
 status: adopted
 updated: 2026-12-30
 created: 2026-12-09
-edition: "1.5"
+edition: "1.6"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 audience: "Owners, managers, and technical leads deciding how to start"
@@ -93,3 +93,7 @@ Choose it when:
 A [quick fix](pricing.md#quick-fixes) gets one quote. Assessments, advisory work, and scoped projects each get an estimate, a project in parts is priced part by part, and ongoing care is monthly. [Pricing](pricing.md) has the detail.
 
 A [first read](../guides/free-accounts.md#how-it-goes) of an outline in 1NEON is free: a short written reply with a likely approach and the first questions to settle. The [assessment](#assessment) is paid and goes deeper.
+
+## Next step
+
+[Book a call](contact.md) or write it down in a [1NEON account](https://neon1.tech/1NEON/?signup=1).
