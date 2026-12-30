@@ -12,6 +12,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- How neon1 is built (1.27): a payment by check, Zelle, or wire is entered by hand, and alarms are described as what they watch. Recovery, timed and tested (1.2): which target covers records and which covers files, and when the clock starts.
 - bright (1.18), 1NEON (1.15), About neon1 (2.23), Working with neon1 (1.51), 1NEON help (2.74), bright help (1.4), and the two AI posts link the new pages. Working with neon1 answers why so much is free.
 
 - Modernization (1.4): the home page card names the five approaches in plain words.

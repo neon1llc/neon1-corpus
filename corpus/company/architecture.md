@@ -13,7 +13,7 @@ origin: "neon1-aws-core, neon1-site, neon1-1NEON, neon1-bright, neon1-chat, neon
 status: adopted
 updated: 2026-12-30
 created: 2026-11-11
-edition: "1.26"
+edition: "1.27"
 repo_rows:
   - "tools | 2 | refmark | refmark | MIT | Flags changed sources your documents cite, for review."
   - "tools | 3 | tally | Tally | MIT | Records how long coding sessions, commands, and deploys took."
@@ -74,7 +74,7 @@ flowchart TB
 - **bright.** Built like 1NEON, with the same sign-in and its own API, records, and private file storage. Interactive lessons run sealed off from the reader's account.
 - **Neo.** A function that answers from neon1's public documents with a model on Amazon Bedrock.
 - **Visits.** neon1's own monitoring, with no outside analytics. [Recording a visit](#recording-a-visit) shows how it works.
-- **Watching it.** Alarms and monthly budgets flag anything that fails or costs more than expected, by email and phone.
+- **Watching it.** Alarms and monthly budgets flag failures and spending past a set amount, by email and phone.
 - **Backups.** 1NEON's records and files, and bright's records, are backed up every day, with a copy in a separate AWS account.
 
 #### Inside 1NEON
@@ -215,7 +215,7 @@ sequenceDiagram
 
 ### Paying an invoice
 
-Card and bank details go only to Stripe. 1NEON learns of a payment only from Stripe's signed webhook and records each payment once.
+Card and bank details go only to Stripe. 1NEON learns of a payment made there only from Stripe's signed webhook and records it once. neon1 enters a check, Zelle, or wire payment by hand.
 
 ```mermaid
 %% alt: Sequence diagram of paying an invoice. The client chooses Pay on an issued invoice in the 1NEON app. The app asks the 1NEON API for a checkout. The API reads the restricted Stripe key from SSM Parameter Store, works out what is still owed from DynamoDB, and asks Stripe for a Checkout session for that amount, offering bank transfer first and card. The browser goes to Stripe Checkout, where the client pays. Stripe sends a signed webhook to /1NEON/api/billing/stripe. The API checks the signature with the webhook secret, refuses an old one, and records the payment once in DynamoDB, marking the invoice paid when nothing is left. It writes a locked copy to the records bucket and notifies the organization. A bank payment completes days later as its own event, handled the same way.

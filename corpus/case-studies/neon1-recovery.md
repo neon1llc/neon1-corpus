@@ -11,7 +11,7 @@ role: "Design, build, and operation"
 when: "2026"
 updated: 2026-12-30
 created: 2026-12-29
-edition: "1.1"
+edition: "1.2"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 key: neon1-recovery
@@ -34,11 +34,11 @@ For the records and files in [neon1's client portal](neon1-client-portal.md):
 
 | Need | Target |
 |---|---|
-| Recovery point (RPO), the most recent work at risk | About 5 minutes with point-in-time recovery, 1 day from the daily backup |
+| Recovery point (RPO), the most recent work at risk | About 5 minutes for records, with point-in-time recovery. 1 day for files, or for anything restored from the daily backup |
 | Recovery time (RTO) for damaged data | 4 hours |
 | Recovery time (RTO) for a lost table or file store | 1 day |
 
-These are aims neon1 sets for itself.
+These are aims neon1 sets for itself, not a promise to clients. Recovery time counts from when neon1 starts on it.
 
 ## Execute
 
