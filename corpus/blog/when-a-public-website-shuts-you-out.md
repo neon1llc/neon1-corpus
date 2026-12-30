@@ -1,0 +1,84 @@
+---
+id: blog-when-a-public-website-shuts-you-out
+title: "What to do when a public website shuts you out"
+summary: "Schools, libraries, and city offices owe everyone a way in. Here's how to ask for it, and what to send."
+short:
+  - "You can ask for what you need today, in a format you can use. That right doesn't wait for any deadline."
+  - "Say what you were trying to do, where it stopped you, and what would help."
+  - "[Copy the message](#a-message-to-send) and keep the date you sent it."
+type: post
+topic: community
+status: adopted
+updated: 2026-12-30
+created: 2026-12-30
+about_on: 2027-04-26
+about: "The federal web accessibility rule reaches large cities, counties, and states"
+edition: "1.0"
+consumers: [chat, blog, ai]
+pdf: false
+audience: "Anyone who uses a public website with a disability, and the family, teachers, and neighbors who help"
+related: [blog-can-a-blind-patient-book-with-you, blog-what-school-apps-know-about-your-child, blog-a-school-laptop-needs-internet]
+---
+
+# What to do when a public website shuts you out
+
+The school's enrollment form is a scanned page. A parent who can see it prints it and fills it in. A parent who's blind hears one word from the screen reader, "image," and then nothing.
+
+The usual ending is that a sister fills it in for her. The school never finds out, and the next parent hears "image" too.
+
+## What you're owed now
+
+The Americans with Disabilities Act already covers [everything a state or local government does](https://www.ada.gov/resources/2024-03-08-web-rule/), online and in apps: schools, libraries, courts, elections, parks, public hospitals, and benefits. If a page doesn't work for you, the office generally has to find a way that does.
+
+A newer federal rule says what "works" means. It names a published standard, WCAG 2.1 level AA, with requirements such as captions, labels a screen reader can speak, and pages you can use without a mouse. The rule [was due to begin in April 2026](https://www.federalregister.gov/documents/2026/04/20/2026-07663/extension-of-compliance-dates-for-nondiscrimination-on-the-basis-of-disability-accessibility-of-web), and the Justice Department moved it back a year, four days before the date:
+
+| Who | Must meet the standard by |
+|---|---|
+| States, cities, counties, and school systems with 50,000 people or more | April 26, 2027 |
+| Smaller ones, and special districts | April 26, 2028 |
+
+The delay didn't pause the older duty. The same notice says governments have "an ongoing obligation" to be accessible, whatever the date.
+
+## What the rule covers
+
+- **Tools they rent.** If the city hires a company for its payment page or parking app, that page still has to work.
+- **Forms still in use.** An old PDF can stay as it is if nobody needs it. One you have to fill in to get a service can't.
+- **Not every page.** Some archived records and other people's posts are left out. You can still ask for any of it in a form you can use.
+
+## A message to send
+
+> Hello,
+>
+> I was trying to [enroll my child / pay a bill / reserve a room] on [page address] on [date]. I use [a screen reader / the keyboard only / large text / captions].
+>
+> I got stuck at [the step]. [What happened, in one sentence.]
+>
+> Please do two things. First, help me finish this by [date], by phone or in a format I can use. Second, please fix the page so the next person can do it alone.
+>
+> Please reply with the name of the person handling it. Thank you.
+
+Look for a link that says "Accessibility" at the bottom of the site, or for the ADA coordinator. New York City agencies have a disability service facilitator, and calling 311 will get you the right one. If you find nobody, write to the main office and copy the person whose program it is.
+
+Save a screenshot, and the date. The people who write the web's standards have [more examples](https://www.w3.org/WAI/teach-advocate/contact-inaccessible-websites/) of how to describe a problem so that it gets fixed.
+
+## If nothing happens
+
+Give it two weeks and write again, to the same person and to their supervisor. Then use the office's grievance procedure, which most larger ones publish. New York City's consumer agency, for one, [asks for a grievance within 60 days](https://www.nyc.gov/site/dca/about/dcwp-accessibility-statement.page) of the problem, so note the date early.
+
+You can also [file a complaint with the Justice Department](https://www.ada.gov/file-a-complaint/), online or by mail. Its review can take three months, and it can't investigate every one, though it says each one helps it see where the problems are. The ADA Information Line, 800-514-0301, answers questions in plain language.
+
+## If the website is yours
+
+You may be the person who gets that message, in a school office or a small town with nobody to call. Answer the first half the same day: get the person what they came for. Then fix the form.
+
+Start with the five pages people can't avoid, such as enrollment, payments, the calendar, the contact page, and emergency notices. Put the mouse in a drawer and try each one. Turn scanned forms into pages with real fields. Ask every vendor, in writing, for their accessibility report before you renew.
+
+And thank whoever wrote. Most people who hit that wall give up quietly. This one told you where it is.
+
+## Sources
+
+- [Fact sheet on the web and app rule](https://www.ada.gov/resources/2024-03-08-web-rule/), US Department of Justice: who is covered, the standard, the exceptions, and what the exceptions don't change.
+- [Extension of compliance dates](https://www.federalregister.gov/documents/2026/04/20/2026-07663/extension-of-compliance-dates-for-nondiscrimination-on-the-basis-of-disability-accessibility-of-web), Federal Register, April 20, 2026: the new dates, and the obligation that continues.
+- [Contacting organizations about inaccessible websites](https://www.w3.org/WAI/teach-advocate/contact-inaccessible-websites/), World Wide Web Consortium: how to describe a problem and follow up.
+- [Accessibility statement and grievance procedure](https://www.nyc.gov/site/dca/about/dcwp-accessibility-statement.page), New York City Department of Consumer and Worker Protection: one agency's contacts and time limit.
+- [File a complaint](https://www.ada.gov/file-a-complaint/), US Department of Justice: what happens after you send one.

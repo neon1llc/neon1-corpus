@@ -1,0 +1,79 @@
+---
+id: blog-get-some-of-the-stars-back
+title: "How to get some of the stars back"
+summary: "Light pollution is one kind you can undo in an evening, starting with your own front door."
+short:
+  - "Ask what each outdoor light is for. Point it down, dim it, warm it, and put it on a sensor."
+  - "Good light keeps people safe. The waste is the part that shines at the sky and into bedrooms."
+  - "[Count the stars](#count-the-stars-for-science) from your block and send the number to scientists."
+type: post
+topic: earth
+status: adopted
+updated: 2026-12-30
+created: 2026-12-30
+about_on: 2027-04-05
+about: "International Dark Sky Week begins"
+edition: "1.0"
+consumers: [chat, blog, ai]
+pdf: false
+audience: "Homeowners, renters, landlords, and shop owners, and anyone who'd like to show a child the stars"
+related: [blog-what-the-space-station-gave-us, blog-what-to-do-with-an-old-computer, blog-how-much-water-and-power-ai-uses]
+---
+
+# How to get some of the stars back
+
+A child is born somewhere you can still see 250 stars. If the sky there keeps brightening the way it has lately, she'll see [about 100 by the time she turns 18](https://darksky.org/news/new-study-highlights-the-need-for-urgent-action-to-reverse-runaway-light-pollution/).
+
+That estimate comes from people like you. Over 12 years, volunteers went outside and reported which stars they could see, more than 50,000 times. Researchers found the night sky getting brighter by about 9.6 percent a year, much faster than satellites had suggested.
+
+Most pollution stays after you stop making it. This kind leaves when you turn the switch.
+
+## Safety comes first
+
+Some places need more light. In 2016, New York City put bright light towers in high-crime public housing developments chosen at random, and researchers estimated [at least a 36 percent drop](https://www.nber.org/digest/jul19/bright-lights-fewer-serious-crimes-new-york-city-projects) in serious crimes outdoors at night. Anyone who walks home through a dark courtyard deserves a working lamp, and should be able to get one with a phone call.
+
+So the question for each light is whether it's landing on the path. Light that goes into the sky or a neighbor's bedroom isn't protecting anyone, and somebody is paying for it.
+
+## Walk around your own building
+
+Go out after dark and look at each fixture. DarkSky International, a group that campaigns for this, and the Illuminating Engineering Society agree on [five questions](https://darksky.org/resources/guides-and-how-tos/lighting-principles/):
+
+| Ask | If the answer is no |
+|---|---|
+| Does it have a purpose? | Turn it off |
+| Does it point only where it's needed? | Aim it down, or add a shield so you can't see the bulb from the street |
+| Is it as dim as it can be? | Try [300 lumens or less for a path](https://darksky.org/get-involved/home-lighting-assessment/), and stay under 1,000 for anything at home |
+| Is it on only when someone's there? | Add a motion sensor or a timer |
+| Is the color warm? | Choose a bulb marked 2700K or lower |
+
+Stand where a visitor would. If a light makes you squint, it's hiding the step you need to see.
+
+If you rent, close the curtains, change the bulb you control, and show your landlord the table. A shop can put its sign and window on a timer that ends an hour after closing.
+
+## Birds are watching too
+
+Millions of birds cross New York every spring and fall, mostly at night, steering partly by natural light. Bright buildings pull them off course and in among the glass. NYC Bird Alliance estimates that [about a quarter of a million die](https://nycbirdalliance.org/lightsout) from hitting windows in the city each year.
+
+If you work on a high floor, turn off your lights when you leave in spring and fall, or pull the shades. Ask the building to do the lobby.
+
+## Count the stars for science
+
+The same project that measured the change, [Globe at Night](https://globeatnight.org/), still needs people.
+
+1. Pick a clear night with no moon. [Dark Sky Week](https://darksky.org/what-we-do/events/dark-sky-week/) runs April 5 to 11, 2027, around the new moon for that reason.
+2. Go out more than an hour after sunset, and give your eyes ten minutes away from your phone.
+3. Find the constellation of the month. A night sky app will point you to it.
+4. Compare what you see with the charts on the site, choose the closest one, and send it.
+
+It takes a quarter of an hour, and a city sky counts as much as a desert one. Three stars from the Bronx is a real measurement.
+
+Do it with a child, and do it again next April. Changing the lights on your own street won't bring back the Milky Way. It may bring back the fourth star, and you'll be the one who knows it's new.
+
+## Sources
+
+- [New study on light pollution](https://darksky.org/news/new-study-highlights-the-need-for-urgent-action-to-reverse-runaway-light-pollution/), DarkSky International, January 2023: a summary of the study in *Science*, with the yearly rate, the number of reports, and the child's sky.
+- [Five principles for responsible outdoor lighting](https://darksky.org/resources/guides-and-how-tos/lighting-principles/) and [the home assessment](https://darksky.org/get-involved/home-lighting-assessment/), DarkSky International: what to check, and how bright and how warm.
+- [Bright lights, fewer serious crimes](https://www.nber.org/digest/jul19/bright-lights-fewer-serious-crimes-new-york-city-projects), National Bureau of Economic Research, July 2019: the New York City experiment and its limits. The towers were brighter than ordinary lamps.
+- [Artificial light at night](https://nycbirdalliance.org/lightsout), NYC Bird Alliance: migration and window collisions.
+- [Globe at Night](https://globeatnight.org/): how to count and report.
+- [International Dark Sky Week](https://darksky.org/what-we-do/events/dark-sky-week/), DarkSky International: the dates and why they follow the new moon.
