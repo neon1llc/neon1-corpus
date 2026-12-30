@@ -33,11 +33,11 @@ Choose a well-known manager with family sharing and apps for all your devices, i
 
 ## Set it up
 
-1. **The organizer creates the family account** and sets a long master password. Four or five random words are easy to remember and hard to guess.
-2. **Turn on two-step sign-in** for the manager itself.
-3. **Set up recovery now,** the way your product does it, and write anything it gives you on paper, kept at home with other important papers. Protect this most.
+1. **The organizer creates the family account.** Set a long master password. Four or five random words are easy to remember and hard to guess.
+2. **Turn on two-step sign-in.** Do it for the manager itself.
+3. **Set up recovery now.** Follow your product's way of doing it, and write anything it gives you on paper, kept at home with other important papers. Protect this most.
 4. **Invite each family member.** Each person gets their own vault and master password. Streaming and Wi-Fi go in a shared vault.
-5. **Install it on every device,** then turn on autofill in the phone's settings.
+5. **Install it on every device.** Then turn on autofill in the phone's settings.
 
 ## Move the important accounts first
 
