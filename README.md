@@ -12,7 +12,7 @@ From [neon1](https://neon1.tech). *1 is glad to be of service.*
 | [`corpus/engagement/`](corpus/engagement) | Working with neon1: the services, ways to engage, pricing, how a project runs, contact, the agreement |
 | [`corpus/faq/`](corpus/faq) | Working with neon1, and help for the 1NEON portal |
 | [`corpus/case-studies/`](corpus/case-studies) | Past projects, each told as Needs, Execute, Observe, Normalize |
-| [`corpus/products/`](corpus/products) | 1NEON, bright, AWS CLIP, DeployOps, Ready, Secure, Go, and the education guides |
+| [`corpus/products/`](corpus/products) | 1NEON, bright, AWS CLIP, Ready, Secure, Go, and the education guides |
 | [`corpus/standards/`](corpus/standards) | How neon1 works: operating principles, discovery and delivery, security, AI quality, technology decisions, reliability, measurement, writing and client trust |
 | [`corpus/guides/`](corpus/guides) | How-tos and typical engagements, for owners, teams, and families |
 | [`corpus/landscape/`](corpus/landscape) | The ways to get technology work done, and an open-source shortlist |
