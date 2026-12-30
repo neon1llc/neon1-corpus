@@ -11,6 +11,8 @@ topic: community
 status: adopted
 updated: 2026-12-29
 created: 2026-12-08
+about_on: 2025-12-02
+about: "GivingTuesday"
 edition: "1.0"
 consumers: [chat, blog, ai]
 pdf: false
@@ -24,7 +26,7 @@ A shop owner wants to know if online booking is worth the monthly fee. A student
 
 None of them would go to a developer conference. All of them would come to a room at the library with a person at the front who says, "Let's find out."
 
-That person can be you. Choosing a topic and booking a room doesn't take an engineering background, and saying "I don't know, let's look" in front of people is good for the room.
+GivingTuesday asks people to give money, or time, or whatever they have. An hour in a room like that is a good answer, and that person at the front can be you. Choosing a topic and booking a room doesn't take an engineering background, and saying "I don't know, let's look" in front of people is good for the room.
 
 ## Visit one first
 
@@ -34,7 +36,7 @@ Go to somebody else's meetup before you plan your own, and notice what made it e
 |---|---|---|
 | [Queens Public Library](https://www.nyc.gov/employment/programs/qpl-technology-training) | Technology workshops and one-on-one help | Open to every skill level |
 | [Permacomputing NYC](https://nyc.permacomputing.net/) | Making computers last longer and use less energy | Second Tuesday of the month in Ridgewood, Queens, with no experience needed |
-| [NY Tech Alliance](https://www.nytech.org/events) | Runs the NY Tech Meetup, a night of demos | Check the page for 2027 dates |
+| [NY Tech Alliance](https://www.nytech.org/events) | Runs the NY Tech Meetup, a night of demos | Check the page for dates |
 | [Cornell Learning Machines Seminar](https://lmss.tech.cornell.edu/) | Research talks on machine learning at Cornell Tech | Reserve a seat ahead |
 
 Somewhere else? Start with your public library's calendar.
@@ -61,5 +63,5 @@ If someone leaves understanding a tool well enough to decide against it, the eve
 
 - [QPL Technology Training](https://www.nyc.gov/employment/programs/qpl-technology-training), Jobs NYC: Queens Public Library's workshops and one-on-one help.
 - [Permacomputing NYC](https://nyc.permacomputing.net/): the meeting place, the schedule, and who it's for.
-- [Events](https://www.nytech.org/events), NY Tech Alliance: the NY Tech Meetup, and the note that 2027 plans are coming.
+- [Events](https://www.nytech.org/events), NY Tech Alliance: the NY Tech Meetup and its schedule.
 - [Cornell Learning Machines Seminar](https://lmss.tech.cornell.edu/), Cornell Tech: topics and how to attend.

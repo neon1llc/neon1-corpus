@@ -11,6 +11,8 @@ topic: hiring
 status: adopted
 updated: 2026-12-29
 created: 2026-11-12
+about_on: 2026-12-08
+about: "Small business optimism hit a two-year low"
 edition: "1.0"
 consumers: [chat, blog, ai]
 pdf: false
@@ -23,6 +25,8 @@ related: [templates-proposal, examples-proposal-options, blog-questions-before-y
 Your office computers are slow, so you ask three companies for a price. All three quote a new server. You compare the numbers, pick the middle one, and feel you've done it properly.
 
 Nobody told you that the computers slow down at 8 a.m. because that's when the backup runs.
+
+That mistake costs more in a careful year. In November 2026, [only 9 percent of small business owners](https://www.nfib.com/news/press-release/new-nfib-survey-small-business-optimism-declines-in-november/) said it was a good time to expand, and overall optimism was at its lowest in two years.
 
 Getting three quotes is still a good habit. It shows you the going rate, and a price far above the others deserves a question. What it can't show you is whether everyone priced the wrong job.
 
@@ -62,5 +66,6 @@ neon1's [proposal template](../templates/proposal.md) has room for this, and a [
 
 ## Sources
 
+- [Small business optimism declines in November](https://www.nfib.com/news/press-release/new-nfib-survey-small-business-optimism-declines-in-november/), National Federation of Independent Business, December 8, 2026: owners' plans to expand, and the lowest reading since October 2024.
 - [Set boundaries](https://basecamp.com/shapeup/1.2-chapter-03), from *Shape Up* by Ryan Singer, Basecamp: how an appetite differs from an estimate.
 - [Proposal template](../templates/proposal.md) and [example with options](../examples/proposal-options.md), neon1: the blank form and a fictional one filled in.

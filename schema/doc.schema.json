@@ -111,6 +111,15 @@
       "type": "string",
       "description": "Post: the period of the real work it comes from, such as \"September 2025\" or \"October to November 2025\". Shown to readers as Work from."
     },
+    "about_on": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+      "description": "Post: the day it's about, such as the day a rule changed or an awareness day. The blog and its timeline are ordered by it, one post to a day. It's never the day a post was written or published: created and public_on say that, and the page, the feed, and search data keep them."
+    },
+    "about": {
+      "type": "string",
+      "description": "Post: what happened on about_on, in a few words, such as \"World Water Day\". Shown beside the date, so a reader knows whose date it is."
+    },
     "consumers": {
       "type": "array",
       "items": {
@@ -205,9 +214,11 @@
         "hiring",
         "ai",
         "community",
+        "learning",
+        "earth",
         "websites"
       ],
-      "description": "Post: what a reader comes for. office is running a small office, hiring is getting technical help, ai is AI and automation, community is family and neighbors, and websites is building a website."
+      "description": "Post: what a reader comes for. office is running a small office, hiring is getting technical help, ai is AI and automation, community is family and neighbors, learning is school and study, earth is the environment and space, and websites is building a website."
     },
     "role": {
       "type": "string",
@@ -365,10 +376,12 @@
       "last_section": "Sources"
     },
     "post": {
-      "$comment": "A blog post on neon1.tech/blog/, in neon1's voice. created is the day it was first written, and public_on the day it went public. covers names the period of the work a post looks back on. The last section is Sources, and every outside fact is cited there.",
+      "$comment": "A blog post on neon1.tech/blog/, in neon1's voice. created is the day it was first written, and public_on the day it went public. covers names the period of the work a post looks back on. about_on is the day the post is about and about names it, and the blog is ordered by that day. The last section is Sources, and every outside fact is cited there.",
       "required": [
         "audience",
-        "topic"
+        "topic",
+        "about_on",
+        "about"
       ],
       "last_section": "Sources"
     }

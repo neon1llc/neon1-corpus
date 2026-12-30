@@ -11,6 +11,8 @@ topic: ai
 status: adopted
 updated: 2026-12-29
 created: 2026-12-29
+about_on: 2026-12-18
+about: "The Federal Reserve updated its wealth figures"
 edition: "1.0"
 consumers: [chat, blog, ai]
 pdf: false

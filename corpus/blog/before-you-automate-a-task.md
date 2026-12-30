@@ -11,6 +11,8 @@ topic: ai
 status: adopted
 updated: 2026-12-29
 created: 2026-12-08
+about_on: 2026-10-20
+about: "A survey counted AI agents' mistakes"
 edition: "1.0"
 consumers: [chat, blog, ai]
 pdf: false
@@ -25,6 +27,8 @@ An email arrives at a busy front desk: "Can I come in sometime Thursday afternoo
 Nobody took that job to copy text between windows. Handing it to a machine gives a person their afternoon back, and the tools to do it are better than they have ever been.
 
 Two kinds of tool can share the work. Ordinary software is best where the rules are clear: a calendar knows if 2 p.m. is open. AI is best where the input is messy, like "sometime Thursday afternoon." Many good automations use both, and give AI the smaller part.
+
+They're also in use before they're ready. In [a survey of 1,030 people](https://www.financialcontent.com/article/bizwire-2026-10-20-54-of-companies-report-an-ai-agent-error-in-the-past-90-days-nylas-survey-finds) who build or buy AI systems, published October 20, 2026, 54 percent said an AI agent had made a mistake in the past 90 days. Most often it had set off work the team had to undo.
 
 Before you build one or buy one, settle four things.
 
@@ -73,6 +77,7 @@ That last agreement deserves a real conversation. People help an automation succ
 
 ## Sources
 
+- [54% of companies report an AI agent error in the past 90 days](https://www.financialcontent.com/article/bizwire-2026-10-20-54-of-companies-report-an-ai-agent-error-in-the-past-90-days-nylas-survey-finds), Nylas, October 20, 2026: who was asked and what went wrong. Nylas sells tools for AI agents.
 - [OWASP Top 10 for LLM applications, 2026](https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/), OWASP GenAI Security Project, August 2026: the main risks in applications built on AI models.
 - [OWASP 2026 LLM Top 10: "The model will be fooled"](https://www.helpnetsecurity.com/2026/08/06/owasp-2026-llm-top-10-released/), Help Net Security, August 2026: prompt injection still first, and the authors' advice.
 - [Transparency and explainability](https://oecd.ai/en/dashboards/ai-principles/P7), OECD AI Principles: helping people understand and challenge what an AI system decides.

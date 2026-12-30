@@ -11,6 +11,8 @@ topic: websites
 status: adopted
 updated: 2026-12-29
 created: 2026-11-12
+about_on: 2026-12-01
+about: "The Optimizely attack was explained"
 covers: "November 2026"
 edition: "1.0"
 consumers: [chat, blog, ai]
@@ -25,6 +27,8 @@ On September 14, 2026, attackers used a stolen key to change the scripts that Br
 
 The owners of those sites had pasted in one line from a company they trusted. That's how most small sites get a newsletter box.
 
+Two months later it happened to large ones. On November 16, attackers changed scripts that Optimizely serves for testing web pages, and [at least 178 organizations](https://www.infoq.com/news/2026/12/optimizely-malware-attack/), including CNN, the BBC, and IKEA, passed malware to their own visitors.
+
 ## The header that limits it
 
 A [Content Security Policy](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CSP), or CSP, is a response header that tells the browser where a page may load things from. A strict one starts like this:
@@ -37,7 +41,7 @@ form-action 'self'; frame-ancestors 'none'
 
 `'self'` means your own address. With this policy, a script from anywhere else won't load, and neither will one written directly into the page. If someone finds a way to slip code into your HTML, the browser refuses to run it, which is why [OWASP recommends a CSP](https://cheatsheetseries.owasp.org/cheatsheets/Content_Security_Policy_Cheat_Sheet.html) as a second layer against cross-site scripting.
 
-Know its limit. If your policy names a vendor's address so that their widget works, then whatever that address serves will run. A policy that allowed Brevo's scripts would have let the changed ones through. The protection comes from how short the list is.
+Know its limit. If your policy names a vendor's address so that their widget works, then whatever that address serves will run. A policy that allowed Brevo's scripts would have let the changed ones through. The Optimizely script came from an allowed address too, but it fetched the rest of the attack from somewhere else, and researchers noted that a strict enough policy could have blocked that part. The protection comes from how short the list is.
 
 ## What it costs
 
@@ -66,6 +70,7 @@ The policies neon1 uses are in [neon1-aws-core](https://github.com/neon1llc/neon
 ## Sources
 
 - [Brevo supply-chain attack injected ClickFix scripts on customer sites](https://www.bleepingcomputer.com/news/security/brevo-supply-chain-attack-injected-clickfix-scripts-on-customer-sites/), BleepingComputer, September 17, 2026: the stolen key, the hours, and the estimate.
+- [Optimizely supply-chain attack](https://www.infoq.com/news/2026/12/optimizely-malware-attack/), InfoQ, December 1, 2026: the sites affected, and what a policy could have stopped.
 - [Content Security Policy](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CSP), MDN: what each directive does, and report-only mode.
 - [Content Security Policy cheat sheet](https://cheatsheetseries.owasp.org/cheatsheets/Content_Security_Policy_Cheat_Sheet.html), OWASP: CSP as defense in depth.
 - [Mermaid](https://mermaid.js.org/): the diagram language.

@@ -11,6 +11,8 @@ topic: ai
 status: adopted
 updated: 2026-12-29
 created: 2026-12-29
+about_on: 2026-12-29
+about: "The day it was written"
 public_on: 2026-12-29
 edition: "1.1"
 consumers: [chat, blog, ai]

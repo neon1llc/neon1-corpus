@@ -8,10 +8,12 @@ short:
 type: post
 topic: office
 status: adopted
-updated: 2026-12-28
+updated: 2026-12-29
 created: 2026-11-12
+about_on: 2026-05-07
+about: "World Password Day"
 public_on: 2026-12-28
-edition: "1.2"
+edition: "1.3"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Owners and office managers of small offices"
@@ -34,7 +36,7 @@ For three weeks, someone else quietly reads the office mailbox. Then a client ge
 
 A second proof at sign-in, called multi-factor authentication or MFA, makes a stolen password useless on its own. The strongest kinds would have refused the fake page outright.
 
-The FBI recommends MFA for webmail and remote access, and for tax and accounting offices the [FTC Safeguards Rule requires it](https://www.ecfr.gov/current/title-16/section-314.4), or an equally strong control approved in writing, for anyone who signs in to a system with client information. Filing season usually opens in late January, so the quiet weeks before it are the time to set this up.
+The FBI recommends MFA for webmail and remote access, and for tax and accounting offices the [FTC Safeguards Rule requires it](https://www.ecfr.gov/current/title-16/section-314.4), or an equally strong control approved in writing, for anyone who signs in to a system with client information. For a tax office, any month outside filing season is the time to set this up.
 
 ## Which accounts first
 

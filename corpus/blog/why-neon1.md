@@ -5,19 +5,21 @@ summary: "For the problems that sit between two systems, where nobody is looking
 short:
   - "Technology trouble often sits between systems that each work fine alone."
   - "You can find most of it yourself by following one order, one patient, or one file from start to finish."
-  - "You can write down what you need in a free 1NEON account, whenever you have the time. [Start one](#when-you-want-help)."
+  - "[Find your own gap](#find-your-own-gap) with a pencil in half an hour."
 type: post
 topic: hiring
 status: adopted
 updated: 2026-12-29
 created: 2026-11-12
+about_on: 2025-09-07
+about: "neon1.tech first went live"
 public_on: 2026-11-15
-edition: "1.18"
+edition: "1.19"
 landing_read: 1
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Anyone with technology that mostly works"
-related: [guides-free-accounts, company-process, product-1neon]
+related: [company-process, blog-questions-before-you-hire-a-technology-consultant]
 ---
 
 # Why neon1 exists
@@ -47,10 +49,9 @@ neon1 takes on that kind of work for small businesses, technical teams, schools,
 
 A project [runs in four phases](../engagement/process.md). It starts with how you work today. You get a recommendation, or options when there's a real choice, and you decide. When it's finished, the accounts, the documentation, and the system are yours, and somebody on your side knows how to run it.
 
-To begin without talking to anyone, open a [free 1NEON account](../guides/free-accounts.md) and write down what you need in your own words. You can ask for a first read of up to three projects, or [book a call](https://calendly.com/book-neon1/initial), and neon1 will have read what you wrote before you speak.
+To begin, bring your page of marks to a [free 30-minute call](https://calendly.com/book-neon1/initial).
 
 ## Sources
 
 - [Operations integration and monitoring](../case-studies/one-view-of-the-shop.md), neon1: a point of sale and an order system joined into one view.
 - [How a project runs](../engagement/process.md), neon1: the four phases.
-- [How 1NEON accounts work](../guides/free-accounts.md), neon1: what a free account holds.

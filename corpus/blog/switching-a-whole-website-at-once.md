@@ -11,6 +11,8 @@ topic: websites
 status: adopted
 updated: 2026-12-29
 created: 2026-11-12
+about_on: 2026-11-25
+about: "The week of Black Friday"
 covers: "November 2026"
 edition: "1.0"
 consumers: [chat, blog, ai]
@@ -22,6 +24,8 @@ related: [company-architecture, standards-reliability-and-recovery, blog-a-stric
 # How to update a whole website at once
 
 In November 2026, neon1.tech opened as a blank page on a phone. A refresh fixed it a few seconds later. It happened only while a new version was going out, and someone visiting for the first time wouldn't know to refresh.
+
+A few seconds is easy to shrug off in a quiet week. In the week of Black Friday, a shop could lose a sale to it.
 
 If your site is a folder of files that you copy to a server or a bucket, yours can do the same.
 

@@ -1,0 +1,83 @@
+---
+id: blog-can-a-blind-patient-book-with-you
+title: "Can a blind patient book an appointment with you?"
+summary: "A ten-minute test of your own booking page, what usually breaks, and what to send your web person."
+short:
+  - "Put the mouse away and try to book with your own form. If you get stuck, so do some of your patients."
+  - "Labels, buttons, and the calendar cause most of the trouble, and most of it is quick to fix."
+  - "[Send this list](#what-to-send-your-web-person) to whoever runs your site."
+type: post
+topic: office
+status: adopted
+updated: 2026-12-29
+created: 2026-12-29
+about_on: 2026-07-26
+about: "Anniversary of the Americans with Disabilities Act"
+edition: "1.0"
+consumers: [chat, blog, ai]
+pdf: false
+audience: "Owners and office managers of medical, dental, and other appointment-based offices"
+related: [blog-does-your-it-person-need-a-baa, guides-before-you-buy, blog-questions-before-you-hire-a-technology-consultant]
+---
+
+# Can a blind patient book an appointment with you?
+
+Michael Taylor is blind and uses a screen reader, software that reads a page aloud. Filling in an online form to schedule a visit, he came to a box offering him a patient portal account. His screen reader said it was checked, so he sent the form and waited.
+
+[Nothing came](https://blog.usablenet.com/healthcare-digital-accessibility-appointment-scheduling). When someone who could see the page looked with him, they found the box was announced as checked whether it was or not.
+
+To anyone who could see it, the form looked fine.
+
+## Try it yourself
+
+This takes ten minutes, and you don't need any tools.
+
+1. **Put the mouse out of reach.** Open your booking page and use only Tab, Shift and Tab, Enter, the space bar, and the arrow keys.
+2. **Try to book.** Can you always see where you are on the page? Can you get into the calendar, change the month, and pick a time?
+3. **Make a mistake on purpose.** Leave out the phone number. Does the page tell you what's wrong, in words, near the field?
+4. **Close your eyes and listen.** On an iPhone, ask Siri to turn on VoiceOver, then swipe right to move from item to item. Listen for "button" with no name. That's what a blind patient hears.
+
+Whatever stopped you can stop a patient. That could be someone who can't see the screen, can't hold a mouse, has a broken wrist, or is 80 years old with the text turned up.
+
+## What usually breaks
+
+In February 2026, [WebAIM checked a million home pages](https://webaim.org/projects/million/). It found detectable problems on 95.9 percent of them, more than the year before. The common ones look like this in a booking form:
+
+- **Fields with no label.** Half the pages had at least one. Gray text inside the box that vanishes when you type doesn't count.
+- **Buttons with no name.** The arrow that changes the month is often a picture with nothing for a screen reader to say.
+- **Times shown only by color.** If full slots are just gray, Taylor writes, he has to pick one and see whether it goes through. Listing only the open times fixes it for everyone.
+- **Pale text.** It was on 84 percent of pages.
+
+A phone number near the top helps too, as long as someone answers it.
+
+## What the law says, and when
+
+The Americans with Disabilities Act was signed on July 26, 1990, before most offices had a website. In 2024, federal agencies finally set out what an accessible website means for government offices and health care. In spring 2026, as the first deadlines arrived, [they pushed them back a year](https://nfb.org/images/nfb/publications/bm/bm26/bm2607/bm260703.htm). The National Federation of the Blind sued over the delay in May.
+
+If your practice takes Medicare, Medicaid, or other federal health funding, [the new dates](https://www.texmed.org/Template.aspx?id=67217) are May 11, 2027, with 15 or more employees, and May 10, 2028, with fewer. The rule covers what patients use: your website, your app, and the kiosk at the front desk.
+
+Buying a product that adds a floating accessibility button won't settle it. The form underneath has to work.
+
+## What to send your web person
+
+> Please check our booking page, from the first click to the confirmation:
+>
+> 1. Every field has a visible label that a screen reader announces.
+> 2. Every button and arrow has a name.
+> 3. The whole booking works from a keyboard, and you can always see where you are.
+> 4. Open times are listed as text, and full ones are left out.
+> 5. Errors say what to fix, beside the field.
+> 6. Text has at least 4.5 to 1 contrast against its background.
+>
+> Please test with VoiceOver or NVDA and tell us what you found. We're aiming for WCAG 2.1, level AA.
+
+If you rent your booking tool, send the same list to its maker and ask for their accessibility report. Do it before you renew.
+
+Then ask a patient who uses a screen reader or large text how booking goes for them, and pay them for the hour.
+
+## Sources
+
+- [Scheduling healthcare appointments as a blind patient](https://blog.usablenet.com/healthcare-digital-accessibility-appointment-scheduling), Michael Taylor, UsableNet, February 2026: the checkbox, the calendar arrows, and the grayed-out times. UsableNet sells accessibility services.
+- [The WebAIM Million, 2026](https://webaim.org/projects/million/), WebAIM, March 2026: how many home pages had problems, and which.
+- [Federation sues government agencies over delayed web accessibility rules](https://nfb.org/images/nfb/publications/bm/bm26/bm2607/bm260703.htm), National Federation of the Blind, July 2026: the 2024 rules, the delay, and the lawsuit.
+- [HHS delays digital accessibility standards](https://www.texmed.org/Template.aspx?id=67217), Texas Medical Association, 2026: who is covered, what counts, and the new dates.
