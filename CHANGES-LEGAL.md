@@ -2,6 +2,11 @@
 
 Every substantive change to the legal pages, newest first, so a lawyer can review it. The terms of use and privacy policy mirror `apps/web/src/legal/` in the 1NEON repo, and the service agreement mirrors `packages/domain/src/agreement.ts`, so a change here is made there too.
 
+## How neon1 uses AI 2.16, December 30, 2026: where AI stops for a person
+
+- **policies/ai-use.md.** Names the points where AI stops for a person (production, live money, outside email, signatures, and steps that can't be undone), says costly work is capped first, that secrets stay in a secret store, and that only a person's own words count as approval. These describe current practice. The rules for confidential, payment, and health information are unchanged.
+- For a lawyer: none.
+
 ## December 30, 2026: wording brought in line with what the systems do
 
 - **policies/cookies.md 4.23.** Adds `n1.edge-pan`. A chat draft is also cleared at sign-out. With sessions off, a new check cookie lasts 10 minutes, and bright's sign-in and the connected-browser cookies don't follow the switch.
