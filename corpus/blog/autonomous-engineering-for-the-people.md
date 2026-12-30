@@ -15,7 +15,7 @@ about_on: 2026-12-29
 about: "The day it was written"
 public_on: 2026-12-29
 landing_read: 8
-edition: "1.7"
+edition: "1.9"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Anyone building with AI, hiring someone who does, or doubting the whole thing"
@@ -89,20 +89,29 @@ Judge anyone who builds with AI, neon1 included, by what they make, who it helps
 
 neon1 directs its AI with standing briefs. Here they are, shortened and grouped for print. The working briefs are longer, and they sit inside [limits no brief can widen](#the-limits-every-brief-works-inside).
 
-Each brief answers one question, and each runs as a cycle of phases: engineer, deploy, improve, explore, and repeat. What the last one finds decides what the first one builds next. AI runs the phases by itself. A person takes the three that commit neon1 to something, and a failed check sends the work back instead of on.
+Each brief answers one question, and each runs as a cycle of phases: engineer, deploy, improve, explore, and repeat. What the last one finds decides what the first one builds next.
+
+The figure has one key. The line under a word says who does that phase, and the line between two words says who moves the work on.
+
+- **Solid is AI.** That is most of the words: the research, the design, the code, the tests, and most of the planning. The curved arrows outside a ring are AI's own too: a failed check sends the work back.
+- **Dotted is a person.** A person asks for the work, complains when it drags, and approves each release. Just inside every solid arrow runs a dotted one of the same length that points both ways, because a person can steer any phase while it runs, or send it back to the one before. When a phase feels unfinished, the cause is usually something the phase before missed, so that one is done again.
+- **Dashed needs both.** AI writes a plan and a person agrees to what done means. AI recommends what to build next and a person makes the call.
+
+Kief Morris calls this working [on the loop](https://www.martinfowler.com/articles/exploring-gen-ai/humans-and-agents.html): the person sets the rules the work runs inside, watches what comes out, and steps in. Checking every line would make the person the bottleneck, and looking away would leave nobody answering for the result.
 
 The figure is a map in four levels: a cycle, its phases, the tools, practices, and standards each phase uses, and the parts of neon1 that use them. Choose any one to see what it connects to. The four rings show the cycles and their phases, and combining them into one loop draws all four levels at once. The map names the main ones for each phase, the security tools included, and [how neon1 is built](../company/architecture.md) has more. They are named because neon1 is [secure in the open](../policies/security.md#secure-in-the-open): a design has to hold up when anyone can read it, so the only secrets are keys, passwords, and people's information.
 
 ```cycles
 Engineering: How is it built well?
-- Research: Find the proven way, its license, and its known faults. | Documentation, Open source, Licenses | Primary sources, Open source first
-- Design: Settle the structure, the screens, and where each fact lives. | Architecture, Design system, UI/UX, Accessibility | Design tokens, WCAG, Well-Architected, Open design
-- Plan (a person): Write what done means, and what it may cost, before any code. | Acceptance criteria, Scope, Estimates | Done in writing, Spending limit
+- Ask (a person; Most work starts as a person's request, in their own words.): Say what is wanted, and why. | Goal, Constraints | Request cards, Claude Code
+- Research: Find the proven way, its license, and its known faults. | Documentation, Open source, Licenses | Primary sources, Open source first, Codex
+- Design (AI; For a new screen or a redesign, a person picks the look from pictures first.): Settle the structure, the screens, and where each fact lives. | Architecture, Design system, UI/UX, Accessibility | Design tokens, WCAG, Well-Architected, Open design
+- Plan (AI, then both; AI writes the plan, and for anything large a person agrees to what done means before building starts.): Write what done means, and what it may cost, before any code. | Acceptance criteria, Scope, Estimates | Done in writing, Spending limit
 - Reproduce: Get the proven part running here before changing it. | Shared parts, Baseline | Storybook, Tiptap, Excalidraw
 - Integrate: Connect one thin path from end to end, then widen it. | Data, Dependencies, Contextual pathways | Hono, Zod, Yjs, DynamoDB
 - Develop: Write only the part that's missing. | Least code, Naming, Security controls | React, TypeScript, No framework, NIST SSDF, Gitleaks
 - Test: Break it on purpose, from one hover to a whole workflow. | Unit tests, Integration tests, Chaos tests, Every action | Playwright, Vitest, Chaos runs, axe | Develop
-- Review: Judge the result against the plan, without the builder's reasons. | Second opinion, Use cases | Blind review, OWASP ASVS, MITRE ATT&CK | Plan
+- Review: Judge the result against the plan, without the builder's reasons. | Second opinion, Use cases | Blind review, OWASP ASVS, MITRE ATT&CK, ChatGPT | Plan
 - Revise: Fix the cause, then every other place it occurs. | Root cause, Same fault elsewhere | Fix every case, Dependabot
 - Enhance: Improve what works, and move it onto the shared parts. | Unification, Deduplication, Consistency | Design tokens, Storybook, Convention check
 => A build that passed its tests and its review, with the plan it was judged against.
@@ -110,7 +119,7 @@ Engineering: How is it built well?
 Deployment: How does it reach people?
 - Plan: Name what ships, in what order, and the way back. | Dependencies, Rollback | Version numbers, Terraform, AWS Backup
 - Test: Run the whole release where nobody depends on it. | Integration tests, Every action | Dev copy, Playwright, Gitleaks | Engineering
-- Approve (a person): Say yes to this release, and only this one. | Evidence, Scope | Done in writing, Blind review
+- Approve (a person; A person looks at the test copy, then says yes or sends it back.): Say yes to this release, and only this one. | Evidence, Scope | Done in writing, Blind review
 - Deploy: Ship the exact version tested, dependencies first. | Exact version, Dependencies | GitHub Actions, Short-lived keys, AWS Lambda, CloudFront
 - Verify: Open it live and use it, on a phone too. | Every action, Phone and desktop | Playwright, WebKit, Visitor pass | Deploy, with the last good version
 - Observe: Watch errors, speed, and cost under real use. | Monitoring, Performance, Cost | CloudWatch, AWS Budgets, Visit monitoring, Lighthouse
@@ -118,20 +127,21 @@ Deployment: How does it reach people?
 => What happened once people used it: errors, speed, cost, and what they asked for next.
 
 Improvement: How does the work get better?
+- Complain (a person; Nearly every improvement starts with a person saying something was slow, heavy, repeated, or long-winded.): Say what dragged. | Speed, Weight, Repetition, Length | Timing log, GitHub Actions, CloudWatch, Claude Code
 - Measure: Count what passed the first time, and what came back. | Success rate, Cost, Repeated requests | Timing log, Request cards
 - Review: Ask if it was the model, the rule, or the request. | Root cause, Context | NIST AI RMF, Rule files
-- Revise: Change one thing, so the result means something. | Model choice, Reasoning depth, Tools | Model matching, Short handovers
+- Revise (AI; A change that gives an agent more access, or loosens a check, waits for a person's word.): Change one thing, so the result means something. | Model choice, Reasoning depth, Tools | Model matching, Short handovers
 - Test: Run it on real work, against the old way. | Success rate, Simulation | Answer tests, Amazon Bedrock | Revise
 - Document: Write what worked in one place, and delete what it replaces. | Rules, Naming, Housekeeping | Rule files, Convention check, Mermaid, Vale
 => What keeps coming up, and where the numbers say it could be better.
 
 Exploration: What's worth trying next?
-- Question: Ask what this could become, and what people keep asking for. | Curiosity, Repeated requests | Request cards, Visit monitoring
+- Question (both; A person's repeated requests and stray ideas start most of these, and AI is told to bring its own.): Ask what this could become, and what people keep asking for. | Curiosity, Repeated requests | Request cards, Visit monitoring
 - Research: Read how the best have solved it, and where they stopped. | Prior art, Open source | Primary sources, Open source first
 - Compare: Put the same questions to the best examples and to ours. | Benchmarks, Second opinion | Real products, Blind review
 - Prototype: Build the piece most likely to fail. | Original ideas, Imagery, Motion | Three.js, LiveKit, KaTeX, FSRS
 - Test: Use it for real, and note where it drags. | Use cases, Interest | Dev copy, Visitor pass | Prototype
-- Decide (a person): Reproduce it, revise it, enhance it, or drop it. | Scope, Priorities | Decision records, Spending limit
+- Decide (both; AI recommends one with its reasons, and a person makes the call.): Reproduce it, revise it, enhance it, or drop it. | Scope, Priorities | Decision records, Spending limit
 => An idea that proved worth building, with its prototype and the reasons.
 
 + Primary sources (practice): Open the original document, because a summary drops the conditions. | Everything
@@ -193,6 +203,9 @@ Exploration: What's worth trying next?
 + LiveKit (service): Carries the video in a bright classroom. | bright
 + KaTeX (tool): Sets mathematics the way a textbook does. | bright
 + FSRS (tool): Uses research on memory to pick the day a flashcard comes back. | bright
++ Claude Code (tool): Anthropic's coding agent. The conversation where a person asks, steers, and complains, and where most of the building is done. | Everything
++ Codex (tool): OpenAI's coding agent, for small, well-defined jobs: research, audits, and narrow fixes. | Everything
++ ChatGPT (tool): A second company's model audits finished work, so one model's blind spots meet another's. | Website, Knowledge Center, 1NEON
 + Decision records (practice): A choice is kept with its reasons, so it can be reopened fairly. | Knowledge Center, 1NEON, bright, Agent rules
 
 * Website: The public pages at neon1.tech.
@@ -289,6 +302,7 @@ Then show people how you did it.
 - [Harness design for long-running apps](https://anthropic.com/engineering/harness-design-long-running-apps), Anthropic: why the builder and the judge should be separate.
 - [Five basic questions about reward hacking](https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/), METR: how often recent models cheat on tasks chosen because earlier ones did.
 - [Push It Somewhere Else Patrick](https://knowyourmeme.com/memes/push-it-somewhere-else-patrick), Know Your Meme: the line and its episode, "Sandy, SpongeBob, and the Worm."
+- [Humans and agents in software engineering loops](https://www.martinfowler.com/articles/exploring-gen-ai/humans-and-agents.html), Kief Morris: a person in the loop, on the loop, or outside it.
 - [How we rebuilt Next.js with AI in one week](https://blog.cloudflare.com/vinext), Cloudflare: one engineer directing AI, what it covered, and how.
 - [Copyright and artificial intelligence, part 2: copyrightability](https://www.copyright.gov/newsnet/2025/1060.html), US Copyright Office: how much a person must contribute for copyright to apply.
 - [AI use makes us overestimate our cognitive performance](https://www.aalto.fi/en/news/ai-use-makes-us-overestimate-our-cognitive-performance), Aalto University: how people judged their own answers with and without ChatGPT.
