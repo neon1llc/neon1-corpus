@@ -11,11 +11,11 @@ status: adopted
 updated: 2026-12-30
 created: 2025-09-10
 edition: "1.10"
-landing_read: 4
 consumers: [chat, knowledge, ai]
 pdf: true
 audience: "Families and households"
 related: [case-cameras-to-grandmas-email, standards-security-and-data, guides-security-baseline]
+landing_read: 5
 ---
 
 # A password manager for your family
