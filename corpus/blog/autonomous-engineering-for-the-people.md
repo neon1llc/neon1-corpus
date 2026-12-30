@@ -15,7 +15,7 @@ about_on: 2026-12-29
 about: "The day it was written"
 public_on: 2026-12-29
 landing_read: 8
-edition: "1.9"
+edition: "1.10"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Anyone building with AI, hiring someone who does, or doubting the whole thing"
@@ -188,8 +188,8 @@ Exploration: What's worth trying next?
 + AWS Budgets (service): Warns when spending passes a set amount. | Website, Knowledge Center, 1NEON, bright, Neo, Operations, Agent rules
 + Visit monitoring (practice): neon1 wrote its own, with no outside trackers, and visitors choose what it records. | Website, Knowledge Center, Operations
 + Lighthouse (tool): Measures how quickly a page becomes usable. | Website, Knowledge Center
-+ Timing log (practice): Each step records how long it took and whether it passed, failures included. | Agent rules
-+ Request cards (practice): Each request gets a card, which closes when the result has been seen working. | Operations
++ Timing log (practice): Each step records how long it took and whether it passed, failures included. | Operations, Agent rules
++ Request cards (practice): Each request gets a card, which closes when the result has been seen working. | Operations, Agent rules
 + NIST AI RMF (standard): Asks who answers for an AI's mistakes, before anyone relies on it. | 1NEON, Neo, Agent rules
 + Rule files (practice): Every agent reads the same written rules before it starts. | Agent rules
 + Model matching (practice): Each task goes to the model that fits it, and high-stakes checks go to the strongest. | 1NEON, bright, Neo, Agent rules
@@ -206,7 +206,7 @@ Exploration: What's worth trying next?
 + Claude Code (tool): Anthropic's coding agent. The conversation where a person asks, steers, and complains, and where most of the building is done. | Everything
 + Codex (tool): OpenAI's coding agent, for small, well-defined jobs: research, audits, and narrow fixes. | Everything
 + ChatGPT (tool): A second company's model audits finished work, so one model's blind spots meet another's. | Website, Knowledge Center, 1NEON
-+ Decision records (practice): A choice is kept with its reasons, so it can be reopened fairly. | Knowledge Center, 1NEON, bright, Agent rules
++ Decision records (practice): A choice is kept with its reasons, so it can be reopened fairly. | Knowledge Center, 1NEON, Neo, Operations, Agent rules
 
 * Website: The public pages at neon1.tech.
 * Knowledge Center: Guides, policies, and this post, written once and read by every other part.
