@@ -14,6 +14,7 @@ created: 2026-12-29
 about_on: 2026-12-29
 about: "The day it was written"
 public_on: 2026-12-29
+landing_read: 8
 edition: "1.4"
 consumers: [chat, blog, ai]
 pdf: false
