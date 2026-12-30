@@ -54,6 +54,9 @@ jobs:
           echo "release v$top"
       - name: Export every bundle
         run: for t in chat site knowledge ai portal blog; do node tools/export.mjs --target "$t"; done
+      # A rename or removal can't leave a script naming something that's gone (neon1llc/.github, refs/)
+      - if: ${{ !cancelled() }}
+        uses: neon1llc/.github/refs@f841e19629d77f48f4bd0cf41926564a12315c6b
 
   secrets:
     runs-on: ubuntu-latest
