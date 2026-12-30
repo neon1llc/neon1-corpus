@@ -7,7 +7,6 @@ short:
   - "Then list your devices and accounts, close what nobody uses, and write down who to call. [See the ten steps](#the-ten-steps)."
   - "To see what each step stops, [find out which doors are open](#which-doors-are-open) in your office."
 type: guide
-landing_read: 5
 status: adopted
 updated: 2026-12-29
 created: 2026-12-22
@@ -17,6 +16,7 @@ pdf: true
 featured: true
 audience: "Owners and office managers of offices with 1 to 50 people"
 related: [guides-use-case-security-readiness, guides-backups-you-can-trust, guides-payment-fraud, guides-joiners-and-leavers, guides-first-hour, blog-mfa-in-a-small-office]
+landing_read: 3
 ---
 
 # A security baseline for a small office

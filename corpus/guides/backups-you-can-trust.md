@@ -11,7 +11,6 @@ status: adopted
 updated: 2026-12-30
 created: 2025-09-10
 edition: "1.8"
-landing_read: 3
 consumers: [chat, knowledge, ai]
 pdf: true
 featured: true
