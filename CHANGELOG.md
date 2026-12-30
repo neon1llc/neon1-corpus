@@ -25,6 +25,10 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 - Cookie notice (4.22): lists the cookie that keeps a bright sign-up to one browser.
 - Documentation (1.9): a `cycles` code fence is drawn as rings of steps.
 
+### Removed
+
+- DeployOps leaves the products list and the Knowledge Center. Its [repository](https://github.com/neon1llc/deploy-ops) is archived and stays public.
+
 ## v0.59.0 - 2026-12-29
 
 ### Added
