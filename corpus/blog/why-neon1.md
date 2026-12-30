@@ -15,11 +15,11 @@ about_on: 2025-09-07
 about: "neon1.tech first went live"
 public_on: 2026-11-15
 edition: "1.19"
-landing_read: 1
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Anyone with technology that mostly works"
 related: [company-process, blog-questions-before-you-hire-a-technology-consultant]
+landing_read: 1
 ---
 
 # Why neon1 exists

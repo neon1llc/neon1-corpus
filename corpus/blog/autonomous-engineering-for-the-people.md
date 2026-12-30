@@ -19,6 +19,7 @@ consumers: [chat, blog, ai]
 pdf: false
 audience: "Anyone building with AI, hiring someone who does, or doubting the whole thing"
 related: [blog-ai-will-change-how-we-live, policy-ai-use, case-neon1-runs-itself, standards-ai-quality, guides-ai-at-work]
+landing_read: 8
 ---
 
 # Autonomous engineering for the people
