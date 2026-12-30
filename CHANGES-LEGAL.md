@@ -2,6 +2,11 @@
 
 Every substantive change to the legal pages, newest first, so a lawyer can review it. The terms of use and privacy policy mirror `apps/web/src/legal/` in the 1NEON repo, and the service agreement mirrors `packages/domain/src/agreement.ts`, so a change here is made there too.
 
+## Privacy in bright 1.5, December 30, 2026: erasing your own learning when you're also a parent
+
+- **policies/privacy-bright.md 1.5.** Says an adult who is also a parent, helper, or tutor keeps their name in bright after erasing their own learning, and that they're an adult, but not their birth month. bright's next release does this; until then it keeps the birth month too.
+- For a lawyer: none.
+
 ## Blank services agreement 2.3, December 29, 2026: neon1 instead of "I"
 
 - **engagement/service-agreement.md, "The blank agreement (template)", edition 2.3.** The form names neon1 where it said "I", leaves the signer's name blank, and says "Say when neon1 is working". What each side owes is unchanged. Those words had gone out on December 29 under edition 2.2, so a copy marked 2.2 may have either wording. The agreement signed in 1NEON is unchanged at 2.7.

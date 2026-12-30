@@ -26,7 +26,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 - AI quality and oversight (1.12): long paragraphs are lists.
 - Smaller fixes for repetition and links: About neon1, How 1NEON accounts work, Ready, Secure, Go, Security readiness and awareness, How neon1 uses AI, and four short guides.
 - Numbered steps in five guides, including Stop others sending email as you (1.1), open with a complete line.
-- Privacy in 1NEON (1.11) and Privacy in bright (1.5): what a crash report holds and how long it's kept.
+- Privacy in 1NEON (1.11) and Privacy in bright (1.5): what a crash report holds and how long it's kept. bright's page also says what stays when someone who is also a parent, helper, or tutor erases their own learning.
 - Blog posts name what a reader comes for: small offices, hiring tech help, AI, community, school and learning, earth and space, or websites.
 - Every blog post names the day it's about (`about_on`) and what happened then (`about`), from September 7, 2025, on. The blog is ordered by that day, one post to a day. The days it was written and published stay as they were.
 - Turning on multi-factor authentication (1.3): the advice on timing holds all year.
