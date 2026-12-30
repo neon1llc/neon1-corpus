@@ -14,11 +14,11 @@ created: 2026-12-29
 about_on: 2026-12-29
 about: "The day it was written"
 public_on: 2026-12-29
-edition: "1.2"
+edition: "1.3"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Anyone building with AI, hiring someone who does, or doubting the whole thing"
-related: [blog-ai-will-change-how-we-live, policy-ai-use, case-neon1-runs-itself, standards-ai-quality, guides-ai-at-work]
+related: [company-gives-away, blog-ai-will-change-how-we-live, policy-ai-use, case-neon1-runs-itself, standards-ai-quality, guides-ai-at-work]
 ---
 
 # Autonomous engineering for the people
@@ -180,7 +180,7 @@ Hold to these, and to what they imply. Find what they leave out, and act on that
 
 neon1 charges for work, so here is where the line sits.
 
-**Free to read, use, or try:** the [Knowledge Center](https://neon1.tech/knowledge/) and its templates, the [public code](https://github.com/neon1llc) under each project's license, and a [1NEON account](../guides/free-accounts.md).
+**Free to read, use, or try:** the [Knowledge Center](https://neon1.tech/knowledge/) and its templates, the [public code](https://github.com/neon1llc) under each project's license, and a [1NEON account](../guides/free-accounts.md). [What neon1 gives away, and why](../company/gives-away.md) has the whole list.
 
 **Paid:** a person's time on your problem. That means learning how your work gets done today, deciding what to build and what to leave alone, fitting it to the systems you already have, testing it on your real cases, and answering for it afterward. You own the result.
 

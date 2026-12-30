@@ -8,9 +8,9 @@ pdf: false
 published: "https://neon1.tech/1NEON/"
 origin: neon1-1NEON README.md
 status: adopted
-updated: 2026-12-29
+updated: 2026-12-30
 created: 2026-11-06
-edition: "1.14"
+edition: "1.15"
 row_group: site
 row_order: 6
 row_repo: neon1-1NEON
@@ -31,4 +31,4 @@ The neon1 client portal at [neon1.tech/1NEON](https://neon1.tech/1NEON/). Projec
 
 ## Next step
 
-Watch a [four-minute walkthrough](https://neon1.tech/1NEON/live) of a fictional project, read a [sample project](https://neon1.tech/1NEON/example), or [try the demo](https://neon1.tech/1NEON/demo/), which runs in your browser with made-up data. To use 1NEON for real, [make a free account](../guides/free-accounts.md), outline a project, and ask for a first read, or start with [a first call](../engagement/contact.md). In the portal, see [1NEON help](../faq/1neon-help.md).
+Watch a [four-minute walkthrough](https://neon1.tech/1NEON/live) of a fictional project, read a [sample project](https://neon1.tech/1NEON/example), or [try the demo](https://neon1.tech/1NEON/demo/), which runs in your browser with made-up data. To use 1NEON for real, [make a free account](../guides/free-accounts.md), outline a project, and ask for a first read, or start with [a first call](../engagement/contact.md). In the portal, see [1NEON help](../faq/1neon-help.md). [Why 1NEON exists](1neon-why.md) says why it was built and why the code is public.
