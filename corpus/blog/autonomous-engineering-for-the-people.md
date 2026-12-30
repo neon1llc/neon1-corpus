@@ -91,7 +91,7 @@ neon1 directs its AI with standing briefs. Here they are, edited and grouped for
 
 Each brief answers one question, and each runs as a cycle of phases: engineer, deploy, improve, explore, and repeat. What the last one finds decides what the first one builds next. AI runs the phases by itself. A person takes the three that commit neon1 to something, and a failed check sends the work back instead of on.
 
-The figure is a map in four levels: a cycle, its phases, the tools, practices, and standards each phase uses, and the parts of neon1 that use them. Choose any one to see what it connects to. The map names the main ones for each phase, the security tools included, and [how neon1 is built](../company/architecture.md) has more. They are named because neon1 is [secure in the open](../policies/security.md#secure-in-the-open): a design has to hold up when anyone can read it, so the only secrets are keys, passwords, and people's information.
+The figure is a map in four levels: a cycle, its phases, the tools, practices, and standards each phase uses, and the parts of neon1 that use them. Choose any one to see what it connects to. The four rings show the cycles and their phases, and combining them into one loop draws all four levels at once. The map names the main ones for each phase, the security tools included, and [how neon1 is built](../company/architecture.md) has more. They are named because neon1 is [secure in the open](../policies/security.md#secure-in-the-open): a design has to hold up when anyone can read it, so the only secrets are keys, passwords, and people's information.
 
 ```cycles
 Engineering: How is it built well?
