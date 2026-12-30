@@ -9,6 +9,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 - What neon1 gives away, and why (1.0): what costs nothing, what is paid, and the reasoning behind the line.
 - Why bright exists (1.0): why it was built, why the courses cost nothing, where they come from, and what an account is for.
 - Why 1NEON exists (1.0): why it was built, what costs nothing, and why it needs a sign-in.
+- The first hour after something goes wrong (1.2): "Try the first hour", four mornings by the clock to practice the six steps on.
 
 ### Changed
 
