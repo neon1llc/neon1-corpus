@@ -4,9 +4,9 @@ title: How neon1.tech works
 summary: "The parts of neon1.tech, and how they fit together."
 type: page
 status: adopted
-updated: 2026-12-29
+updated: 2026-12-30
 created: 2026-11-11
-edition: "1.32"
+edition: "1.33"
 consumers: [ai]
 pdf: true
 audience: "Anyone curious how the site is put together, from clients to engineers"
@@ -35,11 +35,11 @@ In the Matrix look, green characters fall behind the wordmark, and now and then 
 
 ## The Knowledge Center and blog
 
-[neon1.tech/knowledge](https://neon1.tech/knowledge/) holds neon1's public documents, many with a PDF. Search runs in your browser, so nothing you type leaves it. [The blog](https://neon1.tech/blog/) holds short posts, with a feed at `/blog/feed.xml`.
+[neon1.tech/knowledge](https://neon1.tech/knowledge/) holds neon1's public documents, many with a PDF. [The blog](https://neon1.tech/blog/) holds short posts, with a feed at `/blog/feed.xml`. Search in both runs in your browser, so nothing you type leaves it.
 
 ## The contact form
 
-The form under "send a message" emails hello@neon1.tech. If no answer comes back in time, the page says so and keeps your draft.
+The form under "send a message" saves your message, then emails it to hello@neon1.tech. If email is down, it tries again until the message is handed over, then removes the saved copy. If the page gets no answer in time, it says so and keeps your draft.
 
 ## Neo, the chat
 

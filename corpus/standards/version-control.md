@@ -6,7 +6,7 @@ type: standard
 status: adopted
 updated: 2026-12-30
 created: 2025-08-26
-edition: "3.1"
+edition: "3.2"
 audience: "Developers"
 order: 5
 consumers: [ai]
@@ -85,12 +85,12 @@ Production and client data decide when safeguards apply, not the version number.
 
 ### How this works today
 
-neon1 has one maintainer. On the repositories that deploy to production, main has two rulesets:
+On the repositories that deploy to production, main has two rulesets:
 
 - **No force push or deletion**, with no bypass for anyone, including neon1.
-- **Required checks** must pass before a change lands. As sole maintainer and admin, neon1 can bypass this one, and GitHub warns whenever neon1 does.
+- **Required checks** must pass before a change lands. The owner can bypass this one, and GitHub records each time.
 
-That bypass is for when no second reviewer exists, not for skipping checks. neon1 uses it for small changes it has reviewed as a full diff with the checks run locally, and for urgent fixes when waiting would cause more harm. neon1 reviews each bypass once it's live. When a second maintainer joins, review by someone other than the author becomes required.
+The bypass is for a small change read as a full diff with the checks run locally, or an urgent fix when waiting would do more harm. Each one is reviewed again once it's live. Changes to sign-in, payments, privacy, and client data also go to [separate AI reviewers](../policies/ai-use.md) that don't see the builder's reasoning.
 
 ## Tags
 

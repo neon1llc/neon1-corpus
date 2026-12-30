@@ -12,13 +12,13 @@ origin: "neon1-site src/app/public/index.html#faq"
 status: adopted
 updated: 2026-12-30
 created: 2026-11-07
-edition: "1.49"
+edition: "1.50"
 home:
-  - "Can I start without a call?"
-  - "How do you treat our data and accounts?"
-  - "What if something urgent comes up?"
   - "How is the cost worked out?"
-  - "What if a project needs a specialist?"
+  - "How long does a project take?"
+  - "Who owns what you build?"
+  - "How do you treat our data and accounts?"
+  - "What happens after it's finished?"
 ---
 
 # Working with neon1
@@ -31,9 +31,25 @@ Rather talk? [Book a call](https://calendly.com/book-neon1/initial).
 
 ## How is the cost worked out?
 
-After the first call, you get a short proposal with what it covers, its upkeep, an estimate, and the schedule. A fix of a few hours gets one quote instead. You approve the price before anything starts, and any change to it.
+By the hours the work needs. You get a written estimate with the hours behind it and approve it before anything starts, and any change to it. A fix of a few hours gets one quote instead.
 
 [Pricing](../engagement/pricing.md) covers how a price is set, invoices, and payment methods.
+
+## How long does a project take?
+
+A quick fix takes a few hours, and a project up to about six weeks. Larger work is split into parts, each with its own scope, price, and handover. The proposal names the schedule before you approve it.
+
+## Can you finish or fix something someone else built?
+
+Yes. neon1 starts with an [assessment](../engagement/ways-to-engage.md#assessment) of what exists, then finishes, repairs, or replaces it as a scoped project. One small thing that's broken can go straight to a [quick fix](../engagement/pricing.md#quick-fixes).
+
+## Who owns what you build?
+
+You do, once it's paid for: software, configurations, scripts, documents, and training material. Your data and accounts are yours from the start. The [service agreement](../engagement/service-agreement.md#ownership) has the terms.
+
+## What happens after it's finished?
+
+You run it, with a runbook, a walkthrough, and every account in your name. If something doesn't work as agreed, tell neon1 within 30 days of handover and the fix is free. To have it looked after, add a [care plan](../engagement/ways-to-engage.md#ongoing-care).
 
 ## When do you work?
 
@@ -59,17 +75,17 @@ Yes, in every piece of the work: research, design, writing, code, and tests. A p
 
 neon1 helps source and vet the right one, such as a licensed installer, an independent auditor, or a penetration tester, and their role goes into the proposal. neon1 also works with your lawyer, accountant, or auditor on the technical side.
 
-## What if neon1 becomes unavailable partway through?
+## What do we keep if a project stops partway?
 
-You keep working, because you hold what matters: accounts are in your name, outside vendors bill you, and the work and its records are yours as they stand. If a project ends early, neon1 returns your access and credentials, hands over what is done with its records, and refunds any unearned balance. The [service agreement](../engagement/service-agreement.md) has the terms.
+What you need to carry on: the work done so far with its records, accounts in your name, and vendors that already bill you. neon1 returns your access and credentials and refunds any unearned balance. The [service agreement](../engagement/service-agreement.md) has the terms.
 
 ## Do you earn anything from what you recommend?
 
-neon1 tells you about any referral fee or benefit before you decide. Anything it buys for you is paid back at the receipt's amount.
+neon1 adds no markup to anything it buys for you, and tells you about any referral fee or benefit before you decide.
 
-## Publishing client work
+## Will you publish our project?
 
-neon1 publishes client work only with permission. Naming you, quoting you, or showing identifying material needs a separate yes. Your choices are in the [service agreement](../engagement/service-agreement.md#case-studies).
+Only with your permission. Naming you, quoting you, or showing identifying material needs a separate yes. Your choices are in the [service agreement](../engagement/service-agreement.md#case-studies).
 
 ## Do you tutor?
 

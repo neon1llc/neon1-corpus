@@ -7,9 +7,9 @@ consumers: [site, chat, knowledge, ai]
 pdf: false
 origin: "neon1-bright apps/web/src and docs, v0.1.0"
 status: adopted
-updated: 2026-12-29
+updated: 2026-12-30
 created: 2026-12-28
-edition: "1.2"
+edition: "1.3"
 ---
 
 # FAQs
@@ -19,6 +19,10 @@ edition: "1.2"
 ### What is bright?
 
 A place to learn and be tutored, for any age, at [neon1.tech/bright](https://neon1.tech/bright/).
+
+### What does it cost?
+
+The courses are free. Tutoring is priced with you before it starts.
 
 ### Can I see it before signing up?
 
@@ -108,6 +112,14 @@ Children, teens, adults, and older learners, one-on-one or in a small group, in 
 
 In **Tutoring**, pick an open time. Your tutor accepts it before it's booked. For anyone under 18, a parent books. [Watch it](https://neon1.tech/bright/live?play=book).
 
+### Where do sessions happen?
+
+Online, through a link in the session's plan, or in person by arrangement.
+
+### How do I move or cancel a session?
+
+To move one, pick a new time in **Tutoring** and choose the session under **In place of**. To cancel, message your tutor. An email confirms a session that's called off.
+
 ### What happens in a session?
 
 Your tutor plans it, then closes it with a short recap, what you did on your own, and one next step. Watch [the plan](https://neon1.tech/bright/live?play=plan), [the work](https://neon1.tech/bright/live?play=work), [the feedback](https://neon1.tech/bright/live?play=feedback), and [the recap](https://neon1.tech/bright/live?play=recap).
@@ -131,6 +143,14 @@ The leader sees who joined and the totals, with no names beside answers.
 ### Can I download my data?
 
 Yes, from **Account**, or from **Family** for a child under 13. [Watch it](https://neon1.tech/bright/live?play=data).
+
+### How do I delete it?
+
+Choose delete in **Account**, or in **Family** for a child you set up. It happens 14 days later, and you can change your mind until then.
+
+### Does bright use AI?
+
+bright's AI tools are switched off. Once they're on, they help a tutor draft a recap or message, and a parent's or teen's choice comes first. [How they will work](https://neon1.tech/knowledge/policies/privacy-bright/#ai-in-bright).
 
 ## Help
 

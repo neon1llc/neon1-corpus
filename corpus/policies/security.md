@@ -8,9 +8,9 @@ short:
   - "Good-faith research that follows this policy won't bring legal action from neon1."
 type: policy
 status: adopted
-updated: 2026-12-28
+updated: 2026-12-30
 created: 2026-11-08
-edition: "1.9"
+edition: "1.10"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/knowledge/policies/security/"
@@ -20,7 +20,7 @@ related: [standards-security-and-data, policy-privacy]
 
 # Security disclosure
 
-If you think you've found a security problem in neon1.tech, the 1NEON portal, Neo, or any [neon1llc repository](https://github.com/neon1llc), thank you. Report it privately so it can be fixed first.
+If you think you've found a security problem in neon1.tech, the 1NEON portal, bright, Neo, or any [neon1llc repository](https://github.com/neon1llc), thank you. Report it privately so it can be fixed first.
 
 ## How to report
 
@@ -47,9 +47,9 @@ If you act in good faith and follow this policy, neon1 won't pursue legal action
 
 ## Scope
 
-- **In scope:** neon1.tech and its subpaths, including the 1NEON portal and Neo's chat, and the public neon1llc repositories.
+- **In scope:** neon1.tech and its subpaths, including the 1NEON portal, bright, and Neo's chat, and the public neon1llc repositories.
 - **Out of scope:** third-party services neon1 uses, such as Amazon Web Services, GitHub, Google, and Calendly. Please report those to their owners.
 
 ## Secure in the open
 
-neon1 publishes its standards, policies, and code. The secrets are keys, passwords, sign-in codes, and your information, and everything else is built to hold up when it's read. NIST's [server security guide](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-123.pdf) calls this open design.
+neon1 publishes its standards, its policies, and most of its code. The secrets are keys, passwords, sign-in codes, and your information, and everything else is built to hold up when it's read. NIST's [server security guide](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-123.pdf) calls this open design.

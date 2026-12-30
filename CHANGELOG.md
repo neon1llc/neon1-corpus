@@ -2,6 +2,17 @@
 
 neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, and a correction or clarification is a patch (see the [versioning standard](corpus/standards/versioning.md)). Releases up to v0.23.1 are listed with their bundles on GitHub's releases page. From v0.24.1, the deploy workflow tags each version in this file and publishes its bundles.
 
+## Unreleased
+
+### Changed
+
+- Working with neon1 (1.50): answers how long a project takes, who owns the work, what happens after it's finished, and whether neon1 can finish someone else's build. The home page's five questions are now cost, time, ownership, data, and what comes after.
+- 1NEON help (2.73): says whether 1NEON is free and who can see your projects. What a pause means moved to the end.
+- bright help (1.3): cost, where sessions happen, moving or canceling one, deleting data, and AI.
+- Recovery, timed and tested (1.1): the restore of the portal's production table on December 30, 2026.
+- Security disclosure (1.10): bright is in scope by name.
+- Corrections: how the contact form saves a message (How neon1.tech works, 1.33), bright in the Saga (1.12), and what neon1 does where a client needs round-the-clock cover (How to change IT providers, 1.1, and Reliability and recovery, 1.10). Version control (3.2), Testing and review (2.8), AWS CLIP (1.12), and About neon1 (2.22) have smaller wording fixes.
+
 ## v0.60.0 - 2026-12-30
 
 ### Added

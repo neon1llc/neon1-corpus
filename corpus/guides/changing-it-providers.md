@@ -8,9 +8,9 @@ short:
   - "If the old provider won't cooperate, [start with the domain](#if-they-refuse)."
 type: guide
 status: adopted
-updated: 2026-12-29
+updated: 2026-12-30
 created: 2026-12-29
-edition: "1.0"
+edition: "1.1"
 consumers: [chat, knowledge, ai]
 pdf: true
 audience: "Owners and office managers"
@@ -91,7 +91,7 @@ Get the last answer into the contract. [Ways to get technology work done](../lan
 
 ## Where neon1 fits
 
-neon1 can take stock before you give notice, plan the move, and carry out the parts that need care, such as the domain, email, and backups. It isn't a help desk and has no 24/7 coverage. See [Ways to engage](../engagement/ways-to-engage.md).
+neon1 can take stock before you give notice, plan the move, and carry out the parts that need care, such as the domain, email, and backups. For a daily help desk or someone to answer at 2 a.m., it can help you compare providers and check what they promise. See [Ways to engage](../engagement/ways-to-engage.md).
 
 ## Sources
 

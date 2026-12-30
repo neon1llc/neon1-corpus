@@ -4,11 +4,11 @@ title: Reliability and recovery
 summary: "How neon1 sets service targets, plans for failure, and tests that backups restore."
 type: standard
 status: adopted
-updated: 2026-12-29
+updated: 2026-12-30
 created: 2025-08-26
 consumers: [ai]
 pdf: true
-edition: "1.9"
+edition: "1.10"
 order: 13
 origin: "neon1's internal handbook, reliability and recovery"
 related: [forms-service-and-recovery-profile, forms-incident-and-restore, standards-measurement]
@@ -48,8 +48,8 @@ Replication and file sync copy deletions and corruption too. neon1 keeps an inde
 |---|---|---|
 | A brochure site with nothing unique stored | Can versioned source and a documented deploy rebuild it? | A good fit |
 | Ordinary intake with a workable manual fallback | Can you keep taking requests and catch up afterward? | A fit when ownership, backup, and support terms are explicit |
-| Essential daily data | How much loss and downtime before real harm? | Needs proven recovery and coverage beyond appointment-based help |
-| Continuous payments or critical operations | Who responds right away? | neon1 refers you to a provider with the right operations team |
+| Essential daily data | How much loss and downtime before real harm? | neon1 builds and proves the recovery, and a named person on your side, or a provider with on-call staff, covers the hours |
+| Continuous payments or critical operations | Who responds right away? | neon1 helps you find a provider with a round-the-clock operations team |
 
 ## A real restore test
 

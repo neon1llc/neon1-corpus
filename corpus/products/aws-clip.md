@@ -12,9 +12,9 @@ pdf: false
 stage: "public, early release"
 origin: "neon1-site src/app/public/index.html#products; aws-clip README.md at v0.2.1"
 status: adopted
-updated: 2026-12-28
+updated: 2026-12-30
 created: 2026-09-13
-edition: "1.11"
+edition: "1.12"
 row_group: tools
 row_order: 1
 row_repo: aws-clip
@@ -40,9 +40,9 @@ row_line: "AWS CLI Plus: account checks and approval prompts around the AWS CLI.
 
 For example, `aws-clip --profile production exec -- ec2 terminate-instances ...` shows the target and `ec2:terminate-instances`, then waits for a yes. If the profile is bound to one account and resolves to another, it stops.
 
-## Current limits
+## Before you rely on it
 
-- **AWS output isn't filtered.** It can contain sensitive service data, so protect it as you would plain AWS CLI output.
+- **AWS output comes through as is.** Protect it as you would plain AWS CLI output, since it can hold sensitive data.
 - **A single command checks the account** only when the profile is bound to one, a policy lists allowed accounts, or you pass `--approve-account`. Reviewed workflows always check.
 
 ## Next step

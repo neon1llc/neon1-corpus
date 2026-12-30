@@ -5,12 +5,12 @@ summary: "What neon1 has done since 2024, with a record for each step."
 short:
   - "Free projects from August 2024; neon1 LLC formed in New York on July 24, 2025."
   - "Client work since August 2025, including an AWS server migration and a patient intake portal."
-  - "Since November 2026: 1NEON, the Neo assistant, and public releases."
+  - "Since November 2026: 1NEON, the Neo assistant, bright, and public releases."
 type: page
 status: adopted
-updated: 2026-12-29
+updated: 2026-12-30
 created: 2025-09-07
-edition: "1.11"
+edition: "1.12"
 consumers: [knowledge, chat, ai]
 pdf: false
 audience: "Clients, partners, and anyone checking how long neon1 has been working and on what"

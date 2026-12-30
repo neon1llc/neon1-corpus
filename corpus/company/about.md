@@ -12,7 +12,7 @@ pdf: false
 status: adopted
 updated: 2026-12-30
 created: 2025-09-07
-edition: "2.21"
+edition: "2.22"
 ---
 
 # About neon1
@@ -25,7 +25,7 @@ I've spent more than eight years as a cloud and DevOps engineer, mostly on AWS. 
 
 ## Work through neon1
 
-Through neon1 I've [migrated a two-site business to AWS](../case-studies/two-offices-off-local-servers.md) and [integrated a business's operations and monitoring](../case-studies/one-view-of-the-shop.md). As a subcontractor, I built a [permission-aware document assistant](../case-studies/answers-in-seconds.md) and a [patient intake portal](../case-studies/intake-out-of-the-inbox.md). I publish client work only [with permission](../faq/working-with-neon1.md#publishing-client-work).
+Through neon1 I've [migrated a two-site business to AWS](../case-studies/two-offices-off-local-servers.md) and [integrated a business's operations and monitoring](../case-studies/one-view-of-the-shop.md). As a subcontractor, I built a [permission-aware document assistant](../case-studies/answers-in-seconds.md) and a [patient intake portal](../case-studies/intake-out-of-the-inbox.md). I publish client work only [with permission](../faq/working-with-neon1.md#will-you-publish-our-project).
 
 neon1 began with [work with a local school community](../company/history.md#where-neon1-started).
 

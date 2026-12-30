@@ -9,9 +9,9 @@ area: recovery
 kind: own
 role: "Design, build, and operation"
 when: "2026"
-updated: 2026-12-29
+updated: 2026-12-30
 created: 2026-12-29
-edition: "1.0"
+edition: "1.1"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 key: neon1-recovery
@@ -55,7 +55,9 @@ A full restore from backup on December 29, 2026, using a development copy with t
 | The portal's table | 289,594 rows, 104 MB | 8 min 9 s |
 | Files | 300 files, 368 MB | 16 min 21 s |
 
-Every file came back, the 25 compared matched byte for byte, and 65 pages opened from the restored copy without a failure. The times cover the restore step, not a whole recovery.
+Every file came back, the 25 compared matched byte for byte, and 65 pages opened from the restored copy without a failure. The times cover the restore step alone.
+
+On December 30, 2026, the portal's production table was restored from the copy in the second account. Every row matched the copy, and the restored table was deleted afterward.
 
 ## Normalize
 

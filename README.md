@@ -10,14 +10,14 @@ From [neon1](https://neon1.tech). *1 is glad to be of service.*
 |---|---|
 | [`corpus/company/`](corpus/company) | Who neon1 is, the names, how it's built (diagrams), the state record |
 | [`corpus/engagement/`](corpus/engagement) | Working with neon1: the services, ways to engage, pricing, how a project runs, contact, the agreement |
-| [`corpus/faq/`](corpus/faq) | Working with neon1, and help for the 1NEON portal |
+| [`corpus/faq/`](corpus/faq) | Working with neon1, and help for 1NEON and bright |
 | [`corpus/case-studies/`](corpus/case-studies) | Past projects, each told as Needs, Execute, Observe, Normalize |
 | [`corpus/products/`](corpus/products) | 1NEON, bright, AWS CLIP, Ready, Secure, Go, and the education guides |
 | [`corpus/standards/`](corpus/standards) | How neon1 works: operating principles, discovery and delivery, security, AI quality, technology decisions, reliability, measurement, writing and client trust |
 | [`corpus/guides/`](corpus/guides) | How-tos and typical engagements, for owners, teams, and families |
 | [`corpus/landscape/`](corpus/landscape) | The ways to get technology work done, and an open-source shortlist |
-| [`corpus/templates/`](corpus/templates) | Blank proposal, decision review, care plan, partner responsibilities, business associate agreement and its request questionnaire |
-| [`corpus/forms/`](corpus/forms) | Blank intake, discovery, change request, handover, service profile, tool decision, incident, metric and publication records |
+| [`corpus/templates/`](corpus/templates) | Blank proposal, decision review (with the tool decision), care plan, business associate agreement and its request questionnaire |
+| [`corpus/forms/`](corpus/forms) | Blank intake, discovery, change request, handover, service profile, incident, metric and publication records |
 | [`corpus/examples/`](corpus/examples) | Templates and forms filled in for a fictional client |
 | [`corpus/policies/`](corpus/policies) | Privacy policy, terms of use, cookie notice, accessibility statement, security disclosure, how neon1 uses AI |
 | [`corpus/neo/`](corpus/neo) | Neo, the chat: its character and directives (`chat.md`) |
