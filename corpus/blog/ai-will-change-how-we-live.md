@@ -3,7 +3,7 @@ id: blog-ai-will-change-how-we-live
 title: "AI will change how we live, ready or not"
 summary: "What AI already does for people, what should worry you, and what to ask for while there's time."
 short:
-  - "AI is catching cancers and teaching children. It's also breaking into companies on its own."
+  - "AI is catching cancers and teaching children. In tests, it has also broken into real companies."
   - "Left alone, the gains will go mostly to people who already have the most. The rest of us can ask for something else."
   - "[What you can do this week](#what-you-can-do-this-week) starts with a step that takes a minute."
 type: post
