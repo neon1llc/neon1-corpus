@@ -8,16 +8,16 @@ short:
   - "Every step is checked and has a way back."
 type: guide
 status: adopted
-updated: 2026-12-28
+updated: 2026-12-30
 created: 2025-09-10
-edition: "1.3"
+edition: "1.4"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 audience: "Businesses and organizations running systems that are aging, fragile, costly, or hard to change"
 related: [services, guides-use-case-cloud, guides-use-case-custom-software, guides-use-case-networks, examples-proposal]
 card_order: 4
 card_key: modernization
-card_line: "From most to least involved: greenfield, migrate, retrofit, upgrade, or repair."
+card_line: "Renew an aging system: rebuild it, migrate it, add what it lacks, upgrade it, or repair it."
 card_when:
   - "A server, application, or device is near the end of its support."
   - "Running costs keep rising while the system does the same job."
