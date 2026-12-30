@@ -10,7 +10,7 @@ type: page
 status: adopted
 updated: 2026-12-30
 created: 2026-11-13
-edition: "1.22"
+edition: "1.23"
 consumers: [knowledge, chat, ai]
 pdf: true
 featured: true
@@ -38,6 +38,8 @@ A proposal names which of these drive the estimate:
 - How carefully a cutover has to be staged.
 - Whether it runs in your own cloud account.
 - How much your staff needs to be walked through.
+
+neon1 publishes no standing discounts, for nonprofits or anyone else. A price follows the work, and any adjustment is agreed in the proposal.
 
 ## What's included
 

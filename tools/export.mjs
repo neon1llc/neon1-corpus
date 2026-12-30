@@ -183,8 +183,16 @@ const files = docs.map((doc, order) => {
   return { entry, text, published: doc.data.published }
 })
 
+// Where a link between documents leads. The documents link each other by file ("../engagement/pricing.md"), which
+// means nothing to a reader of one exported file. Neo is such a reader, so its bundle lists every document that has
+// a page on the site, by corpus path, with what names that page: its id and its folder. That covers documents Neo
+// doesn't carry, such as the templates, so it can still link them
+const hasPage = (d) => ["adopted", "draft"].includes(d.data.status) && !waiting(d) && (d.data.consumers.includes("knowledge") || d.data.consumers.includes("blog"))
+const pages = Object.fromEntries(load().filter(hasPage).map((d) => [`corpus/${d.path}`, { id: d.data.id, section: d.section }]))
+
 const manifest = {
   target,
+  ...(target === "chat" ? { pages } : {}),
   groups: Object.fromEntries(Object.entries(GROUPS).map(([k, [label, description]]) => [k, { label, description }])),
   shelves: Object.fromEntries(Object.entries(SHELVES).map(([k, s]) => [k, { ...s, docs: s.docs.filter((id) => files.some((f) => f.entry.id === id)) }]).filter(([, s]) => s.docs.length)),
   digest: "sha256:" + sha(files.map((f) => f.entry.sha256).join("\n")),

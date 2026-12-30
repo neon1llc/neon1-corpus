@@ -6,6 +6,9 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- How neon1 prices its work (1.23): says there are no standing discounts and that any adjustment is agreed in the proposal.
+- Services (2.23): says neon1 doesn't repair hardware and who does.
+- Neo's bundle lists every document that has a page on the site, so a link between documents can be written as that page's address.
 - Working with neon1 (1.50): answers how long a project takes, who owns the work, what happens after it's finished, and whether neon1 can finish someone else's build. The list of questions for the home page is gone, since the home page no longer shows any.
 - 1NEON help (2.73): says whether 1NEON is free and who can see your projects. What a pause means moved to the end.
 - bright help (1.3): cost, where sessions happen, moving or canceling one, deleting data, and AI.
