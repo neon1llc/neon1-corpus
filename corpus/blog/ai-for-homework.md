@@ -9,11 +9,11 @@ short:
 type: post
 topic: learning
 status: adopted
-updated: 2026-12-29
+updated: 2026-12-30
 created: 2026-12-29
 about_on: 2026-09-10
 about: "First day of school under New York City's new AI rules"
-edition: "1.0"
+edition: "1.1"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Parents, tutors, and students old enough to use AI on their own"
@@ -24,7 +24,7 @@ related: [product-bright, blog-a-school-laptop-needs-internet, guides-ai-at-work
 
 The worksheet is finished in ten minutes, and every answer is right. Ask how number four works and you get a shrug.
 
-On September 10, 2026, New York City's public schools opened under [new AI rules](https://www.beta.nyc/2026/09/04/nyc-paused-ai-in-its-classrooms-here-is-what-the-policy-actually-says/). With a few exceptions, students through eighth grade don't use generative AI in class this year, and high schools can use a handful of approved tools. The rules stop at the school door. At home, the kitchen table has its own policy, whether or not anyone has said it aloud.
+On September 10, 2026, New York City's public schools opened under [new AI rules](https://www.beta.nyc/2026/09/04/nyc-paused-ai-in-its-classrooms-here-is-what-the-policy-actually-says/). With a few exceptions, students through eighth grade don't use generative AI in class this year, and high schools are piloting five approved tools, in a limited number of classes. The rules stop at the school door. At home, the kitchen table has its own policy, whether or not anyone has said it aloud.
 
 There's good evidence for what that policy should be.
 

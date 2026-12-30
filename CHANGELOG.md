@@ -12,6 +12,8 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- Corrections from a check of blog posts against their sources: Farm tools for a small garden gives the EPA's limits on root and deep-rooted crops in leaded soil, AI for homework calls New York City's high school tools a pilot, and What to do with an old computer drops a line its source doesn't support.
+- 1NEON help (2.75) and the 1NEON guide's projects, pages, and page help: checked line by line against the portal. Who can ask for a change or approve, what holds the inactivity clock, when a saved card is held or retried, invoice states, who an invoice is addressed to, and when a client can archive a project now read as the portal works.
 - How neon1 is built (1.27): a payment by check, Zelle, or wire is entered by hand, and alarms are described as what they watch. Recovery, timed and tested (1.2): which target covers records and which covers files, and when the clock starts.
 - bright (1.18), 1NEON (1.15), About neon1 (2.23), Working with neon1 (1.51), 1NEON help (2.74), bright help (1.4), and the two AI posts link the new pages. Working with neon1 answers why so much is free.
 

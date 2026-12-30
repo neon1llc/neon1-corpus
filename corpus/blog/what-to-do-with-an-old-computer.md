@@ -9,11 +9,11 @@ short:
 type: post
 topic: earth
 status: adopted
-updated: 2026-12-29
+updated: 2026-12-30
 created: 2026-12-29
 about_on: 2025-10-14
 about: "Windows 10 support ended"
-edition: "1.0"
+edition: "1.1"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Families and small offices with a computer that can't run Windows 11"
@@ -24,7 +24,7 @@ related: [guides-before-you-buy, guides-backups-you-can-trust, blog-your-office-
 
 On October 14, 2025, Microsoft stopped sending free security updates to Windows 10.
 
-[More than 40 percent](https://pirg.org/iowa/articles/what-to-do-if-you-cant-upgrade-from-windows-10/) of the computers still running Windows 10 that week couldn't move to Windows 11, according to PIRG, a consumer group. Most of them worked fine. PIRG estimated that throwing them out could make 1.6 billion pounds of waste.
+[More than 40 percent](https://pirg.org/iowa/articles/what-to-do-if-you-cant-upgrade-from-windows-10/) of the computers still running Windows 10 that week couldn't move to Windows 11, according to PIRG, a consumer group. PIRG estimated that throwing them out could make 1.6 billion pounds of waste.
 
 If one of them is yours, the computer didn't get worse that Tuesday. It stopped getting repairs from one company, and you have other ways to get them.
 

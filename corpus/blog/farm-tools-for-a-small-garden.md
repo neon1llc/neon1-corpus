@@ -13,7 +13,7 @@ updated: 2026-12-30
 created: 2026-12-30
 about_on: 2027-03-16
 about: "National Agriculture Day"
-edition: "1.0"
+edition: "1.1"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Community gardeners, teachers with a school garden, and anyone growing food in a city"
@@ -37,8 +37,8 @@ The Environmental Protection Agency gives [plain advice by the number](https://w
 | Lead in the soil | What to do |
 |---|---|
 | Getting close to 200 parts per million | Garden with care. Wear gloves, and wash hands and vegetables |
-| 200 to 400 | Grow food in raised beds of clean soil, and cover bare ground |
-| Over 400 | Don't plant in it. Use containers, or a raised bed with at least 16 inches of clean soil over garden fabric |
+| 200 to 400 | Grow food in raised beds of clean soil, and cover bare ground. Grow deep-rooted plants in containers |
+| Over 400 | Don't plant in it. Use containers, or for shallow-rooted plants a raised bed with at least 16 inches of clean soil over garden fabric. Grow root vegetables and deep-rooted plants in containers only |
 
 If you haven't tested yet, start with a raised bed or containers and clean soil. The EPA calls that one of the best ways to protect yourself.
 
