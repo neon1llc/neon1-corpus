@@ -51,6 +51,9 @@ test("export writes a complete bundle and refuses an unknown target without chan
       assert.equal(JSON.parse(readFileSync(join(target, file.json), "utf8")).id, file.id);
     }
 
+    assert.ok(bundle.files.some((f) => f.type === "post"));
+    for (const file of bundle.files) assert.equal(/^\d{4}-\d{2}-\d{2}$/.test(file.created ?? ""), file.type === "post", file.id);
+
     const marker = join(output, "keep.txt");
     writeFileSync(marker, "keep");
     const invalid = run(join(root, "tools/export.mjs"), ["--target", "unknown", "--out", output]);
