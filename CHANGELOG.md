@@ -12,6 +12,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- AI at work (1.2) and the AI answer in Working with neon1 (1.52): an AI tool that can act starts read-only, a person approves what it sends, pays, or deletes, and neon1's AI works alone only where a mistake can be undone.
 - Autonomous engineering for the people (1.5): the briefs say they are shortened, say when an agent stops and asks, and end with the limits every brief works inside.
 - Autonomous engineering for the people (1.4): the cycles are a map in four levels. Each phase names the tools, practices, and standards it uses, security tools included, with one line on why, and each of those names the parts of neon1 that use it.
 - Source corrections in five posts: Tax preparers are financial institutions cites New York's breach law itself and the FTC's 2022 delay notice, and four posts say only what their sources say. Capability statement: the program's year.
