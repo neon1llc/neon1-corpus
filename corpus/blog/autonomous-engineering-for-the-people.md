@@ -224,7 +224,7 @@ Build it to the standard you would hold someone else to in review.
 
 ### Autonomous Deployment
 
-Bring finished work to people. Given for one release at a time, and approval never carries over to the next.
+Bring finished work to people. Approval covers one release at a time and never carries over to the next.
 
 - **Know the way back first.** Record the version to return to before shipping the new one. If the live check fails, return to it.
 - **Ship the whole.** Every dependency and related part belongs to the release, and what others rely on ships first.
