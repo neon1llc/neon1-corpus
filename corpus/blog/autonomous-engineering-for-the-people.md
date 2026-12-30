@@ -15,7 +15,7 @@ about_on: 2026-12-29
 about: "The day it was written"
 public_on: 2026-12-29
 landing_read: 8
-edition: "1.6"
+edition: "1.7"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Anyone building with AI, hiring someone who does, or doubting the whole thing"
@@ -137,8 +137,8 @@ Exploration: What's worth trying next?
 + Primary sources (practice): Open the original document, because a summary drops the conditions. | Everything
 + Open source first (practice): Look for something proven and freely licensed before writing anything new. | Everything
 + Design tokens (practice): Each color, size, and space is named once, so changing it there changes it everywhere. | Website, 1NEON, bright, Operations, Shared parts
-+ WCAG (standard): The international guidelines for pages people with disabilities can use. | Website, Knowledge Center, 1NEON, bright, Neo, Shared parts
-+ Well-Architected (standard): Amazon's guide to weighing security, reliability, and cost in the same design. | 1NEON, bright, Neo, Operations
++ WCAG (standard): The international guidelines for pages people with disabilities can use. | Website, Knowledge Center, 1NEON, bright, Neo, Operations, Shared parts
++ Well-Architected (standard): Amazon's guide to weighing security, reliability, and cost in the same design. | Website, Knowledge Center, 1NEON, bright, Neo, Operations
 + Open design (standard): Kerckhoffs's principle. Anyone may read how it works, because only the keys are secret. | Everything
 + Done in writing (practice): What has to be true at the end, agreed before the work starts. | Everything
 + Spending limit (practice): Costly work gets an estimate and a hard stop before it runs. | Everything
