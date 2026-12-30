@@ -48,7 +48,7 @@ None of this happens by itself. AI doesn't wake up wanting a better way to sign 
 
 At neon1, the meaning of a page, the look of a screen, what a feature does, how the parts fit, and when it's good enough all start in a human mind. AI answers fast, fails fast, and tries again.
 
-The [website alone](https://github.com/neon1llc/neon1-site/blob/main/CHANGELOG.md) has had more than 200 releases since September 2025. That loop, a person's judgment and a tireless builder, is where the creative work happens.
+That loop, a person's judgment and a tireless builder, is where the creative work happens.
 
 neon1 calls it autonomous engineering. The work runs by itself between decisions, and the ones that matter stay with a person.
 
@@ -186,4 +186,3 @@ If you've been waiting for permission or a budget, start with what you have. Pic
 - [How we rebuilt Next.js with AI in one week](https://blog.cloudflare.com/vinext), Cloudflare: one engineer directing AI, what it covered, and how.
 - [Copyright and artificial intelligence, part 2: copyrightability](https://www.copyright.gov/newsnet/2025/1060.html), US Copyright Office: how much a person must contribute for copyright to apply.
 - [AI use makes us overestimate our cognitive performance](https://www.aalto.fi/en/news/ai-use-makes-us-overestimate-our-cognitive-performance), Aalto University: how people judged their own answers with and without ChatGPT.
-- [Website changelog](https://github.com/neon1llc/neon1-site/blob/main/CHANGELOG.md), neon1: every release, with its date.
