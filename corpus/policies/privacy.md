@@ -8,9 +8,9 @@ short:
   - "1NEON keeps clients' work until they ask to delete it. Free accounts are deleted 30 days after the last change."
 type: policy
 status: adopted
-updated: 2026-12-29
+updated: 2026-12-30
 created: 2026-11-06
-edition: "7.34"
+edition: "7.39"
 consumers: [site, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/knowledge/policies/privacy/"
@@ -41,7 +41,7 @@ There are no accounts on neon1.tech. neon1 monitors its public pages to protect 
 
 | Item | What it covers | Kept |
 |---|---|---|
-| **visits** | Pages viewed and how you reached them, clicks, scrolling, time on a page, loading speed, errors, pointer moves and rests, repeated or unanswered clicks, time away from the tab, idle time, form fields used, for how long, and whether filled in (not what you enter), that a form was sent, that you copied or pasted (not the words), and how much you copied | 90 days |
+| **visits** | Pages viewed and how you reached them, clicks, scrolling, time on a page, loading speed, how quickly a page answers a press, how much it shifts while open, errors, pointer moves and rests, repeated or unanswered clicks, time away from the tab, idle time, form fields used, for how long, and whether filled in (not what you enter), that a form was sent, that you copied or pasted (not the words), and how much you copied | 90 days |
 | **activity** | Session recordings: a replay of pages as you see and use them, to find what's confusing, improve the site, and spot abuse | 30 days |
 | **sources** | The site or campaign you came from, device and browser (operating system, language, time zone, screen and window size, and similar details), IP address, network, connection details, and approximate location (country, region, city) | 90 days |
 | **returns** | A random ID in your browser, so a return visit is recognized | 90 days after your last visit |
@@ -49,7 +49,7 @@ There are no accounts on neon1.tech. neon1 monitors its public pages to protect 
 - The four optional switches work on their own. With visits off and activity on, a visit is recorded but not counted, and the recording still shows pages and clicks.
 - With visits and activity both off, the page sends nothing about your visit.
 - If you turned off "pages and actions" before, all four stay off.
-- Where your privacy choices show **connect this browser**, you can link a browser to your email address with a code sent to it. neon1 then knows that browser's visits are yours while returns is on. The email, the browser's name, and the date are kept up to 400 days, or until you choose **Turn off**, which deletes them. The code email itself stays in neon1's sent mail.
+- Where your privacy choices show **connect this browser**, you can link a browser to your email address with a code sent to it. neon1 then knows that browser's visits are yours while returns is on. The email, the browser's name, and the date are kept up to 400 days, or until you choose **Turn off**, which deletes them. neon1 keeps no copy of the code email, unless its mail service fails and the code goes from neon1's Gmail, where it stays in sent mail.
 - It never records passwords, sign-in codes, payment details, or what you type or paste. Recordings mask typing and leave out Neo's panel and Knowledge Center forms.
 - It doesn't run inside 1NEON, its demo, or its walkthrough.
 
@@ -74,7 +74,7 @@ Closing the notice isn't agreement. neon1 doesn't change what it monitors for a 
 - To protect the site, neon1 may look up an IP address with services such as IPinfo, ARIN, and AbuseIPDB, which then receive it.
 - neon1 may name the organization behind a visit's network from public registries such as Wikidata and GLEIF, using the network's number and name, never your IP address. A home, mobile, VPN, or hosting network leads only to its provider, never to a person.
 - A form may ask for a short puzzle or an emailed code. Counts of key presses, pointer moves, and touches, and whether your browser is automated, are checked, not stored, and not sent once you've turned monitoring off.
-- Security records are used only for security, and keep addresses and networks as one-way codes unless neon1 blocks one, logs that, or gets your review request. Refused by mistake? Email [security@neon1.tech](mailto:security@neon1.tech).
+- Security records are used only for security, and keep addresses and networks as one-way codes unless requests from one look like an attack, or neon1 blocks one, logs that, or gets your review request. The one other use: neon1 counts pages from the request logs, such as those AI services read, and keeps only totals that name no one. Refused by mistake? Email [security@neon1.tech](mailto:security@neon1.tech).
 - Rain display preferences stay on your device.
 
 | Security record (deletion can lag a few days) | Kept |
@@ -87,17 +87,20 @@ Closing the notice isn't agreement. neon1 doesn't change what it monitors for a 
 | Automatic block | 30 days |
 | Confirmed browser, so you aren't asked again | 90 days |
 | A block neon1 sets, with the address | 180 days |
-| Block logs and review requests | One year |
+| An email address neon1 blocks from sign-up and its forms | Until neon1 lifts the block |
+| Block logs, review requests, and an address let in after a review | One year |
+| neon1's protected log of its own admin sign-ins and sensitive changes, such as a block it set or visit records it deleted, with the address or ID involved | One year |
 
 ### The contact form and email
 
 | When you | neon1 gets | Where it goes |
 |---|---|---|
-| Send the contact form | Name, email address, organization, message, your browser's time zone, and how you found neon1 if you say | Emailed through Amazon to hello@neon1.tech, with your address as reply-to; the form saves it nowhere else |
+| Send the contact form | Name, email address, organization, message, your browser's time zone, and how you found neon1 if you say | Emailed through Amazon to hello@neon1.tech, with your address as reply-to. An encrypted copy is saved first and removed once the email is handed over |
 | Email neon1 | Your email | neon1's business email (Google Workspace), as correspondence |
 | [Report a bug](https://neon1.tech/report-bug/) or give [feedback](https://neon1.tech/feedback/) | What you write, the part of neon1 you pick, your email if given, the page you came from (nothing after "?" or "#"), browser, window size, theme, and up to three screenshots (bugs) | Emailed to neon1 |
 | Book a call | Name, email address, and what you add | Calendly handles it under [its privacy policy](https://calendly.com/legal/privacy-notice); it reaches neon1's inbox and calendar |
 
+- If email is down, a contact message waits in that saved copy until it can be sent. Database backups can hold any contact message for up to 35 days, including after the saved copy is removed.
 - These forms count messages per sender with a one-way code of the IP address, not the address.
 - The contact form checks your email address as sign-up does, and may email a code. You can skip it; your message then arrives marked unconfirmed, unless there are signs of abuse.
 - Screenshots are scanned for malware and attached to the email. Check that they show nothing private.
@@ -156,7 +159,7 @@ Every change is tried on a private copy (dev.neon1.tech) only neon1 can reach, a
 
 ## Your choices and rights
 
-View and update your profile anytime. You can ask neon1 to give you a copy of your information or your organization's, correct or delete it, or stop non-essential emails and texts. Your organization's administrator controls access to its workspace, and neon1 may involve them for project content. neon1 responds within 30 days. Laws such as the GDPR or state privacy laws may give you more rights, and you can complain to your data protection authority.
+View and update your profile anytime. In 1NEON, your profile downloads a copy of your own data and sends neon1 a request to delete your account. You can also ask neon1 to give you a copy of your information or your organization's, correct or delete it, or stop non-essential emails and texts. Your organization's administrator controls access to its workspace, and neon1 may involve them for project content. neon1 responds within 30 days. Laws such as the GDPR or state privacy laws may give you more rights, and you can complain to your data protection authority.
 
 Where EU or UK law applies, neon1 relies on your consent for website monitoring, on our contract for accounts and client work, on the law for tax records, and on legitimate interests (security, answering you, and offering its services) for the rest. You can withdraw consent or object at any time.
 
@@ -166,7 +169,7 @@ An organization administrator can get everything from Settings with **Download e
 
 **Website visits** carry no name, so tell neon1 how to find yours: the email you connected, the ID your browser saves as `neon1.visitor`, or when and roughly where you visited. neon1 will delete the visits, recordings, and what was made from them. Security logs and attack evidence stay for the periods above.
 
-- Your organization can ask neon1 to delete its data, or for a fresh start that clears its work and keeps what it names (people, settings, shared files). You can ask neon1 to delete your account.
+- Your organization can ask neon1 to delete its data, or for a fresh start that clears its work and keeps what it names (people, settings, shared files). You can ask neon1 to delete your account, from your 1NEON profile or by email.
 - Deletion happens within 30 days, archived and closed until then so a mistake can be undone.
 - neon1 removes it from active use, except records kept for the reasons and periods in this policy and [Privacy in 1NEON](https://neon1.tech/knowledge/policies/privacy-1neon/#how-long-1neon-data-is-kept). Backups (up to 35 days), earlier file copies, delivery records, and reserved mobile identifiers expire on schedule.
 - Signatures, issued invoices, payment records, and the project record behind them stay seven years; other information only for a stated purpose, a dispute, or a legal obligation.
@@ -175,15 +178,13 @@ An organization administrator can get everything from Settings with **Download e
 | After a deletion | Kept |
 |---|---|
 | What a delete or reset request clears | Archived, closed, and restorable, then deleted within 30 days |
-| A deleted account's sign-in details, security and audit records, queued notices, unsent requests | Removed with the account; delivery records, logs, and backups follow their own periods |
+| A deleted account's sign-in details, security and audit records, queued notices, unsent requests | Removed with the account; delivery records, logs, backups, and the second audit copy (IDs, no names) follow their own periods |
 | A protected identifier from a deleted account's confirmed mobile number | 30 days, to block immediate reuse; it can't send messages |
 | A record that a deletion happened (when, how much, who asked) | Indefinitely |
 
 ### Changes, children, and cookies
 
-This edition reorganizes and shortens the policy and gives 1NEON and bright their own pages. It also replaces visit counting with monitoring of the public website (device, connection, approximate location, actions, and session recordings), with a way to turn it off, and security access logs.
-
-This edition adds Microsoft as a provider, for that second copy.
+This edition reorganizes and shortens the policy and gives 1NEON and bright their own pages. It also replaces visit counting with monitoring of the public website (device, connection, approximate location, actions, and session recordings), with a way to turn it off, and security access logs. It also says that a contact form message is saved until it's emailed, and adds Microsoft as a provider, for a second copy of portal backups and server logs.
 
 When neon1 changes this policy, it updates the date and says what changed here. For a change that matters, such as a new use or provider, neon1 will email portal users before it takes effect.
 

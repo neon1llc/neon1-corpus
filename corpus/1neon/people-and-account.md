@@ -4,9 +4,9 @@ title: "1NEON guide: sign-in, confirming it's you, notifications, and texts"
 summary: "How people get into 1NEON, why admin actions ask to confirm it's you, the three second steps, notifications, texts, and what to do when something is lost."
 type: guide
 status: adopted
-updated: 2026-12-28
+updated: 2026-12-29
 created: 2026-11-10
-edition: "1.28"
+edition: "1.29"
 consumers: [portal, ai]
 audience: "People signed in to 1NEON, and Neo inside it"
 pdf: false
@@ -25,7 +25,7 @@ People join by invitation or by making their own free account. An admin of the o
 
 Each field is checked as it's filled in. The email's domain must take mail and the address can't be blocked, temporary, or on a list of malicious domains (the form says which, and offers a review), a website must look like a web address (it's never visited), and a US city is spelled properly when it's on the public places list and kept as typed when it isn't.
 
-Either way, people sign in with an 8-digit code sent to their email (valid a few minutes, in the browser that asked), or with a passkey once added. **remember me** keeps you signed in for 30 days. There are no passwords. The first sign-in offers a one-minute welcome tour.
+Either way, people sign in with an 8-digit code sent to their email (valid a few minutes, in the browser that asked), or with a passkey once added. **remember me** keeps you signed in for up to 30 days. A sign-in nobody uses ends after 14 days, or 4 hours without **remember me**, and an open page nobody touches doesn't count as use. There are no passwords. The first sign-in offers a one-minute welcome tour.
 
 A free account holds:
 
@@ -34,7 +34,7 @@ A free account holds:
 - 10 files, 25 MB each, 50 MB in all.
 - You and up to two more editors, plus up to five viewers.
 
-A free account can sign the service agreement, approve an option neon1 shares, agree to a purchase, initial a change, and accept a handover. Quotes, proposals, invoices, and payments open once neon1 converts it to a client account. A client account takes any file up to 100 MB. The assessment, the call, and deletion timing are in [How 1NEON accounts work](../guides/free-accounts.md). **Keep it 30 more days** (once) and **Download a copy** are on Home's **Your account**.
+A free account can sign the service agreement, approve an option neon1 shares, agree to a purchase, initial a change, and accept a handover. Quotes, proposals, invoices, and payments open once neon1 converts it to a client account. A client account takes files up to 100 MB: documents, pictures, audio, video, data files, and archives, but no programs or scripts (a zip file is fine). The assessment, the call, and deletion timing are in [How 1NEON accounts work](../guides/free-accounts.md). **Keep it 30 more days** (once) and **Download a copy** are on Home's **Your account**.
 
 An email address can't be changed on the profile. An admin invites the new address and deactivates the old one.
 
@@ -91,6 +91,6 @@ Each text says what happened, where, and who did it, with a short link that open
 
 ## Your data and urgent problems
 
-Invoices and payments are in each project's Execute phase. An admin can **Download everything** from Settings, under Your data. What the zip holds, and when it ends in -partial.zip, is in the [1NEON help](../faq/1neon-help.md). Data is kept as the record of the work unless the organization asks for deletion.
+Invoices and payments are in each project's Execute phase. An admin can **Download everything** from Settings, under Your data. What the zip holds, and when it ends in -partial.zip, is in the [1NEON help](../faq/1neon-help.md). On the profile (`/1NEON/me#session`), **Your data** downloads a person's own profile, devices, sign-ins, messages, and activity as one JSON file, and **Delete your account** sends neon1 the request. neon1 answers by email within 30 days, and nothing is deleted before then. Data is kept as the record of the work unless the organization asks for deletion.
 
 For an emergency, contact the provider responsible first: neon1 isn't an emergency service. Report a security problem in the portal to security@neon1.tech.

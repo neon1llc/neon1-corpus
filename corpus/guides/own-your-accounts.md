@@ -13,7 +13,7 @@ edition: "1.0"
 consumers: [chat, knowledge, ai]
 pdf: true
 audience: "Owners of small businesses and nonprofits"
-related: [guides-security-baseline, guides-joiners-and-leavers, guides-email-authentication, forms-service-and-recovery-profile]
+related: [guides-changing-it-providers, guides-security-baseline, guides-joiners-and-leavers, guides-email-authentication, forms-service-and-recovery-profile]
 ---
 
 # Own your domain, accounts, and records

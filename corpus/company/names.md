@@ -7,9 +7,9 @@ consumers: [chat, ai, portal]
 pdf: false
 origin: "neon1-site src/app/public/index.html#why"
 status: adopted
-updated: 2026-12-28
+updated: 2026-12-29
 created: 2025-09-07
-edition: "1.9"
+edition: "1.10"
 ---
 
 # The names
@@ -27,6 +27,11 @@ The slogan nods to Robin Williams' Andrew from *Bicentennial Man*, a machine who
 - **neon1 LLC**, a New York limited liability company, does business as **neon1**, a registered assumed name (see the [state registration](registration.md)).
 - **N1 Supply LLC** does business as **N1 Supply**. It is an affiliate of neon1 LLC.
 
-## bright
+## How they fit
 
-[bright](../products/bright.md), neon1's place to learn and be tutored, is written lowercase, "bright", like neon1.
+neon1 is the business. 1NEON and bright are two places it runs, and Neo is its assistant.
+
+- **[1NEON](../products/1neon.md)** is the client portal, written in capitals. Its last four letters are the phases of a project: Needs, Execute, Observe, and Normalize.
+- **[bright](../products/bright.md)** is the place to learn and be tutored, written lowercase like neon1.
+- **Neo** is the assistant on neon1.tech and in 1NEON.
+- **A neon1 account** is one sign-in for both. A 1NEON account or a bright account is what that person has in each place.

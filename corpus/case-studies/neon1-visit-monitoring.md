@@ -18,7 +18,7 @@ key: neon1-monitoring
 order: 12
 stat_key: "4 choices"
 stat: "each on or off by itself"
-short_problem: "Understand how public pages are used, with the visitor's choice."
+short_problem: "Understand how public pages are used, with a way to turn it off."
 short_work: "neon1's own collector, checked in the page and again on the server."
 short_results: "Live on the public website."
 short_after: "Records expire on their own."
@@ -41,7 +41,7 @@ A project in [how neon1 runs itself](neon1-runs-itself.md). neon1 is the client.
 neon1 wrote [its own monitoring](../company/architecture.md#recording-a-visit) on AWS.
 
 - The page checks the visitor's choice, and the server checks it again before keeping anything.
-- Where the law calls for it, everything starts off.
+- It starts on, and anyone can turn it off. Where the law calls for it, it starts off and asks first.
 - A recording stops once someone types, pastes, or chooses a file.
 - Records expire on their own.
 

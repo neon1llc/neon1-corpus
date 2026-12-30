@@ -2,6 +2,66 @@
 
 Every substantive change to the legal pages, newest first, so a lawyer can review it. The terms of use and privacy policy mirror `apps/web/src/legal/` in the 1NEON repo, and the service agreement mirrors `packages/domain/src/agreement.ts`, so a change here is made there too.
 
+## Privacy 7.39, December 30, 2026: a second copy on Microsoft Azure
+
+- **policies/privacy.md 7.39.** Adds Microsoft (Azure) to the providers, for an extra encrypted copy of portal backups and server logs, kept in US East for 35 days. Publish only with the release that turns the copy on.
+- For a lawyer: none.
+
+## Privacy in 1NEON 1.9, December 29, 2026: downloads of everything, and sign-outs
+
+- **policies/privacy-1neon.md 1.9.** An organization's activity now records who downloaded everything and who signed out, kept up to three years like sign-ins. A person's own account keeps their sign-outs 90 days.
+- For a lawyer: none.
+
+## Privacy 7.38, December 29, 2026: the connect code's email
+
+- **policies/privacy.md 7.38.** Says neon1 keeps no copy of a connect code's email, except when it goes from neon1's Gmail because the mail service failed.
+- For a lawyer: none.
+
+## Privacy in 1NEON 1.8, December 29, 2026: which opens and sign-outs are recorded
+
+- **policies/privacy-1neon.md 1.8.** Names what is recorded when it's opened (projects, items, files, invoices, and agreements), for neon1 and for everyone else, instead of "anything neon1 opens". Files, invoices, and agreements neon1 opens in a free account are kept up to three years like any other; the 90 days is for projects and items. Sign-outs recorded on an account are the devices signed out from the profile, not an ordinary sign-out. What 1NEON records hasn't changed.
+- For a lawyer: none.
+
+## How neon1 uses AI 2.13, December 29, 2026: AI in every piece of the work
+
+- **policies/ai-use.md.** Says AI has a hand in every piece of neon1's work, drafts words, and writes and checks code, under a person's direction. The rules for confidential, payment, and health information are unchanged.
+- For a lawyer: none.
+
+## Privacy 7.37 and Privacy in 1NEON 1.7, December 29, 2026: your own data, and the locked audit copy
+
+- **policies/privacy.md 7.37.** People can download their own 1NEON data and ask for their account's deletion from their profile. Asking by email still works.
+- **policies/privacy.md 7.37.** Security records keep an address as it is, not as a one-way code, when requests from it look like an attack. It's kept for the time the security row already gives.
+- **policies/privacy-1neon.md 1.7.** Audit records and account activity, sign-ins included, have a second copy: IDs, action, time, and a fingerprint, no names, locked for 90 days and kept one year even after a deletion.
+- For a lawyer: none.
+
+## Privacy 7.36 and Privacy in 1NEON 1.6, December 29, 2026: addresses blocked from sign-up, or let in
+
+- **policies/privacy-1neon.md 1.6.** The record of changes to the blocked list, and an address let in after a review, are kept one year.
+- **policies/privacy.md 7.36.** An email address neon1 blocks from sign-up and its forms is kept until neon1 lifts the block. An address let in after a review request is kept a year, like the request.
+- For a lawyer: none.
+
+## Privacy 7.35 and Privacy in 1NEON 1.5, December 29, 2026: how long three records stay
+
+- **policies/privacy-1neon.md 1.5.** A deleted file's name leaves storage with its last copy after 90 days, and stays in activity records for up to three years. AI credit records end after seven years, and unused credit a person bought stays on their balance.
+- **policies/privacy.md 7.35.** neon1's protected admin log keeps its sign-ins and sensitive changes, with the address or ID involved, for one year.
+- For a lawyer: none.
+
+## Privacy in 1NEON 1.4, December 29, 2026: failed sign-ins and refused requests
+
+- **policies/privacy-1neon.md 1.4.** 1NEON records how often signing in to an account failed, wrong confirmation codes, and requests an account isn't allowed: counted by day and kept 90 days, for the organization's admins and in the person's own activity. An address with no account is never kept.
+- For a lawyer: none.
+
+## Privacy 7.34, December 29, 2026: a contact message is saved until it's emailed
+
+- **policies/privacy.md 7.34.** The form saves an encrypted copy before emailing it and removes the copy once the email is handed over. A copy that can't be sent waits until it can. Database backups can hold any contact message for up to 35 days, even after the copy is removed.
+- For a lawyer: none.
+
+## Privacy in bright 1.4, December 29, 2026: the notebook, projects, boards, and portfolio
+
+- **policies/privacy-bright.md.** Names what the notebook holds (notes, words kept from lessons, pages, boards, projects, and portfolio lines), says all of it starts private and can be taken back, and says deleting a note, page, or board removes every earlier version at once, with backups dropping it within 35 days.
+- **The same edition.** The table of who sees what names practice time and results among what a guardian sees. The report has shown them since bright opened.
+- For a lawyer: none.
+
 ## How neon1 uses AI 2.12, December 29, 2026: tools that are still off
 
 - **policies/ai-use.md.** Neo's Project tab in 1NEON and AI credit are described as starting when turned on. Neither is on yet.

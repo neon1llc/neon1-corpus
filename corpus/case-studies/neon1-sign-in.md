@@ -16,8 +16,8 @@ consumers: [site, chat, knowledge, ai]
 pdf: true
 key: neon1-sign-in
 order: 11
-stat_key: "0"
-stat: "passwords"
+stat_key: "0 passwords"
+stat: "· one account for 1NEON and bright"
 short_problem: "Let people sign in without a password."
 short_work: "An emailed code or a passkey, with one account for 1NEON and bright."
 short_results: "Live on 1NEON and bright."
