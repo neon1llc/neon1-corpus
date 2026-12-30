@@ -6,7 +6,7 @@ type: standard
 status: adopted
 updated: 2026-12-30
 created: 2025-08-26
-edition: "2.8"
+edition: "2.9"
 audience: "Developers"
 order: 8
 consumers: [ai]
@@ -55,7 +55,7 @@ Every change is read in full as a diff before it merges, by its author at least.
 5. Is it readable, with names and comments that follow the [code style](code-style.md)?
 6. Are the docs, changelog, and version updated?
 
-AI review tools help find problems. A person approves.
+AI review tools help find problems. A person approves each release.
 
 ## Definition of done
 
