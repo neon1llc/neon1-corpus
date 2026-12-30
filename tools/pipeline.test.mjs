@@ -89,8 +89,8 @@ test("lint refuses new words in a printed form under its old edition", () => {
     const page = join(fixture, "corpus/engagement/service-agreement.md");
     const original = readFileSync(page, "utf8");
     const at = original.indexOf("## The blank agreement (template)");
-    assert.ok(at > 0 && original.includes("within 15 days unless we agree", at));
-    writeFileSync(page, original.slice(0, at) + original.slice(at).replace("within 15 days unless we agree", "within 10 days unless we agree"));
+    assert.ok(at > 0 && original.includes("15 days after they are issued unless we agree", at));
+    writeFileSync(page, original.slice(0, at) + original.slice(at).replace("15 days after they are issued unless we agree", "10 days after they are issued unless we agree"));
     const changed = run(join(fixture, "tools/lint.mjs"), [], fixture);
     assert.equal(changed.status, 1, changed.stdout);
     assert.match(changed.stderr, /raise form_edition/);
