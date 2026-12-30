@@ -12,6 +12,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 - Recovery, timed and tested (1.1): the restore of the portal's production table on December 30, 2026.
 - Security disclosure (1.10): bright is in scope by name.
 - Intake (form and example) names the assessment as Services does, Proposal fills in the 30-day fix the agreement promises, and Service and recovery profile opens plainly.
+- Proposal, filled in (2.5): the acceptance checks are open, since the work hasn't started when a proposal is signed.
 - Wording in four standards: Design and accessibility, Measurement, Security and data, and Writing say what neon1 does.
 - Corrections: how the contact form saves a message (How neon1.tech works, 1.33), bright in the Saga (1.12), and what neon1 does where a client needs round-the-clock cover (How to change IT providers, 1.1, and Reliability and recovery, 1.10). Version control (3.2), Testing and review (2.8), AWS CLIP (1.12), and About neon1 (2.22) have smaller wording fixes.
 

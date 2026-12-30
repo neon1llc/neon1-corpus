@@ -4,9 +4,9 @@ title: "Proposal, filled in"
 summary: "A complete neon1 proposal for a fictional analytics company's architecture review of its AWS account."
 type: example
 status: adopted
-updated: 2026-12-29
+updated: 2026-12-30
 created: 2025-09-16
-edition: "2.4"
+edition: "2.5"
 consumers: [knowledge, ai]
 pdf: true
 example_of: templates-proposal
@@ -87,10 +87,10 @@ A written architecture review the team can act on: what the account looks like t
 
 ## Acceptance
 
-- [x] The diagram matches the account, confirmed by a platform engineer
-- [x] Every finding names its evidence and the customer-review question it relates to
-- [x] The cost breakdown adds up to the last month's AWS bill
-- [x] The team can say, without help, what to fix first and why
+- [ ] The diagram matches the account, confirmed by a platform engineer
+- [ ] Every finding names its evidence and the customer-review question it relates to
+- [ ] The cost breakdown adds up to the last month's AWS bill
+- [ ] The team can say, without help, what to fix first and why
 
 ## After handover
 
