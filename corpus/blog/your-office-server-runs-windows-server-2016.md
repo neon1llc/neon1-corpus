@@ -7,7 +7,7 @@ short:
   - "First ask what the server still does. Files and email can often move to a service you already pay for."
   - "[If you can't finish in time](#if-you-need-more-time), cut it off from the internet and set a date."
 type: post
-topic: questions
+topic: office
 status: adopted
 updated: 2026-12-29
 created: 2026-12-29

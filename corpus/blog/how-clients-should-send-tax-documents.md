@@ -7,7 +7,7 @@ short:
   - "Plain email leaves copies in both mailboxes for years."
   - "[Copy the message](#a-message-to-send-this-month) and send it before the W-2s arrive."
 type: post
-topic: questions
+topic: office
 status: adopted
 updated: 2026-12-29
 created: 2026-12-29

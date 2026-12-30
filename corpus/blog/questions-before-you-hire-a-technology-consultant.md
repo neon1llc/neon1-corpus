@@ -7,7 +7,7 @@ short:
   - "Ask what else they considered, what it costs to run, and who owns the accounts, code, and data."
   - "[Copy the seven questions](#copy-the-questions) into an email."
 type: post
-topic: questions
+topic: hiring
 status: adopted
 updated: 2026-12-29
 created: 2026-12-08

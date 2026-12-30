@@ -7,7 +7,7 @@ short:
   - "Use ordinary software where the rules are clear, and AI where the input is messy language or images."
   - "[Start with one task](#start-with-one-task) this week."
 type: post
-topic: whats-and-whys
+topic: ai
 status: adopted
 updated: 2026-12-29
 created: 2026-12-08

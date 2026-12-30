@@ -17,6 +17,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 ### Changed
 
 - Privacy in 1NEON (1.11) and Privacy in bright (1.5): what a crash report holds and how long it's kept.
+- Blog posts name what a reader comes for: small offices, hiring tech help, AI, community, or websites.
 - `LICENSE` is the exact license text, and `NOTICE` says what each license covers. No terms changed. Names and logos follow neon1's [shared pages](https://github.com/neon1llc/.github).
 - Blog posts carry two true dates: `created` is the day a post was first written, and the new `public_on` is the day it went public. A post can also say which period its work comes from (`covers`). Turning on multi-factor authentication now says December 28, the day it went live.
 - A post without a `public_on` date stays out of every released bundle. `export.mjs --drafts` keeps it in, for a dev build.

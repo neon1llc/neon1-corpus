@@ -6,7 +6,7 @@ short:
   - "Put a second sign-in step on email and admin accounts first, then client data, remote access, and money."
   - "Use security keys or passkeys for owners and admins, and an authenticator app for everyone else. [See the steps](#rolling-it-out)."
 type: post
-topic: questions
+topic: office
 status: adopted
 updated: 2026-12-28
 created: 2026-11-12

@@ -7,7 +7,7 @@ short:
   - "The plan comes down to one person in charge, multi-factor sign-in, encryption, and reporting large breaches within 30 days."
   - "The IRS IP PIN tool is offline until mid-January. Finish other protections now. [See the checklist](#what-to-get-done-before-january)."
 type: post
-topic: questions
+topic: office
 status: adopted
 updated: 2026-12-28
 created: 2026-11-12

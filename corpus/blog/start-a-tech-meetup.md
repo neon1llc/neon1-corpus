@@ -7,7 +7,7 @@ short:
   - "Start with one 30-minute topic and time for questions."
   - "[A plan for the first session](#run-a-first-session)."
 type: post
-topic: whats-and-whys
+topic: community
 status: adopted
 updated: 2026-12-29
 created: 2026-12-08

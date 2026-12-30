@@ -7,7 +7,7 @@ short:
   - "A Content Security Policy tells the browser whose code may run."
   - "[Start in report-only mode](#how-to-add-one), and fix what breaks before you enforce it."
 type: post
-topic: lessons
+topic: websites
 status: adopted
 updated: 2026-12-29
 created: 2026-11-12
