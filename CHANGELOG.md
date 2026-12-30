@@ -1,8 +1,8 @@
 # Changelog
 
-neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, and a correction or clarification is a patch (see the [versioning standard](corpus/standards/versioning.md)). Releases up to v0.23.1 are listed with their bundles on GitHub's releases page. From v0.24.1, the release workflow tags each version in this file once it's on main and publishes its bundles.
+neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, and a correction or clarification is a patch (see the [versioning standard](corpus/standards/versioning.md)). Releases up to v0.23.1 are listed with their bundles on GitHub's releases page. From v0.24.1, the deploy workflow tags each version in this file and publishes its bundles.
 
-## Unreleased
+## v0.60.0 - 2026-12-30
 
 ### Added
 
@@ -18,6 +18,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- Publishing takes two runs of the deploy workflow, started by hand on main: one checks the documents, builds the bundles, and prints an approval, and one publishes those files. A push to main publishes nothing.
 - Services (2.22): each service in the table links to its page, and the list that repeated them is gone. Ways to engage (1.6): work can start from a call or from an outline in 1NEON. It, Pricing, and How a project runs (1.8) end with how to start.
 - Pricing (1.22): quick fixes sit beside paying, and the rule on changes is said once.
 - Working with neon1 (1.48) and bright (1.17): the daily hours are on the contact page only, and both link to it.

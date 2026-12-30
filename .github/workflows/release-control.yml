@@ -67,7 +67,7 @@ jobs:
           TARGET: ${{ inputs.target }}
           CHECKS_WORKFLOW: check.yml
           REQUIRED_CHECKS: check
-          DEPLOY_WORKFLOW: release.yml
+          DEPLOY_WORKFLOW: deploy.yml
           KEEP_PATHS: ""
           SOURCE_BRANCH: ${{ inputs.source_branch }}
           # A rollback restores the documents with the tools that checked them, as a new version
