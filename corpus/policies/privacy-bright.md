@@ -4,9 +4,9 @@ title: Privacy in bright
 summary: "What bright holds about learners, who sees it, how long it stays, and the choices parents, teens, and adults have."
 type: policy
 status: adopted
-updated: 2026-12-29
+updated: 2026-12-30
 created: 2026-12-26
-edition: "1.4"
+edition: "1.5"
 consumers: [knowledge, ai]
 published: "https://neon1.tech/knowledge/policies/privacy-bright/"
 pdf: true
@@ -93,6 +93,7 @@ An adult can take these courses alone or lead one live for a team. Joining a liv
 | Sign-in codes, cards, and PINs | To let a child in | Until used, replaced, turned off, or expired |
 | The record of consent and of an erasure, and the security log | To show what was agreed and who did what | Consent while the learner uses bright and three years after erasure; the rest three years. No lessons, messages, or notes |
 | Server logs (times and errors) | To fix faults | 30 days |
+| Crash reports: when a page breaks, the kind of error, the lines of neon1's code, the part of bright, and the browser's name and version. Never a name, an account, an address, or anything written, for a child or anyone else | To fix faults | 30 days |
 | Request logs (IP address, browser, and the page asked for) | To keep bright safe | 90 days, or up to a year after an attack |
 | Backups of the records | To recover from a mistake | 35 days |
 

@@ -8,9 +8,9 @@ short:
   - "Card and bank details go to Stripe, not neon1."
 type: policy
 status: adopted
-updated: 2026-12-29
+updated: 2026-12-30
 created: 2026-12-26
-edition: "1.10"
+edition: "1.11"
 consumers: [knowledge, ai]
 published: "https://neon1.tech/knowledge/policies/privacy-1neon/"
 pdf: true
@@ -120,6 +120,7 @@ Clients' projects and files are never deleted on a schedule.
 | Email replies to notices | 7 days; the reply stays in the conversation |
 | Email and text delivery records | 30 days |
 | Server logs (time, page or route, IP address, browser, country, network, status, errors, never content) | 90 days, or up to a year after an attack |
+| Crash reports: when a page breaks, the kind of error, the lines of neon1's code, the type of page, and your browser's name and version. Never what was on the page, your name, account, or address | 90 days |
 | Chat network-address counters | Two days |
 | AI credit records (date, tool, tokens, cost, payments) | 7 years, then erased within about a month. Credit you bought and haven't used stays yours, as one balance |
 | Information copied from your systems | Deleted when the project ends, unless you ask neon1 to keep it |
