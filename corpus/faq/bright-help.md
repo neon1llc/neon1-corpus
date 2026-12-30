@@ -150,7 +150,7 @@ Choose delete in **Account**, or in **Family** for a child you set up. It happen
 
 ### Does bright use AI?
 
-Not today. Once its AI tools open, they help a tutor draft a recap or message, and a parent's or teen's choice comes first. [How they will work](https://neon1.tech/knowledge/policies/privacy-bright/#ai-in-bright).
+Yes, in making the courses. AI helps write the lessons, automated tests recheck the sums in them, and a person directs the work and approves every release. A learner's work isn't sent to an AI today, and [Privacy in bright](https://neon1.tech/knowledge/policies/privacy-bright/#ai-in-bright) says how AI will help tutors and who decides.
 
 ## Help
 
