@@ -25,8 +25,8 @@ Documentation lets someone use, run, or change a project without asking its auth
 |---|---|---|
 | `README.md` | Anyone arriving | What it is, who it's for, status, how to run, test, and deploy it, and its license |
 | `CHANGELOG.md` | People using it | What changed in each release, newest first. See [versioning](versioning.md) |
-| `LICENSE` | Anyone reusing it | The license text, plus `NOTICE` when required |
-| `SECURITY.md` | Anyone who finds a problem | How to report it privately. See the [security disclosure policy](../policies/security.md) |
+| `LICENSE` | Anyone reusing it | The exact license text. `NOTICE` says what it covers when code and writing differ |
+| `SECURITY.md` | Anyone who finds a problem | How to report it privately. neon1's [shared one](https://github.com/neon1llc/.github/blob/main/SECURITY.md) covers a project with nothing to add. See the [security disclosure policy](../policies/security.md) |
 
 Larger projects add `VCS-ETIQUETTE.md` or `CONTRIBUTING.md` for rules stricter than the [version control standard](version-control.md), decision records, and runbooks.
 
