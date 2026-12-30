@@ -180,7 +180,7 @@ Hold to these, and to what they imply. Find what they leave out, and act on that
 
 neon1 charges for work, so here is where the line sits.
 
-**Free to read, use, or try:** the [Knowledge Center](https://neon1.tech/knowledge/) and its templates, the [public code](https://github.com/neon1llc) under each project's license, and a [1NEON account](../guides/free-accounts.md). [What neon1 gives away, and why](../company/what-neon1-gives-away.md) has the whole list.
+**Free to read, use, or try:** the [Knowledge Center](https://neon1.tech/knowledge/) and its templates, the [public code](https://github.com/neon1llc) under each project's license, and a [1NEON account](../guides/free-accounts.md). [What neon1 gives away, and why](../company/gives-away.md) has the whole list.
 
 **Paid:** a person's time on your problem. That means learning how your work gets done today, deciding what to build and what to leave alone, fitting it to the systems you already have, testing it on your real cases, and answering for it afterward. You own the result.
 

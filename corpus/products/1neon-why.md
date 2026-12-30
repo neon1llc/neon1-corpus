@@ -34,21 +34,21 @@ neon1 built [1NEON](1neon.md) to keep them together from the first call to hando
 
 ## What costs nothing
 
-- **An account.** Outline up to three projects and ask for a first read, with no payment card ([how accounts work](../guides/free-accounts.md)).
+- **An account**, for anyone 18 or older. Outline up to three projects and ask for a first read, with no payment card. It's deleted 30 days after your last change unless work begins ([how accounts work](../guides/free-accounts.md)).
 - **A look before signing up.** The [walkthrough](https://neon1.tech/1NEON/live), a [sample project](https://neon1.tech/1NEON/example), and the [demo](https://neon1.tech/1NEON/demo/) open without an account.
 - **The code.** It's [public](https://github.com/neon1llc/neon1-1NEON) under the MIT license, so anyone can read how it handles their information, or run their own.
 
-The portal itself is not what a client pays for. [What neon1 gives away, and why](../company/what-neon1-gives-away.md) has the reasoning.
+The portal itself is not what a client pays for. [What neon1 gives away, and why](../company/gives-away.md) has the reasoning.
 
 ## What is paid
 
-The work: the time it takes to discover, design, and develop for you, scoped and priced in writing before it begins ([ways to engage](../engagement/ways-to-engage.md)). Software can hold a project. A person has to learn how your work gets done and make the result hold up in it.
+The work: the time it takes to discover, design, and develop for you, scoped and priced in writing before it begins ([ways to engage](../engagement/ways-to-engage.md)).
 
 Where it's turned on, Neo's Project tab is paid from [AI credit](../policies/ai-use.md#ai-credit): a monthly allowance, then what the use costs neon1.
 
 ## Why it needs a sign-in
 
-Everything that can be public is. The rest is yours:
+It holds what is yours:
 
 - **Your project is private.** Only your team, the people you invite, and neon1 see it.
 - **A signature has to be someone's.** 1NEON keeps who signed, when, and the terms as they saw them.
@@ -60,7 +60,7 @@ Signing in takes an emailed code or a passkey, so there's no password to keep or
 
 - **You decide.** You compare options in writing and sign one before work starts. A change needs your initials.
 - **It's yours to take.** An admin can download everything at any time.
-- **Nothing about it is hidden.** The code and the policies are public.
+- **It can be checked.** The code and the policies are public.
 
 ## Next step
 

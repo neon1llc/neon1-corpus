@@ -22,7 +22,7 @@ A place to learn and be tutored, for any age, at [neon1.tech/bright](https://neo
 
 ### What does it cost?
 
-The courses are free. Tutoring is priced with you before it starts. [Why bright exists](https://neon1.tech/knowledge/products/why-bright/) has the reasons.
+The courses are free. Tutoring is priced with you before it starts. [Why bright exists](https://neon1.tech/knowledge/products/bright-why/) has the reasons.
 
 ### Can I see it before signing up?
 

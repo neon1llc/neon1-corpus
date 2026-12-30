@@ -52,4 +52,4 @@ By appointment, in neon1's [working hours](../engagement/contact.md#hours-and-wh
 
 ## Next step
 
-To ask about tutoring, [book a first call](../engagement/contact.md). The [FAQs](../faq/bright-help.md) cover accounts, families, and sessions. [Why bright exists](why-bright.md) says why the courses cost nothing and what an account is for.
+To ask about tutoring, [book a first call](../engagement/contact.md). The [FAQs](../faq/bright-help.md) cover accounts, families, and sessions. [Why bright exists](bright-why.md) says why the courses cost nothing and what an account is for.

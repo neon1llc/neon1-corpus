@@ -4,7 +4,7 @@ title: "What neon1 gives away, and why"
 summary: "What costs nothing at neon1, what is paid, and why the line sits where it does."
 short:
   - "Guides, templates, bright's courses, public code, and a 1NEON account cost nothing."
-  - "A person's time on your own problem is paid: client work and tutoring."
+  - "Client work and tutoring are paid: a person's time on your own problem."
   - "AI made building cheap. Leaving someone better off with what was built is the harder work, and it is what neon1 charges for."
 type: page
 status: adopted
@@ -46,7 +46,7 @@ Public doesn't mean free to reuse. Where neon1 builds on someone else's work, it
 
 AI can build nearly anything you ask for, and it can condense and organize as much knowledge as you want. Whether anyone ends up better off is a separate job.
 
-Researchers who study the internet [draw the same line](https://research-portal.uu.nl/en/publications/determinants-of-internet-skills-uses-and-outcomes-a-systematic-re/): having access comes first, knowing how to use it comes second, and being better off for it comes last and is studied least. A finished product sits at the first step.
+Researchers who study the internet [draw the same line](https://research-portal.uu.nl/en/publications/determinants-of-internet-skills-uses-and-outcomes-a-systematic-re/): having access comes first, knowing how to use it comes second, and being better off for it comes last and is studied least. Having a product is only the first of those.
 
 Getting someone to the last step takes a person. Someone has to learn how your work or your studying goes today, fit the thing to it, and stay until it holds. That is the part neon1 charges for.
 
@@ -54,10 +54,10 @@ Getting someone to the last step takes a person. Someone has to learn how your w
 
 - **They do some of that work without neon1 in the room.** A guide you follow, a course you take, or code you copy is help that needs no call and no contract.
 - **neon1 works in them.** 1NEON is where neon1 runs every client project, and bright is where it tutors. They were built so that work goes well, and opening them costs little more.
-- **They can be checked.** Public code and published policies let anyone see how their information is handled.
+- **They can be checked.** 1NEON's code and neon1's policies are public, so anyone can see how their information is handled.
 
 neon1's aim is service: technology, automation, and AI for people, who should be able to understand and use what they depend on.
 
 ## Why some of it needs a sign-in
 
-Reading never needs an account. A sign-in appears only where something is yours and private: saved progress, a child's record, a client's files, a signature. [Why bright exists](../products/why-bright.md) and [Why 1NEON exists](../products/why-1neon.md) say what sits behind each one.
+Reading never needs an account. A sign-in appears where something is yours: saved progress, a child's record, a client's files, a signature. [Why bright exists](../products/bright-why.md) and [Why 1NEON exists](../products/1neon-why.md) say what sits behind each one.

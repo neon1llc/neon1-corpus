@@ -26,7 +26,7 @@ neon1 began with teaching. Its founder taught hands-on physics and computing to 
 
 Tutoring needs a place where the learner, the tutor, and a parent see the same sessions, messages, assignments, and goals. [bright](bright.md) is that place. Its courses are the material neon1 tutors from: math, physics, electricity and magnetism, coding, computer logic, and security.
 
-Keeping those courses for paying families alone would help few people. So anyone can take them.
+The courses are open to anyone, tutored or not.
 
 ## Who it's for
 
@@ -39,7 +39,7 @@ Keeping those courses for paying families alone would help few people. So anyone
 
 The courses come from three places: neon1's own lessons, open textbooks, and AI, which helps write lessons under a person's direction. Automated tests recheck the sums.
 
-None of that is a reason to charge. The textbooks were written to be shared, and the subjects belong to everyone. [What neon1 gives away, and why](../company/what-neon1-gives-away.md) has the reasoning for all of neon1.
+The textbooks were written to be shared, and the subjects belong to everyone, so neon1 doesn't charge for them. [What neon1 gives away, and why](../company/gives-away.md) has the reasoning.
 
 bright copies only from books whose licenses allow it. Each reading ends with its credit: the book, its authors, the license, and what bright changed.
 
@@ -70,7 +70,7 @@ The account is there for three reasons:
 
 - **To keep what is yours.** A level, a notebook, or a portfolio has to belong to someone, and stays private until you show it.
 - **To protect children.** A child under 13 joins only through a parent's account, after the parent agrees to each use of the child's information. A teen is tutored only once a parent is linked.
-- **To control who sees what.** A tutor and a parent see a learner's progress. Nobody else does.
+- **To control who sees what.** A tutor and a linked parent see a learner's progress. Anyone else sees only what the learner or a parent allows.
 
 [Privacy in bright](../policies/privacy-bright.md) has every rule and choice.
 
