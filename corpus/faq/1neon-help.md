@@ -9,7 +9,7 @@ type: faq
 status: adopted
 updated: 2026-12-30
 created: 2026-11-07
-edition: "2.73"
+edition: "2.74"
 consumers: [site, chat, knowledge, ai, portal]
 pdf: false
 published: "https://neon1.tech/1NEON/"
@@ -313,7 +313,7 @@ No money moved. The invoice reopens with the failed payment listed, and 1NEON te
 No. The total is what you pay, however you pay, with no card surcharge, late fee, or interest. A late invoice shows as overdue, and you get a reminder the business day after it's due. Once an undisputed amount is more than 7 days overdue, neon1 may pause the affected work after at least 2 business days' written notice to pay.
 
 ### What if I think an invoice is wrong?
-Open it and choose **Dispute part of this invoice**, with the amount and why. neon1 answers on the invoice and fixes a real mistake with a credit, or voids it with a reason and issues a new one, on the record. The invoice shows the amount in dispute apart from the balance due, and only the balance can be overdue. The undisputed amount stays due on the original date.
+Open it and choose **Dispute part of this invoice**, with the amount and why. neon1 answers on the invoice and fixes a real mistake with a credit, or voids it with a reason and issues a new one, on the record. The invoice shows the amount in dispute apart from the balance due, and only the balance can be overdue. The undisputed amount stays due on the original date. If you don't agree with the answer, write to neon1 in the project's chat or by email.
 
 ### Can an invoice be changed?
 Not once issued. A mistake is fixed with a credit, or by voiding it with a reason, both on record. An invoice with a payment, or one clearing, can't be voided.
