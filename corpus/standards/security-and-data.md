@@ -4,11 +4,11 @@ title: Security and data
 summary: How neon1 handles your accounts, access, and information, and the baseline every project starts from.
 type: standard
 status: adopted
-updated: 2026-12-29
+updated: 2026-12-30
 created: 2025-08-26
 consumers: [ai]
 pdf: true
-edition: "1.10"
+edition: "1.11"
 order: 10
 origin: "neon1's internal handbook, security and data"
 related: [standards-ai-quality, standards-reliability-and-recovery, policy-privacy, templates-business-associate-agreement]
@@ -20,13 +20,13 @@ Security starts with who owns what and who can get in, then adds controls to mat
 
 ## Frameworks
 
-neon1 uses the [NIST Cybersecurity Framework 2.0](https://www.nist.gov/cyberframework) to spot missing responsibilities, [CIS Controls IG1](https://www.cisecurity.org/controls/implementation-groups/ig1) as a starting point for basic hygiene, the [OWASP ASVS](https://asvs.owasp.org/) for testable application requirements, and the [NIST SSDF](https://csrc.nist.gov/pubs/sp/800/218/final) for building and releasing software safely. Informed by a framework isn't certified against it. neon1 won't call work "NIST certified," "compliant," or "enterprise grade" because these sources shaped it.
+neon1 uses the [NIST Cybersecurity Framework 2.0](https://www.nist.gov/cyberframework) to spot missing responsibilities, [CIS Controls IG1](https://www.cisecurity.org/controls/implementation-groups/ig1) as a starting point for basic hygiene, the [OWASP ASVS](https://asvs.owasp.org/) for testable application requirements, and the [NIST SSDF](https://csrc.nist.gov/pubs/sp/800/218/final) for building and releasing software safely. Informed by a framework isn't certified against it, so neon1 names the source and the checks done.
 
 ## Data first
 
 Before connecting anything, neon1 lists the information, why it's needed, where it lives, who sees it, which vendors get it, and when it's deleted, labeled public, internal, confidential, or restricted. neon1 doesn't collect what the work doesn't need, and development uses sample or redacted records. Before data goes to a vendor, neon1 explains where it's processed, how long it's kept, and who else touches it, and checks whether consumer or business terms apply.
 
-Information lingers in notifications, automation history, logs, AI prompts, search indexes, and backups. neon1 won't promise complete deletion until it knows how each behaves.
+Information lingers in notifications, automation history, logs, AI prompts, search indexes, and backups. neon1 checks how each behaves before it promises deletion.
 
 ## Access and ownership
 

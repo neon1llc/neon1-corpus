@@ -4,11 +4,11 @@ title: Design and accessibility
 summary: "How neon1 designs interfaces and documents for any device and for people using assistive technology."
 type: standard
 status: adopted
-updated: 2026-12-22
+updated: 2026-12-30
 created: 2025-08-26
 consumers: [ai]
 pdf: true
-edition: "2.4"
+edition: "2.5"
 order: 11
 origin: "neon1's internal handbook, brand and client trust (website behavior), extended"
 related: [standards-development, policy-accessibility]
@@ -44,7 +44,7 @@ An automated score is a starting point. neon1 also checks with a keyboard, a scr
 
 ## Fast and light
 
-Pages load only what they need, with no trackers, ad scripts, or outside fonts. Images are sized for the screen, and pages work on a slow connection.
+Pages load only what they need, with no outside trackers, ad scripts, or outside fonts. Images are sized for the screen, and pages work on a slow connection.
 
 ## Forms people can finish
 

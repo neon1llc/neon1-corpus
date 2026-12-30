@@ -4,9 +4,9 @@ title: "Intake, filled in"
 summary: "The intake form completed for a fictional physical therapy practice after a first call."
 type: example
 status: adopted
-updated: 2026-12-18
+updated: 2026-12-30
 created: 2025-09-16
-edition: "1.4"
+edition: "1.5"
 consumers: [knowledge, ai]
 pdf: true
 example_of: forms-intake
@@ -71,7 +71,7 @@ related: [forms-intake]
 
 **Decision:**
 
-- [x] Paid review
+- [x] Assessment
 - [ ] Scope a project
 - [ ] Refer to someone better placed
 - [ ] Not a fit

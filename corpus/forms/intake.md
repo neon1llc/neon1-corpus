@@ -4,11 +4,11 @@ title: Intake
 summary: "The first record of a possible project: the problem, who's involved, and whether it's a fit."
 type: form
 status: adopted
-updated: 2026-12-18
+updated: 2026-12-30
 created: 2025-09-04
 consumers: [knowledge, ai]
 pdf: true
-edition: "1.4"
+edition: "1.5"
 origin: "neon1's planning notes, working templates"
 related: [forms-discovery, standards-discovery-and-delivery, examples-intake]
 ---
@@ -71,7 +71,7 @@ ____
 
 **Decision:**
 
-- [ ] Paid review
+- [ ] Assessment
 - [ ] Scope a project
 - [ ] Refer to someone better placed
 - [ ] Not a fit

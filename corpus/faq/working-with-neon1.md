@@ -39,7 +39,7 @@ Yes. neon1 starts with an [assessment](../engagement/ways-to-engage.md#assessmen
 
 ## Who owns what you build?
 
-You do, once it's paid for: software, configurations, scripts, documents, and training material. Your data and accounts are yours from the start. The [service agreement](../engagement/service-agreement.md#ownership) has the terms.
+You do, once it's paid for: what neon1 makes for you, down to the configurations, scripts, documents, and training material. Where it uses one of neon1's own tools, you get a permanent license to that tool. Your data and accounts are yours throughout. The [service agreement](../engagement/service-agreement.md#ownership) has the terms.
 
 ## What happens after it's finished?
 

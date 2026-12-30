@@ -4,12 +4,12 @@ title: Proposal
 summary: "The proposal neon1 sends after discovery, with options, hours, and a price you can compare."
 type: template
 status: adopted
-updated: 2026-12-29
+updated: 2026-12-30
 created: 2025-09-26
 consumers: [knowledge, ai]
 pdf: true
 featured: true
-edition: "2.5"
+edition: "2.6"
 origin: "neon1's November 2026 planning notes, working templates, and past proposals (structure only)"
 related: [examples-proposal-options, examples-proposal, policy-service-agreement, forms-change-request, forms-discovery, templates-decision-review]
 ---
@@ -124,7 +124,7 @@ After handover, you review the work against these checks within 10 business days
 
 ## After handover
 
-**Defects reported within ____ days of handover** are fixed at no charge.
+**Defects reported within 30 days of handover** are fixed at no charge.
 
 **Optional ongoing care:** ____
 

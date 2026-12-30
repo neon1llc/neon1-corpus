@@ -150,7 +150,7 @@ Choose delete in **Account**, or in **Family** for a child you set up. It happen
 
 ### Does bright use AI?
 
-bright's AI tools are switched off. Once they're on, they help a tutor draft a recap or message, and a parent's or teen's choice comes first. [How they will work](https://neon1.tech/knowledge/policies/privacy-bright/#ai-in-bright).
+Not today. Once its AI tools open, they help a tutor draft a recap or message, and a parent's or teen's choice comes first. [How they will work](https://neon1.tech/knowledge/policies/privacy-bright/#ai-in-bright).
 
 ## Help
 

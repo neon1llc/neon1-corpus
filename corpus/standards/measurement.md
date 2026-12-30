@@ -4,11 +4,11 @@ title: Measurement
 summary: "How neon1 defines success with you, measures it, and reports what the numbers can and can't show."
 type: standard
 status: adopted
-updated: 2026-12-29
+updated: 2026-12-30
 created: 2025-08-26
 consumers: [ai]
 pdf: true
-edition: "1.7"
+edition: "1.8"
 order: 15
 origin: "neon1's internal handbook, measurement handbook (client-facing parts)"
 related: [forms-metric-record, standards-discovery-and-delivery, standards-reliability-and-recovery]
@@ -38,7 +38,7 @@ Each agreed measure gets a [metric record](../forms/metric-record.md): the decis
 | Independent success | People finishing without help ÷ people trying | With a few people, it's qualitative evidence |
 | Benefit realized | Observed benefit ÷ estimated benefit, same period | Keep time, money, and quality apart unless the conversion is written down |
 
-With a handful of clients, a conversation about what worked usually beats a satisfaction score such as CSAT or NPS.
+With a small group, a conversation about what worked usually beats a satisfaction score such as CSAT or NPS.
 
 ## Small samples
 
