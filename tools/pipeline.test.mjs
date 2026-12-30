@@ -81,3 +81,23 @@ test("every Knowledge Center document is on one shelf, and a shelf of one is ref
   const twice = shelfProblems(docs, { ...SHELVES, technology: { ...SHELVES.technology, docs: [...SHELVES.technology.docs, first] } });
   assert.deepEqual(twice, [`${first} is on two shelves, security and technology`]);
 });
+
+test("lint refuses new words in a printed form under its old edition", () => {
+  const fixture = mkdtempSync(join(tmpdir(), "neon1-corpus-form-"));
+  try {
+    for (const dir of ["tools", "corpus", "schema"]) cpSync(join(root, dir), join(fixture, dir), { recursive: true });
+    const page = join(fixture, "corpus/engagement/service-agreement.md");
+    const original = readFileSync(page, "utf8");
+    const at = original.indexOf("## The blank agreement (template)");
+    assert.ok(at > 0 && original.includes("within 15 days unless we agree", at));
+    writeFileSync(page, original.slice(0, at) + original.slice(at).replace("within 15 days unless we agree", "within 10 days unless we agree"));
+    const changed = run(join(fixture, "tools/lint.mjs"), [], fixture);
+    assert.equal(changed.status, 1, changed.stdout);
+    assert.match(changed.stderr, /raise form_edition/);
+    // The rest of the page has its own edition, so a change there leaves the form's alone
+    writeFileSync(page, original.replace("## Working together\n", "## Working together\n\nAn added line.\n"));
+    assert.doesNotMatch(run(join(fixture, "tools/lint.mjs"), [], fixture).stderr, /form_edition/);
+  } finally {
+    rmSync(fixture, { recursive: true, force: true });
+  }
+});

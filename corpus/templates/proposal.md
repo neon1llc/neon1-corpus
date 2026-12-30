@@ -4,12 +4,12 @@ title: Proposal
 summary: "The proposal neon1 sends after discovery, with options, hours, and a price you can compare."
 type: template
 status: adopted
-updated: 2026-12-28
+updated: 2026-12-29
 created: 2025-09-26
 consumers: [knowledge, ai]
 pdf: true
 featured: true
-edition: "2.4"
+edition: "2.5"
 origin: "neon1's November 2026 planning notes, working templates, and past proposals (structure only)"
 related: [examples-proposal-options, examples-proposal, policy-service-agreement, forms-change-request, forms-discovery, templates-decision-review]
 ---
@@ -78,7 +78,7 @@ neon1 notes today's number before the work starts and measures it the same way a
 
 | You will | neon1 will |
 |---|---|
-| Decide through ____, and answer questions within ____ business days | Say when it's working and what it will do, and answer in its working hours (Monday to Thursday 6pm to 9pm, Friday 6pm to 8pm, and weekends 8am to 8pm, Eastern time), usually within a day |
+| Decide through ____, and answer questions within ____ business days | Say when neon1 is working and what it will do, and answer in its working hours (Monday to Thursday 6pm to 9pm, Friday 6pm to 8pm, and weekends 8am to 8pm, Eastern time), usually within a day |
 | Give access to ____, in your own accounts | Use only that access, keep it confidential, and remove it at handover |
 | Provide safe sample data, or approve real data under the agreed safeguards | Keep what you send in this project only, and use it only for this work |
 | Make time for testing and training: ____ | Test against the acceptance checks, show you the result, and train your team |

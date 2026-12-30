@@ -4,9 +4,9 @@ title: "Proposal, filled in"
 summary: "A complete neon1 proposal for a fictional analytics company's architecture review of its AWS account."
 type: example
 status: adopted
-updated: 2026-12-28
+updated: 2026-12-29
 created: 2025-09-16
-edition: "2.3"
+edition: "2.4"
 consumers: [knowledge, ai]
 pdf: true
 example_of: templates-proposal
@@ -56,7 +56,7 @@ A written architecture review the team can act on: what the account looks like t
 
 | You will | neon1 will |
 |---|---|
-| Decide through Maya, within two business days of a question | Say when it's working and what it will do, and answer in its working hours (Monday to Thursday 6pm to 9pm, Friday 6pm to 8pm, and weekends 8am to 8pm, Eastern time), usually within a day |
+| Decide through Maya, within two business days of a question | Say when neon1 is working and what it will do, and answer in its working hours (Monday to Thursday 6pm to 9pm, Friday 6pm to 8pm, and weekends 8am to 8pm, Eastern time), usually within a day |
 | Give read-only access to the account, through a role the team creates and removes | Use only that access, and never change anything |
 | Give an hour a week of a platform engineer's time for questions | Come with questions written down, and keep each session short |
 | Share the customer's review questions | Rank findings against them, and say what neon1 couldn't check |

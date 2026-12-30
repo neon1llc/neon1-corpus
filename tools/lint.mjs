@@ -5,6 +5,7 @@
 //
 // The repo is public, so anything that looks private fails the run instead of waiting for a reviewer to spot it.
 
+import { createHash } from "node:crypto"
 import { readFileSync, existsSync } from "node:fs"
 import { join, dirname, resolve } from "node:path"
 import { root, load, SECTIONS, shelfProblems } from "./corpus.mjs"
@@ -106,6 +107,17 @@ for (const doc of docs) {
   if (Array.isArray(d.section_notes)) {
     const heads = new Set(doc.body.split("\n").filter((l) => /^## /.test(l)).map((l) => l.slice(3).trim()))
     for (const n of d.section_notes) { const h = String(n).split(" | ")[0]; if (h !== "top" && !heads.has(h)) err(`section_notes names "${h}", which isn't an H2`) }
+  }
+  // A form printed on its own carries its own edition, so its words can't change under the same one
+  const form = [d.form_section, d.form_edition, d.form_updated, d.form_words]
+  if (form.some((x) => x !== undefined)) {
+    const text = doc.body.split(/^(?=## )/m).find((part) => part.startsWith(`## ${d.form_section}\n`))
+    if (form.some((x) => x === undefined)) err("form_section, form_edition, form_updated, and form_words go together")
+    else if (!text) err(`form_section names "${d.form_section}", which isn't an H2`)
+    else {
+      const words = createHash("sha256").update(text.replace(/\s+/g, " ").trim()).digest("hex").slice(0, 12)
+      if (words !== d.form_words) err(`the words under "${d.form_section}" changed since form_edition ${d.form_edition}: raise form_edition, set form_updated to today, and set form_words to "${words}"`)
+    }
   }
   // The Summary box: one to three sentences, 60 words at most, and any #anchor must name one of its own sections
   if (d.short !== undefined && Array.isArray(d.short)) {

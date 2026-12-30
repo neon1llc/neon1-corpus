@@ -6,7 +6,7 @@ type: guide
 status: adopted
 updated: 2026-12-29
 created: 2026-11-10
-edition: "2.40"
+edition: "2.41"
 consumers: [portal, ai]
 audience: "People signed in to 1NEON, and Neo inside it"
 pdf: false
@@ -43,7 +43,7 @@ A project moves through four **phases**: Needs, Execute, Observe, and Normalize.
 
 Built-in workflows are read only. In **Settings**, an admin duplicates one and changes its lanes, their phase, order, limit, and "Move on when", a lane's guidance for when work is ready for the next one. A workflow can be the organization's default or belong to one project type.
 
-The **Board** view of Projects shows each project as a card (key, name, health, time in its lane), by **Phases** or **Lanes**. A card moves as the work does: to Decide when neon1 issues the first proposal, to the first Execute lane when an option is approved, and to Hand over when the handover is accepted. Editors and admins also drag cards or use **Move to**. Two lanes keep their roles under any name or position. The one that stands for **Decide** is the gate: moving past it without an approved option asks for a recorded reason, and so does moving back to it once one is approved. **Closed** ends a project and cancels the template items nobody used, and **Reopen** moves it to the lane before and opens them again. A card never moves back or closes by itself. Moving never changes health.
+The **Board** view of Projects shows each project as a card (key, name, health, time in its lane), by **Phases** or **Lanes**. A card moves as the work does: to Decide when neon1 issues the first proposal, to the first Execute lane when an option is approved, and to Hand over when the handover is accepted. Editors and admins also drag cards or use **Move to**. Two lanes keep their roles under any name or position. The one that stands for **Decide** is the gate: moving past it without an approved option asks for a recorded reason, and so does moving back to it once one is approved. **Closed** ends a project and cancels the template items nobody used, and **Reopen** moves it to the lane before and opens them again. neon1 reopens a client's project, and a free account reopens its own. A card never moves back or closes by itself. Moving never changes health.
 
 Pick a workflow at **New project**. A **Quick list**, for a checklist or a small job with nothing to approve, opens on **Work** and moves to Done with no approved option and no reason.
 
@@ -119,7 +119,7 @@ Earlier revisions stay readable, marked "Replaced by a later revision".
 
 **Read the proposal**, under the options (`/1NEON/o/{org}/projects/{KEY}/proposal`), shows discovery, goals, constraints and assumptions, every shared option with what's in and out, a cost table, and what each side will do. **Print or PDF** puts its ID and page number on every page. **Download Word** saves `neon1-{org}-proposal-0039-r1.docx`, and a marked-up copy uploaded to Files prompts "Is this an edited copy of Proposal 0039-r1?"
 
-**Price checks.** Estimates are checked when a revision is issued and again after 30 days. Past that, approval waits until neon1 issues a revision with checked prices. The decision maker can choose **Ask neon1 to refresh**.
+**Price checks.** Prices are checked when a revision is issued, and hold until the day neon1 sets then: 30 days unless it picks another, up to a year. The proposal names the day. Past it, approval waits until neon1 issues a revision with checked prices. The decision maker can choose **Ask neon1 to refresh**.
 
 **Changes of scope.** A request added after approval asks "Does this change what was approved?" (**Yes, it changes it**, **No**, or **Not sure**). One marked as a change is flagged for, and answered in, the next revision.
 
@@ -205,7 +205,7 @@ Issued invoices and payments are permanent. A mistake is fixed with a **credit**
 
 ## Next step
 
-**Next step**, on a project's Overview and NEON view, shows the one thing to do now and who it waits on. A closed project shows **Handed over** or **Closed**, with a quiet **Reopen** for editors. The first that applies wins:
+**Next step**, on a project's Overview and NEON view, shows the one thing to do now and who it waits on. A closed project shows **Handed over** or **Closed**, with a quiet **Reopen** for neon1, or for editors of a free account. A client sees **Report a problem** instead, and neon1 reopens the project if there's work to do. The first that applies wins:
 
 1. Client members: an invoice to pay ("Invoice INV-0039-01 is ready", **overdue**, or "didn't go through"), with **See and pay**. An invoice covered by a clearing bank payment isn't listed.
 2. neon1: invoice drafts to check (**Check invoices**), records ahead of the board (**Move to {lane}**, also shown to editors in neon1's own organization), a quick fix to quote (**Quote and issue**), then shared options not yet in an issued revision (**Issue the proposal** or **Issue r2**).

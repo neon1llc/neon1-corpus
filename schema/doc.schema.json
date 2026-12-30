@@ -36,6 +36,25 @@
       "maxItems": 3,
       "description": "The Summary box: one to three bullets, 60 words at most in all, one point each, answer first. Shown in a box between a page's facts and its text, and at the top of the Markdown export. Inline links are allowed, including to the document's own sections (#heading-key). Written as a block list, one \"  - item\" line per bullet."
     },
+    "form_edition": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+$",
+      "description": "The edition of a blank form that lives in this document and prints as a PDF of its own (form_section). Raised whenever the form's words change, so two paper copies never share an edition and read differently."
+    },
+    "form_updated": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+      "description": "The day the form got that edition."
+    },
+    "form_section": {
+      "type": "string",
+      "description": "The H2 that holds the form."
+    },
+    "form_words": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{12}$",
+      "description": "The fingerprint of the form's words at that edition. The document check says when they no longer match, and what to write here."
+    },
     "section_notes": {
       "type": "array",
       "items": { "type": "string" },
