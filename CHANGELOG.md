@@ -12,6 +12,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- Autonomous engineering for the people (1.5): the briefs say they are shortened, say when an agent stops and asks, and end with the limits every brief works inside.
 - Autonomous engineering for the people (1.4): the cycles are a map in four levels. Each phase names the tools, practices, and standards it uses, security tools included, with one line on why, and each of those names the parts of neon1 that use it.
 - Source corrections in five posts: Tax preparers are financial institutions cites New York's breach law itself and the FTC's 2022 delay notice, and four posts say only what their sources say. Capability statement: the program's year.
 - Corrections from a check of blog posts against their sources: Farm tools for a small garden gives the EPA's limits on root and deep-rooted crops in leaded soil, AI for homework calls New York City's high school tools a pilot, and What to do with an old computer drops a line its source doesn't support.
