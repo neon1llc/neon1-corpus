@@ -2,6 +2,11 @@
 
 Every substantive change to the legal pages, newest first, so a lawyer can review it. The terms of use and privacy policy mirror `apps/web/src/legal/` in the 1NEON repo, and the service agreement mirrors `packages/domain/src/agreement.ts`, so a change here is made there too.
 
+## Cookie notice 4.23, December 30, 2026: two items kept until the tab closes
+
+- **policies/cookies.md 4.23.** Lists `neon1.retried:`, which notes that a form or template page was already loaded again once, and bright's `bright.firstrun`, which keeps a new learner's place in the first questions on Home.
+- For a lawyer: none.
+
 ## Privacy 7.39, December 30, 2026: a second copy on Microsoft Azure
 
 - **policies/privacy.md 7.39.** Adds Microsoft (Azure) to the providers, for an extra encrypted copy of portal backups and server logs, kept in US East: backups 35 days, server logs up to 90 days. neon1 may briefly open the logs on a temporary Azure server. Publish, and email portal users, before the copy is turned on.
