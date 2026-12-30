@@ -24,7 +24,7 @@ related: [product-bright-why, product-1neon-why, policy-ai-use, blog-autonomous-
 
 - **The [Knowledge Center](https://neon1.tech/knowledge/).** Guides and policies to read and share as written, and blank templates and forms to fill in and adapt.
 - **[bright](../products/bright.md)'s courses.** Every lesson and worksheet opens without an account.
-- **[Public code](https://github.com/neon1llc) and teaching guides.** Each under its own license: MIT for code, and CC BY-SA 4.0 for most text.
+- **[Public code](https://github.com/neon1llc) and teaching guides.** Each under the license its repository names. 1NEON and AWS CLIP are MIT, and the teaching guides' text is CC BY-SA 4.0.
 - **A [1NEON account](../guides/free-accounts.md).** Room to outline three projects and ask for a first read.
 - **Neo on neon1.tech, and a [first call](../engagement/contact.md).**
 
