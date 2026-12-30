@@ -24,6 +24,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 - Why neon1 exists (1.18): rewritten around what a client gets and keeps.
 - Saga (1.11): the first release of AWS CLIP, September 13, 2026.
 - The free read of an outline from a 1NEON account is called a first read everywhere, so it no longer shares a name with the paid assessment: the 1NEON guides and help, Ways to engage, Working with neon1, Why neon1 exists, Neo, the Cookie Notice, and Privacy in 1NEON. The words change, not what is kept.
+- Working with neon1 (1.47): what happens to a project if neon1 becomes unavailable partway through.
 - 1NEON help (2.69), page help (1.25), and the projects guide (2.40): a project's card moves on the board as the work does, and search acts on the open item or project.
 - 1NEON help: work that adds to what's approved is a new piece of work, since a phase is Needs, Execute, Observe, or Normalize.
 - Do you need a business associate agreement? (1.8): how fast a vendor must send records, under the 15-day limit that starts July 19, 2027.

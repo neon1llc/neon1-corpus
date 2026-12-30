@@ -12,7 +12,7 @@ origin: "neon1-site src/app/public/index.html#faq"
 status: adopted
 updated: 2026-12-29
 created: 2026-11-07
-edition: "1.46"
+edition: "1.47"
 home:
   - "Can I start without a call?"
   - "How do you treat our data and accounts?"
@@ -66,6 +66,10 @@ Yes, in every piece of the work: research, design, writing, code, and tests. A p
 ## What if a project needs a specialist?
 
 neon1 helps source and vet the right one, such as a licensed installer, an independent auditor, or a penetration tester, and their role goes into the proposal. neon1 also works with your lawyer, accountant, or auditor on the technical side.
+
+## What if neon1 becomes unavailable partway through?
+
+You keep working, because you hold what matters: accounts are in your name, outside vendors bill you, and the work and its records are yours as they stand. If a project ends early, neon1 returns your access and credentials, hands over what is done with its records, and refunds any unearned balance. The [service agreement](../engagement/service-agreement.md) has the terms.
 
 ## Do you earn anything from what you recommend?
 
