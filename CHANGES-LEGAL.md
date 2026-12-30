@@ -2,6 +2,11 @@
 
 Every substantive change to the legal pages, newest first, so a lawyer can review it. The terms of use and privacy policy mirror `apps/web/src/legal/` in the 1NEON repo, and the service agreement mirrors `packages/domain/src/agreement.ts`, so a change here is made there too.
 
+## Privacy 7.39, December 30, 2026: a second copy on Microsoft Azure
+
+- **policies/privacy.md 7.39.** Adds Microsoft (Azure) to the providers, for an extra encrypted copy of portal backups and server logs, kept in US East: backups 35 days, server logs up to 90 days. neon1 may briefly open the logs on a temporary Azure server. Publish, and email portal users, before the copy is turned on.
+- For a lawyer: none.
+
 ## Privacy in bright 1.5, December 30, 2026: erasing your own learning when you're also a parent
 
 - **policies/privacy-bright.md 1.5.** Says an adult who is also a parent, helper, or tutor keeps their name in bright after erasing their own learning, and that they're an adult, but not their birth month. bright's next release does this; until then it keeps the birth month too.

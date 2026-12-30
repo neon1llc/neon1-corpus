@@ -11,9 +11,9 @@ consumers: [site, knowledge, ai]
 pdf: false
 origin: "neon1-aws-core, neon1-site, neon1-1NEON, neon1-bright, neon1-chat, neon1-amplify, neon1-notify, and neon1-corpus"
 status: adopted
-updated: 2026-12-29
+updated: 2026-12-30
 created: 2026-11-11
-edition: "1.25"
+edition: "1.26"
 repo_rows:
   - "tools | 2 | refmark | refmark | MIT | Flags changed sources your documents cite, for review."
   - "tools | 3 | tally | Tally | MIT | Records how long coding sessions, commands, and deploys took."
@@ -293,13 +293,13 @@ flowchart LR
 dev.neon1.tech is a private copy of neon1.tech, with its own 1NEON, bright, Neo, and made-up data. Website branches each get a preview, and finished work gathers on the dev branch until it ships.
 
 ```mermaid
-%% alt: Flowchart of the dev to production workflow. A pushed work branch gets its checks, and a website branch also gets its own private preview. Finished work joins the dev branch, which is live at the private dev.neon1.tech. If it doesn't look right, the work goes back to a branch. When it looks right and has been reviewed, it merges to main. Main runs the full checks, deploys to neon1.tech, and tags vX.Y.Z. After that, main is merged back into the dev branch, so dev always starts from what is live.
+%% alt: Flowchart of the dev to production workflow. A pushed work branch gets its checks, and a website branch also gets its own private preview. Finished work joins the dev branch, which is live at the private dev.neon1.tech. If it doesn't look right, the work goes back to a branch. When it looks right and has been reviewed, it merges to main. A release is then started by hand in two runs: the first checks and builds it, and the second deploys it to neon1.tech and tags vX.Y.Z. After that, main is merged back into the dev branch, so dev always starts from what is live.
 flowchart TD
   branch["Push a work branch<br/>checks, website preview"]:::step --> dev["Join the dev branch<br/>dev.neon1.tech"]:::dev
   dev --> look{"Looks right?"}:::decision
   look -->|not yet| branch
   look -->|"reviewed"| main["Merge to main"]:::step
-  main --> prod["Full checks, deploy to neon1.tech,<br/>tag vX.Y.Z"]:::prod
+  main -->|"started by hand"| prod["Check and build, then<br/>deploy to neon1.tech,<br/>tag vX.Y.Z"]:::prod
   prod -->|"main merged back into dev"| dev
 
   classDef step fill:#e8f5ea,stroke:#3b8f4a,color:#123d1b
@@ -310,22 +310,28 @@ flowchart TD
 
 ### How a change ships
 
-Each batch is reviewed, and it goes to production once it passes. For the website, the Knowledge Center, 1NEON, and Neo, GitHub Actions checks it, deploys, confirms the live version, and tags the release. It signs in to AWS with short-lived OpenID Connect credentials, and each role trusts only its own repository, so no repository holds AWS keys. bright and neon1's internal tools have their own checks and are released by script.
+Each batch is reviewed and merged to main, which ships nothing by itself. A release is two runs of GitHub Actions, started by hand:
+
+1. **Check and build.** The first run tests the release, builds it, plans any infrastructure change, and prints an approval.
+2. **Ship.** The second takes that approval, deploys those same files, confirms the live version, and tags the release.
+
+The website, the Knowledge Center, 1NEON, bright, Neo, and neon1's internal tools have this pipeline. What its role may not change, such as sign-in and permissions, is applied by hand first, from a reviewed plan. A release signs in to AWS with short-lived OpenID Connect credentials, and each role trusts only its own repository, so no repository holds AWS keys.
 
 Each product keeps its own Terraform, with separate state for production and dev.
 
 ```mermaid
-%% alt: Flowchart of how a change to the website, 1NEON, or Neo ships. A change is pushed to a work branch, and checks run on every push. It is seen on dev.neon1.tech. If it isn't ready yet, the work continues on the branch. Once the batch is reviewed, it merges to main. Main runs its checks: secret scans, tests, browser and walkthrough checks, and Terraform checks. If any fail, nothing deploys. If they pass, the pipeline gets a short-lived AWS role through OpenID Connect, deploys, and confirms the live version. Once it's confirmed, the release is tagged vX.Y.Z from the changelog, and main is merged back into dev. If it isn't, the earlier release goes back.
+%% alt: Flowchart of how a change ships. A change is pushed to a work branch, and checks run on every push. It is seen on dev.neon1.tech. If it isn't ready yet, the work continues on the branch. Once the batch is reviewed, it merges to main. The first run, started by hand, checks and builds the release: secret scans, tests, browser checks, and a Terraform plan. If any fail, nothing deploys. If they pass, it prints an approval for those files. The second run takes the approval, gets a short-lived AWS role through OpenID Connect, deploys the same files, and confirms the live version. Once it's confirmed, the release is tagged vX.Y.Z from the changelog, and main is merged back into dev. If it isn't, the earlier release goes back.
 flowchart TD
   push["Push a work branch"]:::step --> ci["Checks on every push"]:::check
   ci --> devsee["Seen on dev.neon1.tech"]:::dev
   devsee --> ready{"Ready to release?"}:::decision
   ready -->|not yet| push
   ready -->|"reviewed"| main["Merge to main"]:::step
-  main --> gates{"Checks:<br/>secrets, tests, browser,<br/>walkthroughs, Terraform"}:::decision
+  main -->|"first run"| gates{"Checks and build:<br/>secrets, tests, browser,<br/>Terraform plan"}:::decision
   gates -->|any fail| stop["Nothing deploys"]:::stop
-  gates -->|all pass| oidc["Short-lived AWS role<br/>through OpenID Connect"]:::security
-  oidc --> deploy["Deploy"]:::prod
+  gates -->|all pass| approval["Approval printed<br/>for those files"]:::step
+  approval -->|"second run"| oidc["Short-lived AWS role<br/>through OpenID Connect"]:::security
+  oidc --> deploy["Deploy<br/>the same files"]:::prod
   deploy --> verify{"Live version<br/>confirmed?"}:::decision
   verify -->|yes| tag["Tag vX.Y.Z<br/>from the changelog"]:::step
   verify -->|no| back["Return to the<br/>earlier release"]:::stop

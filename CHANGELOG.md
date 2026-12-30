@@ -1,8 +1,8 @@
 # Changelog
 
-neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, and a correction or clarification is a patch (see the [versioning standard](corpus/standards/versioning.md)). Releases up to v0.23.1 are listed with their bundles on GitHub's releases page. From v0.24.1, the release workflow tags each version in this file once it's on main and publishes its bundles.
+neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, and a correction or clarification is a patch (see the [versioning standard](corpus/standards/versioning.md)). Releases up to v0.23.1 are listed with their bundles on GitHub's releases page. From v0.24.1, the deploy workflow tags each version in this file and publishes its bundles.
 
-## Unreleased
+## v0.60.0 - 2026-12-30
 
 ### Added
 
@@ -19,6 +19,9 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 ### Changed
 
 - Autonomous engineering for the people (1.2): where AI agents go wrong and what neon1 does about each, with sources, and sharper briefs and cycle steps. How neon1 uses AI (2.15) and Working with neon1 (1.49) say how AI's work is checked.
+- Privacy Policy (7.39): Microsoft Azure holds a second, encrypted copy of portal backups and server logs. Publish and email portal users before the copy is turned on.
+- How neon1 is built (1.26), Versioning and releases (1.13), and Version control (3.1): a merge to main ships nothing, and every release is two runs started by hand, one that checks and builds and one that ships those files. Two diagrams show it.
+- Publishing takes two runs of the deploy workflow, started by hand on main: one checks the documents, builds the bundles, and prints an approval, and one publishes those files. A push to main publishes nothing.
 - Services (2.22): each service in the table links to its page, and the list that repeated them is gone. Ways to engage (1.6): work can start from a call or from an outline in 1NEON. It, Pricing, and How a project runs (1.8) end with how to start.
 - Pricing (1.22): quick fixes sit beside paying, and the rule on changes is said once.
 - Working with neon1 (1.48) and bright (1.17): the daily hours are on the contact page only, and both link to it.
