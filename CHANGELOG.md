@@ -6,7 +6,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
-- Working with neon1 (1.50): answers how long a project takes, who owns the work, what happens after it's finished, and whether neon1 can finish someone else's build. The home page's five questions are now cost, time, ownership, data, and what comes after.
+- Working with neon1 (1.50): answers how long a project takes, who owns the work, what happens after it's finished, and whether neon1 can finish someone else's build. The list of questions for the home page is gone, since the home page no longer shows any.
 - 1NEON help (2.73): says whether 1NEON is free and who can see your projects. What a pause means moved to the end.
 - bright help (1.3): cost, where sessions happen, moving or canceling one, deleting data, and AI.
 - Recovery, timed and tested (1.1): the restore of the portal's production table on December 30, 2026.

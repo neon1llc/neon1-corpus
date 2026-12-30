@@ -13,12 +13,6 @@ status: adopted
 updated: 2026-12-30
 created: 2026-11-07
 edition: "1.50"
-home:
-  - "How is the cost worked out?"
-  - "How long does a project take?"
-  - "Who owns what you build?"
-  - "How do you treat our data and accounts?"
-  - "What happens after it's finished?"
 ---
 
 # Working with neon1
