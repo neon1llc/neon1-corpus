@@ -13,3 +13,11 @@ trim_trailing_whitespace = true
 # Two spaces at a line's end are a line break here
 [*.md]
 trim_trailing_whitespace = false
+
+# Go and Make need tabs
+[{*.go,Makefile}]
+indent_style = tab
+
+# Python's own guide
+[*.py]
+indent_size = 4
