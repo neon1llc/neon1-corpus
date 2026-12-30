@@ -98,7 +98,7 @@ The last one is the hardest, because nobody gets rich by insisting on it.
 
 ## What you can do this week
 
-1. **Pick a family code word.** If a loved one calls in trouble, ask for it, then [hang up and call them back](https://consumer.ftc.gov/articles/scammers-use-fake-emergencies-steal-your-money?lv=true) on a number you know.
+1. **Pick a family code word.** If a loved one calls in trouble, ask for it, then [hang up and call them back](https://consumer.ftc.gov/articles/scammers-use-fake-emergencies-steal-your-money) on a number you know.
 2. **Turn on a second step at sign-in** for your email and your bank. [This guide](mfa-in-a-small-office.md) is written for a small office, and the order is the same at home.
 3. **Use AI on something you know well.** You'll see how good it is and where it's wrong, and both will surprise you.
 4. **Ask your employer four questions.** What will AI do here? Who decides? Who gets trained? Where do the savings go?
