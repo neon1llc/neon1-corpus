@@ -37,7 +37,7 @@ Two quick fixes don't close it. A "back soon" page shows every visitor an interr
 
 The fix is to stop overwriting. Each release goes into a new folder named for its contents, next to the earlier ones, where no visitor can see it:
 
-```
+```text
 releases/9ba352e72ba3/index.html
 releases/9ba352e72ba3/js/frame.js
 ```

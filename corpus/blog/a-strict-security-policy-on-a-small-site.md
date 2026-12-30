@@ -29,7 +29,7 @@ The owners of those sites had pasted in one line from a company they trusted. Th
 
 A [Content Security Policy](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CSP), or CSP, is a response header that tells the browser where a page may load things from. A strict one starts like this:
 
-```
+```text
 default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:;
 font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self';
 form-action 'self'; frame-ancestors 'none'
