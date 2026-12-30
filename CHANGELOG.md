@@ -12,6 +12,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- Autonomous engineering for the people (1.4): the cycles are a map in four levels. Each phase names the tools, practices, and standards it uses, security tools included, with one line on why, and each of those names the parts of neon1 that use it.
 - Source corrections in five posts: Tax preparers are financial institutions cites New York's breach law itself and the FTC's 2022 delay notice, and four posts say only what their sources say. Capability statement: the program's year.
 - Corrections from a check of blog posts against their sources: Farm tools for a small garden gives the EPA's limits on root and deep-rooted crops in leaded soil, AI for homework calls New York City's high school tools a pilot, and What to do with an old computer drops a line its source doesn't support.
 - 1NEON help (2.75) and the 1NEON guide's projects, pages, and page help: checked line by line against the portal. Who can ask for a change or approve, what holds the inactivity clock, when a saved card is held or retried, invoice states, who an invoice is addressed to, and when a client can archive a project now read as the portal works.

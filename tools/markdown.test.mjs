@@ -86,12 +86,17 @@ test("lists: an indented paragraph or list after a blank line stays in its item,
 })
 
 test("a cycles fence is nested lists the site draws as rings, and any other shape stays code", () => {
-  const html = render("```cycles\nBuild: How it's made.\n- Plan (a person): Settle it. | Scope, Cost\n- Make: Do it. | Code\n- Check: Try it. | Tests | Make\n=> A tested build.\n```")
+  const map = "Build: How it's made.\n- Plan (a person): Settle it. | Scope, Cost | Notes\n- Make: Do it. | Code | Editor, Notes\n- Check: Try it. | Tests | Editor | Make\n=> A tested build.\n\n+ Notes (practice): Written first. | Everything\n+ Editor (tool): Where it's typed. | Site\n\n* Site: The pages.\n* Shop: The till."
+  const fence = (text) => render("```cycles\n" + text + "\n```"), html = fence(map)
   assert.match(html, /^<div class="cy"><details class="cy-list" open>/)
   assert.equal(html.match(/data-step/g).length, 3)
   assert.match(html, /<li data-step data-person><strong data-word>Plan<\/strong>/)
   assert.match(html, /data-back="Make">.*If it fails, back to Make\. <small/)
   assert.match(html, /<p>Then Build gets: <span data-hands>A tested build\.<\/span><\/p>/)
-  assert.match(html, /<span data-piece>Scope<\/span>, <span data-piece>Cost<\/span><\/small>/)
-  assert.match(render("```cycles\nBuild: How.\n- Plan without its pieces\n```"), /^<pre><code class="language-cycles">/)
+  assert.match(html, /Covers <span data-piece>Scope<\/span>, <span data-piece>Cost<\/span>\. Uses <span data-uses>Notes<\/span>\./)
+  assert.match(html, /data-kind="practice"><strong data-name>Notes<\/strong>.*In every part/)
+  assert.match(html, /In <span data-in>Site<\/span>\./)
+  assert.match(html, /<li data-part><strong data-name>Shop<\/strong>\. <span data-line>The till\.<\/span> <small class="cy-covers">Uses Notes\./)
+  // A tool nobody defined, a tool no phase uses, and a part that isn't there
+  for (const bad of [map.replace("+ Editor", "+ Edits"), map.replace("| Scope, Cost | Notes", "| Scope, Cost | Editor").replace("Editor, Notes", "Editor"), map.replace("| Site", "| Stie"), "Build: How.\n- Plan without its pieces"]) assert.match(fence(bad), /^<pre><code class="language-cycles">/)
 })

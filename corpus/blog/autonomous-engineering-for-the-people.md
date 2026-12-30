@@ -14,7 +14,7 @@ created: 2026-12-29
 about_on: 2026-12-29
 about: "The day it was written"
 public_on: 2026-12-29
-edition: "1.3"
+edition: "1.4"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Anyone building with AI, hiring someone who does, or doubting the whole thing"
@@ -90,46 +90,118 @@ neon1 directs its AI with standing briefs. Here they are, edited and grouped for
 
 Each brief answers one question, and each runs as a cycle of phases: engineer, deploy, improve, explore, and repeat. What the last one finds decides what the first one builds next. AI runs the phases by itself. A person takes the three that commit neon1 to something, and a failed check sends the work back instead of on.
 
+The figure is a map in four levels: a cycle, its phases, the tools, practices, and standards each phase uses, and the parts of neon1 that use them. Choose any one to see what it connects to. Every tool is named, the security tools included, because neon1 is [secure in the open](../policies/security.md#secure-in-the-open): a design has to hold up when anyone can read it, so the only secrets are keys, passwords, and people's information.
+
 ```cycles
 Engineering: How is it built well?
-- Research: Find the proven way, its license, and its known faults. | Documentation, Open source, Licenses
-- Design: Settle the structure, the screens, and where each fact lives. | Architecture, Design system, UI/UX, Accessibility
-- Plan (a person): Write what done means, and what it may cost, before any code. | Acceptance criteria, Scope, Estimates
-- Reproduce: Get the proven part running here before changing it. | Shared parts, Baseline
-- Integrate: Connect one thin path from end to end, then widen it. | Data, Dependencies, Contextual pathways
-- Develop: Write only the part that's missing. | Least code, Naming, Security controls
-- Test: Break it on purpose, from one hover to a whole workflow. | Unit tests, Integration tests, Chaos tests, Every action | Develop
-- Review: Judge the result against the plan, without the builder's reasons. | Second opinion, Use cases | Plan
-- Revise: Fix the cause, then every other place it occurs. | Root cause, Same fault elsewhere
-- Enhance: Improve what works, and move it onto the shared parts. | Unification, Deduplication, Consistency
+- Research: Find the proven way, its license, and its known faults. | Documentation, Open source, Licenses | Primary sources, Open source first
+- Design: Settle the structure, the screens, and where each fact lives. | Architecture, Design system, UI/UX, Accessibility | Design tokens, WCAG, Well-Architected, Open design
+- Plan (a person): Write what done means, and what it may cost, before any code. | Acceptance criteria, Scope, Estimates | Done in writing, Spending limit
+- Reproduce: Get the proven part running here before changing it. | Shared parts, Baseline | Storybook, Tiptap, Excalidraw
+- Integrate: Connect one thin path from end to end, then widen it. | Data, Dependencies, Contextual pathways | Hono, Zod, Yjs, DynamoDB
+- Develop: Write only the part that's missing. | Least code, Naming, Security controls | React, TypeScript, No framework, NIST SSDF
+- Test: Break it on purpose, from one hover to a whole workflow. | Unit tests, Integration tests, Chaos tests, Every action | Playwright, Vitest, Chaos runs, axe | Develop
+- Review: Judge the result against the plan, without the builder's reasons. | Second opinion, Use cases | Blind review, OWASP ASVS, MITRE ATT&CK | Plan
+- Revise: Fix the cause, then every other place it occurs. | Root cause, Same fault elsewhere | Fix every case, Dependabot
+- Enhance: Improve what works, and move it onto the shared parts. | Unification, Deduplication, Consistency | Design tokens, Storybook, Convention check
 => A build that passed its tests and its review, with the plan it was judged against.
 
 Deployment: How does it reach people?
-- Plan: Name what ships, in what order, and the way back. | Dependencies, Rollback
-- Test: Run the whole release where nobody depends on it. | Integration tests, Every action | Engineering
-- Approve (a person): Say yes to this release, and only this one. | Evidence, Scope
-- Deploy: Ship the exact version tested, dependencies first. | Exact version, Dependencies
-- Verify: Open it live and use it, on a phone too. | Every action, Phone and desktop | Deploy, with the last good version
-- Observe: Watch errors, speed, and cost under real use. | Monitoring, Performance, Cost
-- Revise: Fix what broke at its cause, and release again. | Root cause, Changelog
+- Plan: Name what ships, in what order, and the way back. | Dependencies, Rollback | Version numbers, Terraform, AWS Backup
+- Test: Run the whole release where nobody depends on it. | Integration tests, Every action | Dev copy, Playwright, Gitleaks | Engineering
+- Approve (a person): Say yes to this release, and only this one. | Evidence, Scope | Done in writing, Blind review
+- Deploy: Ship the exact version tested, dependencies first. | Exact version, Dependencies | GitHub Actions, Short-lived keys, AWS Lambda, CloudFront
+- Verify: Open it live and use it, on a phone too. | Every action, Phone and desktop | Playwright, WebKit, Visitor pass | Deploy, with the last good version
+- Observe: Watch errors, speed, and cost under real use. | Monitoring, Performance, Cost | CloudWatch, AWS Budgets, Visit monitoring, Lighthouse
+- Revise: Fix what broke at its cause, and release again. | Root cause, Changelog | Fix every case, GitHub Actions
 => What happened once people used it: errors, speed, cost, and what they asked for next.
 
 Improvement: How does the work get better?
-- Measure: Count what passed the first time, and what came back. | Success rate, Cost, Repeated requests
-- Review: Ask if it was the model, the rule, or the request. | Root cause, Context
-- Revise: Change one thing, so the result means something. | Model choice, Reasoning depth, Tools
-- Test: Run it on real work, against the old way. | Success rate, Simulation | Revise
-- Document: Write what worked in one place, and delete what it replaces. | Rules, Naming, Housekeeping
+- Measure: Count what passed the first time, and what came back. | Success rate, Cost, Repeated requests | Timing log, Trello
+- Review: Ask if it was the model, the rule, or the request. | Root cause, Context | NIST AI RMF, Rule files
+- Revise: Change one thing, so the result means something. | Model choice, Reasoning depth, Tools | Model matching, Short handovers
+- Test: Run it on real work, against the old way. | Success rate, Simulation | Answer tests, Amazon Bedrock | Revise
+- Document: Write what worked in one place, and delete what it replaces. | Rules, Naming, Housekeeping | Rule files, Convention check, Mermaid, Vale
 => What keeps coming up, and where the numbers say it could be better.
 
 Exploration: What's worth trying next?
-- Question: Ask what this could become, and what people keep asking for. | Curiosity, Repeated requests
-- Research: Read how the best have solved it, and where they stopped. | Prior art, Open source
-- Compare: Put the same questions to the best examples and to ours. | Benchmarks, Second opinion
-- Prototype: Build the piece most likely to fail. | Original ideas, Imagery, Motion
-- Test: Use it for real, and note where it drags. | Use cases, Interest | Prototype
-- Decide (a person): Reproduce it, revise it, enhance it, or drop it. | Scope, Priorities
+- Question: Ask what this could become, and what people keep asking for. | Curiosity, Repeated requests | Trello, Visit monitoring
+- Research: Read how the best have solved it, and where they stopped. | Prior art, Open source | Primary sources, Open source first
+- Compare: Put the same questions to the best examples and to ours. | Benchmarks, Second opinion | Real products, Blind review
+- Prototype: Build the piece most likely to fail. | Original ideas, Imagery, Motion | Three.js, LiveKit, KaTeX, FSRS
+- Test: Use it for real, and note where it drags. | Use cases, Interest | Dev copy, Visitor pass | Prototype
+- Decide (a person): Reproduce it, revise it, enhance it, or drop it. | Scope, Priorities | Decision records, Spending limit
 => An idea that proved worth building, with its prototype and the reasons.
+
++ Primary sources (practice): Open the original document, because a summary drops the conditions. | Everything
++ Open source first (practice): Look for something proven and freely licensed before writing anything new. | Everything
++ Design tokens (practice): Each color, size, and space is named once, so changing it there changes it everywhere. | Website, 1NEON, bright, Operations, Shared parts
++ WCAG (standard): The international guidelines for pages people with disabilities can use. | Website, Knowledge Center, 1NEON, bright, Neo, Shared parts
++ Well-Architected (standard): Amazon's guide to weighing security, reliability, and cost in the same design. | 1NEON, bright, Neo, Operations
++ Open design (standard): Kerckhoffs's principle. Anyone may read how it works, because only the keys are secret. | Everything
++ Done in writing (practice): What has to be true at the end, agreed before the work starts. | Everything
++ Spending limit (practice): Costly work gets an estimate and a hard stop before it runs. | Everything
++ Storybook (tool): Shows every shared control in all its states, so a new screen starts from a working one. | Shared parts
++ Tiptap (tool): An open source writing editor, fitted to neon1's pages. | 1NEON, bright
++ Excalidraw (tool): The open source whiteboard in a bright notebook. | bright
++ Hono (tool): A small server framework that runs the same on a laptop and in the cloud. | 1NEON, bright
++ Zod (tool): Turns away any request that isn't the shape the server expects. | 1NEON, bright
++ Yjs (tool): Lets two people edit one page without overwriting each other. | 1NEON, bright
++ DynamoDB (service): Keeps the records, with no database server to patch. | 1NEON, bright, Neo, Operations
++ React (tool): Builds screens from parts, so fixing a part fixes every screen that has it. | 1NEON, bright, Operations, Shared parts
++ TypeScript (tool): Catches a wrong name or a missing value before the code runs. | 1NEON, bright, Operations, Shared parts
++ No framework (practice): Public pages are plain HTML, CSS, and JavaScript, so there is less to load and less to break. | Website, Knowledge Center
++ NIST SSDF (standard): The US government's list of habits that keep flaws out of software. | Everything
++ Playwright (tool): Drives real browsers through a page the way a person would. | Website, Knowledge Center, 1NEON, bright, Operations, Shared parts
++ Vitest (tool): Checks one rule at a time, in seconds. | 1NEON, bright, Shared parts
++ Chaos runs (practice): Double clicks, reused codes, and odd orders have to end where a careful visit does. | 1NEON, bright
++ axe (tool): Finds missing labels, weak contrast, and other things that shut people out. | Website, 1NEON, bright, Operations
++ Blind review (practice): For sensitive changes and releases, two reviewers judge the work without the builder's reasons. | Everything
++ OWASP ASVS (standard): The list of requirements a security review reads an application against. | 1NEON, bright, Neo, Operations
++ MITRE ATT&CK (standard): A catalog of how real break-ins happen, for asking which could happen here. | 1NEON, bright, Neo, Operations
++ Fix every case (practice): One fault starts a search for the same mistake in every other part. | Everything
++ Dependabot (tool): Proposes the update when a library has a newer or safer version. | Everything
++ Convention check (practice): A rule missed twice becomes a script that stops the change. | Everything
++ Version numbers (standard): Semantic Versioning. The number says how much changed, and a changelog says what. | Website, Knowledge Center, 1NEON, bright, Neo, Operations, Shared parts
++ Terraform (tool): Servers and permissions written as code, so a change can be read before it happens. | 1NEON, bright, Neo, Operations
++ AWS Backup (service): Copies the records every day, with a second copy in a separate account. | 1NEON, bright
++ Dev copy (practice): A second copy of each product, where a mistake reaches nobody. | Website, Knowledge Center, 1NEON, bright, Neo, Operations
++ Gitleaks (tool): Searches the code for a password or key committed by mistake. | Everything
++ GitHub Actions (service): Runs the same checks in the same order on every change. | Everything
++ Short-lived keys (practice): A release borrows access that expires, so no lasting key is stored to steal. | Website, 1NEON, bright, Neo, Operations
++ AWS Lambda (service): Runs code only when someone asks for it, so there is no server sitting idle. | 1NEON, bright, Neo, Operations
++ CloudFront (service): Serves every page from a place near the reader. | Website, Knowledge Center, 1NEON, bright, Neo, Operations
++ WebKit (tool): Runs the tests again in the engine behind Safari, the browser on every iPhone. | Website, 1NEON, bright, Operations
++ Visitor pass (practice): Someone who didn't build the screen uses it cold and lists every fault. | Website, Knowledge Center, 1NEON, bright, Operations
++ CloudWatch (service): Watches errors and speed, and raises the alarm. | 1NEON, bright, Neo, Operations
++ AWS Budgets (service): Warns when spending passes a set amount. | 1NEON, bright, Neo, Operations
++ Visit monitoring (practice): neon1 wrote its own, with no outside trackers, and visitors choose what it records. | Website, Knowledge Center, Operations
++ Lighthouse (tool): Measures how quickly a page becomes usable. | Website, Knowledge Center
++ Timing log (practice): Each step records how long it took and whether it passed, failures included. | Agent rules
++ Trello (service): Each request gets a card, which closes when the result has been seen working. | Operations
++ NIST AI RMF (standard): Asks who answers for an AI's mistakes, before anyone relies on it. | Neo, 1NEON, bright
++ Rule files (practice): Every agent reads the same written rules before it starts. | Agent rules
++ Model matching (practice): Lookups go to a small, fast model, and high-stakes checks go to the strongest. | Agent rules
++ Short handovers (practice): A job that grows long ends in one page, and a fresh agent starts from it. | Agent rules
++ Answer tests (practice): Questions with known answers and a few traps, asked of every model considered for Neo. | Neo
++ Amazon Bedrock (service): Runs the models behind Neo and bright's writing tools. | Neo, bright, 1NEON
++ Mermaid (tool): Diagrams written as text, so a change to one can be reviewed like any sentence. | Knowledge Center
++ Vale (tool): Reads a draft for tired phrases. | Agent rules
++ Real products (practice): Open the best examples and use them before judging ours. | Everything
++ Three.js (tool): Draws the website's scenes in three dimensions. | Website
++ LiveKit (service): Carries the video in a bright classroom. | bright
++ KaTeX (tool): Sets mathematics the way a textbook does. | bright
++ FSRS (tool): Uses research on memory to pick the day a flashcard comes back. | bright
++ Decision records (practice): A choice is kept with its reasons, so it can be reopened fairly. | Knowledge Center, 1NEON, bright, Agent rules
+
+* Website: The public pages at neon1.tech.
+* Knowledge Center: Guides, policies, and this post, written once and read by every other part.
+* 1NEON: Where clients follow their projects, approvals, and invoices.
+* bright: The place to learn and be tutored.
+* Neo: The assistant that answers from neon1's public documents.
+* Operations: What runs behind the rest: email, monitoring, alarms, and neon1's private portal.
+* Shared parts: The controls, colors, and layouts every product draws from.
+* Agent rules: What the AI reads before it does any work, and the checks that hold it there.
 ```
 
 Three rules apply to all of them:
