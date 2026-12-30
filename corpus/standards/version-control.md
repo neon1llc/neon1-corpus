@@ -4,9 +4,9 @@ title: Version control
 summary: "How neon1 uses git: branch names, commit messages, merges, protected branches, and the history rules, and which safeguards production and client data require."
 type: standard
 status: adopted
-updated: 2026-12-29
+updated: 2026-12-30
 created: 2025-08-26
-edition: "3.0"
+edition: "3.1"
 audience: "Developers"
 order: 5
 consumers: [ai]
@@ -38,7 +38,7 @@ Lowercase hyphenated words, prefixed for the kind of change:
 | `chore/` | CI, dependencies, and housekeeping | `chore/node-24` |
 | `release/` | Preparing a release | `release/v1.0.0` |
 
-`main` is what's in production. `dev`, where a repository has a dev environment, is main plus work waiting to ship. A workflow merges main into it after every push to main. Only finished work joins `dev`, so a release can merge all of it into main at once. An urgent fix goes to main on its own branch.
+`main` is what's in production. `dev`, where a repository has a dev environment, is main plus work waiting to ship. A release merges main back into it. Only finished work joins `dev`, so a release can merge all of it into main at once. An urgent fix goes to main on its own branch.
 
 ## Commit messages
 

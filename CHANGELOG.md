@@ -19,6 +19,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 ### Changed
 
 - Privacy Policy (7.39): Microsoft Azure holds a second, encrypted copy of portal backups and server logs. Publish and email portal users before the copy is turned on.
+- How neon1 is built (1.26), Versioning and releases (1.13), and Version control (3.1): a merge to main ships nothing, and every release is two runs started by hand, one that checks and builds and one that ships those files. Two diagrams show it.
 - Publishing takes two runs of the deploy workflow, started by hand on main: one checks the documents, builds the bundles, and prints an approval, and one publishes those files. A push to main publishes nothing.
 - Services (2.22): each service in the table links to its page, and the list that repeated them is gone. Ways to engage (1.6): work can start from a call or from an outline in 1NEON. It, Pricing, and How a project runs (1.8) end with how to start.
 - Pricing (1.22): quick fixes sit beside paying, and the rule on changes is said once.

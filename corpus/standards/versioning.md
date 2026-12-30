@@ -4,9 +4,9 @@ title: Versioning and releases
 summary: "How neon1 numbers releases of code (vX.Y.Z) and editions of documents (X.Y), when each number goes up, and how tags, changelogs, and package files stay in agreement."
 type: standard
 status: adopted
-updated: 2026-12-26
+updated: 2026-12-30
 created: 2025-08-26
-edition: "1.12"
+edition: "1.13"
 audience: "Developers"
 order: 6
 consumers: [ai]
@@ -79,8 +79,9 @@ A date may follow the version. Sections are **Added**, **Changed**, **Deprecated
 1. Look at the batch on dev first, where a project has one.
 2. Merge everything the release includes into main, with the checks passing.
 3. Update the changelog and every place the version appears, in one commit.
-4. Merge it to main with `--no-ff`, the merge message naming the version and what it brings in one line. The pipeline deploys it, checks that what's live reports the new version, tags that commit (`vX.Y.Z`, annotated), and publishes the version's changelog entry as its GitHub release.
-5. A project without a pipeline tags by hand: `git tag -a vX.Y.Z -m "vX.Y.Z: one line on what it brings"`, then pushes the tag.
+4. Merge it to main with `--no-ff`, the merge message naming the version and what it brings in one line. The merge ships nothing.
+5. Start the pipeline by hand, twice. The first run checks, builds, and prints an approval. The second takes it, deploys those same files, checks that what's live reports the new version, tags that commit (`vX.Y.Z`, annotated), and publishes the version's changelog entry as its GitHub release.
+6. A project without a pipeline tags by hand: `git tag -a vX.Y.Z -m "vX.Y.Z: one line on what it brings"`, then pushes the tag.
 
 ## Release levels
 
