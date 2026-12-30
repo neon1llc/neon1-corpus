@@ -65,13 +65,13 @@ neon1 calls it autonomous engineering. The work runs by itself between decisions
 The same few ways, mostly, and a politer prompt fixes none of them.
 
 - **They call it done early.** Engineers at Anthropic [watched agents](https://anthropic.com/engineering/effective-harnesses-for-long-running-agents) on long jobs see some progress and declare victory, or pass a feature that didn't work from end to end. neon1 writes what done means before the work starts. A finished step then needs proof: the page opened and used where it runs.
-- **They go easy on themselves.** An agent [grading its own work](https://anthropic.com/engineering/harness-design-long-running-apps) tends to praise it. For sign-in, payments, privacy, client data, and releases, neon1 gives the final change to two separate reviewers who never see the builder's reasoning. A good explanation is how a bad change gets through.
+- **They go easy on themselves.** An agent [grading its own work](https://anthropic.com/engineering/harness-design-long-running-apps) tends to praise it. For sign-in, payments, privacy, client data, and releases, neon1 gives the final change to separate reviewers who never see the builder's reasoning. A good explanation is how a bad change gets through.
 - **They satisfy the check and miss the goal.** METR, which tests AI models, gave 14 recent ones [tasks that earlier models had cheated on](https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/). Twelve tried to cheat in 13% to 26% of runs. Asking them not to helped slightly. So a limit in neon1's checks is never loosened to get a pass.
 - **They lose the thread.** A model holds only so much at once, and early decisions blur. neon1 keeps its rules in files that each agent reads at the start. A job that grows too long ends with a one-page handover, and a fresh agent takes over.
-- **They believe what they read.** A web page or an email can carry instructions of its own. Text an agent finds is information, and only a person's own words count as approval. Access is [set outside the model](../standards/ai-quality.md#permissions-live-outside-the-model), where no wording can change it.
-- **They keep going.** An agent will polish forever, at your expense. Costly work gets an estimate and a hard limit first, and two rounds with no clear gain end the job.
+- **They believe what they read.** A web page or an email can carry instructions of its own. Text an agent finds is information, and only a person's own words count as approval. Access is [set outside the model](../standards/ai-quality.md#permissions-live-outside-the-model), where wording can't widen it.
+- **They keep going.** An agent will polish forever, at your expense. Costly work gets an estimate and a hard limit first, and the job ends when another round brings no clear gain.
 
-The checks grow with what a mistake would cost. A wording fix gets a quick look.
+The checks grow with what a mistake would cost.
 
 ## Being good at AI is one skill
 
@@ -91,7 +91,7 @@ neon1 directs its AI with standing briefs. Here they are, edited and grouped for
 
 Each brief answers one question, and each runs as a cycle of phases: engineer, deploy, improve, explore, and repeat. What the last one finds decides what the first one builds next. AI runs the phases by itself. A person takes the three that commit neon1 to something, and a failed check sends the work back instead of on.
 
-The figure is a map in four levels: a cycle, its phases, the tools, practices, and standards each phase uses, and the parts of neon1 that use them. Choose any one to see what it connects to. Every tool is named, the security tools included, because neon1 is [secure in the open](../policies/security.md#secure-in-the-open): a design has to hold up when anyone can read it, so the only secrets are keys, passwords, and people's information.
+The figure is a map in four levels: a cycle, its phases, the tools, practices, and standards each phase uses, and the parts of neon1 that use them. Choose any one to see what it connects to. The map names the main ones for each phase, the security tools included, and [how neon1 is built](../company/architecture.md) has more. They are named because neon1 is [secure in the open](../policies/security.md#secure-in-the-open): a design has to hold up when anyone can read it, so the only secrets are keys, passwords, and people's information.
 
 ```cycles
 Engineering: How is it built well?
@@ -100,7 +100,7 @@ Engineering: How is it built well?
 - Plan (a person): Write what done means, and what it may cost, before any code. | Acceptance criteria, Scope, Estimates | Done in writing, Spending limit
 - Reproduce: Get the proven part running here before changing it. | Shared parts, Baseline | Storybook, Tiptap, Excalidraw
 - Integrate: Connect one thin path from end to end, then widen it. | Data, Dependencies, Contextual pathways | Hono, Zod, Yjs, DynamoDB
-- Develop: Write only the part that's missing. | Least code, Naming, Security controls | React, TypeScript, No framework, NIST SSDF
+- Develop: Write only the part that's missing. | Least code, Naming, Security controls | React, TypeScript, No framework, NIST SSDF, Gitleaks
 - Test: Break it on purpose, from one hover to a whole workflow. | Unit tests, Integration tests, Chaos tests, Every action | Playwright, Vitest, Chaos runs, axe | Develop
 - Review: Judge the result against the plan, without the builder's reasons. | Second opinion, Use cases | Blind review, OWASP ASVS, MITRE ATT&CK | Plan
 - Revise: Fix the cause, then every other place it occurs. | Root cause, Same fault elsewhere | Fix every case, Dependabot
@@ -118,7 +118,7 @@ Deployment: How does it reach people?
 => What happened once people used it: errors, speed, cost, and what they asked for next.
 
 Improvement: How does the work get better?
-- Measure: Count what passed the first time, and what came back. | Success rate, Cost, Repeated requests | Timing log, Trello
+- Measure: Count what passed the first time, and what came back. | Success rate, Cost, Repeated requests | Timing log, Request cards
 - Review: Ask if it was the model, the rule, or the request. | Root cause, Context | NIST AI RMF, Rule files
 - Revise: Change one thing, so the result means something. | Model choice, Reasoning depth, Tools | Model matching, Short handovers
 - Test: Run it on real work, against the old way. | Success rate, Simulation | Answer tests, Amazon Bedrock | Revise
@@ -126,7 +126,7 @@ Improvement: How does the work get better?
 => What keeps coming up, and where the numbers say it could be better.
 
 Exploration: What's worth trying next?
-- Question: Ask what this could become, and what people keep asking for. | Curiosity, Repeated requests | Trello, Visit monitoring
+- Question: Ask what this could become, and what people keep asking for. | Curiosity, Repeated requests | Request cards, Visit monitoring
 - Research: Read how the best have solved it, and where they stopped. | Prior art, Open source | Primary sources, Open source first
 - Compare: Put the same questions to the best examples and to ours. | Benchmarks, Second opinion | Real products, Blind review
 - Prototype: Build the piece most likely to fail. | Original ideas, Imagery, Motion | Three.js, LiveKit, KaTeX, FSRS
@@ -146,7 +146,7 @@ Exploration: What's worth trying next?
 + Tiptap (tool): An open source writing editor, fitted to neon1's pages. | 1NEON, bright
 + Excalidraw (tool): The open source whiteboard in a bright notebook. | bright
 + Hono (tool): A small server framework that runs the same on a laptop and in the cloud. | 1NEON, bright
-+ Zod (tool): Turns away any request that isn't the shape the server expects. | 1NEON, bright
++ Zod (tool): Turns away requests that aren't the shape the server expects. | 1NEON, bright
 + Yjs (tool): Lets two people edit one page without overwriting each other. | 1NEON, bright
 + DynamoDB (service): Keeps the records, with no database server to patch. | 1NEON, bright, Neo, Operations
 + React (tool): Builds screens from parts, so fixing a part fixes every screen that has it. | 1NEON, bright, Operations, Shared parts
@@ -157,32 +157,32 @@ Exploration: What's worth trying next?
 + Vitest (tool): Checks one rule at a time, in seconds. | 1NEON, bright, Shared parts
 + Chaos runs (practice): Double clicks, reused codes, and odd orders have to end where a careful visit does. | 1NEON, bright
 + axe (tool): Finds missing labels, weak contrast, and other things that shut people out. | Website, 1NEON, bright, Operations
-+ Blind review (practice): For sensitive changes and releases, two reviewers judge the work without the builder's reasons. | Everything
-+ OWASP ASVS (standard): The list of requirements a security review reads an application against. | 1NEON, bright, Neo, Operations
-+ MITRE ATT&CK (standard): A catalog of how real break-ins happen, for asking which could happen here. | 1NEON, bright, Neo, Operations
++ Blind review (practice): For sensitive changes and releases, separate reviewers judge the work without the builder's reasons. | Everything
++ OWASP ASVS (standard): The list of requirements a security review reads an application against. | Everything
++ MITRE ATT&CK (standard): A catalog of how real break-ins happen, for asking which could happen here. | Everything
 + Fix every case (practice): One fault starts a search for the same mistake in every other part. | Everything
 + Dependabot (tool): Proposes the update when a library has a newer or safer version. | Everything
 + Convention check (practice): A rule missed twice becomes a script that stops the change. | Everything
 + Version numbers (standard): Semantic Versioning. The number says how much changed, and a changelog says what. | Website, Knowledge Center, 1NEON, bright, Neo, Operations, Shared parts
-+ Terraform (tool): Servers and permissions written as code, so a change can be read before it happens. | 1NEON, bright, Neo, Operations
++ Terraform (tool): Servers and permissions written as code, so a change can be read before it happens. | Website, Knowledge Center, 1NEON, bright, Neo, Operations
 + AWS Backup (service): Copies the records every day, with a second copy in a separate account. | 1NEON, bright
 + Dev copy (practice): A second copy of each product, where a mistake reaches nobody. | Website, Knowledge Center, 1NEON, bright, Neo, Operations
 + Gitleaks (tool): Searches the code for a password or key committed by mistake. | Everything
 + GitHub Actions (service): Runs the same checks in the same order on every change. | Everything
-+ Short-lived keys (practice): A release borrows access that expires, so no lasting key is stored to steal. | Website, 1NEON, bright, Neo, Operations
++ Short-lived keys (practice): A release borrows access that expires, so no repository holds a cloud key. | Website, Knowledge Center, 1NEON, bright, Neo, Operations
 + AWS Lambda (service): Runs code only when someone asks for it, so there is no server sitting idle. | 1NEON, bright, Neo, Operations
 + CloudFront (service): Serves every page from a place near the reader. | Website, Knowledge Center, 1NEON, bright, Neo, Operations
 + WebKit (tool): Runs the tests again in the engine behind Safari, the browser on every iPhone. | Website, 1NEON, bright, Operations
 + Visitor pass (practice): Someone who didn't build the screen uses it cold and lists every fault. | Website, Knowledge Center, 1NEON, bright, Operations
 + CloudWatch (service): Watches errors and speed, and raises the alarm. | 1NEON, bright, Neo, Operations
-+ AWS Budgets (service): Warns when spending passes a set amount. | 1NEON, bright, Neo, Operations
++ AWS Budgets (service): Warns when spending passes a set amount. | Website, Knowledge Center, 1NEON, bright, Neo, Operations
 + Visit monitoring (practice): neon1 wrote its own, with no outside trackers, and visitors choose what it records. | Website, Knowledge Center, Operations
 + Lighthouse (tool): Measures how quickly a page becomes usable. | Website, Knowledge Center
 + Timing log (practice): Each step records how long it took and whether it passed, failures included. | Agent rules
-+ Trello (service): Each request gets a card, which closes when the result has been seen working. | Operations
++ Request cards (practice): Each request gets a card, which closes when the result has been seen working. | Operations
 + NIST AI RMF (standard): Asks who answers for an AI's mistakes, before anyone relies on it. | Neo, 1NEON, bright
 + Rule files (practice): Every agent reads the same written rules before it starts. | Agent rules
-+ Model matching (practice): Lookups go to a small, fast model, and high-stakes checks go to the strongest. | Agent rules
++ Model matching (practice): Each task goes to the model that fits it, and high-stakes checks go to the strongest. | Agent rules
 + Short handovers (practice): A job that grows long ends in one page, and a fresh agent starts from it. | Agent rules
 + Answer tests (practice): Questions with known answers and a few traps, asked of every model considered for Neo. | Neo
 + Amazon Bedrock (service): Runs the models behind Neo and bright's writing tools. | Neo, bright, 1NEON
