@@ -2,6 +2,11 @@
 
 Every substantive change to the legal pages, newest first, so a lawyer can review it. The terms of use and privacy policy mirror `apps/web/src/legal/` in the 1NEON repo, and the service agreement mirrors `packages/domain/src/agreement.ts`, so a change here is made there too.
 
+## Cookie notice 4.24, December 30, 2026: bright's read-aloud choices
+
+- **policies/cookies.md 4.24.** Lists `bright.read`: whether reading aloud is on, its pace, and whether each step starts by itself. The reading is done by the device's own voice, so no words are sent anywhere and nothing new is collected.
+- For a lawyer: none.
+
 ## December 30, 2026: wording brought in line with what the systems do
 
 - **policies/cookies.md 4.23.** Adds `n1.edge-pan`. A chat draft is also cleared at sign-out. With sessions off, a new check cookie lasts 10 minutes, and bright's sign-in and the connected-browser cookies don't follow the switch.

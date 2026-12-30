@@ -12,6 +12,8 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- Cookie and browser storage notice (4.24): lists bright's read-aloud choices, kept in the browser.
+- bright help (1.5): answers whether bright can read a lesson aloud.
 - Autonomous engineering for the people (1.6): four lines about checks and access say only what holds today.
 - Testing and review (2.9): says a person approves each release, which is the step a person approves.
 - AI at work (1.2) and the AI answer in Working with neon1 (1.52): an AI tool that can act starts read-only, a person approves what it sends, pays, or deletes, and neon1's AI works alone only where a mistake can be undone.

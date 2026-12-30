@@ -9,7 +9,7 @@ origin: "neon1-bright apps/web/src and docs, v0.1.0"
 status: adopted
 updated: 2026-12-30
 created: 2026-12-28
-edition: "1.4"
+edition: "1.5"
 ---
 
 # FAQs
@@ -45,6 +45,10 @@ Math, electromagnetism, physics, coding, computer logic, robots, security, and m
 ### How does a lesson work?
 
 **Learn** takes one idea at a time, **Explore** gives you a simulation you control, and **Practice** asks questions with answers. [Watch it](https://neon1.tech/bright/live?play=learn).
+
+### Can bright read a lesson to me?
+
+Yes. Press the speaker button on a lesson step, a question, a hint, or an explanation, and press it again to stop. It reads with your device's own voice, so nothing you read is sent anywhere. **Preferences**, under reading, has a slower pace and can start each step by itself. A browser with no voice of its own shows no button.
 
 ### What do the levels mean?
 
