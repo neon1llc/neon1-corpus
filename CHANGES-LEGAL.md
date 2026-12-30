@@ -4,7 +4,7 @@ Every substantive change to the legal pages, newest first, so a lawyer can revie
 
 ## Privacy 7.39, December 30, 2026: a second copy on Microsoft Azure
 
-- **policies/privacy.md 7.39.** Adds Microsoft (Azure) to the providers, for an extra encrypted copy of portal backups and server logs, kept in US East for 35 days. Publish only with the release that turns the copy on.
+- **policies/privacy.md 7.39.** Adds Microsoft (Azure) to the providers, for an extra encrypted copy of portal backups and server logs, kept in US East: backups 35 days, server logs up to 90 days. neon1 may briefly open the logs on a temporary Azure server. Publish, and email portal users, before the copy is turned on.
 - For a lawyer: none.
 
 ## Privacy in 1NEON 1.9, December 29, 2026: downloads of everything, and sign-outs

@@ -6,7 +6,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
-- Privacy Policy (7.39): Microsoft Azure holds a second, encrypted copy of portal backups and server logs. Publish only with the release that turns the copy on.
+- Privacy Policy (7.39): Microsoft Azure holds a second, encrypted copy of portal backups and server logs. Publish and email portal users before the copy is turned on.
 
 ## v0.59.0 - 2026-12-29
 
