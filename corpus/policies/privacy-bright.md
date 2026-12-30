@@ -93,7 +93,7 @@ An adult can take these courses alone or lead one live for a team. Joining a liv
 | Sign-in codes, cards, and PINs | To let a child in | Until used, replaced, turned off, or expired |
 | The record of consent and of an erasure, and the security log | To show what was agreed and who did what | Consent while the learner uses bright and three years after erasure; the rest three years. No lessons, messages, or notes |
 | Server logs (times and errors) | To fix faults | 30 days |
-| Crash reports: when a page breaks, the kind of error, the lines of neon1's code, the part of bright, and the browser's name and version. Never a name, an account, an address, or anything written, for a child or anyone else | To fix faults | 30 days |
+| Crash reports: when a page breaks, the time, the kind of error, the lines of neon1's code, the part of bright, and the browser's name and version. The report never holds a name, an account, or anything written, for a child or anyone else. Sending it is a request like any other, so the request logs below keep its IP address | To fix faults | 30 days |
 | Request logs (IP address, browser, and the page asked for) | To keep bright safe | 90 days, or up to a year after an attack |
 | Backups of the records | To recover from a mistake | 35 days |
 
