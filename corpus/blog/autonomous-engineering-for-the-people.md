@@ -14,7 +14,7 @@ created: 2026-12-29
 about_on: 2026-12-29
 about: "The day it was written"
 public_on: 2026-12-29
-edition: "1.2"
+edition: "1.3"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Anyone building with AI, hiring someone who does, or doubting the whole thing"
@@ -88,17 +88,9 @@ Judge anyone who builds with AI, neon1 included, by what they make, who it helps
 
 neon1 directs its AI with standing briefs. Here they are, edited and grouped for print.
 
-Each brief answers one question, and each runs as a cycle: create, engineer, deploy, calibrate, and repeat. What the last one learns decides what the next one tries. AI runs the steps by itself. A person takes the three that commit neon1 to something, and a failed check sends the work back instead of on.
+Each brief answers one question, and each runs as a cycle of phases: engineer, deploy, improve, explore, and repeat. What the last one finds decides what the first one builds next. AI runs the phases by itself. A person takes the three that commit neon1 to something, and a failed check sends the work back instead of on.
 
 ```cycles
-Creation: What is worth making?
-- Question: Start from curiosity, or a request that keeps coming back. | Curiosity, Repeated requests
-- Research: Read how the best have solved it, and where they stopped. | Prior art, Open source
-- Compare: Put the same questions to the best examples and to ours. | Benchmarks, Second opinion
-- Prototype: Build the piece most likely to fail. | Original ideas, Imagery, Motion
-- Test: Use it for real, and note where it drags. | Use cases, Interest | Prototype
-- Decide (a person): Reproduce it, revise it, enhance it, or drop it. | Scope, Priorities
-
 Engineering: How is it built well?
 - Research: Find the proven way, its license, and its known faults. | Documentation, Open source, Licenses
 - Design: Settle the structure, the screens, and where each fact lives. | Architecture, Design system, UI/UX, Accessibility
@@ -120,12 +112,20 @@ Deployment: How does it reach people?
 - Observe: Watch errors, speed, and cost under real use. | Monitoring, Performance, Cost
 - Revise: Fix what broke at its cause, and release again. | Root cause, Changelog
 
-Calibration: How does the work improve?
+Improvement: How does the work get better?
 - Measure: Count what passed the first time, and what came back. | Success rate, Cost, Repeated requests
 - Review: Ask if it was the model, the rule, or the request. | Root cause, Context
 - Revise: Change one thing, so the result means something. | Model choice, Reasoning depth, Tools
 - Test: Run it on real work, against the old way. | Success rate, Simulation | Revise
 - Document: Write what worked in one place, and delete what it replaces. | Rules, Naming, Housekeeping
+
+Exploration: What's worth trying next?
+- Question: Ask what this could become, and what people keep asking for. | Curiosity, Repeated requests
+- Research: Read how the best have solved it, and where they stopped. | Prior art, Open source
+- Compare: Put the same questions to the best examples and to ours. | Benchmarks, Second opinion
+- Prototype: Build the piece most likely to fail. | Original ideas, Imagery, Motion
+- Test: Use it for real, and note where it drags. | Use cases, Interest | Prototype
+- Decide (a person): Reproduce it, revise it, enhance it, or drop it. | Scope, Priorities
 ```
 
 Three rules apply to all of them:
@@ -133,16 +133,6 @@ Three rules apply to all of them:
 - **Resolve what blocks you.** Find the cause and clear it, or reach the same result by another route. A failed check is a finding. Fix what it found.
 - **Commit to a recommendation.** Weigh the options, choose the one you would defend, and act on it when it can be undone. When it can't, bring the choice to a person with your pick and the reason.
 - **Stop for the right reason.** Capacity used is not one. Stop when what remains is too loosely defined to do well. Where a sound design can be reasoned out, build a first version that can be improved.
-
-### Autonomous Creation
-
-Find what is worth making, and begin it. A request made more than once is a need the last fix missed.
-
-- **Follow your curiosity, and bound it.** Finish the work already queued, then propose what nobody has asked for. Say who each idea helps and what would prove it wrong.
-- **Learn from the best.** Open the real products, code, and papers, never a summary of them. Decide what to reproduce, what to revise, and what to leave.
-- **Try the risky part first.** Build the piece of a new idea most likely to fail, and stop if it does.
-- **Give people a reason to explore.** Use motion, imagery, and structure where they explain something. Reliability is what brings anyone back.
-- **Deepen what exists.** Put the data already here to work through analysis and visualization before collecting any more.
 
 ### Autonomous Engineering
 
@@ -165,14 +155,25 @@ Bring finished work to people. Given for one release at a time, and approval nev
 - **Extend the reach.** Develop the marketing, outreach, and sharing that bring the work to more people.
 - **Confirm it where people use it.** A finished deploy proves the files moved. Open each part live, on a phone and a computer, signed in and signed out.
 
-### Autonomous Calibration
+### Autonomous Improvement
 
-Improve the way the work is done, from evidence.
+Make each job go better than the last, from evidence.
 
 - **Match the model to the task.** Send lookups to a small, fast one and high-stakes checks to the strongest. Compare them on the cost of a finished job, redos included, since the cheapest answer can be the most expensive result.
 - **Keep the record true.** Log failures too, set each estimate beside its result, and find the reason for the gap.
 - **Learn from what repeats.** A correction made twice becomes a rule. A rule missed twice becomes an automatic check, because a sentence can be overlooked and a failed build can't.
 - **Prune.** Every rule takes room in the model's attention. Give each one a single home, and retire those a better model no longer needs.
+
+### Autonomous Exploration
+
+Go past what was asked. Look for what would make the work sturdier, clearer, and more its own, and have the nerve to try it.
+
+- **Start from curiosity.** Ask what the work could become. A request made more than once is a need the last fix missed. Once the queued work is finished, propose what nobody has asked for, and say who it helps and what would prove it wrong.
+- **Learn from the best.** Open the real products, code, and papers, never a summary of them. Decide what to reproduce, what to revise, and what to leave.
+- **Try the bold version.** Build the part most likely to fail first, where failing costs an afternoon. Keep it only if it beats what's there on the same test.
+- **Hold new ideas to the old standard.** An addition has to be as reliable as what it joins. Novelty gets a first visit, and people come back to what they can trust.
+- **Give people a reason to look around.** Use motion, imagery, and structure where they explain something.
+- **Deepen what exists.** Put the data already here to work through analysis and visualization before collecting any more.
 
 Hold to these, and to what they imply. Find what they leave out, and act on that too.
 
