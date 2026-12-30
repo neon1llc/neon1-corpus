@@ -14,7 +14,7 @@ origin: "neon1-bright docs/plan.md"
 status: adopted
 updated: 2026-12-30
 created: 2026-12-21
-edition: "1.17"
+edition: "1.18"
 row_group: site
 row_order: 7
 row_repo: neon1-bright
@@ -52,4 +52,4 @@ By appointment, in neon1's [working hours](../engagement/contact.md#hours-and-wh
 
 ## Next step
 
-To ask about tutoring, [book a first call](../engagement/contact.md). The [FAQs](../faq/bright-help.md) cover accounts, families, and sessions.
+To ask about tutoring, [book a first call](../engagement/contact.md). The [FAQs](../faq/bright-help.md) cover accounts, families, and sessions. [Why bright exists](bright-why.md) says why the courses cost nothing and what an account is for.
