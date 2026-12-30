@@ -6,7 +6,7 @@ type: guide
 status: adopted
 updated: 2026-12-29
 created: 2026-11-10
-edition: "2.41"
+edition: "2.42"
 consumers: [portal, ai]
 audience: "People signed in to 1NEON, and Neo inside it"
 pdf: false
@@ -25,7 +25,7 @@ A project is one piece of work for one organization. It has:
 - An outcome ("what will be true when it's done").
 - A target date, lane, and health.
 - The people on it.
-- Sensitive-data flags (personal, health, or payment card data), set in **Edit** whenever such data turns up. Each change is on the project's activity, and Neo leaves a flagged project out of its answers.
+- Sensitive-data flags (personal, health, or payment card data), set in **Edit** whenever such data turns up. Anyone who can edit can add one; only an admin or neon1 can clear it. Each change is on the project's activity, and Neo leaves a flagged project out of its answers.
 - Work in the four NEON phases.
 
 Every change records who and when. Every edit carries the version last seen, so two people can't silently overwrite each other. The later save is shown what changed and asked to choose.

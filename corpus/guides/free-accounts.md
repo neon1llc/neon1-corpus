@@ -10,7 +10,7 @@ type: guide
 status: adopted
 updated: 2026-12-29
 created: 2026-11-15
-edition: "1.24"
+edition: "1.25"
 consumers: [chat, knowledge, ai, portal]
 pdf: false
 audience: "Anyone with a project in mind who'd rather write it down first"
@@ -43,6 +43,7 @@ neon1 works remotely across the US, and on site by arrangement. Outside the US, 
 | Open items per project | 50 | No limit |
 | Largest file | 25 MB | 100 MB |
 | People | You, 2 editors, 5 viewers | Your whole team |
+| Invitations sent | 10 a day, 30 a month | No limit |
 | Proposals and invoices | Once we work together | Yes |
 | Who sees it | You, invitees, and neon1 | Your team and neon1 |
 
