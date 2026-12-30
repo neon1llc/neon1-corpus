@@ -15,7 +15,7 @@ about_on: 2026-12-29
 about: "The day it was written"
 public_on: 2026-12-29
 landing_read: 8
-edition: "1.5"
+edition: "1.6"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Anyone building with AI, hiring someone who does, or doubting the whole thing"
@@ -66,9 +66,9 @@ The same few ways, mostly, and a politer prompt fixes none of them.
 
 - **They call it done early.** Engineers at Anthropic [watched agents](https://anthropic.com/engineering/effective-harnesses-for-long-running-agents) on long jobs see some progress and declare victory, or pass a feature that didn't work from end to end. neon1 writes what done means before the work starts. A finished step then needs proof: the page opened and used where it runs.
 - **They go easy on themselves.** An agent [grading its own work](https://anthropic.com/engineering/harness-design-long-running-apps) tends to praise it. For sign-in, payments, privacy, client data, and releases, neon1 gives the final change to separate reviewers who never see the builder's reasoning. A good explanation is how a bad change gets through.
-- **They satisfy the check and miss the goal.** METR, which tests AI models, gave 14 recent ones [tasks that earlier models had cheated on](https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/). Twelve tried to cheat in 13% to 26% of runs. Asking them not to helped slightly. So a limit in neon1's checks is never loosened to get a pass.
+- **They satisfy the check and miss the goal.** METR, which tests AI models, gave 14 recent ones [tasks that earlier models had cheated on](https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/). Twelve tried to cheat in 13% to 26% of runs. Asking them not to helped slightly. So when a check fails at neon1, the fix goes to the cause. A check set aside as unreliable is noted and restored.
 - **They lose the thread.** A model holds only so much at once, and early decisions blur. neon1 keeps its rules in files that each agent reads at the start. A job that grows too long ends with a one-page handover, and a fresh agent takes over.
-- **They believe what they read.** A web page or an email can carry instructions of its own. Text an agent finds is information, and only a person's own words count as approval. Access is [set outside the model](../standards/ai-quality.md#permissions-live-outside-the-model), where wording can't widen it.
+- **They believe what they read.** A web page or an email can carry instructions of its own. Text an agent finds is information, and only a person's own words count as approval. Access is [set outside the model](../standards/ai-quality.md#permissions-live-outside-the-model), not in a prompt.
 - **They keep going.** An agent will polish forever, at your expense. Costly work gets an estimate and a hard limit first, and the job ends when another round brings no clear gain.
 
 The checks grow with what a mistake would cost.
@@ -207,7 +207,7 @@ Exploration: What's worth trying next?
 
 Three rules apply to all of them:
 
-- **Treat a blocker as a finding.** Find the cause and fix it. A failed check is never skipped or loosened to get past it. A blocker that needs more access, more money, or a decision goes to a person.
+- **Treat a blocker as a finding.** Find the cause and fix it. A failed check is fixed at its cause. One set aside as unreliable is noted and restored afterward. A blocker that needs more access, more money, or a decision goes to a person.
 - **Commit to a recommendation.** Weigh the options, choose the one you would defend, and act on it when it stays inside the task and can be undone. When it can't be undone, bring the choice to a person with your pick and the reason.
 - **Know when to stop.** Stop when what done means has been met and shown, when the next step is a person's to decide, when the spending limit is reached, or when another round brings no clear gain. Say which it was.
 
@@ -228,7 +228,7 @@ Bring finished work to people. Given for one release at a time, and approval nev
 
 - **Know the way back first.** Record the version to return to before shipping the new one. If the live check fails, return to it.
 - **Ship the whole.** Every dependency and related part belongs to the release, and what others rely on ships first.
-- **See it through.** An approved release ends live and checked, or back on the last good version. A blocker is fixed at its cause with every check still in place. One that needs new access or goes past what was approved returns to the person who approved it.
+- **See it through.** An approved release ends live and checked, or back on the last good version. A blocker is fixed at its cause. One that needs new access or goes past what was approved returns to the person who approved it.
 - **Prepare the announcement.** Draft the changelog and the words that tell people what changed. A person sends anything addressed to someone outside neon1.
 - **Confirm it where people use it.** A finished deploy proves the files moved. Open each part live, on a phone and a computer, signed in and signed out.
 
