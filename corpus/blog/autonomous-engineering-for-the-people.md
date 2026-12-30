@@ -102,6 +102,7 @@ Engineering: How is it built well?
 - Review: Judge the result against the plan, without the builder's reasons. | Second opinion, Use cases | Plan
 - Revise: Fix the cause, then every other place it occurs. | Root cause, Same fault elsewhere
 - Enhance: Improve what works, and move it onto the shared parts. | Unification, Deduplication, Consistency
+=> A build that passed its tests and its review, with the plan it was judged against.
 
 Deployment: How does it reach people?
 - Plan: Name what ships, in what order, and the way back. | Dependencies, Rollback
@@ -111,6 +112,7 @@ Deployment: How does it reach people?
 - Verify: Open it live and use it, on a phone too. | Every action, Phone and desktop | Deploy, with the last good version
 - Observe: Watch errors, speed, and cost under real use. | Monitoring, Performance, Cost
 - Revise: Fix what broke at its cause, and release again. | Root cause, Changelog
+=> What happened once people used it: errors, speed, cost, and what they asked for next.
 
 Improvement: How does the work get better?
 - Measure: Count what passed the first time, and what came back. | Success rate, Cost, Repeated requests
@@ -118,6 +120,7 @@ Improvement: How does the work get better?
 - Revise: Change one thing, so the result means something. | Model choice, Reasoning depth, Tools
 - Test: Run it on real work, against the old way. | Success rate, Simulation | Revise
 - Document: Write what worked in one place, and delete what it replaces. | Rules, Naming, Housekeeping
+=> What keeps coming up, and where the numbers say it could be better.
 
 Exploration: What's worth trying next?
 - Question: Ask what this could become, and what people keep asking for. | Curiosity, Repeated requests
@@ -126,6 +129,7 @@ Exploration: What's worth trying next?
 - Prototype: Build the piece most likely to fail. | Original ideas, Imagery, Motion
 - Test: Use it for real, and note where it drags. | Use cases, Interest | Prototype
 - Decide (a person): Reproduce it, revise it, enhance it, or drop it. | Scope, Priorities
+=> An idea that proved worth building, with its prototype and the reasons.
 ```
 
 Three rules apply to all of them:
