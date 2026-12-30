@@ -6,7 +6,7 @@ type: guide
 status: adopted
 updated: 2026-12-29
 created: 2026-11-10
-edition: "2.39"
+edition: "2.40"
 consumers: [portal, ai]
 audience: "People signed in to 1NEON, and Neo inside it"
 pdf: false
@@ -43,7 +43,7 @@ A project moves through four **phases**: Needs, Execute, Observe, and Normalize.
 
 Built-in workflows are read only. In **Settings**, an admin duplicates one and changes its lanes, their phase, order, limit, and "Move on when", a lane's guidance for when work is ready for the next one. A workflow can be the organization's default or belong to one project type.
 
-The **Board** view of Projects shows each project as a card (key, name, health, time in its lane), by **Phases** or **Lanes**. Editors and admins drag cards or use **Move to**. Two lanes keep their roles under any name or position. The one that stands for **Decide** is the gate: moving past it without an approved option asks for a recorded reason, and so does moving back to it once one is approved. **Closed** ends a project and cancels the template items nobody used, and **Reopen** moves it to the lane before and opens them again. Moving never changes health.
+The **Board** view of Projects shows each project as a card (key, name, health, time in its lane), by **Phases** or **Lanes**. A card moves as the work does: to Decide when neon1 issues the first proposal, to the first Execute lane when an option is approved, and to Hand over when the handover is accepted. Editors and admins also drag cards or use **Move to**. Two lanes keep their roles under any name or position. The one that stands for **Decide** is the gate: moving past it without an approved option asks for a recorded reason, and so does moving back to it once one is approved. **Closed** ends a project and cancels the template items nobody used, and **Reopen** moves it to the lane before and opens them again. A card never moves back or closes by itself. Moving never changes health.
 
 Pick a workflow at **New project**. A **Quick list**, for a checklist or a small job with nothing to approve, opens on **Work** and moves to Done with no approved option and no reason.
 
