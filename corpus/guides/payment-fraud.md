@@ -7,9 +7,9 @@ short:
   - "If money went out, call your bank at once and report it at ic3.gov. [What to do](#if-money-was-sent)."
 type: guide
 status: adopted
-updated: 2026-12-22
+updated: 2026-12-30
 created: 2026-12-22
-edition: "1.0"
+edition: "1.1"
 consumers: [chat, knowledge, ai]
 pdf: true
 audience: "Owners, office managers, and anyone who pays bills"
@@ -49,7 +49,7 @@ Add a second rule for larger amounts: two people approve, and one of them makes 
 4. **Warn the supplier or client** by phone, so they can check their own mailbox.
 5. **Tell your insurer** if you have cyber or crime coverage.
 
-Then follow [the first hour after something goes wrong](first-hour.md) for the rest.
+If a computer or account was broken into as well, follow [the first hour after something goes wrong](first-hour.md).
 
 ## Sources
 

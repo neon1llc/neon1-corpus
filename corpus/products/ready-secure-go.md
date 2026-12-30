@@ -8,9 +8,9 @@ pdf: false
 stage: "public, first release"
 origin: "neon1-site src/app/public/index.html#products"
 status: adopted
-updated: 2026-12-28
+updated: 2026-12-30
 created: 2026-11-06
-edition: "1.16"
+edition: "1.17"
 row_group: guides
 row_order: 1
 row_repo: ready-secure-go
@@ -40,4 +40,4 @@ Five deeper guides sit alongside it, under the same licenses.
 
 ## Next step
 
-[Security readiness and awareness](../engagement/index.md) sessions cover the same ground in person, and [a password manager for your family](../guides/password-manager-for-family.md) is a good first step. [Contact neon1](../engagement/contact.md) about a session.
+[Security awareness sessions](../guides/use-case-security-readiness.md#security-awareness) cover the same ground in person, and [a password manager for your family](../guides/password-manager-for-family.md) is a good first step. [Contact neon1](../engagement/contact.md) about a session.

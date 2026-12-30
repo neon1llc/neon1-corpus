@@ -8,9 +8,9 @@ short:
   - "Deleted 30 days after your last change. You can [keep it longer](#how-long-it-lasts) once."
 type: guide
 status: adopted
-updated: 2026-12-29
+updated: 2026-12-30
 created: 2026-11-15
-edition: "1.25"
+edition: "1.26"
 consumers: [chat, knowledge, ai, portal]
 pdf: false
 audience: "Anyone with a project in mind who'd rather write it down first"
@@ -28,7 +28,7 @@ related: [product-1neon, faq-working-with-neon1, policy-terms, policy-privacy]
    - You agree to the [terms](https://neon1.tech/1NEON/terms) and must be at least 18.
 2. **Outline a project.** **Next step** on Home and the project's **Overview** show [six optional parts](#what-to-write), with a tip for each one missing.
 3. **Ask for a first read** from **Next step**: choose one to three projects and add a note of a sentence or two.
-   - The reply comes by email. It isn't a design, a proposal, or the paid [assessment](../engagement/index.md) with costed next steps.
+   - The reply comes by email. It isn't a design, a proposal, or the paid [assessment](../engagement/ways-to-engage.md#assessment) with costed next steps.
    - neon1 gets your request 30 minutes after your last change, so you can edit or withdraw it until then.
 4. **Talk,** if you like: message neon1 in the chat (the round Neo button, then **neon1**), or book a call from **Next step** ([other ways and hours](../engagement/contact.md)). Options come afterward, in writing.
 5. **If it fits,** we agree on the work and your account becomes a client account. Everything you wrote stays, and the outline becomes the plan.

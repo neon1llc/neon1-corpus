@@ -10,9 +10,9 @@ type: page
 consumers: [site, chat, knowledge, ai]
 pdf: false
 status: adopted
-updated: 2026-12-29
+updated: 2026-12-30
 created: 2025-09-07
-edition: "2.20"
+edition: "2.21"
 ---
 
 # About neon1
@@ -37,7 +37,5 @@ When work calls for a contractor or specialist, I can help source and vet the be
 
 ## More about neon1
 
-- [Saga](history.md): what neon1 has done since 2024, with its records
 - [Capability statement](../engagement/capabilities.md): services, experience, and credentials on one page
 - [How neon1 is built](architecture.md): the systems behind this site and 1NEON
-- [How neon1 uses AI](../policies/ai-use.md): where AI helps and what stays a person's decision

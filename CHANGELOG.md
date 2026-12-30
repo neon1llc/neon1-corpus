@@ -18,6 +18,13 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- Services (2.22): each service in the table links to its page, and the list that repeated them is gone. Ways to engage (1.5): work can start from a call or from an outline in 1NEON.
+- Pricing (1.21): quick fixes sit beside paying, and the rule on changes is said once.
+- Working with neon1 (1.48) and bright (1.17): the daily hours are on the contact page only, and both link to it.
+- 1NEON help (2.72): each group opens with what a new reader needs, and answers that had been cut into loose bullets read as an answer with its steps or cases. No rule, price, or date changed.
+- The first hour after something goes wrong (1.1): calling the bank comes first. It and Stop fake invoices and payment changes (1.1) no longer send a reader back and forth.
+- AI quality and oversight (1.12): long paragraphs are lists.
+- Smaller fixes for repetition and links: About neon1, How 1NEON accounts work, Ready, Secure, Go, Security readiness and awareness, How neon1 uses AI, and four short guides.
 - Privacy in 1NEON (1.11) and Privacy in bright (1.5): what a crash report holds and how long it's kept.
 - Blog posts name what a reader comes for: small offices, hiring tech help, AI, community, school and learning, earth and space, or websites.
 - Every blog post names the day it's about (`about_on`) and what happened then (`about`), from September 7, 2025, on. The blog is ordered by that day, one post to a day. The days it was written and published stay as they were.

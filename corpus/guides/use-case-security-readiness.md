@@ -8,9 +8,9 @@ short:
   - "Awareness sessions take about an hour and are hands-on."
 type: guide
 status: adopted
-updated: 2026-12-28
+updated: 2026-12-30
 created: 2025-09-10
-edition: "1.9"
+edition: "1.10"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 audience: "Organizations facing a security review, a customer requirement, or a risk they want closed"
@@ -81,8 +81,6 @@ The sessions are informational and hands-on.
 3. **Hands-on time.** Everyone turns on two-step sign-in for their most important account and checks their recovery details.
 4. **A one-page takeaway** with what to do when something looks wrong and who to tell.
 
-To change controls as well as habits, pair a session with [security readiness](#what-neon1-does) work.
-
 ### What people leave able to do
 
 - Spot the signs of a phishing message and check it a safe way
@@ -91,3 +89,7 @@ To change controls as well as habits, pair a session with [security readiness](#
 - Report something suspicious without feeling foolish
 
 To start on your own, see [a security baseline for a small office](security-baseline.md) and [a password manager for your family](password-manager-for-family.md).
+
+## Next step
+
+[Book a call](../engagement/contact.md) with what the review asks for and when it's due, or who a session is for.

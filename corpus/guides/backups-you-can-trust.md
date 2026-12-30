@@ -8,9 +8,9 @@ short:
   - "Sync isn't backup. Do a test restore every few months."
 type: guide
 status: adopted
-updated: 2026-12-27
+updated: 2026-12-30
 created: 2025-09-10
-edition: "1.7"
+edition: "1.8"
 landing_read: 3
 consumers: [chat, knowledge, ai]
 pdf: true
@@ -21,7 +21,7 @@ related: [guides-security-baseline, guides-first-hour, standards-reliability-and
 
 # Backups you can trust
 
-Until you've restored from a backup, you don't know it works. Find out before you need it.
+Find out whether your backups work before you need them.
 
 ## Know what you'd lose
 
@@ -64,8 +64,6 @@ Write down anything confusing or slow.
 - Do a test restore every few months, and after any big change.
 - Keep the instructions somewhere you can reach if your main computer fails.
 - Make sure more than one person knows how to get the data back.
-
-A backup review is one of the smallest projects neon1 takes on.
 
 ## Sources
 

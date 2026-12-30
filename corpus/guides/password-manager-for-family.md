@@ -8,9 +8,9 @@ short:
   - "Move email, banking, and the phone carrier first, and the rest over the following weeks. [Recovery by product](#recovery-by-product)."
 type: guide
 status: adopted
-updated: 2026-12-09
+updated: 2026-12-30
 created: 2025-09-10
-edition: "1.9"
+edition: "1.10"
 landing_read: 4
 consumers: [chat, knowledge, ai]
 pdf: true
@@ -20,7 +20,7 @@ related: [case-cameras-to-grandmas-email, standards-security-and-data, guides-se
 
 # A password manager for your family
 
-A password manager remembers a different strong password for every account, so nobody reuses one, a common way accounts get taken over.
+A password manager remembers a different strong password for every account. Reused passwords are a common way accounts get taken over.
 
 ## Before you start
 

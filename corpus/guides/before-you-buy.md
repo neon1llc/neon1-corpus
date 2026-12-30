@@ -8,9 +8,9 @@ short:
   - "Try it on one small piece of work, and measure whether it helped."
 type: guide
 status: adopted
-updated: 2026-12-27
+updated: 2026-12-30
 created: 2025-09-10
-edition: "1.4"
+edition: "1.5"
 landing_read: 2
 consumers: [chat, knowledge, ai]
 pdf: true
@@ -71,4 +71,4 @@ Measure one thing before you start, such as time, errors, or missed requests, an
 
 ## A simple decision
 
-If 1, 5, or 6 has a bad answer, wait. If they're fine and 2 and 3 are clear, try it on one small piece of work first. The [tool decision form](../templates/decision-review.md#tool-and-architecture-decision) is the longer version neon1 uses.
+If something you already pay for does the job (1), use that. If you can't get your data out (5) or own the account (6), wait. Otherwise, once 2 and 3 are clear, try it on one small piece of work first. The [tool decision form](../templates/decision-review.md#tool-and-architecture-decision) is the longer version neon1 uses.

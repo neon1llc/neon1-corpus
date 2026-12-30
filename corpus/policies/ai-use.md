@@ -1,16 +1,16 @@
 ---
 id: policy-ai-use
 title: How neon1 uses AI
-summary: "Where the line sits between the tools and the person responsible."
+summary: "How neon1 works with AI, on its own systems and on yours."
 short:
   - "AI has a hand in every piece of neon1's work. A person decides what it says, builds, and ships."
   - "Your confidential information, passwords, and payment details stay out of AI services unless you approve one in writing."
   - "[AI credit](#ai-credit) costs what the use costs neon1, with no markup."
 type: policy
 status: adopted
-updated: 2026-12-29
+updated: 2026-12-30
 created: 2026-11-09
-edition: "2.13"
+edition: "2.14"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/knowledge/policies/ai-use/"
