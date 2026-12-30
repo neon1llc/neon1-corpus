@@ -1,0 +1,50 @@
+# .github/workflows/draw-diagrams.yml - Draws a diagram whose text changed, and removes a drawing nothing uses.
+
+name: draw-diagrams
+
+# Every branch but main: a release is cut from main, so nothing may add a commit there
+on:
+  push:
+    branches-ignore: [main]
+    paths: ["corpus/**", "diagrams/**", "tools/diagrams.mjs"]
+
+permissions:
+  contents: read
+
+# A newer push replaces the older drawing of the same branch
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write # pushes the drawings to the branch
+      actions: write # starts the check again, which a push made here can't do by itself
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 22
+      # Most pushes change words, not diagrams, and stop here. "missing" is a diagram without its drawing, or the reverse
+      - id: look
+        run: |
+          if node tools/diagrams.mjs check 2>&1 | tee /dev/stderr | grep -qE "isn't drawn|no diagram uses it"; then echo "missing=true" >> "$GITHUB_OUTPUT"; fi
+      - if: steps.look.outputs.missing == 'true'
+        run: |
+          npm install --prefix tools/.diagram-deps --ignore-scripts --no-audit --no-fund mermaid@11.17.2 playwright@1.66.1
+          node tools/.diagram-deps/node_modules/playwright/cli.js install --only-shell chromium
+          node tools/diagrams.mjs draw
+      # The branch may have moved on; then this run gives way to the newer one's
+      - if: steps.look.outputs.missing == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add diagrams
+          git -c user.name=pradeeptathineni -c user.email=16650553+pradeeptathineni@users.noreply.github.com commit -m "Draw the changed diagrams"
+          git push "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY" "HEAD:$GITHUB_REF" || { echo "::notice::The branch has newer work; its own run draws"; exit 0; }
+          gh workflow run check.yml --ref "$GITHUB_REF_NAME"

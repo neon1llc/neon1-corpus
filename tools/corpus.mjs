@@ -31,7 +31,7 @@ export const SHELVES = {
   technology: {
     group: "resources", label: "Technology choices",
     description: "What to check before you buy, hire, or sign, and how to run AI and cloud tools without surprises.",
-    docs: ["guides-before-you-buy", "landscape-where-else-to-get-help", "guides-do-you-need-a-baa", "guides-ai-at-work", "guides-cloud-bills"],
+    docs: ["guides-before-you-buy", "landscape-where-else-to-get-help", "guides-changing-it-providers", "guides-do-you-need-a-baa", "guides-ai-at-work", "guides-cloud-bills"],
   },
   templates: {
     group: "resources", label: "Templates and forms",
@@ -59,8 +59,8 @@ export const SHELVES = {
   },
   products: {
     group: "about", label: "Products and help",
-    description: "The client portal, bright (learning and tutoring), two open-source tools, a security guide, and help using them.",
-    docs: ["product-1neon", "faq-1neon-help", "guides-free-accounts", "product-bright", "faq-bright-help", "product-aws-clip", "product-deploy-ops", "product-ready-secure-go"],
+    description: "The client portal, bright (learning and tutoring), an open-source tool, a security guide, and help using them.",
+    docs: ["product-1neon", "faq-1neon-help", "guides-free-accounts", "product-bright", "faq-bright-help", "product-aws-clip", "product-ready-secure-go"],
   },
   company: {
     group: "about", label: "The practice",

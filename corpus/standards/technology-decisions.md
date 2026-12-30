@@ -4,7 +4,7 @@ title: Technology decisions
 summary: "How neon1 chooses tools and architecture, counts the full cost, and checks licenses."
 type: standard
 status: adopted
-updated: 2026-12-22
+updated: 2026-12-29
 created: 2025-08-12
 consumers: [ai]
 pdf: true
@@ -66,7 +66,7 @@ Stars or a recent commit aren't enough. A mature project can change rarely, and 
 ## Sources
 
 - [FinOps Framework](https://www.finops.org/framework/), FinOps Foundation: understanding and managing what the cloud costs.
-- [The pillars of the Well-Architected Framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/the-pillars-of-the-framework.html), Amazon Web Services: the tradeoffs a cloud design has to weigh.
+- [The pillars of the Well-Architected Framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/definitions.html), Amazon Web Services: the tradeoffs a cloud design has to weigh.
 - [Documenting architecture decisions](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions), Michael Nygard: recording why a big choice was made.
 - [Choose a License](https://choosealicense.com/), GitHub: what common open source licenses allow.
 - [SPDX license list](https://spdx.org/licenses/), the Linux Foundation: exact names for every common license.

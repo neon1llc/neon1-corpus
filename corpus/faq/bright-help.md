@@ -9,7 +9,7 @@ origin: "neon1-bright apps/web/src and docs, v0.1.0"
 status: adopted
 updated: 2026-12-29
 created: 2026-12-28
-edition: "1.1"
+edition: "1.2"
 ---
 
 # FAQs
@@ -22,7 +22,7 @@ A place to learn and be tutored, for any age, at [neon1.tech/bright](https://neo
 
 ### Can I see it before signing up?
 
-Yes. There is [a two-minute walkthrough](https://neon1.tech/bright/live) and [the full story](https://neon1.tech/bright/live?play=full), from sign-up to a weekly report.
+Yes. There is [a three-minute walkthrough](https://neon1.tech/bright/live) and [the full story](https://neon1.tech/bright/live?play=full), from sign-up to a weekly report.
 
 ### What can I use without signing in?
 
@@ -84,7 +84,7 @@ With a code, a card to scan, or a PIN that you make. They need no email or passw
 
 ### What can a parent see?
 
-Sessions, messages, assignments, and skill levels until the learner turns 18. [Watch it](https://neon1.tech/bright/live?play=report).
+Sessions, messages, assignments, skill levels, and practice time and results until the learner turns 18. [Watch it](https://neon1.tech/bright/live?play=report).
 
 ### Can the other parent join?
 

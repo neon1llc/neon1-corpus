@@ -8,13 +8,13 @@ short:
   - "First ask whether patient information is needed at all. Often made-up data will do."
 type: guide
 status: adopted
-updated: 2026-12-28
+updated: 2026-12-29
 created: 2025-09-10
-edition: "1.7"
+edition: "1.8"
 consumers: [chat, knowledge, ai]
 pdf: true
 audience: "Health practices and their vendors"
-related: [templates-baa-request, templates-business-associate-agreement, examples-baa-request]
+related: [blog-does-your-it-person-need-a-baa, templates-baa-request, templates-business-associate-agreement, examples-baa-request]
 ---
 
 # Do you need a business associate agreement?
@@ -46,6 +46,7 @@ Common examples:
 - **Is patient information needed at all?** Often made-up or de-identified data will do.
 - **What's the smallest amount needed?** Ask the vendor to name it.
 - **How fast will they report a problem?** Look for a number of days.
+- **How fast will they send records a patient asks for?** From July 19, 2027, you have [15 calendar days](https://www.federalregister.gov/documents/2026/11/19/2026-23429/hipaa-privacy-rule-changes-to-support-coordinated-care-and-individual-engagement-and-reduce) to answer, down from 30, and waiting on a vendor counts.
 - **Who else will see it?** Subcontractors must agree to the same terms.
 - **What happens at the end?** The data is returned or destroyed, confirmed in writing.
 - **Do their tools have BAAs?** If they put your data into another service, such as an AI tool or form builder, that service needs one too.
@@ -58,3 +59,4 @@ Where possible, projects avoid patient information. When one needs it, the [BAA 
 
 - [Business associates](https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/business-associates/index.html), US Department of Health and Human Services: who counts as a business associate, and the sample agreement provisions.
 - [45 CFR 160.103](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-160/subpart-A/section-160.103), Electronic Code of Federal Regulations: the legal definition of a business associate.
+- [HIPAA Privacy Rule changes](https://www.federalregister.gov/documents/2026/11/19/2026-23429/hipaa-privacy-rule-changes-to-support-coordinated-care-and-individual-engagement-and-reduce), Federal Register, November 19, 2026: the 15-day limit for patients' record requests.

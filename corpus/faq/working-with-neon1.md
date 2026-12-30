@@ -12,7 +12,7 @@ origin: "neon1-site src/app/public/index.html#faq"
 status: adopted
 updated: 2026-12-29
 created: 2026-11-07
-edition: "1.45"
+edition: "1.46"
 home:
   - "Can I start without a call?"
   - "How do you treat our data and accounts?"
@@ -25,7 +25,7 @@ home:
 
 ## Can I start without a call?
 
-Yes. [Start a 1NEON account](https://neon1.tech/1NEON/?signup=1), outline up to three projects, and ask for an assessment. neon1 replies by email. [How 1NEON accounts work](https://neon1.tech/knowledge/guides/free-accounts/).
+Yes. [Start a 1NEON account](https://neon1.tech/1NEON/?signup=1), outline up to three projects, and ask for a first read. neon1 replies by email. [How 1NEON accounts work](https://neon1.tech/knowledge/guides/free-accounts/).
 
 Rather talk? [Book a call](https://calendly.com/book-neon1/initial).
 

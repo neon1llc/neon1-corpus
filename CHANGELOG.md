@@ -6,20 +6,51 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Added
 
+- Does your dental office's IT person need to sign a BAA? (1.0): a blog post on who needs an agreement, what to ask first, and the 15-day records rule.
+- Seven questions to ask before you hire a technology consultant (1.0): a blog post with what a good answer looks like and a list to copy.
+- Four checks before you automate a task (1.0): a blog post on odd cases, access, checking answers, and what stays with a person.
+- AI will change how we live, ready or not (1.0): a blog post on what AI does for people, its dangers, who gains, and what to ask for.
+
+### Changed
+
+- The free read of an outline from a 1NEON account is called a first read everywhere, so it no longer shares a name with the paid assessment: the 1NEON guides and help, Ways to engage, Working with neon1, Why neon1 exists, Neo, the Cookie Notice, and Privacy in 1NEON. The words change, not what is kept.
+- 1NEON help: work that adds to what's approved is a new piece of work, since a phase is Needs, Execute, Observe, or Normalize.
+- Do you need a business associate agreement? (1.8): how fast a vendor must send records, under the 15-day limit that starts July 19, 2027.
+- Six pages say neon1 where they said "we" for neon1 alone, and the document check now catches it in every standard.
+- Technology decisions: the link to the Well-Architected pillars works again.
+- A weekly check looks for outside links that no longer open.
+- Autonomous engineering for the people (1.1): the briefs neon1 directs AI with, in full, one each for creation, engineering, deployment, and calibration, and the cycle each runs in, drawn.
+- Autonomous engineering for the people (1.1): why skill with AI is no measure of judgment or morality.
+- Autonomous engineering for the people (1.1): the three briefs neon1 directs AI with, in full.
+- How neon1 is built (1.25): the repositories in the order they build on each other, with neon1-app-core, neon1-bright, and neon1-harness added. The security guides on the home page run from home to a SOC 2 audit.
+- Autonomous engineering for the people (1.1): the three briefs neon1 directs AI with, in full, and the cycles the work runs in, drawn.
+- Cookie notice (4.22): lists the cookie that keeps a bright sign-up to one browser.
+- Documentation (1.9): a `cycles` code fence is drawn as rings of steps.
+
+### Removed
+
+- DeployOps leaves the products list and the Knowledge Center. Its [repository](https://github.com/neon1llc/deploy-ops) is archived and stays public.
+
+## v0.59.0 - 2026-12-29
+
+### Added
+
+- How to change IT providers (1.0): a guide on what to check before giving notice, what to ask for, the order to move in, and what to do if the old provider refuses. Ways to get technology work done (2.7) links to it.
 - Autonomous engineering for the people (1.0): a blog post on how neon1 works with AI, what a person decides, and what is worth charging for.
 
 ### Changed
 
+- Privacy in 1NEON (1.9): who downloaded everything and who signed out are recorded.
+- bright (1.15): links to its walkthrough. bright help (1.2) and 1NEON (1.13): the walkthroughs take about three and four minutes, as measured.
+- Privacy Policy (7.38): neon1 keeps no copy of a connect code's email, except when it goes from neon1's Gmail.
 - The names (1.10) and Glossary (1.19): how neon1, 1NEON, bright, and Neo fit together, and what a neon1 account is.
-- The free read of an outline from a 1NEON account is called a first read everywhere, so it no longer shares a name with the paid assessment: the 1NEON guides and help, Ways to engage, Why neon1 exists, Neo, the Cookie Notice, and Privacy in 1NEON. The words change, not what is kept.
-- 1NEON help: work that adds to what's approved is a new piece of work, since a phase is Needs, Execute, Observe, or Normalize.
 - Services (2.21) and Neo (3.24): tutoring through bright.
 - Contact (1.26) and Cloud, DevOps, and AI (2.9): work runs from a few hours to about six weeks, and larger work is split into parts.
 - Saga (1.10): bright opened on December 28, 2026, and the infrastructure notes link to the repository's current name. How neon1 is built (1.23): bright reads the corpus too.
 - Privacy in 1NEON (1.8): says exactly which opens and sign-outs are recorded.
 - How neon1 uses AI (2.13), Working with neon1 (1.45), About neon1 (2.20), and Neo (3.23): AI has a hand in every piece of neon1's work, and a person directs it.
 - A security baseline for a small office (1.3): a section on which door each step shuts, in four kinds of attack.
-- Privacy Policy (7.37) and Privacy in 1NEON (1.7): downloading your own data, asking for deletion from your profile, and the locked audit copy. Release them with the 1NEON version that adds these.
+- Privacy Policy (7.37) and Privacy in 1NEON (1.7): downloading your own data, asking for deletion from your profile, and the locked audit copy.
 - 1NEON help (2.67) and the portal's guides: idle sign-out, the files a client account takes, your own data, and security keys needing a PIN.
 - Privacy Policy (7.36) and Privacy in 1NEON (1.6): how long an address neon1 blocks from sign-up, or lets in after a review, is kept.
 - 1NEON guide: projects (2.38): approved changes and purchases and accepted steps can't be deleted, and a credit waits for a bank payment on its way.
@@ -28,7 +59,12 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 - Visit monitoring with a choice (1.1): says monitoring starts on, except where the law calls for asking first.
 - Privacy Policy (7.35) and Privacy in 1NEON (1.5): how long deleted files' names, AI credit records, and neon1's admin log are kept.
 - Privacy Policy (7.34): the contact form saves a message until it is emailed, so a mail outage delays it instead of losing it.
-- Privacy in bright (1.4), bright (1.14), and bright help (1.1): the notebook, projects, boards, and portfolio. Release these with the bright version that adds them.
+- Privacy in bright (1.4), bright (1.14), and bright help (1.1): the notebook, projects, boards, and portfolio, and that a parent sees practice time and results.
+
+## v0.58.1 - 2026-12-29
+
+### Changed
+
 - The Knowledge Center's shelves go by what a reader came to do: security and accounts, technology choices, templates and forms, services, hiring neon1, case studies, products and help, the practice, and privacy and policies. No shelf holds a single document, and every document keeps its address.
 
 ## v0.58.0 - 2026-12-29

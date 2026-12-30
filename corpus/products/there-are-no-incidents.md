@@ -13,7 +13,7 @@ created: 2026-11-12
 edition: "1.10"
 related: [product-soc-it-2-me, product-phish-out-of-water, product-ready-secure-go, guides-first-hour]
 row_group: guides
-row_order: 3
+row_order: 4
 row_repo: incident-response-for-small-teams
 row_name: "Incident response for small teams"
 row_license: "MIT code, CC BY-SA 4.0 text"

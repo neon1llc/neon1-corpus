@@ -13,7 +13,7 @@ created: 2026-11-12
 edition: "1.10"
 related: [guides-use-case-security-readiness, product-home-is-where-the-smart-is, product-ready-secure-go]
 row_group: guides
-row_order: 5
+row_order: 3
 row_repo: phishing-awareness-kit
 row_name: "Phishing awareness session kit"
 row_license: "MIT code, CC BY-SA 4.0 text"

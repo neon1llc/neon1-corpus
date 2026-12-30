@@ -4,7 +4,7 @@ title: Security and data
 summary: How neon1 handles your accounts, access, and information, and the baseline every project starts from.
 type: standard
 status: adopted
-updated: 2026-12-28
+updated: 2026-12-29
 created: 2025-08-26
 consumers: [ai]
 pdf: true
@@ -24,7 +24,7 @@ neon1 uses the [NIST Cybersecurity Framework 2.0](https://www.nist.gov/cyberfram
 
 ## Data first
 
-Before connecting anything, we list the information, why it's needed, where it lives, who sees it, which vendors get it, and when it's deleted, labeled public, internal, confidential, or restricted. neon1 doesn't collect what the work doesn't need, and development uses sample or redacted records. Before data goes to a vendor, neon1 explains where it's processed, how long it's kept, and who else touches it, and checks whether consumer or business terms apply.
+Before connecting anything, neon1 lists the information, why it's needed, where it lives, who sees it, which vendors get it, and when it's deleted, labeled public, internal, confidential, or restricted. neon1 doesn't collect what the work doesn't need, and development uses sample or redacted records. Before data goes to a vendor, neon1 explains where it's processed, how long it's kept, and who else touches it, and checks whether consumer or business terms apply.
 
 Information lingers in notifications, automation history, logs, AI prompts, search indexes, and backups. neon1 won't promise complete deletion until it knows how each behaves.
 

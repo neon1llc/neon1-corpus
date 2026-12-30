@@ -4,9 +4,9 @@ title: Documentation
 summary: "The documents every neon1 project keeps and how they stay true, and how the documents in this Knowledge Center are built, dated, shared, and credited."
 type: standard
 status: adopted
-updated: 2026-12-10
+updated: 2026-12-29
 created: 2025-08-05
-edition: "1.8"
+edition: "1.9"
 audience: "Developers"
 order: 9
 consumers: [ai]
@@ -70,6 +70,7 @@ Documents are plain Markdown that reads well on GitHub. A few patterns are drawn
 | A table with a Before and an After column | Paired bars beside each row whose two values measure the same thing |
 | `> [!note]`, `[!tip]`, `[!important]`, `[!warning]`, `[!caution]`, `[!example]` | A callout box, as on GitHub |
 | A `mermaid` code fence with a `%% alt:` line | A drawn diagram with its description |
+| A `cycles` code fence: `Name: what it is` over `- Step: what it does \| piece, piece` lines | Rings of steps that open into what each covers, with the same words as a list |
 | A line holding only `![description](../../images/name.png "Caption")` | A captioned picture; lines in a row sit side by side |
 
 Use a block only when the content already has that shape: a table for facts compared across rows, a list for parallel items, steps for an order that matters, key figures for two to four numbers the reader should remember, bars for a few values whose sizes matter more than their digits, and a diagram for a flow, a timeline, or how parts connect.
