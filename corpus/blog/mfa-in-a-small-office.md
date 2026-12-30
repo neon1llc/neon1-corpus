@@ -9,7 +9,8 @@ type: post
 topic: questions
 status: adopted
 updated: 2026-12-28
-created: 2026-12-22
+created: 2026-11-12
+public_on: 2026-12-28
 edition: "1.2"
 consumers: [chat, blog, ai]
 pdf: false

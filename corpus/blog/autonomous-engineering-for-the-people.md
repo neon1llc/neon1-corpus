@@ -11,6 +11,7 @@ topic: whats-and-whys
 status: adopted
 updated: 2026-12-29
 created: 2026-12-29
+public_on: 2026-12-29
 edition: "1.1"
 consumers: [chat, blog, ai]
 pdf: false

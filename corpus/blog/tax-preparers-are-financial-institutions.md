@@ -11,6 +11,7 @@ topic: questions
 status: adopted
 updated: 2026-12-28
 created: 2026-11-12
+public_on: 2026-11-12
 edition: "1.14"
 consumers: [chat, blog, ai]
 pdf: false

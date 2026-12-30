@@ -1,0 +1,66 @@
+---
+id: blog-ask-for-three-sizes-of-the-job
+title: "Ask for three sizes of the same job"
+summary: "A single price hides the choices inside it. Three sizes let you see them."
+short:
+  - "Three quotes tell you who will do a job for less. Three sizes tell you whether it's the right job."
+  - "Ask what each size includes, what it leaves out, and what it won't fix."
+  - "[Copy the request](#what-to-send) for your next vendor."
+type: post
+topic: whats-and-whys
+status: adopted
+updated: 2026-12-29
+created: 2026-11-12
+edition: "1.0"
+consumers: [chat, blog, ai]
+pdf: false
+audience: "Owners deciding how to hire technical help"
+related: [templates-proposal, examples-proposal-options, blog-questions-before-you-hire-a-technology-consultant]
+---
+
+# Ask for three sizes of the same job
+
+Your office computers are slow, so you ask three companies for a price. All three quote a new server. You compare the numbers, pick the middle one, and feel you've done it properly.
+
+Nobody told you that the computers slow down at 8 a.m. because that's when the backup runs.
+
+Getting three quotes is still a good habit. It shows you the going rate, and a price far above the others deserves a question. What it can't show you is whether everyone priced the wrong job.
+
+## What a second and third size show you
+
+Ask each vendor for the same job in three sizes: the smallest thing that would help, the one they'd recommend, and the fuller version. Take that slow office:
+
+| | Smallest | Recommended | Fuller |
+|---|---|---|---|
+| **What happens** | Move the backup to midnight and check for a week | That, plus replace the two oldest computers | That, plus a new server |
+| **What it won't fix** | Two computers past their useful life | A server that will need replacing in a year or two | Nothing you know of today |
+| **What you learn** | Whether timing was the whole problem | Whether the rest can wait | Little you couldn't have learned for less |
+
+With one price, you can haggle or walk away. With three, you can see what the extra money buys and decide whether you want it this year.
+
+The smallest size is worth asking for even when you expect to choose a bigger one. A vendor who can describe it has understood the problem. If they can't, or won't, find out why before you sign.
+
+## Say what it's worth to you
+
+Software teams have a useful word for this. In *Shape Up*, Ryan Singer writes that [an appetite](https://basecamp.com/shapeup/1.2-chapter-03) is different from an estimate: an estimate starts with a design and ends with a number, and an appetite starts with the number and ends with a design.
+
+So decide how much the problem is worth before you ask. If slow mornings cost your office an hour a day, you already know roughly what fixing them is worth and what isn't. You can tell a vendor that number, or keep it and see which size fits under it.
+
+## When one answer is enough
+
+Some jobs have one sensible size. A failed drive needs replacing. A legal deadline sets its own scope. A good vendor will say so instead of inventing two more options to fill a page. In that case, ask what else they considered and why they ruled it out.
+
+## What to send
+
+> Please price this three ways: the smallest change that would help, what you'd recommend, and a fuller version.
+>
+> For each one, tell us what's included, what's left out, what it won't fix, how long it takes, what it costs to run afterward, and what you'd need from us.
+>
+> If there's really only one sensible way to do it, say so and tell us what you ruled out.
+
+neon1's [proposal template](../templates/proposal.md) has room for this, and a [filled-in example](../examples/proposal-options.md) shows a made-up shop choosing between three. Use either with any vendor you like.
+
+## Sources
+
+- [Set boundaries](https://basecamp.com/shapeup/1.2-chapter-03), from *Shape Up* by Ryan Singer, Basecamp: how an appetite differs from an estimate.
+- [Proposal template](../templates/proposal.md) and [example with options](../examples/proposal-options.md), neon1: the blank form and a fictional one filled in.

@@ -10,10 +10,16 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 - Seven questions to ask before you hire a technology consultant (1.0): a blog post with what a good answer looks like and a list to copy.
 - Four checks before you automate a task (1.0): a blog post on odd cases, access, checking answers, and what stays with a person.
 - AI will change how we live, ready or not (1.0): a blog post on what AI does for people, its dangers, who gains, and what to ask for.
+- How clients should send tax documents, what to do when an office server runs Windows Server 2016, and how to practice a scam call with someone you love (1.0): three blog posts, each with steps to follow and words to copy.
+- Ask for three sizes of the same job, What should stay secret in a small business, How to make a website run only its own code, How to update a whole website at once, and You don't have to be the expert to start a tech meetup (1.0): five blog posts.
 - Products: Tally, which records how long coding sessions, commands, and deploys took.
 
 ### Changed
 
+- Blog posts carry two true dates: `created` is the day a post was first written, and the new `public_on` is the day it went public. A post can also say which period its work comes from (`covers`). Turning on multi-factor authentication now says December 28, the day it went live.
+- A post without a `public_on` date stays out of every released bundle. `export.mjs --drafts` keeps it in, for a dev build.
+- Why neon1 exists (1.18): rewritten around what a client gets and keeps.
+- Saga (1.11): the first release of AWS CLIP, September 13, 2026.
 - The free read of an outline from a 1NEON account is called a first read everywhere, so it no longer shares a name with the paid assessment: the 1NEON guides and help, Ways to engage, Working with neon1, Why neon1 exists, Neo, the Cookie Notice, and Privacy in 1NEON. The words change, not what is kept.
 - 1NEON help: work that adds to what's approved is a new piece of work, since a phase is Needs, Execute, Observe, or Normalize.
 - Do you need a business associate agreement? (1.8): how fast a vendor must send records, under the 15-day limit that starts July 19, 2027.

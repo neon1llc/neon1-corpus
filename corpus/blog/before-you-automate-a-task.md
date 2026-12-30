@@ -10,7 +10,7 @@ type: post
 topic: whats-and-whys
 status: adopted
 updated: 2026-12-29
-created: 2026-12-18
+created: 2026-12-08
 edition: "1.0"
 consumers: [chat, blog, ai]
 pdf: false

@@ -10,7 +10,7 @@ type: page
 status: adopted
 updated: 2026-12-29
 created: 2025-09-07
-edition: "1.10"
+edition: "1.11"
 consumers: [knowledge, chat, ai]
 pdf: false
 audience: "Clients, partners, and anyone checking how long neon1 has been working and on what"
@@ -35,6 +35,7 @@ The records are the [state registration](registration.md), case studies, release
 | October 2026 | Postgraduate program in AI and machine learning completed, University of Texas at Austin | Certificate |
 | September to October 2026 | A patient intake portal for a dermatology practice, as a subcontractor | [Patient intake portal](../case-studies/intake-out-of-the-inbox.md) |
 | September to October 2026 | A permission-aware document assistant for an accounting firm, as a subcontractor | [Permission-aware document assistant](../case-studies/answers-in-seconds.md) |
+| September 13, 2026 | AWS CLIP, which checks AWS commands against a policy before they run, first released | [AWS CLIP release notes](https://github.com/neon1llc/aws-clip/blob/main/CHANGELOG.md), v0.1.0 |
 | March 2026 | Practical security and AI workshops for small businesses | Workshops |
 
 ## 2025

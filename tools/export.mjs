@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 
 // tools/export.mjs - Writes the bundle a consumer reads: adopted documents for that consumer, plus a manifest.
-// Usage: node tools/export.mjs --target chat|site|knowledge|ai|portal|blog [--sections standards,policies] [--out dist]
+// Usage: node tools/export.mjs --target chat|site|knowledge|ai|portal|blog [--sections standards,policies] [--out dist] [--drafts]
 //
 // Every document is written twice, flat and named by id: <id>.md to read whole (matching neon1-chat's rule,
 // ^[a-z0-9-]+\.md$), and <id>.json with its front matter, its body as HTML and its H2 sections, so no consumer
@@ -147,7 +147,11 @@ useDiagrams(drawn)
 
 // --sections narrows a bundle to some folders, such as only the standards as context for development work
 const only = option("--sections", "").split(",").filter(Boolean)
-const docs = load().filter((d) => ["adopted", "draft"].includes(d.data.status) && d.data.consumers.includes(target) && (!only.length || only.includes(d.section)))
+// A post nobody has published yet (no public_on) stays out of every bundle, so a release carries only the posts it means to.
+// --drafts keeps them in, for a dev build that shows them before they go out
+const drafts = args.includes("--drafts")
+const waiting = (d) => d.data.type === "post" && !d.data.public_on && !drafts
+const docs = load().filter((d) => !waiting(d) && ["adopted", "draft"].includes(d.data.status) && d.data.consumers.includes(target) && (!only.length || only.includes(d.section)))
 rmSync(outDir, { recursive: true, force: true })
 mkdirSync(outDir, { recursive: true })
 
@@ -173,8 +177,9 @@ const files = docs.map((doc, order) => {
   writeFileSync(join(outDir, jsonFile), data)
   const { id, type, title } = doc.data
   const entry = { file, order, id, type, section: doc.section, title, source: `corpus/${doc.path}`, sha256: sha(text), chars: text.length, json: jsonFile, jsonSha256: sha(data) }
-  // Neo shows a post as a short card, so it needs the date without the text
-  if (type === "post") entry.created = doc.data.created
+  // Neo shows a post as a short card, so it needs the date without the text: the day it went public, or the
+  // day it was written until then
+  if (type === "post") entry.created = doc.data.public_on ?? doc.data.created
   return { entry, text, published: doc.data.published }
 })
 

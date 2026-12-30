@@ -78,6 +78,8 @@ for (const doc of docs) {
   if (d.kind !== undefined && !P.kind.enum.includes(d.kind)) err(`kind "${d.kind}" isn't one of ${P.kind.enum.join(", ")}`)
   if (d.updated && !new RegExp(P.updated.pattern).test(d.updated)) err("updated should be YYYY-MM-DD")
   if (d.created && d.updated && d.created > d.updated) err("created is after updated")
+  if ((d.public_on || d.covers) && d.type !== "post") err("public_on and covers are only for a post")
+  if (d.public_on && d.created && d.public_on < d.created) err("public_on is before created")
   // A "Last updated" line in the text must say the same day as updated
   const stated = doc.body.match(/Last updated (\w+) (\d{1,2}), (\d{4})/)
   if (stated && d.updated) {
