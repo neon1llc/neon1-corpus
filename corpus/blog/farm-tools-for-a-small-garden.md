@@ -5,7 +5,7 @@ summary: "The most useful farm technology for a small plot is information, and m
 short:
   - "Test the soil before you plant food in it, especially beside an old building or a busy road."
   - "New York food gardens that share their harvest can apply for a soil test at no charge."
-  - "[Three free tools](#three-to-set-up-this-week) cover frost, weather, and what the soil needs."
+  - "[Three free tools](#three-to-set-up-this-week) cover frost, weather, and what worked last year."
 type: post
 topic: earth
 status: adopted
