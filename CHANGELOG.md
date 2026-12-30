@@ -10,6 +10,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 - Seven questions to ask before you hire a technology consultant (1.0): a blog post with what a good answer looks like and a list to copy.
 - Four checks before you automate a task (1.0): a blog post on odd cases, access, checking answers, and what stays with a person.
 - AI will change how we live, ready or not (1.0): a blog post on what AI does for people, its dangers, who gains, and what to ask for.
+- Products: Tally, which records how long coding sessions, commands, and deploys took.
 
 ### Changed
 

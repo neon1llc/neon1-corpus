@@ -16,6 +16,7 @@ created: 2026-11-11
 edition: "1.25"
 repo_rows:
   - "tools | 2 | refmark | refmark | MIT | Flags changed sources your documents cite, for review."
+  - "tools | 3 | tally | Tally | MIT | Records how long coding sessions, commands, and deploys took."
   - "site | 1 | neon1-aws-core | neon1-aws-core | FSL-1.1 code, CC BY-ND 4.0 text | Terraform for neon1.tech on AWS: DNS, delivery, and deploy permissions."
   - "site | 2 | neon1-app-core | neon1-app-core | FSL-1.1 code, CC BY-ND 4.0 text | The design and the parts that the site and the portals share."
   - "site | 3 | neon1-corpus | neon1-corpus | FSL-1.1 code, CC BY-ND 4.0 text | neon1's public writing, in Markdown, written once for every page that shows it."
