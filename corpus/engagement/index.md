@@ -13,7 +13,7 @@ origin: "neon1-site src/app/public/index.html#services"
 status: adopted
 updated: 2026-12-30
 created: 2025-09-07
-edition: "2.22"
+edition: "2.23"
 ---
 
 # Services
@@ -45,6 +45,8 @@ You keep the accounts, code, data, equipment, and documentation, whichever servi
 ## When a specialist is needed
 
 When work calls for a better-suited third party, such as a licensed trade, an auditor, or a penetration tester, neon1 helps source and vet the best options, and the proposal defines their role.
+
+neon1 doesn't repair hardware, such as a cracked screen or a battery that won't charge. A repair shop or the maker does that, and neon1 can set the device up again afterward.
 
 ## Past work
 
