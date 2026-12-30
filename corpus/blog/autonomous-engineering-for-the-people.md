@@ -88,44 +88,44 @@ Judge anyone who builds with AI, neon1 included, by what they make, who it helps
 
 neon1 directs its AI with standing briefs. Here they are, edited and grouped for print.
 
-Each brief answers one question, and each runs as a cycle: create, engineer, deploy, calibrate, and again. What the last one learns decides what the next one tries.
+Each brief answers one question, and each runs as a cycle: create, engineer, deploy, calibrate, and repeat. What the last one learns decides what the next one tries. AI runs the steps by itself. A person takes the three that commit neon1 to something, and a failed check sends the work back instead of on.
 
 ```cycles
 Creation: What is worth making?
-- Wonder: Start from a question, or a request that keeps coming back. | Curiosity, Repeated requests
+- Question: Start from curiosity, or a request that keeps coming back. | Curiosity, Repeated requests
 - Research: Read how the best have solved it, and where they stopped. | Prior art, Open source, Inspiration
 - Compare: Put the same questions to the best examples and to ours. | Benchmarks, Second opinion
-- Imagine: Look for the angle none of them took. | Original ideas, Storytelling, Imagery, Motion
-- Prototype: Build just enough to settle the riskiest question. | Shared parts, Simulation
-- Try: Use it for real, and note where it drags. | Interest, Use cases
-- Choose: Enhance it, change it, or drop it while that's cheap. | A person's decision, Scope
+- Prototype: Build the piece most likely to fail. | Original ideas, Imagery, Motion, Simulation
+- Test: Use it for real, and note where it drags. | Interest, Use cases | Prototype
+- Decide (a person): Reproduce it, revise it, enhance it, or drop it. | Scope, Priorities
 
 Engineering: How is it built well?
-- Design: Decide where each fact lives, how the parts fit, and how it reads. | Architecture, Design system, UI/UX, Accessibility
-- Plan: Write down what done means, and what it may cost, before any code. | Scope, Acceptance criteria, Estimates
-- Reproduce: Start from something proven, check its license, and get it running. | Open source, Shared parts, Licenses
+- Research: Find the proven way, its license, and its known faults. | Documentation, Open source, Licenses
+- Design: Settle the structure, the screens, and where each fact lives. | Architecture, Design system, UI/UX, Accessibility
+- Plan (a person): Write what done means, and what it may cost, before any code. | Acceptance criteria, Scope, Estimates
+- Reproduce: Get the proven part running here before changing it. | Shared parts, Baseline
 - Integrate: Connect one thin path from end to end, then widen it. | Data, Dependencies, Contextual pathways
 - Develop: Write only the part that's missing. | Least code, Naming, Security controls
-- Test: Break it on purpose, from one hover to a whole workflow. | Unit tests, Integration tests, Chaos tests, Simulation, Every action
-- Review: Judge the result against the goal, without the builder's reasons. | Second opinion, Use cases, Consistency
+- Test: Break it on purpose, from one hover to a whole workflow. | Unit tests, Integration tests, Chaos tests, Every action | Develop
+- Review: Judge the result against the plan, without the builder's reasons. | Second opinion, Use cases, Consistency | Plan
 - Revise: Fix the cause, then every other place it occurs. | Root cause, Same fault elsewhere
-- Unify: Move it onto the shared parts, and delete the copies. | Design system, Consistency, Deduplication
+- Enhance: Improve what works, and move it onto the shared parts. | Unification, Deduplication, Consistency
 
-Deployment: How does it reach people, and hold up?
-- Rehearse: Run the whole release where nobody depends on it. | Integration tests, Every action, Dependencies
-- Approve: A person says yes to this release, and only this one. | A person's decision, Scope
-- Release: Ship the exact version tested, dependencies first. | Exact version, Dependencies, Rollback
-- Verify: Open it live and use it, on a phone too. | Every action, Phone and desktop, Performance
-- Share: Say what changed, to the people it changed for. | Reach, Changelog
+Deployment: How does it reach people?
+- Plan: Name what ships, in what order, and the way back. | Dependencies, Rollback, Changelog
+- Test: Run the whole release where nobody depends on it. | Integration tests, Every action, Performance | Engineering
+- Approve (a person): Say yes to this release, and only this one. | Evidence, Scope
+- Deploy: Ship the exact version tested, dependencies first. | Exact version, Dependencies
+- Verify: Open it live and use it, on a phone too. | Every action, Phone and desktop | Deploy, with the last good version
 - Observe: Watch errors, speed, and cost under real use. | Monitoring, Performance, Cost
-- Respond: Go back a version first, then look for the cause. | Rollback, Root cause
+- Revise: Fix what broke at its cause, and release again. | Root cause, Reported problems
 
-Calibration: How does the way of working improve?
-- Measure: Count what passed the first time, and what came back. | Success rate, Repeated requests, Cost
-- Diagnose: Ask if it was the model, the rule, or the request. | Root cause, Context
-- Adjust: Change one thing, so the result means something. | Model choice, Reasoning depth, Tools
-- Prove: Run it on real work, against the old way. | Success rate, Simulation, Second opinion
-- Keep: Write what worked in one place, and delete what it replaces. | Rules, Naming, Deduplication
+Calibration: How does the work improve?
+- Measure: Count what passed the first time, and what came back. | Time, Cost, Success rate, Repeated requests
+- Review: Ask if it was the model, the rule, or the request. | Root cause, Context
+- Revise: Change one thing, so the result means something. | Model choice, Reasoning depth, Tools, Rules
+- Test: Run it on real work, against the old way. | Success rate, Simulation | Revise
+- Document: Write what worked in one place, and delete what it replaces. | Rules, Naming, Housekeeping
 ```
 
 Three rules apply to all of them:
@@ -162,6 +162,7 @@ Bring finished work to people. Given for one release at a time, and approval nev
 - **Know the way back first.** Record the version to return to before shipping the new one. If the live check fails, return to it.
 - **Ship the whole.** Every dependency and related part belongs to the release, and what others rely on ships first.
 - **See it through.** A blocker is part of the work. Resolve it, or find a sound way around it that skips no check, until the release is live.
+- **Extend the reach.** Develop the marketing, outreach, and sharing that bring the work to more people.
 - **Confirm it where people use it.** A finished deploy proves the files moved. Open each part live, on a phone and a computer, signed in and signed out.
 
 ### Autonomous Calibration
