@@ -8,17 +8,17 @@ short:
   - "You accept the work yourself. Silence never counts as acceptance."
 type: policy
 status: adopted
-updated: 2026-12-28
+updated: 2026-12-30
 created: 2026-11-12
-edition: "2.7"
+edition: "2.8"
 consumers: [site, chat, knowledge, ai, portal]
 pdf: true
 featured: true
 published: "https://neon1.tech/1NEON/agreement"
 form_section: "The blank agreement (template)"
-form_edition: "2.3"
-form_updated: 2026-12-29
-form_words: "873c0cc2a6c3"
+form_edition: "2.4"
+form_updated: 2026-12-30
+form_words: "8495667ca41d"
 section_notes:
   - "top | The text below up to the heading The blank agreement (template) is the service agreement, edition 2.7, that a client signs in 1NEON. Quote it as the signed agreement."
   - "The blank agreement (template) | This section is the blank services agreement, a form for a client and neon1 to sign on paper or electronically outside 1NEON. It is not the agreement signed in 1NEON, and its fill-in blanks and numbered clauses are not that agreement's wording. Answer questions about what a client signed in 1NEON from the text above, and say when an answer comes from this blank form."
@@ -57,7 +57,7 @@ Prices for equipment, software, and services from other vendors are estimates. Y
 
 - Any required deposit is due before the work begins. It counts toward later invoices, and neon1 refunds any unearned amount when the project ends.
 
-- Each other invoice is due within 15 days unless we agree otherwise in writing, or on its charge date when it is charged to a saved card or bank account. Payment for properly performed work does not depend on you recording acceptance, and paying an invoice does not mean you have accepted the work or given up a valid claim. You can pay by bank transfer (ACH), card, check, Zelle, or wire.
+- Each other invoice is due on the day it names, which is 15 days after it is issued unless we agree otherwise in writing, or on its charge date when it is charged to a saved card or bank account. Payment for properly performed work does not depend on you recording acceptance, and paying an invoice does not mean you have accepted the work or given up a valid claim. You can pay by bank transfer (ACH), card, check, Zelle, or wire.
 
 - An admin of your organization can save a card or US bank account in 1NEON, under the payment authorization shown there, and remove or replace it at any time.
 
@@ -107,7 +107,7 @@ neon1 does the work with care. neon1 fixes defects in the agreed work at no char
 
 Once you have paid for a project, what neon1 made for you in it is yours: configurations, scripts, documents, and training material. Until then, you may use it in your business as the work intends. neon1 keeps its general know-how and the tools it had before or builds for its own use. Where your work uses one of those tools, you get a permanent license to use it in your business. Open-source and third-party software stays under its own license.
 
-Your existing systems, data, accounts, credentials, and business records are always yours. Whatever is owed, neon1 never disables your systems, withholds your credentials or data, or deletes anything of yours.
+Your existing systems, data, accounts, credentials, and business records are always yours. Whatever is owed, neon1 never disables your systems, withholds your credentials or data, or deletes anything of yours. If your portal organization is suspended or closed, neon1 sends your data when you ask.
 
 ### Confidentiality
 
@@ -147,7 +147,7 @@ neon1 doesn't handle health records, payment card data, or similar regulated per
 
 ### Records
 
-1NEON keeps a record of notices, handovers, review requests, acceptances, invoices, disputes, reminders, pauses, and endings, and either of us can rely on it. neon1 keeps signed agreements, approvals, invoices, and payment records for seven years as its business practice, and longer when an actual or reasonably expected dispute, investigation, or legal obligation needs them. If you ask neon1 to delete something, neon1 will, except what it must keep for those reasons.
+1NEON keeps a record of notices, handovers, review requests, acceptances, invoices, disputes, reminders, pauses, and endings, and either of us can rely on it. neon1 keeps signed agreements, approvals, invoices, and payment records for seven years as its business practice, and longer when an actual or reasonably expected dispute, investigation, or legal obligation needs them. If you ask neon1 to delete something, neon1 will, except what it must keep for those reasons and a record that the deletion was made. Copies in backups are gone within 35 days.
 
 ## Ending the agreement
 
@@ -221,7 +221,7 @@ If something outside either of our control holds the work up, neon1 will pause t
 2. A project usually starts with a deposit of 30% of its fixed price or the low end of its estimate. The proposal may set a different amount, or no deposit, based on the work and payment schedule.
 
    Any required deposit is due before the work begins. It counts toward later invoices, and neon1 refunds any unearned amount when the project ends.
-3. neon1 sends the itemized record of work with each invoice, within seven days after the billing period, milestone, or delivery. Any different submission deadline needed for your payment process is agreed in the proposal before work begins. Other invoices are due within 15 days unless we agree otherwise in writing.
+3. neon1 sends the itemized record of work with each invoice, within seven days after the billing period, milestone, or delivery. Any different submission deadline needed for your payment process is agreed in the proposal before work begins. Other invoices are due on the day they name, which is 15 days after they are issued unless we agree otherwise in writing.
 4. Payment for properly performed work doesn't depend on you recording acceptance (section 5), and paying an invoice doesn't mean you accept the work or give up a valid claim.
 5. If you believe an invoice includes work that wasn't agreed, performed, or delivered as required, tell neon1 promptly, in 1NEON or by email, which amount you dispute and why.
 
