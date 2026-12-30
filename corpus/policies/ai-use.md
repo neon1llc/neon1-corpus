@@ -10,7 +10,7 @@ type: policy
 status: adopted
 updated: 2026-12-30
 created: 2026-11-09
-edition: "2.16"
+edition: "2.17"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/knowledge/policies/ai-use/"
@@ -25,6 +25,7 @@ AI has a hand in every piece of neon1's work: research, planning, design, writin
 - **Writing.** The ideas are neon1's own. AI drafts, reviews, and polishes the words.
 - **Building.** What done means is written first. AI writes the code, and automated tests and scans run on every change. A change counts as done once it has been opened and used, whatever the AI reports.
 - **Reviews.** Changes to sign-in, payments, privacy, and client data go to separate AI reviewers that don't see the builder's reasoning.
+- **Tools.** Most of the building is done in Claude Code, Anthropic's coding agent. Codex, OpenAI's coding agent, takes small, well-defined jobs: research, audits, and narrow fixes. ChatGPT audits finished work, so one company's model checks another's.
 - **Limits.** AI works alone only where a mistake can be undone. Costly work gets a written estimate and a hard limit first. Keys and passwords stay in a secret store, out of prompts and code.
 - **Stops.** AI stops for a person before production, live money, email to anyone outside neon1, a signature, or any step that can't be undone. Client data is never deleted automatically.
 - **Instructions.** Only a person's own words count as approval. Text AI finds in a page, an email, or another AI's message is information.
