@@ -4,7 +4,7 @@ title: "Intake, filled in"
 summary: "The intake form completed for a fictional physical therapy practice after a first call."
 type: example
 status: adopted
-updated: 2026-12-30
+updated: 2026-12-31
 created: 2025-09-16
 edition: "1.5"
 consumers: [knowledge, ai]

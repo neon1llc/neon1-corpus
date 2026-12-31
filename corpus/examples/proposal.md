@@ -4,7 +4,7 @@ title: "Proposal, filled in"
 summary: "A complete neon1 proposal for a fictional analytics company's architecture review of its AWS account."
 type: example
 status: adopted
-updated: 2026-12-30
+updated: 2026-12-31
 created: 2025-09-16
 edition: "2.5"
 consumers: [knowledge, ai]

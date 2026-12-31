@@ -8,7 +8,7 @@ short:
   - "Good-faith research that follows this policy won't bring legal action from neon1."
 type: policy
 status: adopted
-updated: 2026-12-30
+updated: 2026-12-31
 created: 2026-11-08
 edition: "1.10"
 consumers: [site, chat, knowledge, ai]

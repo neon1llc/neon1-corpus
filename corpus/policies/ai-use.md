@@ -8,7 +8,7 @@ short:
   - "[AI credit](#ai-credit) costs what the use costs neon1, with no markup."
 type: policy
 status: adopted
-updated: 2026-12-30
+updated: 2026-12-31
 created: 2026-11-09
 edition: "2.15"
 consumers: [site, chat, knowledge, ai]

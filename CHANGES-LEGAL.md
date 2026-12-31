@@ -2,24 +2,24 @@
 
 Every substantive change to the legal pages, newest first, so a lawyer can review it. The terms of use and privacy policy mirror `apps/web/src/legal/` in the 1NEON repo, and the service agreement mirrors `packages/domain/src/agreement.ts`, so a change here is made there too.
 
-## December 30, 2026: wording brought in line with what the systems do
+## December 31, 2026: wording brought in line with what the systems do
 
 - **policies/cookies.md 4.23.** Adds `n1.edge-pan`. A chat draft is also cleared at sign-out. With sessions off, a new check cookie lasts 10 minutes, and bright's sign-in and the connected-browser cookies don't follow the switch.
 - **policies/terms.md 1.20.** An emailed code confirms an approval only on an account with no passkey. Download everything works while the organization is open and leaves out other people's private messages and unshared drafts. A paused project, a care plan, or an invoice still owing holds the 60-day count. The age of 18 is for 1NEON, since bright takes teens.
 - **engagement/service-agreement.md 2.8, blank agreement 2.4.** An invoice is due on the day it names, 15 days after issue unless agreed otherwise. neon1 sends data on request when a portal organization is suspended or closed. A deletion leaves a record that it was made, and backup copies are gone within 35 days.
 - **policies/privacy.md 7.39.** The copy on Microsoft Azure is of portal data and files, not of the AWS backups. Logs are decrypted on the temporary server while they are searched.
 
-## Cookie notice 4.23, December 30, 2026: two items kept until the tab closes
+## Cookie notice 4.23, December 31, 2026: two items kept until the tab closes
 
 - **policies/cookies.md 4.23.** Lists `neon1.retried:`, which notes that a form or template page was already loaded again once, and bright's `bright.firstrun`, which keeps a new learner's place in the first questions on Home.
 - For a lawyer: none.
 
-## Privacy 7.39, December 30, 2026: a second copy on Microsoft Azure
+## Privacy 7.39, December 31, 2026: a second copy on Microsoft Azure
 
 - **policies/privacy.md 7.39.** Adds Microsoft (Azure) to the providers, for an extra encrypted copy of portal backups and server logs, kept in US East: backups 35 days, server logs up to 90 days. neon1 may briefly open the logs on a temporary Azure server. Publish, and email portal users, before the copy is turned on.
 - For a lawyer: none.
 
-## Privacy in bright 1.5, December 30, 2026: erasing your own learning when you're also a parent
+## Privacy in bright 1.5, December 31, 2026: erasing your own learning when you're also a parent
 
 - **policies/privacy-bright.md 1.5.** Says an adult who is also a parent, helper, or tutor keeps their name in bright after erasing their own learning, and that they're an adult, but not their birth month. bright's next release does this; until then it keeps the birth month too.
 - For a lawyer: none.

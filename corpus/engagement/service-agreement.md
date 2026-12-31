@@ -8,7 +8,7 @@ short:
   - "You accept the work yourself. Silence never counts as acceptance."
 type: policy
 status: adopted
-updated: 2026-12-30
+updated: 2026-12-31
 created: 2026-11-12
 edition: "2.8"
 consumers: [site, chat, knowledge, ai, portal]
@@ -17,7 +17,7 @@ featured: true
 published: "https://neon1.tech/1NEON/agreement"
 form_section: "The blank agreement (template)"
 form_edition: "2.4"
-form_updated: 2026-12-30
+form_updated: 2026-12-31
 form_words: "8495667ca41d"
 section_notes:
   - "top | The text below up to the heading The blank agreement (template) is the service agreement, edition 2.7, that a client signs in 1NEON. Quote it as the signed agreement."

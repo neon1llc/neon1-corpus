@@ -4,7 +4,7 @@ title: Intake
 summary: "The first record of a possible project: the problem, who's involved, and whether it's a fit."
 type: form
 status: adopted
-updated: 2026-12-30
+updated: 2026-12-31
 created: 2025-09-04
 consumers: [knowledge, ai]
 pdf: true

@@ -4,7 +4,7 @@ title: Proposal
 summary: "The proposal neon1 sends after discovery, with options, hours, and a price you can compare."
 type: template
 status: adopted
-updated: 2026-12-30
+updated: 2026-12-31
 created: 2025-09-26
 consumers: [knowledge, ai]
 pdf: true
