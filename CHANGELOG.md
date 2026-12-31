@@ -10,6 +10,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- bright has no AI assistant and uses no AI credit. Release with the bright version that removes them, never before: How neon1 uses AI (2.18), Terms of use (1.21, AI credit and refunds move to 1NEON's section), Privacy in bright (1.7), Privacy in 1NEON (1.13), Why bright is free (1.1), Glossary (1.20), 1NEON help (2.80), and Autonomous engineering for the people (1.13).
 - Privacy (7.40), Privacy in 1NEON (1.12), and Privacy in bright (1.6): requests are checked for signs that a program sent them, counted by the hour, and never refused for it.
 - Free work before neon1 (1.4) and History (1.13): the farm irrigation example is gone, and the free work now starts in September 2024.
 - Autonomous engineering for the people (1.12): cut from about 2,700 words of text to about 1,950, an 8 minute read. Repeats are gone, the figure's key is one paragraph, and the limits point to How neon1 uses AI.
