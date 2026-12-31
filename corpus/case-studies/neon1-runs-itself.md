@@ -9,9 +9,9 @@ area: operations
 kind: own
 role: "Design, build, and operation"
 when: "2026"
-updated: 2026-12-29
+updated: 2027-01-02
 created: 2026-12-29
-edition: "1.0"
+edition: "1.1"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 key: neon1
@@ -20,7 +20,7 @@ stat_key: "written once"
 stat: "· read everywhere"
 short_problem: "One business, many places for its words, work, and records."
 short_work: "One source for public words, a client portal, infrastructure as code, and dev before live."
-short_results: "The website, 1NEON, and Neo are live."
+short_results: "The website, 1NEON, bright, and Neo are live."
 short_after: "neon1 runs it."
 ---
 
@@ -49,7 +49,7 @@ neon1 needed a public website, answers for visitors, a place for client work, an
 
 ## Observe
 
-The website, the [Knowledge Center](https://neon1.tech/knowledge/), [1NEON](https://neon1.tech/1NEON/), and [Neo](../company/architecture.md#asking-neo) are live. A public fact is changed in one file. Releases carry version numbers and changelogs you can read in public, such as the [website's](https://github.com/neon1llc/neon1-site/blob/main/CHANGELOG.md).
+The website, the [Knowledge Center](https://neon1.tech/knowledge/), [1NEON](https://neon1.tech/1NEON/), [bright](https://neon1.tech/bright/), and [Neo](../company/architecture.md#asking-neo) are live. A public fact is changed in one file. Releases carry version numbers and changelogs you can read in public, such as the [website's](https://github.com/neon1llc/neon1-site/blob/main/CHANGELOG.md).
 
 ## Normalize
 

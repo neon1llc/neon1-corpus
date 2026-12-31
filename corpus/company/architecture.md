@@ -11,9 +11,9 @@ consumers: [site, knowledge, ai]
 pdf: false
 origin: "neon1-aws-core, neon1-site, neon1-1NEON, neon1-bright, neon1-chat, neon1-amplify, neon1-notify, and neon1-corpus"
 status: adopted
-updated: 2027-01-01
+updated: 2027-01-02
 created: 2026-11-11
-edition: "1.28"
+edition: "1.29"
 repo_rows:
   - "tools | 2 | refmark | refmark | MIT | Flags changed sources your documents cite, for review."
   - "tools | 3 | tally | Tally | MIT | Records how long coding sessions, commands, and deploys took."
@@ -70,7 +70,7 @@ flowchart TB
 ```
 
 - **Website.** Plain HTML, CSS, and JavaScript, with no framework and no outside trackers. Its security policy blocks every outside file.
-- **1NEON.** A single-page app with its own API. Sign-in is an emailed code or a passkey through Cognito, with no passwords. Admin actions also ask for a passkey or an authenticator app. Files go from the browser to a private bucket and are scanned for malware. Invoices are paid on Stripe's checkout page, so card and bank details never reach neon1.
+- **1NEON.** A single-page app with its own API. Sign-in is an emailed code or a passkey through Cognito, with no passwords. Admin actions also ask for a passkey, an authenticator app, or a text-message code. Files go from the browser to a private bucket and are scanned for malware. Invoices are paid on Stripe's checkout page, so card and bank details never reach neon1.
 - **bright.** Built like 1NEON, with the same sign-in and its own API, records, and private file storage. Interactive lessons run sealed off from the reader's account.
 - **Neo.** A function that answers from neon1's public documents with a model on Amazon Bedrock.
 - **Visits.** neon1's own monitoring, with no outside analytics. [Recording a visit](#recording-a-visit) shows how it works.
@@ -292,30 +292,14 @@ flowchart LR
 
 dev.neon1.tech is a private copy of neon1.tech, with its own 1NEON, bright, Neo, and made-up data. Website branches each get a preview, and finished work gathers on the dev branch until it ships.
 
-```mermaid
-%% alt: Flowchart of the dev to production workflow. A pushed work branch gets its checks, and a website branch also gets its own private preview. Finished work joins the dev branch, which is live at the private dev.neon1.tech. If it doesn't look right, the work goes back to a branch. When it looks right and has been reviewed, it merges to main. A release is then started by hand in two runs: the first checks and builds it, and the second deploys it to neon1.tech and tags vX.Y.Z. After that, main is merged back into the dev branch, so dev always starts from what is live.
-flowchart TD
-  branch["Push a work branch<br/>checks, website preview"]:::step --> dev["Join the dev branch<br/>dev.neon1.tech"]:::dev
-  dev --> look{"Looks right?"}:::decision
-  look -->|not yet| branch
-  look -->|"reviewed"| main["Merge to main"]:::step
-  main -->|"started by hand"| prod["Check and build, then<br/>deploy to neon1.tech,<br/>tag vX.Y.Z"]:::prod
-  prod -->|"main merged back into dev"| dev
-
-  classDef step fill:#e8f5ea,stroke:#3b8f4a,color:#123d1b
-  classDef dev fill:#efe9fb,stroke:#7a4fd0,color:#2b1a52
-  classDef decision fill:#fff8e6,stroke:#d9b44a,color:#3d2f05
-  classDef prod fill:#fff1e3,stroke:#e07b14,color:#4a2700
-```
-
 ### How a change ships
 
-Each batch is reviewed and merged to main, which ships nothing by itself. A release is two runs of GitHub Actions, started by hand:
+Each batch is reviewed and merged to main. For 1NEON, that merge starts the release: every check runs on the merged commit, and it ships only if all pass. For the rest, the merge ships nothing, and a release is two runs of GitHub Actions, started by hand:
 
 1. **Check and build.** The first run tests the release, builds it, plans any infrastructure change, and prints an approval.
 2. **Ship.** The second takes that approval, deploys those same files, confirms the live version, and tags the release.
 
-The website, the Knowledge Center, 1NEON, bright, Neo, and neon1's internal tools have this pipeline. What its role may not change, such as sign-in and permissions, is applied by hand first, from a reviewed plan. A release signs in to AWS with short-lived OpenID Connect credentials, and each role trusts only its own repository, so no repository holds AWS keys.
+The website, the Knowledge Center, bright, Neo, and neon1's internal tools have this pipeline. What its role may not change, such as sign-in and permissions, is applied by hand first, from a reviewed plan. A release signs in to AWS with short-lived OpenID Connect credentials, and each role trusts only its own repository, so no repository holds AWS keys.
 
 Each product keeps its own Terraform, with separate state for production and dev.
 

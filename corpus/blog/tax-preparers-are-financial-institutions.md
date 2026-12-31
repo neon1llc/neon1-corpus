@@ -9,12 +9,12 @@ short:
 type: post
 topic: office
 status: adopted
-updated: 2026-12-30
+updated: 2027-01-02
 created: 2026-11-12
 about_on: 2026-11-12
 about: "The blog opened"
 public_on: 2026-11-12
-edition: "1.15"
+edition: "1.16"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Owners of small tax, bookkeeping, and accounting offices"
@@ -41,7 +41,7 @@ The FTC [rewrote the rule in 2021](https://www.federalregister.gov/documents/202
 A [written information security program](https://www.ecfr.gov/current/title-16/section-314.4) that fits your size and what you hold, called a WISP in the tax world. For a small office:
 
 - **One person in charge,** called the Qualified Individual: you, someone on staff, or an outside provider. With a provider, you still own the result and name someone senior to oversee them.
-- **Multi-factor authentication** on every system holding client information: email, tax software, the client portal, cloud storage, and remote access.
+- **Multi-factor authentication**, or an equal control approved in writing, on every system holding client information: email, tax software, the client portal, cloud storage, and remote access.
 - **Encryption** of client information in transit outside your network and at rest, including laptops and backup drives.
 - **Access limited to what each job needs,** and a list of the systems, devices, and people touching client data.
 - **Security training for everyone,** kept current.
