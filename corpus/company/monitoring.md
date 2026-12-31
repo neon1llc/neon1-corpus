@@ -75,7 +75,7 @@ Each has an automated test, and a release fails if one breaks.
 | In the EU, EEA, UK, Switzerland, and unknown countries, nothing is kept before a yes | Your browser sends no activity, and the server refuses it. Security logs and the human check on forms are separate |
 | In California and unknown regions, no recording or finer detail before a yes | These and sources wait until you press OK or turn on activity or sources. Visit statistics are on |
 | Closing the notice is not agreement | Only OK, Allow, or turning an item on counts |
-| With visits and activity off, the page sends nothing about the visit | Your choice is saved in your browser and in a cookie until you clear them |
+| With visits and activity off, the page sends nothing about the visit | Your choice is saved in your browser and in a cookie until you clear them, or 400 days after your last visit |
 | Monitoring never sends a visitor's IP address to another service automatically | Organization lookups send only a network number or an organization's name |
 | Visits are kept 90 days and recordings 30, and links that name a setup expire with it | They're deleted automatically |
 
@@ -87,7 +87,7 @@ Each has an automated test, and a release fails if one breaks.
 | California, or a US region that can't be told | Visit statistics and returns are on. Session recordings, sources, and finer detail wait until you press OK or turn on activity or sources |
 | Elsewhere | On until you turn it off |
 
-Open [your privacy choices](https://neon1.tech/#privacy-settings), also linked from the foot of a page. Of the **essential** parts, **security** (security logs) and **privacy** (your privacy choices, kept until you clear them) stay on. You can switch off **sessions** (staying signed in to 1NEON, up to 30 days; off, only until you close the browser) and **preferences** (your display settings; off, saved ones are cleared and picks last only in that tab). Each **optional** switch works on its own:
+Open [your privacy choices](https://neon1.tech/#privacy-settings), also linked from the foot of a page. Of the **essential** parts, **security** (security logs) and **privacy** (your privacy choices, kept until you clear them or 400 days after your last visit) stay on. You can switch off **sessions** (staying signed in to 1NEON, up to 30 days; off, only until you close the browser) and **preferences** (your display settings; off, saved ones are cleared and picks last only in that tab). Each **optional** switch works on its own:
 
 - **Visits**, the visit statistics. With it off and activity on, the visit is recorded but not counted.
 - **Activity**, the session recordings, which still show pages and clicks, with typing masked.
@@ -100,7 +100,7 @@ With visits and activity both off, the page sends nothing about your visit. If y
 
 Where your privacy choices show **connect this browser**, you can tell neon1 which visits are yours. Enter your email. neon1 sends a 6-digit code, good for 10 minutes, and entering it links that browser's visits from then on to your email address while **returns** is on. Your earlier visits aren't linked, and your visits still count in neon1's totals. neon1's own browsers are left out of them.
 
-neon1 keeps the email, a name for the browser such as "Safari on iPhone", and the date for up to 400 days. **Turn off** in the same place deletes them, and past visits can no longer be matched to you. If you clear your cookies first, email [privacy@neon1.tech](mailto:privacy@neon1.tech) to have them deleted sooner. A record of the code email stays with neon1's mail, and a one-way code of your address limits repeat requests for 7 days.
+neon1 keeps the email, a name for the browser such as "Safari on iPhone", and the date for up to 400 days. **Turn off** in the same place deletes them, and past visits can no longer be matched to you. If you clear your cookies first, email [privacy@neon1.tech](mailto:privacy@neon1.tech) to have them deleted sooner. A record of the code email stays with neon1's mail, and a one-way code of your address limits how many are sent each day and is kept about two days.
 
 ## Organizations and people
 
