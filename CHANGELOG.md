@@ -17,7 +17,6 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 - Privacy (7.40), Privacy in 1NEON (1.12), and Privacy in bright (1.6): requests are checked for signs that a program sent them, counted by the hour, and never refused for it.
 - Privacy and data policy (7.40), Privacy in 1NEON (1.12), Cookies (4.24), How neon1 monitors (2.14), How neon1 is built (1.28), and the visit monitoring case study (1.1): searches and Neo are counted without their words, a recording goes on without words after someone types, and 1NEON is monitored by shape only. Publish before those parts are switched on.
 - Free work before neon1 (1.4) and History (1.13): the farm irrigation example is gone, and the free work now starts in September 2024.
-- How neon1 uses AI (2.17): names the AI tools neon1 builds with and what each does.
 - 1NEON help, pages guide, and page help (2.76, 1.39, 1.27): Add to calendar on Home's calendar, which makes a calendar file with one date.
 - Privacy in 1NEON (1.12): what 1NEON keeps for a private calendar address, and who can read the dates it shows. Publish before Subscribe is turned on.
 - 1NEON help, pages guide, and page help (2.77, 1.40, 1.28): Subscribe on Home's calendar, a private address a calendar app reads your dates from.
