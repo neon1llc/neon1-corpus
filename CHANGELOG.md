@@ -12,6 +12,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 - Privacy (7.40), Privacy in 1NEON (1.12), and Privacy in bright (1.6): requests are checked for signs that a program sent them, counted by the hour, and never refused for it.
 - Free work before neon1 (1.4) and History (1.13): the farm irrigation example is gone, and the free work now starts in September 2024.
+- Autonomous engineering for the people (1.12): cut from about 2,700 words of text to about 1,950, an 8 minute read. Repeats are gone, the figure's key is one paragraph, and the limits point to How neon1 uses AI.
 - Autonomous engineering for the people (1.11): each tool, practice, and service in the cycles names the parts of neon1 that use it, checked against each repository.
 - How neon1 uses AI (2.17): names the AI tools neon1 builds with and what each does.
 - 1NEON help, pages guide, and page help (2.76, 1.39, 1.27): Add to calendar on Home's calendar, which makes a calendar file with one date.
