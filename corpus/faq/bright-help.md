@@ -9,7 +9,7 @@ origin: "neon1-bright apps/web/src and docs, v0.1.0"
 status: adopted
 updated: 2027-01-01
 created: 2026-12-28
-edition: "1.6"
+edition: "1.7"
 ---
 
 # FAQs
@@ -70,7 +70,7 @@ One thing to make with what the unit taught: a few steps, things to have, and ho
 
 ### Who can create an account?
 
-Anyone 13 and up. A child under 13 joins through a parent's account. [Watch it](https://neon1.tech/bright/live?play=signup).
+Anyone 13 and up. Accounts for children under 13 aren't open yet. When they are, a child joins through a parent's account. [Watch it](https://neon1.tech/bright/live?play=signup).
 
 ### How do I sign in?
 
@@ -84,7 +84,7 @@ By email or with a passkey. There's no password. It's the same neon1 account as 
 
 ### How do I add my child?
 
-Create your own account, open **Family**, and add your child. You read the notice and agree before anything about a child under 13 is used. [Watch it](https://neon1.tech/bright/live?play=child).
+Accounts for children under 13 aren't open yet. When they are, you create your own account, open **Family**, and add your child. You read the notice and agree before anything about a child under 13 is used. [Watch it](https://neon1.tech/bright/live?play=child).
 
 ### How does my child sign in?
 
