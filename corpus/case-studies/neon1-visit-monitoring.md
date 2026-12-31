@@ -9,9 +9,9 @@ area: privacy
 kind: own
 role: "Design, build, and operation"
 when: "2026"
-updated: 2026-12-29
+updated: 2027-01-01
 created: 2026-12-29
-edition: "1.0"
+edition: "1.1"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 key: neon1-monitoring
@@ -42,7 +42,7 @@ neon1 wrote [its own monitoring](../company/architecture.md#recording-a-visit) o
 
 - The page checks the visitor's choice, and the server checks it again before keeping anything.
 - It starts on, and anyone can turn it off. Where the law calls for it, it starts off and asks first.
-- A recording stops once someone types, pastes, or chooses a file.
+- Once someone types, pastes, or chooses a file, the recording keeps no words.
 - Records expire on their own.
 
 ## Observe
