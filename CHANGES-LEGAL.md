@@ -2,6 +2,16 @@
 
 Every substantive change to the legal pages, newest first, so a lawyer can review it. The terms of use and privacy policy mirror `apps/web/src/legal/` in the 1NEON repo, and the service agreement mirrors `packages/domain/src/agreement.ts`, so a change here is made there too.
 
+## How neon1 uses AI 2.17, January 1, 2027: the AI tools by name
+
+- **policies/ai-use.md.** Names the AI tools neon1 builds with (Claude Code, Codex, and ChatGPT) and what each is used for, to match the map in the post on autonomous engineering. The rules for confidential, payment, and health information are unchanged.
+- For a lawyer: none.
+
+## How neon1 uses AI 2.16, January 1, 2027: where AI stops for a person
+
+- **policies/ai-use.md.** Names the points where AI stops for a person (production, live money, outside email, signatures, and steps that can't be undone), says costly work is capped first, that secrets stay in a secret store, and that only a person's own words count as approval. These describe current practice. The rules for confidential, payment, and health information are unchanged.
+- For a lawyer: none.
+
 ## Cookie notice 4.24, January 1, 2027: bright's read-aloud choices
 
 - **policies/cookies.md 4.24.** Lists `bright.read`: whether reading aloud is on, its pace, and whether each step starts by itself. The reading is done by the device's own voice, so no words are sent anywhere and nothing new is collected.

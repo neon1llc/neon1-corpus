@@ -10,6 +10,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- How neon1 uses AI (2.17): names the AI tools neon1 builds with and what each does.
 - 1NEON help, pages guide, and page help (2.76, 1.39, 1.27): Add to calendar on Home's calendar, which makes a calendar file with one date.
 - Privacy in 1NEON (1.12): what 1NEON keeps for a private calendar address, and who can read the dates it shows. Publish before Subscribe is turned on.
 - 1NEON help, pages guide, and page help (2.77, 1.40, 1.28): Subscribe on Home's calendar, a private address a calendar app reads your dates from.
@@ -39,6 +40,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 ### Changed
 
 - Autonomous engineering for the people (1.6): four lines about checks and access say only what holds today.
+- How neon1 uses AI (2.16): names where AI stops for a person, the spending limit, where secrets stay, and that only a person's own words count as approval.
 - Testing and review (2.9): says a person approves each release, which is the step a person approves.
 - AI at work (1.2) and the AI answer in Working with neon1 (1.52): an AI tool that can act starts read-only, a person approves what it sends, pays, or deletes, and neon1's AI works alone only where a mistake can be undone.
 - Autonomous engineering for the people (1.5): the briefs say they are shortened, say when an agent stops and asks, and end with the limits every brief works inside.
