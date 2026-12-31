@@ -10,6 +10,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- Autonomous engineering for the people (1.11): each tool, practice, and service in the cycles names the parts of neon1 that use it, checked against each repository.
 - How neon1 uses AI (2.17): names the AI tools neon1 builds with and what each does.
 - 1NEON help, pages guide, and page help (2.76, 1.39, 1.27): Add to calendar on Home's calendar, which makes a calendar file with one date.
 - Privacy in 1NEON (1.12): what 1NEON keeps for a private calendar address, and who can read the dates it shows. Publish before Subscribe is turned on.

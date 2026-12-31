@@ -9,13 +9,13 @@ short:
 type: post
 topic: ai
 status: adopted
-updated: 2026-12-30
+updated: 2027-01-01
 created: 2026-12-29
 about_on: 2026-12-29
 about: "The day it was written"
 public_on: 2026-12-29
 landing_read: 8
-edition: "1.10"
+edition: "1.11"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Anyone building with AI, hiring someone who does, or doubting the whole thing"
