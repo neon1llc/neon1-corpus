@@ -31,7 +31,7 @@ By the hours the work needs. You get a written estimate with the hours behind it
 
 ## Why is so much of neon1 free?
 
-Because most of it was built by AI from knowledge that was already public, and neon1 doesn't think that is worth a paywall. What's paid is a person's time on your own problem. [What neon1 gives away, and why](../company/gives-away.md) has the list and the reasoning.
+Because most of it was built by AI from knowledge that was already public, and neon1 doesn't think that is worth a paywall. What's paid is a person's time on your own problem.
 
 ## How long does a project take?
 

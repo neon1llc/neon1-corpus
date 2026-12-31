@@ -13,6 +13,7 @@ updated: 2026-12-29
 created: 2026-12-29
 about_on: 2026-10-02
 about: "Cybersecurity Awareness Month"
+public_on: 2026-12-31
 edition: "1.0"
 consumers: [chat, blog, ai]
 pdf: false

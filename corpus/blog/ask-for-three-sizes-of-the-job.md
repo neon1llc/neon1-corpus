@@ -13,6 +13,7 @@ updated: 2026-12-29
 created: 2026-11-12
 about_on: 2026-12-08
 about: "Small business optimism hit a two-year low"
+public_on: 2026-12-31
 edition: "1.0"
 consumers: [chat, blog, ai]
 pdf: false
