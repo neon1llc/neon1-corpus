@@ -2,6 +2,14 @@
 
 Every substantive change to the legal pages, newest first, so a lawyer can review it. The terms of use and privacy policy mirror `apps/web/src/legal/` in the 1NEON repo, and the service agreement mirrors `packages/domain/src/agreement.ts`, so a change here is made there too.
 
+## Terms 1.21, How neon1 uses AI 2.19, Privacy in bright 1.7, and Privacy in 1NEON 1.13, January 1, 2027: bright has no assistant and uses no AI credit
+
+- **policies/terms.md 1.21.** bright's course assistant is removed, so section 8 no longer mentions it. The AI credit and refund terms move from section 8 (bright) to section 2 (1NEON), where Neo's Project tab is the only tool that uses credit. Every credit term is kept: $0.75 free a month, the $15 shared cap, $5 to $500 added, priced at cost, each use listed, paid credit never expires and is refunded on request, fees aren't refunded, free credit has no cash value, credit can't be moved. "If bright closes" becomes "If 1NEON closes". "Each adult account" becomes "Each account", since 1NEON accounts are adults'. Dropped as moot: "Accounts for learners under 18 have no AI credit." A tutor's AI drafts stay as written, still off, and the terms now say neon1 pays for them.
+- **policies/ai-use.md 2.19.** AI credit pays for Neo's Project tab only, and is added only in 1NEON. A short "AI in bright" section points to Privacy in bright for the full account.
+- **policies/privacy-bright.md 1.7.** "AI in bright" drops the assistant, and says neon1 pays for a tutor's drafts.
+- **policies/privacy-1neon.md 1.13.** AI credit records are kept for each use of Neo's Project tab.
+- For a lawyer: none. No production account has bought credit or used bright's AI tools.
+
 ## How neon1 uses AI 2.18, January 1, 2027: shorter
 
 - **policies/ai-use.md.** Says in one paragraph and three lines what 2.17 said in eight: AI is used throughout, facts are checked and changes tested, a person approves each production release, payment, outside email, and step that can't be undone, and client data is never deleted automatically. The rules for confidential, payment, and health information are unchanged.

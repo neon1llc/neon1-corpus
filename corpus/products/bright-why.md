@@ -8,9 +8,9 @@ short:
   - "An account keeps what is yours, and it is how a parent agrees before a child's information is kept."
 type: page
 status: adopted
-updated: 2026-12-31
+updated: 2027-01-01
 created: 2026-12-30
-edition: "1.0"
+edition: "1.1"
 consumers: [knowledge, ai]
 listed: false
 pdf: false
@@ -55,8 +55,6 @@ bright copies only from books whose licenses allow it. Each reading ends with it
 ## What is paid
 
 Tutoring, which is a person's time on one learner. A lesson can explain fractions to anyone. A tutor finds out why this learner keeps getting them wrong. It's arranged and priced before it starts ([how to ask](bright.md#next-step)).
-
-bright's AI writing tools, once they're turned on, draw on [AI credit](../policies/ai-use.md#ai-credit): a monthly allowance, then what the use costs neon1.
 
 ## Why part of it needs an account
 
