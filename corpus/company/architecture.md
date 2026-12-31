@@ -13,7 +13,7 @@ origin: "neon1-aws-core, neon1-site, neon1-1NEON, neon1-bright, neon1-chat, neon
 status: adopted
 updated: 2027-01-02
 created: 2026-11-11
-edition: "1.28"
+edition: "1.29"
 repo_rows:
   - "tools | 2 | refmark | refmark | MIT | Flags changed sources your documents cite, for review."
   - "tools | 3 | tally | Tally | MIT | Records how long coding sessions, commands, and deploys took."
@@ -243,7 +243,7 @@ sequenceDiagram
 
 ### Recording a visit
 
-Public pages are monitored with neon1's own code, within [your privacy choices](https://neon1.tech/#privacy-settings). The page checks your choice, and the server checks it again before it keeps anything. 1NEON and bright don't run it.
+Public pages are monitored with neon1's own code, within [your privacy choices](https://neon1.tech/#privacy-settings). The page checks your choice, and the server checks it again before it keeps anything. In 1NEON it keeps only the shape of a screen, and bright doesn't run it.
 
 ```mermaid
 %% alt: Flowchart of visit monitoring. A public page checks the visitor's privacy choice. If visits and activity are off, nothing is sent. If either is on, the page sends the visit through CloudFront to neon1's collector, a Lambda function, which checks the choice again and saves the visit to DynamoDB, where records expire on their own. A Step Functions pipeline adds what public lists say about the network and the device, and works out totals. Only neon1's owner can see them.

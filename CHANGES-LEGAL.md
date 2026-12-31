@@ -5,6 +5,12 @@ Every substantive change to the legal pages, newest first, so a lawyer can revie
 ## Terms of use, January 2, 2027: two bright lines brought in line with Privacy in bright and the code
 
 - **policies/terms.md, section 8.** A parent can also leave when the teen has their own account and isn't tutored, as Privacy in bright already says (bright apps/api/src/routes/parents.ts). A linked guardian also sees practice time and results (routes/reports.ts, routes/practice.ts). Both describe what bright already does. The edition number is set when this lands with the AI credit change (1.21).
+## Monitoring after typing, in 1NEON, and of searches and Neo, January 1, 2027
+
+- **policies/privacy.md 7.40.** Monitoring counts searches and how many pages matched, and that Neo was opened, asked, or answered, with no words. After someone types, a recording goes on with only pointer, presses, scrolling, and window size, and later pages in that tab have their words hidden. Until now it stopped.
+- **policies/privacy.md 7.40 and privacy-1neon.md 1.12.** Monitoring runs in 1NEON, keeping only the shape of a screen, and never where monitoring or recording waits for a yes. Until now it didn't run there.
+- **policies/cookies.md 4.24.** Says monitoring covers the shape of 1NEON's screens, and what `neon1.visit.typed` is now for.
+- Publish before any of it is switched on.
 - For a lawyer: none.
 
 ## Privacy 7.40, Privacy in 1NEON 1.12, and Privacy in bright 1.6, January 1, 2027: a count of automated requests

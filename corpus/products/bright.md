@@ -14,7 +14,7 @@ origin: "neon1-bright docs/plan.md"
 status: adopted
 updated: 2027-01-01
 created: 2026-12-21
-edition: "1.20"
+edition: "1.21"
 row_group: site
 row_order: 7
 row_repo: neon1-bright
@@ -39,7 +39,7 @@ row_line: "A place to learn and be tutored, for any age."
 
 ## Families
 
-- **Under 13:** a child joins through a parent's own account, after the parent agrees to each use of their child's information. The parent can withdraw at any time.
+- **Under 13:** accounts aren't open yet. When they are, a child joins through a parent's own account, after the parent agrees to each use of their child's information. The parent can withdraw at any time.
 - **13 to 17:** teens can learn on their own. Tutoring starts once a parent is linked. The tutor and a linked parent see skill levels, practice time, and results, and the notebook stays private.
 - **Adults:** learn on your own, and accept an invitation to be tutored. You choose who else sees anything.
 - **Parents** see sessions, messages, skill levels, and practice results until the learner turns 18, can sit in on any session, and can get a weekly email of what moved.
