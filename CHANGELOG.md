@@ -11,6 +11,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- Lines corrected where two documents disagreed and the code settled it: 1NEON help (changing an option ends at any accepted handover step, a free account's invites need a 10 minute confirmation, who gets an invoice with no billing contact, removing neon1 once projects are closed or archived), the 1NEON guides for projects, people, and the overview, How neon1 is built (text-message codes), Terms of use (when a parent can leave, what a guardian sees), Mission, 1NEON, How neon1 runs itself, How neon1 uses AI and the glossary (Neo also answers general technology questions), and the tax preparers post (the written exception for multi-factor authentication).
 - How neon1 is built (1.28): the dev diagram is gone, since the release diagram below it draws the same path. The section and its address stay.
 - Checked against the code: Neo's directive (3.26) says Neo has only a blog post's summary; bright (1.20) names Scam or not? as the first course for adults and teams; bright help (1.6) lists it among what opens without signing in; 1NEON help (2.80) gives the calendar address's range, a month back to a year ahead and anything overdue; the pages guide (1.41) says Coming up shows each invoice still owed.
 - Privacy (7.40), Privacy in 1NEON (1.12), and Privacy in bright (1.6): requests are checked for signs that a program sent them, counted by the hour, and never refused for it.

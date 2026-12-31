@@ -70,7 +70,7 @@ flowchart TB
 ```
 
 - **Website.** Plain HTML, CSS, and JavaScript, with no framework and no outside trackers. Its security policy blocks every outside file.
-- **1NEON.** A single-page app with its own API. Sign-in is an emailed code or a passkey through Cognito, with no passwords. Admin actions also ask for a passkey or an authenticator app. Files go from the browser to a private bucket and are scanned for malware. Invoices are paid on Stripe's checkout page, so card and bank details never reach neon1.
+- **1NEON.** A single-page app with its own API. Sign-in is an emailed code or a passkey through Cognito, with no passwords. Admin actions also ask for a passkey, an authenticator app, or a text-message code. Files go from the browser to a private bucket and are scanned for malware. Invoices are paid on Stripe's checkout page, so card and bank details never reach neon1.
 - **bright.** Built like 1NEON, with the same sign-in and its own API, records, and private file storage. Interactive lessons run sealed off from the reader's account.
 - **Neo.** A function that answers from neon1's public documents with a model on Amazon Bedrock.
 - **Visits.** neon1's own monitoring, with no outside analytics. [Recording a visit](#recording-a-visit) shows how it works.

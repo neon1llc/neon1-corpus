@@ -37,7 +37,7 @@ The [AI quality and oversight](../standards/ai-quality.md) standard sets how AI 
 
 Neo, the chat on neon1.tech (and the first tab of the round button in 1NEON), is an automated assistant and says so.
 
-- **What it does:** it answers from neon1's public documents. When it can't answer, it offers neon1 by email or a call.
+- **What it does:** it answers from neon1's public documents, and general technology questions as general information. When it can't answer, it offers neon1 by email or a call.
 - **What it doesn't:** it can't take actions, and it doesn't keep your messages.
 
 ### Neo inside 1NEON

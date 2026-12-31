@@ -2,6 +2,11 @@
 
 Every substantive change to the legal pages, newest first, so a lawyer can review it. The terms of use and privacy policy mirror `apps/web/src/legal/` in the 1NEON repo, and the service agreement mirrors `packages/domain/src/agreement.ts`, so a change here is made there too.
 
+## Terms of use, January 2, 2027: two bright lines brought in line with Privacy in bright and the code
+
+- **policies/terms.md, section 8.** A parent can also leave when the teen has their own account and isn't tutored, as Privacy in bright already says (bright apps/api/src/routes/parents.ts). A linked guardian also sees practice time and results (routes/reports.ts, routes/practice.ts). Both describe what bright already does. The edition number is set when this lands with the AI credit change (1.21).
+- For a lawyer: none.
+
 ## Privacy 7.40, Privacy in 1NEON 1.12, and Privacy in bright 1.6, January 1, 2027: a count of automated requests
 
 - **policies/privacy.md 7.40, privacy-1neon.md 1.12, privacy-bright.md 1.6.** Each request to Neo, 1NEON, bright, and the services behind neon1.tech's pages is checked for signs that a program sent it, from browser and network details and the sender's rate over the last minute. The check refuses nothing, and only hourly totals that name no one are kept, for about 13 months. Publish before the first production deploy that counts.

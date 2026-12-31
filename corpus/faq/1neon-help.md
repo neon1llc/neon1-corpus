@@ -151,7 +151,7 @@ The lanes a project moves through, each under a NEON phase. 1NEON comes with fou
 - **Full**, seventeen lanes, when more people follow each step.
 - **Quick list**, To do then Done, for checklists and small jobs with nothing to approve.
 
-To make your own, duplicate one in **Settings**. Once work starts, neon1 changes it for you.
+To make your own, a client admin duplicates one in **Settings**. Once work starts, neon1 changes it for you.
 
 ### What is a blueprint?
 What a project of one type starts with in a workflow: its first questions and checks, and what each lane asks before the project moves on. Duplicate one to change its starters, people, and target date, then link the copy to a workflow of your own and a project type.
@@ -197,7 +197,7 @@ If its time or cost moves, your approval ends and neon1 asks you again. You're t
 The project's named decision maker, or, if nobody is named, an admin of your organization. An admin names them under **People** on the overview, and can tick **Approver** for a sponsor, stakeholder, or tech contact too. Any one of them is enough. The decision maker can also let someone on the project (a sponsor, stakeholder, or tech contact) approve changes and purchases up to a dollar amount, set beside their name. Options and the handover need an approver. Each change is recorded. [Watch it](https://neon1.tech/1NEON/live?play=decide).
 
 ### Can I change my mind after approving an option?
-Yes, until you accept the handover. The decision maker uses **Choose this instead** on another option, says why, and signs again.
+Yes, until you accept any handover step. The decision maker uses **Choose this instead** on another option, says why, and signs again.
 - Nothing is billed twice: what was invoiced for the earlier option counts toward the new one, hours already worked count toward its hours, and any overpayment comes back as a credit at handover.
 - The earlier decision stays on record, marked replaced, with your reason.
 - To return to a replaced option, neon1 confirms it in the next revision with today's prices.
@@ -249,8 +249,8 @@ Once texts are on. Add your mobile number on your profile, agree to texts, save,
 
 ### Why does it ask me to confirm it's me?
 Some actions need more than being signed in:
-- Admin actions (inviting people, changing access or settings, and deleting a project or someone else's comment or file) also need a recent confirmation with a passkey, an authenticator app, or a text-message code. You won't be asked again for 12 hours in that sign-in.
-- Approvals, signatures, and payment changes need one from the last 10 minutes: your passkey, or an emailed code if you have none.
+- Admin actions (inviting people, changing access or most settings, and deleting someone else's comment or file) also need a recent confirmation with a passkey, an authenticator app, or a text-message code. You won't be asked again for 12 hours in that sign-in.
+- Approvals, signatures, payment changes, and a free account's invites need one from the last 10 minutes: your passkey, or a code if you have none.
 
 Add a method under Two-step verification, plus a backup. [Watch it](https://neon1.tech/1NEON/live?play=passkey). If you lose a passkey, use your authenticator app to remove it, or a text code if you set one up. Or email [security@neon1.tech](mailto:security@neon1.tech).
 
@@ -282,7 +282,7 @@ Your email is how 1NEON knows you, so you can't change it on your profile. Ask a
 You can still sign in, read everything, and change your profile. Nothing is deleted. Press Ask to recommission on the banner and say why. An admin can ask for the whole organization or a colleague. A client organization with no sign-in or change for 60 days is suspended too, after reminders by email at 30, 45, and 53 days. A paused project, a care plan, or an invoice still owing holds that clock. So is someone the chat has muted automatically three times in 30 days. See the [terms of use](../policies/terms.md).
 
 ### Who do I ask for access?
-An admin of your organization. If you don't know who that is, email [hello@neon1.tech](mailto:hello@neon1.tech). An admin can remove neon1's access once every project is closed.
+An admin of your organization. If you don't know who that is, email [hello@neon1.tech](mailto:hello@neon1.tech). An admin can remove neon1's access once every project is closed or archived.
 
 ## Invoices and paying
 
@@ -321,7 +321,7 @@ Yes. An admin saves one under **Settings**, through Stripe, and can replace or r
 - **If a payment page closes,** open the invoice again to see what's owed.
 
 ### Who is asked to pay an invoice?
-One person: the **Billing contact** an admin chooses under **Settings**, **Billing details**. With none chosen, it's the member whose email gets your invoices, then the project's decision maker, then your first admin. Everyone else sees that the invoice is due and who has it, and can still pay it.
+One person: the **Billing contact** an admin chooses under **Settings**, **Billing details**. With none chosen, it's the member whose email gets your invoices, then the project's decision maker or another approver, then your first admin. Everyone else sees that the invoice is due and who has it, and can still pay it.
 
 ### Can invoices go to our accounts-payable team, with a PO number?
 Yes. An admin fills in **Billing details** under **Settings**. New invoices show the PO number, and the address you give gets a copy of each invoice and of any voiding, and word when a charge is scheduled or fails. A member's address gets their usual notices instead. A tax ID you add shows on invoices only to your admins and neon1.
