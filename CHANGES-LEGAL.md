@@ -4,6 +4,7 @@ Every substantive change to the legal pages, newest first, so a lawyer can revie
 
 ## December 31, 2026: wording brought in line with what the systems do
 
+- **policies/privacy.md 7.39.** Says request totals are kept by hour and by part of the site.
 - **policies/cookies.md 4.23.** Adds `n1.edge-pan`. A chat draft is also cleared at sign-out. With sessions off, a new check cookie lasts 10 minutes, and bright's sign-in and the connected-browser cookies don't follow the switch.
 - **policies/terms.md 1.20.** An emailed code confirms an approval only on an account with no passkey. Download everything works while the organization is open and leaves out other people's private messages and unshared drafts. A paused project, a care plan, or an invoice still owing holds the 60-day count. The age of 18 is for 1NEON, since bright takes teens.
 - **engagement/service-agreement.md 2.8, blank agreement 2.4.** An invoice is due on the day it names, 15 days after issue unless agreed otherwise. neon1 sends data on request when a portal organization is suspended or closed. A deletion leaves a record that it was made, and backup copies are gone within 35 days.
