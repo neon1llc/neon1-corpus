@@ -128,7 +128,7 @@ bright (neon1.tech/bright) is neon1's place to learn and be tutored. [Privacy in
 Neo, the website's assistant, answers from neon1's public pages with a model (Qwen3 Next 80B) in Amazon Bedrock, US East (N. Virginia). Don't type anything sensitive.
 
 - Questions and answers aren't stored. Logs hold timing, length, and errors for 14 days, and Bedrock's logs hold none of your words.
-- A one-way fingerprint spots repeats (kept about 15 minutes), and question limits use a one-way code, not your IP address.
+- Question limits use a one-way code, not your IP address.
 - Amazon says Bedrock doesn't train on them, and may keep them for abuse detection depending on model and settings ([Amazon's documentation](https://docs.aws.amazon.com/bedrock/latest/userguide/data-retention.html)).
 
 ## Who else handles it
