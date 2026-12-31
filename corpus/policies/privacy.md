@@ -69,7 +69,7 @@ Closing the notice isn't agreement. neon1 doesn't change what it monitors for a 
 ### Logs, abuse, and forms
 
 - Security logs come from the servers that deliver neon1.tech and 1NEON (Amazon CloudFront), whatever you choose, and leave out cookies, query strings, and the page you came from. Only neon1 sees them.
-- Requests to Neo, 1NEON, and bright, and those that pages on neon1.tech send to neon1, are also checked as they arrive for signs that a program sent them. The check uses the browser and network details each request carries, and how often the same sender asked in the last minute, which stays in memory and is never saved. It refuses nothing, and neon1 keeps only hourly totals that name no one, for about 13 months.
+- Requests to Neo, 1NEON, and bright, and those that pages on neon1.tech send to neon1, are also checked as they arrive for signs that a program sent them. The check uses the browser and network details each request carries, and how often the same sender asked, repeated a request, or was refused in the last minute, which stays in memory and is never saved. It refuses nothing, and neon1 keeps only hourly totals that name no one, for about 13 months.
 - Website records are in neon1's AWS account in the United States. Daily totals that name no address or visitor are kept indefinitely.
 - If requests look like an attack, neon1 may keep their times, addresses, and requests up to a year and report them to their network.
 - To protect the site, neon1 may look up an IP address with services such as IPinfo, ARIN, and AbuseIPDB, which then receive it.
@@ -129,7 +129,7 @@ bright (neon1.tech/bright) is neon1's place to learn and be tutored. [Privacy in
 Neo, the website's assistant, answers from neon1's public pages with a model (Qwen3 Next 80B) in Amazon Bedrock, US East (N. Virginia). Don't type anything sensitive.
 
 - Questions and answers aren't stored. Logs hold timing, length, and errors for 14 days, and Bedrock's logs hold none of your words.
-- A one-way fingerprint spots repeats (kept about 15 minutes), and question limits use a one-way code, not your IP address.
+- Question limits use a one-way code, not your IP address.
 - Amazon says Bedrock doesn't train on them, and may keep them for abuse detection depending on model and settings ([Amazon's documentation](https://docs.aws.amazon.com/bedrock/latest/userguide/data-retention.html)).
 
 ## Who else handles it

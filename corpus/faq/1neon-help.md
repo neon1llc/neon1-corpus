@@ -9,7 +9,7 @@ type: faq
 status: adopted
 updated: 2027-01-01
 created: 2026-11-07
-edition: "2.79"
+edition: "2.80"
 consumers: [site, chat, knowledge, ai, portal]
 pdf: false
 published: "https://neon1.tech/1NEON/"
@@ -34,7 +34,7 @@ Your organization's members, the people you invite, and neon1. [Privacy in 1NEON
 ### Can I try it first?
 Yes, without signing in: the [guided walkthrough](https://neon1.tech/1NEON/live) (about four minutes; the full story takes 20), the [sample project](https://neon1.tech/1NEON/example), and the [interactive demo](https://neon1.tech/1NEON/demo/), where changes stay in your browser.
 
-Short walkthroughs cover [sign-up to client](https://neon1.tech/1NEON/live?play=free), [invitations](https://neon1.tech/1NEON/live?play=invite), [passkeys](https://neon1.tech/1NEON/live?play=passkey), [authenticator apps](https://neon1.tech/1NEON/live?play=authenticator), [texts](https://neon1.tech/1NEON/live?play=texts), the [calendar](https://neon1.tech/1NEON/live?play=calendar), [playing a project back](https://neon1.tech/1NEON/live?play=playback), and [Neo's Project tab](https://neon1.tech/1NEON/live?play=trin).
+Short walkthroughs cover [sign-up to client](https://neon1.tech/1NEON/live?play=free), [invitations](https://neon1.tech/1NEON/live?play=invite), [passkeys](https://neon1.tech/1NEON/live?play=passkey), [authenticator apps](https://neon1.tech/1NEON/live?play=authenticator), [texts](https://neon1.tech/1NEON/live?play=texts), the [calendar](https://neon1.tech/1NEON/live?play=calendar), [playing a project back](https://neon1.tech/1NEON/live?play=playback), [a project's page](https://neon1.tech/1NEON/live?play=page), and [Neo's Project tab](https://neon1.tech/1NEON/live?play=trin).
 
 ### How do I get in?
 When sign-up is open, choose **Create an account** on the sign-in screen. Otherwise, open the link in an invite email. Sign in with a code sent to your email, or with a passkey. There's no password. Watch [creating an account](https://neon1.tech/1NEON/live?play=free) or [joining from an invite](https://neon1.tech/1NEON/live?play=invite).
@@ -107,7 +107,7 @@ The bell glows. Tap it to see what changed and who changed it. Important changes
 Yes. Open a task or other card with a due date and choose **Add to calendar** under **Due**. Or on Home's calendar, choose a day, then **Add to calendar** beside a date. You get a calendar file (.ics), the kind Google Calendar, Outlook, and Apple Calendar import, with a title, the day or the time in your organization's time zone, and a link back to 1NEON. An invoice is named by its number, never its amount. The file is a copy: if the date moves in 1NEON, your calendar keeps the old one.
 
 ### Can my own calendar keep 1NEON's dates current?
-Yes, if you're on a client's team. On Home's calendar, choose **Subscribe**, then **Get the address**, and paste it where your calendar app adds a calendar by address. It shows every date you can see in 1NEON as a title and a day or time, with a link back, and no amounts. Calendar apps look for changes on their own schedule, from minutes to more than a day.
+Yes, if you're on a client's team. On Home's calendar, choose **Subscribe**, then **Get the address**, and paste it where your calendar app adds a calendar by address. It shows the dates you can see in 1NEON, from a month back to a year ahead and anything overdue, as a title and a day or time, with a link back, and no amounts. Calendar apps look for changes on their own schedule, from minutes to more than a day.
 
 Where to paste it:
 

@@ -7,10 +7,12 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 ### Added
 
 - The first hour after something goes wrong (1.2): "Try the first hour", four mornings by the clock to practice the six steps on.
+- 1NEON FAQ: a short walkthrough of writing on a project's page.
 
 ### Changed
 
 - How neon1 is built (1.28): the dev diagram is gone, since the release diagram below it draws the same path. The section and its address stay.
+- Checked against the code: Neo's directive (3.26) says Neo has only a blog post's summary; bright (1.20) names Scam or not? as the first course for adults and teams; bright help (1.6) lists it among what opens without signing in; 1NEON help (2.80) gives the calendar address's range, a month back to a year ahead and anything overdue; the pages guide (1.41) says Coming up shows each invoice still owed.
 - Privacy (7.40), Privacy in 1NEON (1.12), and Privacy in bright (1.6): requests are checked for signs that a program sent them, counted by the hour, and never refused for it.
 - Free work before neon1 (1.4) and History (1.13): the farm irrigation example is gone, and the free work now starts in September 2024.
 - Autonomous engineering for the people (1.12): cut from about 2,700 words of text to about 1,950, an 8 minute read. Repeats are gone, the figure's key is one paragraph, and the limits point to How neon1 uses AI.
