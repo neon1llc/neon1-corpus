@@ -20,7 +20,7 @@ form_edition: "2.4"
 form_updated: 2026-12-31
 form_words: "8495667ca41d"
 section_notes:
-  - "top | The text below up to the heading The blank agreement (template) is the service agreement, edition 2.7, that a client signs in 1NEON. Quote it as the signed agreement."
+  - "top | The text below up to the heading The blank agreement (template) is the service agreement, edition 2.8, that a client signs in 1NEON. Quote it as the signed agreement."
   - "The blank agreement (template) | This section is the blank services agreement, a form for a client and neon1 to sign on paper or electronically outside 1NEON. It is not the agreement signed in 1NEON, and its fill-in blanks and numbered clauses are not that agreement's wording. Answer questions about what a client signed in 1NEON from the text above, and say when an answer comes from this blank form."
   - "Partner responsibilities | This section is a fill-in sheet for work shared with another firm. It is not part of the agreement a client signs in 1NEON."
 related: [templates-proposal, policy-terms, 1neon-guide-projects, standards-operating-principles]
@@ -29,7 +29,7 @@ origin: neon1-1NEON packages/domain/src/agreement.ts
 
 # Service agreement
 
-Edition 2.7
+Edition 2.8
 
 This agreement is between neon1 LLC, doing business as neon1 ("neon1"), 418 Broadway, Ste R, Albany, NY 12207, and the organization named where it is signed in 1NEON ("you"), at the legal name and mailing address recorded with the signature. It covers every project neon1 does for you while it is in effect.
 

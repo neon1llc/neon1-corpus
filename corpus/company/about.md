@@ -37,6 +37,5 @@ When work calls for a contractor or specialist, I can help source and vet the be
 
 ## More about neon1
 
-- [What neon1 gives away, and why](gives-away.md): what costs nothing, what is paid, and the reasoning
 - [Capability statement](../engagement/capabilities.md): services, experience, and credentials on one page
 - [How neon1 is built](architecture.md): the systems behind this site and 1NEON

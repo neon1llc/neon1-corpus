@@ -2,7 +2,7 @@
 
 neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, and a correction or clarification is a patch (see the [versioning standard](corpus/standards/versioning.md)). Releases up to v0.23.1 are listed with their bundles on GitHub's releases page. From v0.24.1, the deploy workflow tags each version in this file and publishes its bundles.
 
-## Unreleased
+## v0.61.0 - 2027-01-01
 
 ### Added
 
@@ -11,20 +11,17 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- Autonomous engineering for the people: the direction it quotes no longer says to work around a blocker.
 - bright help (1.7) and bright (1.21): accounts for children under 13 aren't open yet, as bright's Family page says.
 - Checked against the code: Neo's directive (3.26) says Neo has only a blog post's summary; bright (1.20) names Scam or not? as the first course for adults and teams; bright help (1.6) lists it among what opens without signing in; 1NEON help (2.80) gives the calendar address's range, a month back to a year ahead and anything overdue; the pages guide (1.41) says Coming up shows each invoice still owed.
 - Privacy (7.40), Privacy in 1NEON (1.12), and Privacy in bright (1.6): requests are checked for signs that a program sent them, counted by the hour, and never refused for it.
 - Privacy and data policy (7.40), Privacy in 1NEON (1.12), Cookies (4.24), How neon1 monitors (2.14), How neon1 is built (1.28), and the visit monitoring case study (1.1): searches and Neo are counted without their words, a recording goes on without words after someone types, and 1NEON is monitored by shape only. Publish before those parts are switched on.
 - Free work before neon1 (1.4) and History (1.13): the farm irrigation example is gone, and the free work now starts in September 2024.
-- Autonomous engineering for the people (1.12): cut from about 2,700 words of text to about 1,950, an 8 minute read. Repeats are gone, the figure's key is one paragraph, and the limits point to How neon1 uses AI.
-- Autonomous engineering for the people (1.11): each tool, practice, and service in the cycles names the parts of neon1 that use it, checked against each repository.
-- How neon1 uses AI (2.17): names the AI tools neon1 builds with and what each does.
 - 1NEON help, pages guide, and page help (2.76, 1.39, 1.27): Add to calendar on Home's calendar, which makes a calendar file with one date.
 - Privacy in 1NEON (1.12): what 1NEON keeps for a private calendar address, and who can read the dates it shows. Publish before Subscribe is turned on.
 - 1NEON help, pages guide, and page help (2.77, 1.40, 1.28): Subscribe on Home's calendar, a private address a calendar app reads your dates from.
 - 1NEON help (2.76) and the page help (1.27): Play it back, a project's board on any past day, with what it shows and where its date line starts.
 - bright (1.19) and bright help (1.5): the notebook's whiteboards, table graphs, and kept simulation work, and levels in Study skills. Release these with the bright version that adds the new lessons.
-- Autonomous engineering for the people (1.9): the cycles say who does each phase and who moves it on (AI, a person, or both), add the phases a person does (Ask and Complain), and say that a person can steer any phase or send it back to the one before. The map in words is grouped, with tools by kind.
 - Cookie and browser storage notice (4.24): lists bright's read-aloud choices, kept in the browser.
 - bright help (1.5): answers whether bright can read a lesson aloud.
 
@@ -32,33 +29,20 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Added
 
-- What neon1 gives away, and why (1.0): what costs nothing, what is paid, and the reasoning behind the line.
 - Why bright exists (1.0): why it was built, why the courses cost nothing, where they come from, and what an account is for.
 - Why 1NEON exists (1.0): why it was built, what costs nothing, and why it needs a sign-in.
-- Does your dental office's IT person need to sign a BAA? (1.0): a blog post on who needs an agreement, what to ask first, and the 15-day records rule.
-- Seven questions to ask before you hire a technology consultant (1.0): a blog post with what a good answer looks like and a list to copy.
-- Four checks before you automate a task (1.0): a blog post on odd cases, access, checking answers, and what stays with a person.
-- AI will change how we live, ready or not (1.0): a blog post on what AI does for people, its dangers, who gains, and what to ask for.
-- How clients should send tax documents, what to do when an office server runs Windows Server 2016, and how to practice a scam call with someone you love (1.0): three blog posts, each with steps to follow and words to copy.
-- Ask for three sizes of the same job, What should stay secret in a small business, How to make a website run only its own code, How to update a whole website at once, and You don't have to be the expert to start a tech meetup (1.0): five blog posts.
-- Your old computer probably has years left, How much water and power does AI use, Can a blind patient book an appointment with you, A school laptop needs internet to be useful, How to use AI for homework without losing the learning, Test your backup in half an hour, What the space station gave back to Earth, and What do school apps know about your child (1.0): eight blog posts.
-- Keep your whole tax refund, Farm tools for a garden the size of a parking space, How to get some of the stars back, and What to do when a public website shuts you out (1.0): four blog posts for February to April 2027.
 - Products: Tally, which records how long coding sessions, commands, and deploys took.
 
 ### Changed
 
 - bright (1.19) and bright help (1.5): the notebook's whiteboards, table graphs, and kept simulation work, and levels in Study skills.
-- Autonomous engineering for the people (1.6): four lines about checks and access say only what holds today.
 - How neon1 uses AI (2.16): names where AI stops for a person, the spending limit, where secrets stay, and that only a person's own words count as approval.
 - Testing and review (2.9): says a person approves each release, which is the step a person approves.
 - AI at work (1.2) and the AI answer in Working with neon1 (1.52): an AI tool that can act starts read-only, a person approves what it sends, pays, or deletes, and neon1's AI works alone only where a mistake can be undone.
-- Autonomous engineering for the people (1.5): the briefs say they are shortened, say when an agent stops and asks, and end with the limits every brief works inside.
-- Autonomous engineering for the people (1.4): the cycles are a map in four levels. Each phase names the tools, practices, and standards it uses, security tools included, with one line on why, and each of those names the parts of neon1 that use it.
-- Source corrections in five posts: Tax preparers are financial institutions cites New York's breach law itself and the FTC's 2022 delay notice, and four posts say only what their sources say. Capability statement: the program's year.
-- Corrections from a check of blog posts against their sources: Farm tools for a small garden gives the EPA's limits on root and deep-rooted crops in leaded soil, AI for homework calls New York City's high school tools a pilot, and What to do with an old computer drops a line its source doesn't support.
+- Source corrections: Tax preparers are financial institutions cites New York's breach law itself and the FTC's 2022 delay notice. Capability statement: the program's year.
 - 1NEON help (2.75) and the 1NEON guide's projects, pages, and page help: checked line by line against the portal. Who can ask for a change or approve, what holds the inactivity clock, when a saved card is held or retried, invoice states, who an invoice is addressed to, and when a client can archive a project now read as the portal works.
 - How neon1 is built (1.27): a payment by check, Zelle, or wire is entered by hand, and alarms are described as what they watch. Recovery, timed and tested (1.2): which target covers records and which covers files, and when the clock starts.
-- bright (1.18), 1NEON (1.15), About neon1 (2.23), Working with neon1 (1.51), 1NEON help (2.74), bright help (1.4), and the two AI posts link the new pages. Working with neon1 answers why so much is free.
+- bright (1.18), 1NEON (1.15), About neon1 (2.23), Working with neon1 (1.51), 1NEON help (2.74), and bright help (1.4) link the new pages. Working with neon1 answers why so much is free.
 - Modernization (1.4): the home page card names the five approaches in plain words.
 - How neon1 prices its work (1.23): says there are no standing discounts and that any adjustment is agreed in the proposal.
 - Services (2.23): says neon1 doesn't repair hardware and who does.
@@ -73,11 +57,9 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 - Proposal, filled in (2.5): the acceptance checks are open, since the work hasn't started when a proposal is signed.
 - Wording in four standards: Design and accessibility, Measurement, Security and data, and Writing say what neon1 does.
 - Corrections: how the contact form saves a message (How neon1.tech works, 1.33), bright in the Saga (1.12), and what neon1 does where a client needs round-the-clock cover (How to change IT providers, 1.1, and Reliability and recovery, 1.10). Version control (3.2), Testing and review (2.8), AWS CLIP (1.12), and About neon1 (2.22) have smaller wording fixes.
-- Autonomous engineering for the people (1.2): where AI agents go wrong and what neon1 does about each, with sources, and sharper briefs and cycle steps. How neon1 uses AI (2.15) and Working with neon1 (1.49) say how AI's work is checked.
 - Privacy Policy (7.39): Microsoft Azure holds a second, encrypted copy of portal backups and server logs. Publish before the copy is turned on.
 - How neon1 is built (1.26), Versioning and releases (1.13), and Version control (3.1): a merge to main ships nothing, and every release is two runs started by hand, one that checks and builds and one that ships those files. Two diagrams show it.
 - Publishing takes two runs of the deploy workflow, started by hand on main: one checks the documents, builds the bundles, and prints an approval, and one publishes those files. A push to main publishes nothing.
-- Autonomous engineering for the people (1.2): where AI agents go wrong and what neon1 does about each, with sources, sharper briefs, and cycles that mark which steps a person decides and where a failed check goes back. How neon1 uses AI (2.15) and Working with neon1 (1.49) say how AI's work is checked.
 - Services (2.22): each service in the table links to its page, and the list that repeated them is gone. Ways to engage (1.6): work can start from a call or from an outline in 1NEON. It, Pricing, and How a project runs (1.8) end with how to start.
 - Pricing (1.22): quick fixes sit beside paying, and the rule on changes is said once.
 - Working with neon1 (1.48) and bright (1.17): the daily hours are on the contact page only, and both link to it.
@@ -108,11 +90,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 - Six pages say neon1 where they said "we" for neon1 alone, and the document check now catches it in every standard.
 - Technology decisions: the link to the Well-Architected pillars works again.
 - A weekly check looks for outside links that no longer open.
-- Autonomous engineering for the people (1.1): the briefs neon1 directs AI with, in full, one each for creation, engineering, deployment, and calibration, and the cycle each runs in, drawn.
-- Autonomous engineering for the people (1.1): why skill with AI is no measure of judgment or morality.
-- Autonomous engineering for the people (1.1): the three briefs neon1 directs AI with, in full.
 - How neon1 is built (1.25): the repositories in the order they build on each other, with neon1-app-core, neon1-bright, and neon1-harness added. The security guides on the home page run from home to a SOC 2 audit.
-- Autonomous engineering for the people (1.1): the three briefs neon1 directs AI with, in full, and the cycles the work runs in, drawn.
 - Cookie notice (4.23): lists two items kept until the tab closes, for a form page loaded again and for the first questions in bright.
 - Cookie notice (4.22): lists the cookie that keeps a bright sign-up to one browser.
 - Documentation (1.9): a `cycles` code fence is drawn as one loop of steps, and its list reads without a repeated label.
