@@ -66,7 +66,7 @@ neon1 works to keep the portal available and secure, but it's provided "as is" a
 ### 5. Ending access
 
 - Your organization can stop using 1NEON at any time, and anyone with a free account can ask neon1 to delete it.
-- An admin can download its data from Settings (Download everything) while the organization is open, and can ask neon1 for it at any time. The download leaves out private messages between someone else and neon1, and options and invoices neon1 hasn't shared yet. neon1 keeps access to your organization while work is under way; once every project is closed, an admin can remove that access from People, and give it back later.
+- An admin can download its data from Settings (Download everything) while the organization is open, and can ask neon1 for it at any time. The download leaves out private messages between someone else and neon1, and options and invoices neon1 hasn't shared yet. neon1 keeps access to your organization while work is under way; once every project is closed or archived, an admin can remove that access from People, and give it back later.
 - neon1 may suspend or turn off an account that breaks these terms or puts others at risk, and will tell you why unless the law or a security reason prevents it.
 - Two suspensions happen automatically.
 - A client organization with no sign-in or change for 60 days is suspended, after reminder emails to its admins at 30, 45, and 53 days. A paused project, a care plan, or an invoice still owing holds that count.
