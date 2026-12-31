@@ -8,9 +8,9 @@ short:
   - "1NEON keeps clients' work until they ask to delete it. Free accounts are deleted 30 days after the last change."
 type: policy
 status: adopted
-updated: 2026-12-31
+updated: 2027-01-01
 created: 2026-11-06
-edition: "7.39"
+edition: "7.40"
 consumers: [site, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/knowledge/policies/privacy/"
@@ -69,6 +69,7 @@ Closing the notice isn't agreement. neon1 doesn't change what it monitors for a 
 ### Logs, abuse, and forms
 
 - Security logs come from the servers that deliver neon1.tech and 1NEON (Amazon CloudFront), whatever you choose, and leave out cookies, query strings, and the page you came from. Only neon1 sees them.
+- Requests to Neo, 1NEON, and bright, and those that pages on neon1.tech send to neon1, are also checked as they arrive for signs that a program sent them. The check uses the browser and network details each request carries, and how often the same sender asked in the last minute, which stays in memory and is never saved. It refuses nothing, and neon1 keeps only hourly totals that name no one, for about 13 months.
 - Website records are in neon1's AWS account in the United States. Daily totals that name no address or visitor are kept indefinitely.
 - If requests look like an attack, neon1 may keep their times, addresses, and requests up to a year and report them to their network.
 - To protect the site, neon1 may look up an IP address with services such as IPinfo, ARIN, and AbuseIPDB, which then receive it.
