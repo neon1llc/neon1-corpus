@@ -3,7 +3,7 @@ id: case-neon1-visit-monitoring
 title: "Visit monitoring with a choice"
 summary: "Monitoring neon1 wrote itself, with a choice for each kind of record."
 type: case-study
-status: adopted
+status: retired
 client: neon1
 area: privacy
 kind: own

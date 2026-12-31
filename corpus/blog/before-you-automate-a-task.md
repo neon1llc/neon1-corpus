@@ -9,15 +9,15 @@ short:
 type: post
 topic: ai
 status: adopted
-updated: 2026-12-29
+updated: 2027-01-02
 created: 2026-12-08
 about_on: 2026-10-20
 about: "A survey counted AI agents' mistakes"
-edition: "1.0"
+edition: "1.1"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Anyone building, buying, or working beside automation and AI"
-related: [standards-ai-quality, guides-ai-at-work, guides-before-you-buy, policy-ai-use]
+related: [guides-ai-at-work, guides-before-you-buy, policy-ai-use]
 ---
 
 # Four checks before you automate a task
@@ -73,7 +73,7 @@ Name that person before you turn the system on.
 
 That last agreement deserves a real conversation. People help an automation succeed when they know what they're getting back.
 
-[AI quality and oversight](../standards/ai-quality.md) is the full method neon1 follows, and [Using AI tools at work](../guides/ai-at-work.md) has one-page rules to copy for a team.
+[Using AI tools at work](../guides/ai-at-work.md) has one-page rules to copy for a team.
 
 ## Sources
 

@@ -11,6 +11,16 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- Autonomous engineering for the people (1.13): back to the opinion, about 810 words. The briefs, the cycles figure, and the list of where agents go wrong are out, and the post is off the home page's reading list.
+- How neon1 uses AI (2.18): the opening is one sentence and three lines. The named tools and the working method are out. The rules for confidential, payment, and health information are unchanged.
+- Working with neon1 (1.53), About (2.24), and Neo's directive (3.27): the same short answer on AI as the policy.
+- How neon1 is built (1.29): one drawing, the parts, and how a change reaches people. Ten flow drawings are out.
+- How neon1 runs itself (1.1): now the one study of neon1's own systems. The portal, sign-in, visit monitoring, and recovery studies are retired into it.
+- AI quality and oversight: out of the Knowledge Center, with the other standards. It stays in this repository and with Neo.
+- What neon1 gives away, and why (1.1): the lists, a short reason, and what a sign-in is for.
+- Saga (1.14): four entries about neon1's own accounts and repositories are out.
+- Why 1NEON exists, AI will change how we live, and Four checks before you automate a task: links follow the pages above.
+
 - bright help (1.7) and bright (1.21): accounts for children under 13 aren't open yet, as bright's Family page says.
 - Checked against the code: Neo's directive (3.26) says Neo has only a blog post's summary; bright (1.20) names Scam or not? as the first course for adults and teams; bright help (1.6) lists it among what opens without signing in; 1NEON help (2.80) gives the calendar address's range, a month back to a year ahead and anything overdue; the pages guide (1.41) says Coming up shows each invoice still owed.
 - Privacy (7.40), Privacy in 1NEON (1.12), and Privacy in bright (1.6): requests are checked for signs that a program sent them, counted by the hour, and never refused for it.

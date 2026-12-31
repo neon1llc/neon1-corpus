@@ -55,7 +55,7 @@ export const SHELVES = {
   "case-studies": {
     group: "about", label: "Case studies",
     description: "Client work first, then other work. Each is labeled by kind and says whose work it was.",
-    docs: ["case-answers-in-seconds", "case-intake-out-of-the-inbox", "case-one-view-of-the-shop", "case-two-offices-off-local-servers", "case-security-for-non-security-people", "case-cameras-to-grandmas-email", "case-free-work-before-neon1", "case-neon1-runs-itself", "case-neon1-client-portal", "case-neon1-sign-in", "case-neon1-visit-monitoring", "case-neon1-recovery"],
+    docs: ["case-answers-in-seconds", "case-intake-out-of-the-inbox", "case-one-view-of-the-shop", "case-two-offices-off-local-servers", "case-security-for-non-security-people", "case-cameras-to-grandmas-email", "case-free-work-before-neon1", "case-neon1-runs-itself"],
   },
   products: {
     group: "about", label: "Products and help",
@@ -64,8 +64,8 @@ export const SHELVES = {
   },
   company: {
     group: "about", label: "The practice",
-    description: "Who is behind neon1, what it gives away and why, how its systems are built, how it checks AI, and the state record.",
-    docs: ["company-about", "company-history", "company-gives-away", "company-architecture", "standards-ai-quality", "company-registration"],
+    description: "Who is behind neon1, what it gives away, how its systems are built, and the state record.",
+    docs: ["company-about", "company-history", "company-gives-away", "company-architecture", "company-registration"],
   },
   policies: {
     group: "about", label: "Privacy and policies",

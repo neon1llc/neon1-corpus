@@ -3,7 +3,7 @@ id: case-neon1-client-portal
 title: "A portal for client work"
 summary: "One place for a client project, from the first call to handover."
 type: case-study
-status: adopted
+status: retired
 client: neon1
 area: client portal
 kind: own

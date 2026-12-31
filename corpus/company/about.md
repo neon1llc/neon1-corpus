@@ -10,9 +10,9 @@ type: page
 consumers: [site, chat, knowledge, ai]
 pdf: false
 status: adopted
-updated: 2026-12-30
+updated: 2027-01-02
 created: 2025-09-07
-edition: "2.23"
+edition: "2.24"
 ---
 
 # About neon1
@@ -31,7 +31,7 @@ neon1 began with [work with a local school community](../company/history.md#wher
 
 ## Current work
 
-AI has a hand in every piece of what I make here. I direct it, make the decisions, and approve every release. [How neon1 uses AI](../policies/ai-use.md) has the detail, and [Autonomous engineering for the people](../blog/autonomous-engineering-for-the-people.md) has the opinion.
+I use AI throughout this work. I direct it and approve every release. [How neon1 uses AI](../policies/ai-use.md) says more.
 
 When work calls for a contractor or specialist, I can help source and vet the best options. To start, [contact me](../engagement/contact.md).
 
