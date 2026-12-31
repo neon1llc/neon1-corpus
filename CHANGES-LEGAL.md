@@ -2,6 +2,11 @@
 
 Every substantive change to the legal pages, newest first, so a lawyer can review it. The terms of use and privacy policy mirror `apps/web/src/legal/` in the 1NEON repo, and the service agreement mirrors `packages/domain/src/agreement.ts`, so a change here is made there too.
 
+## Cookie notice 4.24, January 1, 2027: bright's read-aloud choices
+
+- **policies/cookies.md 4.24.** Lists `bright.read`: whether reading aloud is on, its pace, and whether each step starts by itself. The reading is done by the device's own voice, so no words are sent anywhere and nothing new is collected.
+- For a lawyer: none.
+
 ## Privacy in 1NEON 1.12, January 1, 2027: a private calendar address
 
 - **policies/privacy-1neon.md 1.12.** Adds a row for the calendar address a person can make with Subscribe: 1NEON keeps a fingerprint of it, when it was made, and when it was last read, to the hour. The address shows that person's dates, as titles and days, to anyone who holds it, and the calendar service it is given to reads them under its own policy. Publish before Subscribe is turned on in production.
