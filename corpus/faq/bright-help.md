@@ -7,9 +7,9 @@ consumers: [site, chat, knowledge, ai]
 pdf: false
 origin: "neon1-bright apps/web/src and docs, v0.1.0"
 status: adopted
-updated: 2026-12-31
+updated: 2027-01-01
 created: 2026-12-28
-edition: "1.5"
+edition: "1.6"
 ---
 
 # FAQs
@@ -30,7 +30,7 @@ Yes. There is [a three-minute walkthrough](https://neon1.tech/bright/live) and [
 
 ### What can I use without signing in?
 
-Every [course](https://neon1.tech/bright/courses/), unit, worksheet, and lesson, and the [tutoring page](https://neon1.tech/bright/tutor/). Answers are marked, but levels aren't kept.
+Every [course](https://neon1.tech/bright/courses/), unit, worksheet, and lesson, the [tutoring page](https://neon1.tech/bright/tutor/), and [Scam or not?](https://neon1.tech/bright/scam/), a ten-minute course on one habit for worrying calls and messages. Answers are marked, but levels aren't kept.
 
 ### What does signing in add?
 
