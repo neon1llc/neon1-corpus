@@ -2,6 +2,23 @@
 
 neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, and a correction or clarification is a patch (see the [versioning standard](corpus/standards/versioning.md)). Releases up to v0.23.1 are listed with their bundles on GitHub's releases page. From v0.24.1, the deploy workflow tags each version in this file and publishes its bundles.
 
+## Unreleased
+
+### Added
+
+- The first hour after something goes wrong (1.2): "Try the first hour", four mornings by the clock to practice the six steps on.
+
+### Changed
+
+- 1NEON help, pages guide, and page help (2.76, 1.39, 1.27): Add to calendar on Home's calendar, which makes a calendar file with one date.
+- Privacy in 1NEON (1.12): what 1NEON keeps for a private calendar address, and who can read the dates it shows. Publish before Subscribe is turned on.
+- 1NEON help, pages guide, and page help (2.77, 1.40, 1.28): Subscribe on Home's calendar, a private address a calendar app reads your dates from.
+- 1NEON help (2.76) and the page help (1.27): Play it back, a project's board on any past day, with what it shows and where its date line starts.
+- bright (1.19) and bright help (1.5): the notebook's whiteboards, table graphs, and kept simulation work, and levels in Study skills. Release these with the bright version that adds the new lessons.
+- Autonomous engineering for the people (1.9): the cycles say who does each phase and who moves it on (AI, a person, or both), add the phases a person does (Ask and Complain), and say that a person can steer any phase or send it back to the one before. The map in words is grouped, with tools by kind.
+- Cookie and browser storage notice (4.24): lists bright's read-aloud choices, kept in the browser.
+- bright help (1.5): answers whether bright can read a lesson aloud.
+
 ## v0.60.0 - 2026-12-31
 
 ### Added
@@ -18,18 +35,9 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 - Your old computer probably has years left, How much water and power does AI use, Can a blind patient book an appointment with you, A school laptop needs internet to be useful, How to use AI for homework without losing the learning, Test your backup in half an hour, What the space station gave back to Earth, and What do school apps know about your child (1.0): eight blog posts.
 - Keep your whole tax refund, Farm tools for a garden the size of a parking space, How to get some of the stars back, and What to do when a public website shuts you out (1.0): four blog posts for February to April 2027.
 - Products: Tally, which records how long coding sessions, commands, and deploys took.
-- The first hour after something goes wrong (1.2): "Try the first hour", four mornings by the clock to practice the six steps on.
 
 ### Changed
 
-- 1NEON help, pages guide, and page help (2.76, 1.39, 1.27): Add to calendar on Home's calendar, which makes a calendar file with one date.
-- Privacy in 1NEON (1.12): what 1NEON keeps for a private calendar address, and who can read the dates it shows. Publish before Subscribe is turned on.
-- 1NEON help, pages guide, and page help (2.77, 1.40, 1.28): Subscribe on Home's calendar, a private address a calendar app reads your dates from.
-- 1NEON help (2.76) and the page help (1.27): Play it back, a project's board on any past day, with what it shows and where its date line starts.
-- bright (1.19) and bright help (1.5): the notebook's whiteboards, table graphs, and kept simulation work, and levels in Study skills. Release these with the bright version that adds the new lessons.
-- Autonomous engineering for the people (1.9): the cycles say who does each phase and who moves it on (AI, a person, or both), add the phases a person does (Ask and Complain), and say that a person can steer any phase or send it back to the one before. The map in words is grouped, with tools by kind.
-- Cookie and browser storage notice (4.24): lists bright's read-aloud choices, kept in the browser.
-- bright help (1.5): answers whether bright can read a lesson aloud.
 - Autonomous engineering for the people (1.6): four lines about checks and access say only what holds today.
 - Testing and review (2.9): says a person approves each release, which is the step a person approves.
 - AI at work (1.2) and the AI answer in Working with neon1 (1.52): an AI tool that can act starts read-only, a person approves what it sends, pays, or deletes, and neon1's AI works alone only where a mistake can be undone.
