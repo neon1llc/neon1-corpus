@@ -26,7 +26,7 @@ This policy has three parts: this page (the website, and what applies to everyon
 
 ## Visiting neon1.tech
 
-There are no accounts on neon1.tech. neon1 monitors its public pages to protect users, keep its systems secure, improve your experience, and see who visits and what they do. These are the items in your [privacy choices](https://neon1.tech/#privacy-settings), also under **preferences** at the foot of a page (**cookies: manage** on a few pages).
+There are no accounts on neon1.tech. neon1 monitors its public pages, and the shape of 1NEON's screens, to protect users, keep its systems secure, improve your experience, and see who visits and what they do. These are the items in your [privacy choices](https://neon1.tech/#privacy-settings), also under **preferences** at the foot of a page (**cookies: manage** on a few pages).
 
 **Essential** (security and privacy are always on. You can switch off sessions and preferences)
 
@@ -41,7 +41,7 @@ There are no accounts on neon1.tech. neon1 monitors its public pages to protect 
 
 | Item | What it covers | Kept |
 |---|---|---|
-| **visits** | Pages viewed and how you reached them, clicks, scrolling, time on a page, loading speed, how quickly a page answers a press, how much it shifts while open, errors, pointer moves and rests, repeated or unanswered clicks, time away from the tab, idle time, form fields used, for how long, and whether filled in (not what you enter), that a form was sent, that you copied or pasted (not the words), and how much you copied | 90 days |
+| **visits** | Pages viewed and how you reached them, clicks, scrolling, time on a page, loading speed, how quickly a page answers a press, how much it shifts while open, errors, pointer moves and rests, repeated or unanswered clicks, time away from the tab, idle time, form fields used, for how long, and whether filled in (not what you enter), that a form was sent, that you searched and how many pages matched (not the words), that you opened Neo, asked it, or got an answer (not what was said), that you copied or pasted (not the words), and how much you copied | 90 days |
 | **activity** | Session recordings: a replay of pages as you see and use them, to find what's confusing, improve the site, and spot abuse | 30 days |
 | **sources** | The site or campaign you came from, device and browser (operating system, language, time zone, screen and window size, and similar details), IP address, network, connection details, and approximate location (country, region, city) | 90 days |
 | **returns** | A random ID in your browser, so a return visit is recognized | 90 days after your last visit |
@@ -51,7 +51,9 @@ There are no accounts on neon1.tech. neon1 monitors its public pages to protect 
 - If you turned off "pages and actions" before, all four stay off.
 - Where your privacy choices show **connect this browser**, you can link a browser to your email address with a code sent to it. neon1 then knows that browser's visits are yours while returns is on. The email, the browser's name, and the date are kept up to 400 days, or until you choose **Turn off**, which deletes them. neon1 keeps no copy of the code email, unless its mail service fails and the code goes from neon1's Gmail, where it stays in sent mail.
 - It never records passwords, sign-in codes, payment details, or what you type or paste. Recordings mask typing and leave out Neo's panel and Knowledge Center forms.
-- It doesn't run inside 1NEON, its demo, or its walkthrough.
+- Once you type, paste, or choose a file, the recording keeps at most your pointer, presses, scrolling, and window size on that page. Later pages in that tab are recorded with every word on them hidden.
+- Inside 1NEON, its sign-in screen included, visits and activity keep only the shape of a screen: what kind of screen it is, pointer, presses, scrolling, timing, errors, that something was filled in, pasted, copied, or sent, and that Neo was opened, asked, or answered. Every word, name, image, and record ID is left out, in recordings too, and each screen counts as a page. Returns, and sources except the site or campaign you came from, work as on the public pages. neon1 doesn't link any of it to your 1NEON account, but if you connected this browser to your email, its visits to 1NEON are known as yours too.
+- Your privacy choices turn it off in 1NEON as well. It never runs there in the EU, EEA, UK, Switzerland, California, or where the country or region can't be told, nor in the demo or walkthroughs.
 
 [How neon1 monitors and records activity](https://neon1.tech/knowledge/company/monitoring/) explains it.
 
@@ -185,12 +187,12 @@ An organization administrator can get everything from Settings with **Download e
 
 ### Changes, children, and cookies
 
-This edition reorganizes and shortens the policy and gives 1NEON and bright their own pages. It also replaces visit counting with monitoring of the public website (device, connection, approximate location, actions, and session recordings), with a way to turn it off, and security access logs. It also says that a contact form message is saved until it's emailed, and adds Microsoft as a provider, for a second copy of portal data and server logs.
+This edition reorganizes and shortens the policy and gives 1NEON and bright their own pages. It also replaces visit counting with monitoring of the public website (device, connection, approximate location, actions, and session recordings), with a way to turn it off, and security access logs. Monitoring now also counts searches and uses of Neo, goes on without words after you type, and keeps the shape of 1NEON's screens. It also says that a contact form message is saved until it's emailed, and adds Microsoft as a provider, for a second copy of portal data and server logs.
 
 When neon1 changes this policy, it updates the date and says what changed here. For a change that matters, such as a new use or provider, neon1 will email portal users before it takes effect.
 
 neon1's services are for adults and businesses, except [bright](#bright). Outside it neon1 doesn't knowingly collect information from children under 13. In bright, a child under 13 joins only with a parent's account and consent.
 
-Website monitoring saves a few items you can turn off, one cookie remembers your look, and the portal uses only sign-in cookies. The [cookie notice](https://neon1.tech/1NEON/cookies) lists each and how long it lasts.
+Monitoring saves a few items you can turn off, one cookie remembers your look, and 1NEON's own cookies are only for signing in. The [cookie notice](https://neon1.tech/1NEON/cookies) lists each and how long it lasts.
 
 Contact: neon1 LLC, 418 Broadway, Ste R, Albany, NY 12207 · [privacy@neon1.tech](mailto:privacy@neon1.tech)
