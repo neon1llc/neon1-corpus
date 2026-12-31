@@ -18,7 +18,7 @@ import { cycles } from "./cycles.mjs"
 // Escaping for text and attribute values
 const ESC = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }
 const escape = (text) => text.replace(/[&<>]/g, (c) => ESC[c])
-export const attr = (text) => text.replace(/[&<>"]/g, (c) => ESC[c])
+const attr = (text) => text.replace(/[&<>"]/g, (c) => ESC[c])
 
 // --- Link safety ---
 
@@ -286,7 +286,7 @@ export function render(markdown) {
       const code = []
       for (i++; i < lines.length && !isFence(lines[i]); i++) code.push(lines[i])
       i++
-      const drawn = lang === "mermaid" ? diagram(code.join("\n")) : lang === "cycles" ? cycles(code) : null
+      const drawn = lang === "mermaid" ? diagram(code.join("\n")) : lang === "cycles" ? cycles(code, { inline, attr }) : null
       out.push(drawn ?? `<pre><code${lang ? ` class="language-${attr(lang)}"` : ""}>${escape(code.join("\n"))}</code></pre>`)
     } else if (isHeading(line)) {
       const [, hashes, text] = line.trim().match(/^(#+) +(.*?)( +#+)?$/)

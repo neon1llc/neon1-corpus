@@ -1,7 +1,5 @@
 // tools/cycles.mjs - Renders a ```cycles fence (tools/markdown.mjs) as the nested lists that the site's js/cycles.js draws
 
-import { inline, attr } from "./markdown.mjs"
-
 // A ```cycles fence is a map in four levels, and every line has one shape:
 //   Name: what it asks                                          a cycle
 //   - Phase (who; note): what it does. | covers | tools | back  one of its phases. who says who does it: "a person", "both", or "AI", which is
@@ -22,7 +20,8 @@ const whose = (does, moves) => (does === moves ? { ai: "AI does it, and moves it
 const returns = (back) => (back ? back.split("; ").map((b) => { const m = b.match(/^(.+?)(?: \((a person|both|AI)\))?$/); return { text: m[1], to: m[1].split(",")[0], who: WHO[m[2]] ?? "ai" } }) : [])
 const SENT = { ai: (to) => ` A failed check sends it back to ${to}.`, person: (to) => ` A person can also send it back to ${to}.`, both: (to) => ` AI and a person together can send it back to ${to}.` }
 const KINDS = [["tool", "Tools"], ["practice", "Practices"], ["standard", "Standards"], ["service", "Services"]]
-function cycles(lines) {
+// inline and attr are the caller's: how it renders a run of text, and how it escapes an attribute
+function cycles(lines, { inline, attr }) {
   const all = [], tools = [], parts = [], split = (s) => s.split(", ")
   for (const line of lines.filter((l) => l.trim())) {
     const step = line.match(/^- ([^:|(]+?)(?: \((a person|both|AI)(?:, then (a person|both|AI))?(?:; ([^)|]+))?\))?: ([^|]+) \| ([^|]+?) \| ([^|]+?)(?: \| ([^|]+))?$/), tool = line.match(/^\+ ([^:|(]+) \(([^)]+)\): ([^|]+) \| ([^|]+)$/)
