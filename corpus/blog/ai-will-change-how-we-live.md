@@ -107,7 +107,7 @@ The last one is the hardest, because nobody gets rich by insisting on it.
 
 AI learned from what people wrote, drew, coded, and said. That's all of us, and it gives us a right to a say in where this goes. It also gives us a duty to use it.
 
-[Autonomous engineering for the people](autonomous-engineering-for-the-people.md) shows how neon1 works with AI, and who stays in charge of it. [What neon1 gives away, and why](../company/gives-away.md) says what it shares.
+[Autonomous engineering for the people](autonomous-engineering-for-the-people.md) shows how neon1 works with AI, and who stays in charge of it.
 
 ## Sources
 

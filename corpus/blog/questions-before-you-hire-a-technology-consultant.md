@@ -13,6 +13,7 @@ updated: 2026-12-29
 created: 2026-12-08
 about_on: 2025-12-30
 about: "New York City audited its MyCity website"
+public_on: 2026-12-31
 edition: "1.0"
 consumers: [chat, blog, ai]
 pdf: false
