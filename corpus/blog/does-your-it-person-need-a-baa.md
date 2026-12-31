@@ -13,7 +13,6 @@ updated: 2026-12-29
 created: 2026-11-12
 about_on: 2026-11-19
 about: "The new HIPAA privacy rule was published"
-public_on: 2026-12-31
 edition: "1.0"
 consumers: [chat, blog, ai]
 pdf: false
