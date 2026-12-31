@@ -6,7 +6,7 @@ type: guide
 status: adopted
 updated: 2026-12-30
 created: 2026-11-10
-edition: "1.26"
+edition: "1.27"
 consumers: [portal]
 audience: "People signed in to 1NEON"
 pdf: false
@@ -79,6 +79,7 @@ One project, seen the way you work. Overview says what it is and where it stands
 - Switch views along the top: Overview, Page, Updates, Work, Plan, or NEON. Everyone sees the same work.
 - Updates is the conversation. Each person gets a post by email and can reply to it. Editors and admins post a status update there, with the project's health.
 - Work lists items as a List, Board, Spreadsheet, Calendar, or Timeline. Filter with Add filter, group under Display, and ask for something with Request something. Open an item for its status, owner, due date, and comments.
+- Play it back, in Work, shows the board as it stood on any past day. Drag the date line or press Play. The marks are decisions, approvals, deliveries, and dates that moved. Nothing can be changed while a past day shows; Back to today returns.
 - Search (Ctrl K or ⌘K) also acts on the open item or project: assign it to you, set its status, due date, or priority, or add work.
 - Plan shows deliverables and parts with due dates and progress. Status report, on Overview, puts where the project stands on one page to print or pass on.
 - A client admin names the decision maker under People, and can tick Approver for others. The decision maker can let someone on the project approve changes and purchases up to a dollar amount.
@@ -383,6 +384,7 @@ The record you keep when a project ends.
 - The figures on top give the handover date, the handover steps accepted, and the final price.
 - Below are what was agreed, approved changes, what was accepted, results, what's still open, care from here, and the files.
 - Word downloads it. Print or PDF prints it or saves a PDF.
+- Play it back opens the project's board on its first day, to watch the work as it went.
 
 ## Service agreement
 
