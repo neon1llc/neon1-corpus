@@ -9,11 +9,11 @@ short:
 type: post
 topic: office
 status: adopted
-updated: 2026-12-29
+updated: 2026-12-31
 created: 2026-11-12
 about_on: 2026-11-19
 about: "The new HIPAA privacy rule was published"
-edition: "1.0"
+edition: "1.1"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Owners and office managers of small medical and dental practices"
@@ -50,7 +50,7 @@ In a dental office, that usually covers whoever looks after the practice managem
 2. **What will you need to see?** Plenty of IT work can be done without opening patient information at all.
 3. **How will you connect?** Ask for multi-factor authentication, their own named account, and access that's off when nobody is working.
 4. **Who else will touch it?** Their subcontractors need agreements too. So does a [cloud service that stores your backups](https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html), even when the files are encrypted and it can't open them.
-5. **How fast will you tell us if something goes wrong?** The law gives them [up to 60 days](https://www.law.cornell.edu/cfr/text/45/164.410) after they discover a breach. Your agreement can ask for less, so write in a number.
+5. **How fast will you tell us if something goes wrong?** The law says [without unreasonable delay](https://www.law.cornell.edu/cfr/text/45/164.410), and no later than 60 days after they discover a breach. Your agreement can ask for less, so write in a number.
 6. **What happens when we part ways?** Their accounts are closed, and your patients' information is returned or destroyed.
 
 ## Why the fifth question matters
@@ -63,7 +63,7 @@ A practice can't warn its patients about a breach it hasn't been told of. A sign
 
 ## What the new rule changes
 
-On November 19, 2026, HHS published [a final rule](https://www.federalregister.gov/documents/2026/11/19/2026-23429/hipaa-privacy-rule-changes-to-support-coordinated-care-and-individual-engagement-and-reduce) that gives patients their records sooner. By July 19, 2027, you'll have 15 calendar days to answer a request, down from 30, with one 30-day extension if you explain the delay in writing. Time spent waiting on a vendor counts against those 15 days.
+On November 19, 2026, HHS published [a final rule](https://www.federalregister.gov/documents/2026/11/19/2026-23429/hipaa-privacy-rule-changes-to-support-coordinated-care-and-individual-engagement-and-reduce) that gives patients their records sooner. By July 19, 2027, you'll have 15 calendar days to answer a request, down from 30, You can take one 30-day extension if, within those 15 days, you write to the patient with the reason and the date you'll finish. Time spent waiting on a vendor counts against those 15 days.
 
 So if a vendor holds records you'd need, agree now on how many days they have to send them.
 

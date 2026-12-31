@@ -3,17 +3,17 @@ id: blog-test-your-backup-in-half-an-hour
 title: "Test your backup in half an hour"
 summary: "A drill for one quiet morning: lose a file on purpose, get it back, and write down what was hard."
 short:
-  - "Most small businesses have backups. Far fewer have ever restored from one."
+  - "Most small businesses have backups. Far fewer have tested one."
   - "Ask someone other than the IT person to get back one file, one folder, and one email."
   - "[Run the drill](#the-drill) with a timer, and keep the page you write."
 type: post
 topic: office
 status: adopted
-updated: 2026-12-29
+updated: 2026-12-31
 created: 2026-12-29
 about_on: 2026-10-02
 about: "Cybersecurity Awareness Month"
-edition: "1.0"
+edition: "1.1"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Owners and managers of small offices"
@@ -52,7 +52,7 @@ Start a timer.
 - **It works, and it takes nine hours.** That may be fine. Decide it now, while nobody's waiting.
 - **Every copy is plugged in.** Ransomware goes looking for backups. Keep one it can't reach, like a drive in a drawer or a service that won't let anyone erase old copies.
 
-The usual rule covers most of this: [three copies, on two kinds of storage, with one away from the building](https://www.cisa.gov/back-business-data). The US cybersecurity agency adds a fourth part that people skip, which is to schedule the test.
+The usual rule covers most of this: [three copies, on two kinds of storage, with one away from the building](https://www.cisa.gov/back-business-data). The US cybersecurity agency also says to schedule recovery tests, which is the part people skip.
 
 ## The page to keep
 
@@ -68,7 +68,7 @@ The usual rule covers most of this: [three copies, on two kinds of storage, with
 
 Print it. On the day you need it, the computer it's saved on may be the one that's down.
 
-Put the next test on the calendar for three months from now and give it to a different person. By the end of the year, four people in your office will know how to get your work back.
+Put the next test on the calendar for three months from now and give it to a different person. Within a year, four people in your office will know how to get your work back.
 
 [Backups you can trust](../guides/backups-you-can-trust.md) helps you decide what to back up in the first place, and the [incident and restore form](../forms/incident-and-restore.md) is a fuller version of the page above.
 

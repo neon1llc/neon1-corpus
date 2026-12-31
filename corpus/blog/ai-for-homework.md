@@ -9,11 +9,11 @@ short:
 type: post
 topic: learning
 status: adopted
-updated: 2026-12-30
+updated: 2026-12-31
 created: 2026-12-29
 about_on: 2026-09-10
 about: "First day of school under New York City's new AI rules"
-edition: "1.1"
+edition: "1.2"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Parents, tutors, and students old enough to use AI on their own"
@@ -24,7 +24,7 @@ related: [product-bright, blog-a-school-laptop-needs-internet, guides-ai-at-work
 
 The worksheet is finished in ten minutes, and every answer is right. Ask how number four works and you get a shrug.
 
-On September 10, 2026, New York City's public schools opened under [new AI rules](https://www.beta.nyc/2026/09/04/nyc-paused-ai-in-its-classrooms-here-is-what-the-policy-actually-says/). With a few exceptions, students through eighth grade don't use generative AI in class this year, and high schools are piloting five approved tools, in a limited number of classes. The rules stop at the school door. At home, the kitchen table has its own policy, whether or not anyone has said it aloud.
+On September 10, 2026, New York City's public schools opened under [new AI rules](https://www.schools.nyc.gov/about-us/policies/guidance-on-artificial-intelligence). With a few exceptions, students through eighth grade don't use generative AI in class during the 2026-27 school year, and high schools are piloting five approved tools, in a limited number of classes. The rules say little about home, except that [handing in AI's work as your own is treated like plagiarism](https://gothamist.com/news/nyc-students-face-ai-ban-in-new-school-year-implementing-it-will-be-a-challenge). At home, the kitchen table has its own policy, whether or not anyone has said it aloud.
 
 There's good evidence for what that policy should be.
 
@@ -40,7 +40,7 @@ Researchers gave [nearly 1,000 high school math students](https://knowledge.whar
 
 The ordinary chatbot made students look as if they were learning while they learned less. They didn't notice, either. The researchers found that students using AI were too optimistic about how much they'd picked up.
 
-Look at the last row again. Even the good tutor didn't raise test scores. It made practice go better and did no damage. This was one subject in one country, so don't expect the same numbers at your table. Do expect the pattern: whoever does the thinking gets the learning.
+Look at the last row again. Even the good tutor didn't raise test scores. It made practice go better and did no damage. This was one subject in one school in Turkey, so don't expect the same numbers at your table. Do expect the pattern: whoever does the thinking gets the learning.
 
 ## Four house rules
 
@@ -72,3 +72,6 @@ If you've got 15 minutes and no idea how the math is taught now, say so: "Show m
 - [Without guardrails, generative AI can harm education](https://knowledge.wharton.upenn.edu/article/without-guardrails-generative-ai-can-harm-education/), Knowledge at Wharton, August 2024: the experiment, the three groups, and the results.
 - [NYC's DOE AI ban? Here is what the policy actually says.](https://www.beta.nyc/2026/09/04/nyc-paused-ai-in-its-classrooms-here-is-what-the-policy-actually-says/), BetaNYC, September 4, 2026: the rules by grade.
 - [NYC to ban student AI tools in 2-K through 8th grade](https://www.chalkbeat.org/newyork/2026/09/02/nyc-schools-to-set-ai-policy-ban-screen-time-limits/), Chalkbeat, September 2, 2026: the policy, its exceptions, and the first day of school.
+- [NYC students face AI ban in new school year](https://gothamist.com/news/nyc-students-face-ai-ban-in-new-school-year-implementing-it-will-be-a-challenge), Gothamist, September 2026: cheating with AI.
+- [Generative AI without guardrails can harm learning](https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/), Proceedings of the National Academy of Sciences, June 2025: the published study.
+- [Guidance on artificial intelligence and screen time](https://www.schools.nyc.gov/about-us/policies/guidance-on-artificial-intelligence), New York City Public Schools: the rules for 2026-27.

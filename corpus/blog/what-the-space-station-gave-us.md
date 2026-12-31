@@ -5,15 +5,15 @@ summary: "People have lived up there since November 2, 2000. Some of what they w
 short:
   - "Scanning a crewmate with a doctor on the line became a way to train more than 45,000 medical workers in over 60 countries."
   - "An instrument on its hull helps farmers water and cities find their hottest blocks."
-  - "It's due to retire in 2030. [See it while you can](#see-it-from-your-street)."
+  - "A law signed in December 2026 keeps it flying until 2032 if it stays safe. [See it from your street](#see-it-from-your-street)."
 type: post
 topic: earth
 status: adopted
-updated: 2026-12-30
+updated: 2026-12-31
 created: 2026-12-29
 about_on: 2026-11-02
 about: "26 years of people living on the space station"
-edition: "1.1"
+edition: "1.2"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Anyone who looks up, and anyone who teaches someone who does"
@@ -40,15 +40,17 @@ The method travels because it needs so little: a small machine, a careful beginn
 
 On the outside of the station is an instrument called ECOSTRESS that measures the temperature of plants. A thirsty plant runs warm, because it has stopped sweating. The readings have been used to [help farmers water their fields efficiently](https://www.nasa.gov/missions/15-ways-the-international-space-station-benefits-humanity-back-on-earth/).
 
-The same instrument sees heat in cities. Researchers in Los Angeles used it to check whether a gray coating on streets would cool the neighborhood around them. It did, by about two degrees Fahrenheit.
+The same instrument sees heat in cities. Researchers in Los Angeles used it to check whether a gray coating on streets would cool the neighborhood around them. Surfaces in the neighborhood measured about two degrees Fahrenheit cooler.
 
 Inside, the American section can recycle [up to 98 percent of its water](https://www.nasa.gov/missions/station/iss-research/25-year-of-scientific-discovery-aboard-international-space-station). Yesterday's coffee is tomorrow's coffee.
 
 ## What happens next
 
-The station is wearing out. NASA plans to retire it in 2030 and hopes to rent room on stations that companies build. In June 2026, the government's own auditors [warned of a gap](https://www.gao.gov/products/gao-26-107805): the new stations might not be ready in time, and NASA would need to decide in 2027 whether to keep the old one going. Some members of Congress [want it to stay until 2032](https://aiaa.org/2026/03/10/u-s-lawmakers-move-to-keep-iss-operational-through-2032/).
+The station is wearing out. NASA had planned to retire it in 2030 and hopes to rent room on stations that companies build. [A law signed on December 30, 2026](https://spacepolicyonline.com/news/trump-signs-2026-nasa-authorization-into-law/), keeps it going through September 2032, unless NASA finds it can't be run safely.
 
-Whoever owns the next one, it's worth asking who gets to use it. The ultrasound work and the plant readings came from a public laboratory whose results anyone could take up. If you'd like that to continue, 2027 is the year to tell your representative.
+The extra time matters. In June 2026, before that law, the government's own auditors [warned of a gap](https://www.gao.gov/products/gao-26-107805): the new stations might not be ready in time. NASA [expects to choose companies to build them](https://www.nasa.gov/news-release/nasa-seeks-us-industry-plans-for-commercial-space-stations/) in spring 2027.
+
+Whoever owns the next one, it's worth asking who gets to use it. The ultrasound work and the plant readings came from a public laboratory whose results anyone could take up. If you'd like that to continue, tell your representative while the new stations are still being planned.
 
 ## See it from your street
 
@@ -66,6 +68,7 @@ If you teach, ask a class to list what they'd need to live in a sealed can for s
 - [25 years of scientific discovery aboard the International Space Station](https://www.nasa.gov/missions/station/iss-research/25-year-of-scientific-discovery-aboard-international-space-station), NASA, November 2025: the first crew, the experiments, and the recycled water.
 - [Ultrasound scans in space transform medicine on Earth](https://www.nasa.gov/missions/station/ultrasound-scans-in-space-transform-medicine-on-earth/), NASA: the method, the training, and where it went.
 - [15 ways the International Space Station benefits humanity back on Earth](https://www.nasa.gov/missions/15-ways-the-international-space-station-benefits-humanity-back-on-earth/), NASA, July 2022: ECOSTRESS, farms, and streets.
-- [NASA faces impending decisions for replacing the International Space Station](https://www.gao.gov/products/gao-26-107805), US Government Accountability Office, June 2026: the 2030 plan and the risk of a gap.
-- [US lawmakers move to keep ISS operational through 2032](https://aiaa.org/2026/03/10/u-s-lawmakers-move-to-keep-iss-operational-through-2032/), American Institute of Aeronautics and Astronautics, March 2026.
+- [NASA faces impending decisions for replacing the International Space Station](https://www.gao.gov/products/gao-26-107805), US Government Accountability Office, June 2026: the plan at the time and the risk of a gap.
+- [Trump signs 2026 NASA authorization into law](https://spacepolicyonline.com/news/trump-signs-2026-nasa-authorization-into-law/), SpacePolicyOnline, December 31, 2026: the 2032 date and the safety exception.
+- [NASA seeks US industry plans for commercial space stations](https://www.nasa.gov/news-release/nasa-seeks-us-industry-plans-for-commercial-space-stations/), NASA, October 2026: when the builders are to be chosen.
 - [Spot the Station](https://www.nasa.gov/spot-the-station/), NASA: when to look, and what you'll see.

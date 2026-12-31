@@ -9,11 +9,11 @@ short:
 type: post
 topic: earth
 status: adopted
-updated: 2026-12-30
+updated: 2026-12-31
 created: 2026-12-30
 about_on: 2027-03-16
 about: "National Agriculture Day"
-edition: "1.1"
+edition: "1.2"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Community gardeners, teachers with a school garden, and anyone growing food in a city"
@@ -36,20 +36,20 @@ The Environmental Protection Agency gives [plain advice by the number](https://w
 
 | Lead in the soil | What to do |
 |---|---|
-| Getting close to 200 parts per million | Garden with care. Wear gloves, and wash hands and vegetables |
+| Getting close to 200 parts per million | Garden with care. Wear gloves, wash hands and vegetables, and put deep-rooted plants in raised beds. If you're pregnant or nursing, limit gardening |
 | 200 to 400 | Grow food in raised beds of clean soil, and cover bare ground. Grow deep-rooted plants in containers |
 | Over 400 | Don't plant in it. Use containers, or for shallow-rooted plants a raised bed with at least 16 inches of clean soil over garden fabric. Grow root vegetables and deep-rooted plants in containers only |
 
 If you haven't tested yet, start with a raised bed or containers and clean soil. The EPA calls that one of the best ways to protect yourself.
 
-In New York State, a garden that grows food and shares it with neighbors at no cost can apply for [one soil test a year at no charge](https://agriculture.ny.gov/community-gardens), shipping included. Home gardeners who share their harvest can apply too. It reports heavy metals, nutrients, and acidity, and a Cornell educator helps you read it. The state says applications reopen in spring 2027, and last year they were taken in order until the money ran out. Results took [six to eight weeks](https://agriculture.ny.gov/system/files/documents/2026/02/programrules_newyorkstatecommunitygardenssoiltestingprogram.pdf), so ask now for the summer.
+In New York State, a garden that grows food and shares it with neighbors at no cost can apply for [one soil test a year at no charge](https://agriculture.ny.gov/community-gardens), shipping included. Home gardeners who share their harvest can apply too. It reports heavy metals, nutrients, and acidity, and a Cornell educator helps you read it. The state says applications reopen in spring 2027, and last year they were taken in order until the money ran out. Results took [six to eight weeks](https://agriculture.ny.gov/system/files/documents/2026/02/programrules_newyorkstatecommunitygardenssoiltestingprogram.pdf), so apply as soon as it opens.
 
 In another state, call the extension office at your state university. Most of them test soil.
 
 ## Three to set up this week
 
 1. **Frost alerts.** From April 1 in New York City, and later inland, the National Weather Service [issues a frost advisory or freeze warning](https://www.weather.gov/media/okx/FrostFreeze/OKX_Frost_Freeze_26_handout.pdf) when tender plants are at risk. Turn on alerts for your ZIP code in a weather app. If one comes, water the soil that afternoon, since wet soil holds heat better, and cover the seedlings with light cloth.
-2. **A weather station you didn't have to buy.** Cornell's [NEWA](https://newa.cornell.edu) gathers readings from stations that growers own, and [turns them into five-day forecasts](https://www.climatehubs.usda.gov/hubs/northeast/tools/newa-integrated-pest-management-tools-crop-production) of pest and disease risk. Choose the one nearest you. It was made for farms, so expect some farm words, and treat its answer as a hint about your own block.
+2. **A weather station you didn't have to buy.** Cornell's [NEWA](https://newa.cornell.edu) gathers readings from stations on farms and at airports, and [turns them into five-day forecasts](https://www.climatehubs.usda.gov/hubs/northeast/tools/newa-integrated-pest-management-tools-crop-production) of pest and disease risk. Choose the one nearest you. It was made for farms, so expect some farm words, and treat its answer as a hint about your own block.
 3. **A notebook everyone can write in.** Use a shared document or a clipboard on the shed. Write the date, what went in the ground, how much rain fell, and what the bugs ate. After two seasons it will know more about your corner than any app does.
 
 ## When a gadget is worth it
