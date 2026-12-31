@@ -9,7 +9,7 @@ type: faq
 status: adopted
 updated: 2026-12-30
 created: 2026-11-07
-edition: "2.75"
+edition: "2.76"
 consumers: [site, chat, knowledge, ai, portal]
 pdf: false
 published: "https://neon1.tech/1NEON/"
@@ -102,6 +102,9 @@ They're the project's health, as the team sets it. A new project is **Not assess
 
 ### How do I know when something changes?
 The bell glows. Tap it to see what changed and who changed it. Important changes also email you, and you choose which under **Notifications** in your profile. [Watch it](https://neon1.tech/1NEON/live?play=listen).
+
+### Can I put a date in my own calendar?
+Yes. On Home's calendar, choose a day, then **Add to calendar** beside a date. You get a calendar file (.ics), the kind Google Calendar, Outlook, and Apple Calendar import, with a title, the day or the time in your organization's time zone, and a link back to 1NEON. An invoice is named by its number, never its amount. The file is a copy: if the date moves in 1NEON, your calendar keeps the old one.
 
 ### How do I check something off?
 Tick the box beside it. A choice between options counts once one is approved, and a measure at its target. Status updates, decisions, and uploaded files don't count, but a **File needed** does, ticked when you send it. [Watch it](https://neon1.tech/1NEON/live?play=handover).
