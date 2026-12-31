@@ -18,6 +18,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 - Your old computer probably has years left, How much water and power does AI use, Can a blind patient book an appointment with you, A school laptop needs internet to be useful, How to use AI for homework without losing the learning, Test your backup in half an hour, What the space station gave back to Earth, and What do school apps know about your child (1.0): eight blog posts.
 - Keep your whole tax refund, Farm tools for a garden the size of a parking space, How to get some of the stars back, and What to do when a public website shuts you out (1.0): four blog posts for February to April 2027.
 - Products: Tally, which records how long coding sessions, commands, and deploys took.
+- The first hour after something goes wrong (1.2): "Try the first hour", four mornings by the clock to practice the six steps on.
 
 ### Changed
 
