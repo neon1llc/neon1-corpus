@@ -3,14 +3,14 @@ id: company-history
 title: Saga
 summary: "What neon1 has done since 2024, with a record for each step."
 short:
-  - "Free projects from August 2024; neon1 LLC formed in New York on July 24, 2025."
+  - "Free projects from September 2024; neon1 LLC formed in New York on July 24, 2025."
   - "Client work since August 2025, including an AWS server migration and a patient intake portal."
   - "Since November 2026: 1NEON, the Neo assistant, bright, and public releases."
 type: page
 status: adopted
-updated: 2026-12-30
+updated: 2027-01-01
 created: 2025-09-07
-edition: "1.12"
+edition: "1.13"
 consumers: [knowledge, chat, ai]
 pdf: false
 audience: "Clients, partners, and anyone checking how long neon1 has been working and on what"
@@ -52,7 +52,7 @@ The records are the [state registration](registration.md), case studies, release
 | August 13, 2025 | neon1's AWS account opened, the home of everything it runs | Account record |
 | August 13, 2025 | neon1.tech registered | [Domain registry](https://rdap.org/domain/neon1.tech) |
 | **July 24, 2025** | **neon1 LLC formed in New York** | [Articles of organization](registration.md), filing 250724003758 |
-| August 2024 to July 2025 | Free projects for family, schools, nonprofits, and small businesses | Free work |
+| September 2024 to July 2025 | Free projects for family, schools, nonprofits, and small businesses | Free work |
 | May 2025 | A grade school's STEM classroom tools budgeted and set up, with security sessions for teachers and parents | [Where neon1 started](#where-neon1-started) |
 | February 2025 | Cameras, a home network, and account security for the founder's family | [Home technology and account security](../case-studies/cameras-to-grandmas-email.md) |
 | January 2025 | Began coordinating a local tech meetup | Community |

@@ -11,6 +11,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 ### Changed
 
 - Privacy and data policy (7.40), Privacy in 1NEON (1.12), Cookies (4.24), How neon1 monitors (2.14), How neon1 is built (1.28), and the visit monitoring case study (1.1): searches and Neo are counted without their words, a recording goes on without words after someone types, and 1NEON is monitored by shape only. Publish before those parts are switched on.
+- Free work before neon1 (1.4) and History (1.13): the farm irrigation example is gone, and the free work now starts in September 2024.
 - Autonomous engineering for the people (1.11): each tool, practice, and service in the cycles names the parts of neon1 that use it, checked against each repository.
 - How neon1 uses AI (2.17): names the AI tools neon1 builds with and what each does.
 - 1NEON help, pages guide, and page help (2.76, 1.39, 1.27): Add to calendar on Home's calendar, which makes a calendar file with one date.
@@ -41,6 +42,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- bright (1.19) and bright help (1.5): the notebook's whiteboards, table graphs, and kept simulation work, and levels in Study skills.
 - Autonomous engineering for the people (1.6): four lines about checks and access say only what holds today.
 - How neon1 uses AI (2.16): names where AI stops for a person, the spending limit, where secrets stay, and that only a person's own words count as approval.
 - Testing and review (2.9): says a person approves each release, which is the step a person approves.
@@ -67,7 +69,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 - Wording in four standards: Design and accessibility, Measurement, Security and data, and Writing say what neon1 does.
 - Corrections: how the contact form saves a message (How neon1.tech works, 1.33), bright in the Saga (1.12), and what neon1 does where a client needs round-the-clock cover (How to change IT providers, 1.1, and Reliability and recovery, 1.10). Version control (3.2), Testing and review (2.8), AWS CLIP (1.12), and About neon1 (2.22) have smaller wording fixes.
 - Autonomous engineering for the people (1.2): where AI agents go wrong and what neon1 does about each, with sources, and sharper briefs and cycle steps. How neon1 uses AI (2.15) and Working with neon1 (1.49) say how AI's work is checked.
-- Privacy Policy (7.39): Microsoft Azure holds a second, encrypted copy of portal backups and server logs. Publish and email portal users before the copy is turned on.
+- Privacy Policy (7.39): Microsoft Azure holds a second, encrypted copy of portal backups and server logs. Publish before the copy is turned on.
 - How neon1 is built (1.26), Versioning and releases (1.13), and Version control (3.1): a merge to main ships nothing, and every release is two runs started by hand, one that checks and builds and one that ships those files. Two diagrams show it.
 - Publishing takes two runs of the deploy workflow, started by hand on main: one checks the documents, builds the bundles, and prints an approval, and one publishes those files. A push to main publishes nothing.
 - Autonomous engineering for the people (1.2): where AI agents go wrong and what neon1 does about each, with sources, sharper briefs, and cycles that mark which steps a person decides and where a failed check goes back. How neon1 uses AI (2.15) and Working with neon1 (1.49) say how AI's work is checked.

@@ -9,14 +9,14 @@ area: community
 kind: founder
 role: "Free work, before neon1"
 when: "2024 to 2025"
-updated: 2026-12-28
+updated: 2027-01-01
 created: 2025-10-01
-edition: "1.3"
+edition: "1.4"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 key: free-work
 other_order: 4
-other_when: "August 2024 to July 2025"
+other_when: "September 2024 to July 2025"
 other_line: "Monitoring, cloud records, a computer lab rebuild, point-of-sale, and bookkeeping for neighbors, schools, nonprofits, and small businesses."
 order: 8
 stat_key: "free work"
@@ -37,7 +37,6 @@ Before neon1 LLC was formed, its founder helped people whose technology was fail
 
 | When | Who | What was done |
 |---|---|---|
-| August 2024 | A farm, in a dry season | Soil moisture and pump monitoring across three crops |
 | September 2024 | A school tutoring program | Moved it online |
 | October 2024 | A family business | Moved it off paper and spreadsheets |
 | November 2024 | A veteran living at home | Replaced a failing landline alert with a wearable that alerts his family |
