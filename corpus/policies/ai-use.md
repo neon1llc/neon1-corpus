@@ -5,12 +5,12 @@ summary: "How neon1 works with AI, on its own systems and on yours."
 short:
   - "AI has a hand in every piece of neon1's work. A person decides what it says, builds, and ships."
   - "Your confidential information, passwords, and payment details stay out of AI services unless you approve one in writing."
-  - "[AI credit](#ai-credit) costs what the use costs neon1, with no markup."
+  - "Neo is free to use. neon1 pays for it, within limits."
 type: policy
 status: adopted
-updated: 2027-01-01
+updated: 2027-01-02
 created: 2026-11-09
-edition: "2.18"
+edition: "2.19"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/knowledge/policies/ai-use/"
@@ -45,20 +45,9 @@ Where turned on, Neo's Project tab inside 1NEON is an automated assistant too.
 
 - **What it does:** it answers questions about your organization's own projects, items, and pages, and how to use 1NEON from its guide and FAQ, with a link to where it found each answer.
 - **What it doesn't:** it suggests, can't change anything, and keeps neither your questions nor its answers.
-- **What it costs:** each answer is paid from your [AI credit](#ai-credit) and shows what it cost.
+- **What it costs:** nothing. neon1 pays, within a fixed amount each month. Each person can ask 40 questions a day, and when the month's amount is used up, the Project tab is back on the 1st. Free accounts share a smaller part of it.
 
 What it sends to its model, and for how long its search index lasts, is in the [privacy policy](privacy.md).
-
-## AI credit
-
-AI credit pays for Neo's Project tab in 1NEON, and starts when that is turned on. Neo on neon1.tech stays free, and bright uses no AI credit.
-
-- **Free each month:** every account gets $0.75 of credit. Free credit is shared across accounts and can run out before the month does.
-- **Adding more:** in 1NEON on your profile. Choose $5, $10, $20, or $50, or any whole dollar from $5 to $500.
-- **Price:** what the use costs neon1 and nothing more: what Amazon charges for the words the model read and wrote, a fraction of a cent for the servers that run it, and the card or bank fee on what you paid.
-- **Fees:** adding $10 by bank costs $10.08 and by card $10.61 (the card fee is 2.9% plus 30 cents, the bank fee 0.8%). Your account shows that breakdown before you pay.
-- **Keeping it:** credit doesn't expire, and what you haven't used is refunded on request.
-- **Seeing it:** each answer shows what it cost, and your profile lists every use.
 
 ## AI in bright
 

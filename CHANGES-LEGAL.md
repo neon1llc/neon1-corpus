@@ -2,6 +2,15 @@
 
 Every substantive change to the legal pages, newest first, so a lawyer can review it. The terms of use and privacy policy mirror `apps/web/src/legal/` in the 1NEON repo, and the service agreement mirrors `packages/domain/src/agreement.ts`, so a change here is made there too.
 
+## Terms 1.22, How neon1 uses AI 2.19, Privacy in 1NEON 1.14, and Privacy in bright 1.8, January 2, 2027: AI credit is gone
+
+- **policies/terms.md 1.22.** Section 2 no longer has AI credit: no free allowance, no adding credit, no prices, and no refund terms for it. Neo's Project tab is free, with 40 questions a day for each person, one monthly limit for everyone together, and a smaller one for free accounts. neon1 may change the limits. Section 8 drops "bright uses no AI credit".
+- **policies/ai-use.md 2.19.** The AI credit section is removed. The Project tab's cost line says neon1 pays, within a fixed monthly amount.
+- **policies/privacy-1neon.md 1.14.** No AI credit record is made or kept for seven years. 1NEON keeps a count of each person's questions for about 3 days, and monthly totals of what questions cost, for everyone and for each free organization, for about 2 months.
+- **policies/privacy-bright.md 1.8.** Drops the mention of AI credit.
+- Publish with the 1NEON version that removes it, and change the date to that day.
+- For a lawyer: none. No production account ever had or bought credit.
+
 ## Terms 1.21, How neon1 uses AI 2.18, Privacy in bright 1.7, and Privacy in 1NEON 1.13, January 1, 2027: bright has no assistant and uses no AI credit
 
 - **policies/terms.md 1.21.** bright's course assistant is removed, so section 8 no longer mentions it. The AI credit and refund terms move from section 8 (bright) to section 2 (1NEON), where Neo's Project tab is the only tool that uses credit. Every credit term is kept: $0.75 free a month, the $15 shared cap, $5 to $500 added, priced at cost, each use listed, paid credit never expires and is refunded on request, fees aren't refunded, free credit has no cash value, credit can't be moved. "If bright closes" becomes "If 1NEON closes". "Each adult account" becomes "Each account", since 1NEON accounts are adults'. Dropped as moot: "Accounts for learners under 18 have no AI credit." A tutor's AI drafts stay as written, still off, and the terms now say neon1 pays for them.

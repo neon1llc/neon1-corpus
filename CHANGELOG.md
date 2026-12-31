@@ -11,6 +11,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- AI credit is gone. Neo's Project tab in 1NEON is free, within a daily and a monthly limit that neon1 pays for. Release with the 1NEON version that removes AI credit, never before, and set these documents' dates to that day: Terms of use (1.22), How neon1 uses AI (2.19), Privacy in 1NEON (1.14), Privacy in bright (1.8), 1NEON help (2.82), 1NEON overview, pages guide, and page help (1.22, 1.42, 1.30), Glossary (1.21), Free accounts (1.27), and Why 1NEON (1.1).
 - Autonomous engineering for the people: the direction it quotes no longer says to work around a blocker.
 - bright help (1.7) and bright (1.21): accounts for children under 13 aren't open yet, as bright's Family page says.
 - Checked against the code: Neo's directive (3.26) says Neo has only a blog post's summary; bright (1.20) names Scam or not? as the first course for adults and teams; bright help (1.6) lists it among what opens without signing in; 1NEON help (2.80) gives the calendar address's range, a month back to a year ahead and anything overdue; the pages guide (1.41) says Coming up shows each invoice still owed.
