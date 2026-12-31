@@ -4,9 +4,9 @@ title: Privacy in bright
 summary: "What bright holds about learners, who sees it, how long it stays, and the choices parents, teens, and adults have."
 type: policy
 status: adopted
-updated: 2027-01-01
+updated: 2027-01-02
 created: 2026-12-26
-edition: "1.6"
+edition: "1.7"
 consumers: [knowledge, ai]
 published: "https://neon1.tech/knowledge/policies/privacy-bright/"
 pdf: true
@@ -102,8 +102,9 @@ An adult can take these courses alone or lead one live for a team. Joining a liv
 
 ## AI in bright
 
-These tools aren't turned on yet. This is how they work once they are, and a parent's or teen's choice comes first.
+A tutor's AI drafts aren't turned on yet. This is how they work once they are, and a parent's or teen's choice comes first.
 
 - A tutor can have AI draft a recap or message from their notes, with names, emails, and phone numbers removed first, using an Anthropic model on Amazon Bedrock in the United States.
 - Under 13: only if the parent chose it when consenting. Teens: only once a linked parent or guardian allows it in **Family**. The parent can stop it anytime; so can the teen in **Account**, and it stays off until they lift it, even past 18. A parent's choice ends if they leave.
-- bright's assistant is for adults only and answers from public course content. Amazon says Bedrock doesn't train on prompts or answers, and neon1 doesn't train on bright information.
+- neon1 pays for these drafts, so they use nobody's AI credit.
+- bright has no AI assistant. Amazon says Bedrock doesn't train on prompts or answers, and neon1 doesn't train on bright information.
