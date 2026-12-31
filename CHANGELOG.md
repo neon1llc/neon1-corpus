@@ -10,6 +10,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- Privacy and data policy (7.40), Privacy in 1NEON (1.12), Cookies (4.24), How neon1 monitors (2.14), How neon1 is built (1.28), and the visit monitoring case study (1.1): searches and Neo are counted without their words, a recording goes on without words after someone types, and 1NEON is monitored by shape only. Publish before those parts are switched on.
 - Autonomous engineering for the people (1.11): each tool, practice, and service in the cycles names the parts of neon1 that use it, checked against each repository.
 - How neon1 uses AI (2.17): names the AI tools neon1 builds with and what each does.
 - 1NEON help, pages guide, and page help (2.76, 1.39, 1.27): Add to calendar on Home's calendar, which makes a calendar file with one date.
