@@ -15,7 +15,7 @@ about_on: 2026-12-29
 about: "The day it was written"
 public_on: 2026-12-29
 landing_read: 8
-edition: "1.9"
+edition: "1.10"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Anyone building with AI, hiring someone who does, or doubting the whole thing"
@@ -119,7 +119,7 @@ Engineering: How is it built well?
 Deployment: How does it reach people?
 - Plan: Name what ships, in what order, and the way back. | Dependencies, Rollback | Version numbers, Terraform, AWS Backup
 - Test: Run the whole release where nobody depends on it. | Integration tests, Every action | Dev copy, Playwright, Gitleaks | Engineering
-- Approve (a person; A person looks at the test copy, then says yes or sends it back.): Say yes to this release, and only this one. | Evidence, Scope | Done in writing, Blind review
+- Approve (a person; A person looks at the test copy, then says yes or sends it back.): Say yes to this release, and only this one. | Evidence, Scope | Done in writing, Blind review | Engineering (a person)
 - Deploy: Ship the exact version tested, dependencies first. | Exact version, Dependencies | GitHub Actions, Short-lived keys, AWS Lambda, CloudFront
 - Verify: Open it live and use it, on a phone too. | Every action, Phone and desktop | Playwright, WebKit, Visitor pass | Deploy, with the last good version
 - Observe: Watch errors, speed, and cost under real use. | Monitoring, Performance, Cost | CloudWatch, AWS Budgets, Visit monitoring, Lighthouse
@@ -141,7 +141,7 @@ Exploration: What's worth trying next?
 - Compare: Put the same questions to the best examples and to ours. | Benchmarks, Second opinion | Real products, Blind review
 - Prototype: Build the piece most likely to fail. | Original ideas, Imagery, Motion | Three.js, LiveKit, KaTeX, FSRS
 - Test: Use it for real, and note where it drags. | Use cases, Interest | Dev copy, Visitor pass | Prototype
-- Decide (both; AI recommends one with its reasons, and a person makes the call.): Reproduce it, revise it, enhance it, or drop it. | Scope, Priorities | Decision records, Spending limit
+- Decide (both; AI recommends one with its reasons, and a person makes the call.): Reproduce it, revise it, enhance it, or drop it. | Scope, Priorities | Decision records, Spending limit | Prototype (both)
 => An idea that proved worth building, with its prototype and the reasons.
 
 + Primary sources (practice): Open the original document, because a summary drops the conditions. | Everything

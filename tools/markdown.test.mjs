@@ -93,8 +93,12 @@ test("a cycles fence is nested lists the site draws as rings, and any other shap
   assert.match(html, /<li data-step data-who="person" data-moves="person" data-person><strong data-word>Plan<\/strong>.*?<b>Who<\/b> <span data-whose>A person does it, and moves it on\./)
   // Who does each phase and who moves it on, with its note, and both ways back: a person's to the phase before, a failed check's to the one named
   assert.match(html, /<li data-step data-who="ai" data-moves="both"><strong data-word>Make<\/strong>.*<b>Who<\/b> <span data-whose>AI does it\. AI and a person together move it on\.<\/span> <span data-note>One drafts, one agrees\.<\/span>/)
-  assert.match(html, /data-who="ai" data-moves="ai" data-back="Make">.*<b>Who<\/b> <span data-whose>AI does it, and moves it on by itself\..*<span data-sent>A person can steer it at any point, or send it back to Make\.<\/span> A failed check sends it back to Make\./)
+  assert.match(html, /data-who="ai" data-moves="ai" data-back="Make" data-backs="ai\|Make">.*<b>Who<\/b> <span data-whose>AI does it, and moves it on by itself\..*<span data-sent>A person can steer it at any point, or send it back to Make\.<\/span> A failed check sends it back to Make\./)
   assert.match(html, /Plan<\/strong>.*?or send it back to Build\.<\/span>/)
+  // Several ways back, each with who sends it: the first of AI's is all an older site reads, and one that names nothing leaves a code block
+  const more = fence(map.replace("| Editor | Make", "| Editor | Make; Plan (a person); Build (both)"))
+  assert.match(more, /data-back="Make" data-backs="ai\|Make;person\|Plan;both\|Build">.*A failed check sends it back to Make\. A person can also send it back to Plan\. AI and a person together can send it back to Build\./)
+  assert.match(fence(map.replace("| Editor | Make", "| Editor | Mend")), /^<pre><code class="language-cycles">/)
   assert.match(html, /<p>Then Build gets: <span data-hands>A tested build\.<\/span><\/p>/)
   assert.match(html, /<b>Covers<\/b> <span data-piece>Scope<\/span>, <span data-piece>Cost<\/span>\.<\/span><span class="cy-row"><b>Uses<\/b> <span data-uses>Notes<\/span>\./)
   assert.match(html, /data-kind="practice"><strong data-name>Notes<\/strong>.*In every part/)
