@@ -26,6 +26,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 - Privacy in 1NEON (1.12): what 1NEON keeps for a private calendar address, and who can read the dates it shows. Publish before Subscribe is turned on.
 - 1NEON help, pages guide, and page help (2.77, 1.40, 1.28): Subscribe on Home's calendar, a private address a calendar app reads your dates from.
 - 1NEON help (2.76) and the page help (1.27): Play it back, a project's board on any past day, with what it shows and where its date line starts.
+- bright (1.19) and bright help (1.5): the notebook's whiteboards, table graphs, and kept simulation work, and levels in Study skills. Release these with the bright version that adds the new lessons.
 - Autonomous engineering for the people (1.9): the cycles say who does each phase and who moves it on (AI, a person, or both), add the phases a person does (Ask and Complain), and say that a person can steer any phase or send it back to the one before. The map in words is grouped, with tools by kind.
 - Cookie and browser storage notice (4.24): lists bright's read-aloud choices, kept in the browser.
 - bright help (1.5): answers whether bright can read a lesson aloud.

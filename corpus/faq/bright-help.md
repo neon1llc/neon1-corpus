@@ -7,7 +7,7 @@ consumers: [site, chat, knowledge, ai]
 pdf: false
 origin: "neon1-bright apps/web/src and docs, v0.1.0"
 status: adopted
-updated: 2026-12-30
+updated: 2026-12-31
 created: 2026-12-28
 edition: "1.5"
 ---
@@ -52,7 +52,7 @@ Yes. Press the speaker button on a lesson step, a question, a hint, or an explan
 
 ### What do the levels mean?
 
-In Math, Electromagnetism, The invisible world, Robots, and Security, each skill is Not started, Attempted, Familiar, Proficient, or Mastered. Practice, quizzes, and unit tests move it.
+In Math, Electromagnetism, The invisible world, Robots, Security, and Study skills, each skill is Not started, Attempted, Familiar, Proficient, or Mastered. Practice, quizzes, and unit tests move it.
 
 ### Can I print a lesson's questions?
 
