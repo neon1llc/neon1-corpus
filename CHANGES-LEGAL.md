@@ -17,7 +17,7 @@ Every substantive change to the legal pages, newest first, so a lawyer can revie
 
 ## Privacy 7.39, December 31, 2026: a second copy on Microsoft Azure
 
-- **policies/privacy.md 7.39.** Adds Microsoft (Azure) to the providers, for an extra encrypted copy of portal backups and server logs, kept in US East: backups 35 days, server logs up to 90 days. neon1 may briefly open the logs on a temporary Azure server. Publish, and email portal users, before the copy is turned on.
+- **policies/privacy.md 7.39.** Adds Microsoft (Azure) to the providers, for an extra encrypted copy of portal backups and server logs, kept in US East: backups 35 days, server logs up to 90 days. neon1 may briefly open the logs on a temporary Azure server. Publish before the copy is turned on.
 - For a lawyer: none.
 
 ## Privacy in bright 1.5, December 31, 2026: erasing your own learning when you're also a parent
