@@ -91,7 +91,7 @@ Open [your privacy choices](https://neon1.tech/#privacy-settings), also linked f
 
 - **Visits**, the visit statistics. With it off and activity on, the visit is recorded but not counted.
 - **Activity**, the session recordings, which still show pages and clicks, with typing masked.
-- **Sources**, which covers the site or campaign you came from, your device and browser, including language, time zone, and screen, your IP address, and rough area. Off keeps them out of visit records. A recording still shows your window size.
+- **Sources**, which covers the site or campaign you came from, your device and browser, including language, time zone, and screen, your IP address, and rough area. Off keeps them out of visit records, apart from a yes or no on whether your browser's name belongs to a program, such as a search crawler. A recording still shows your window size.
 - **Returns**, which recognizes a return visit. Off removes the random ID. Pages in one tab are still grouped as one visit.
 
 With visits and activity both off, the page sends nothing about your visit. If you turned off pages and actions before, all four optional switches stay off. Turning something off stops new records. Earlier ones expire on the schedule above, or sooner [if you ask](https://neon1.tech/knowledge/policies/privacy/#getting-a-copy-or-deleting). Security logs stay on. Your choices are saved for up to 400 days. neon1 doesn't change them for a Global Privacy Control or Do Not Track signal.

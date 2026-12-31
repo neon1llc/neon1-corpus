@@ -4,7 +4,7 @@ Every substantive change to the legal pages, newest first, so a lawyer can revie
 
 ## Monitoring after typing, in 1NEON, and of searches and Neo, January 1, 2027
 
-- **policies/privacy.md 7.40.** Monitoring counts searches and how many pages matched, and that Neo was opened, asked, or answered, with no words. After someone types, a recording goes on with only pointer, presses, scrolling, and window size, and later pages in that tab have their words hidden. Until now it stopped.
+- **policies/privacy.md 7.40.** Monitoring counts searches and how many pages matched, and that Neo was opened, asked, or answered, with no words. After someone types, a recording goes on with only pointer, presses, scrolling, and window size, and later pages in that tab have their words hidden. Until now it stopped. Visit records also say yes or no to whether a browser's name belongs to a program, such as a search crawler, even with sources off.
 - **policies/privacy.md 7.40 and privacy-1neon.md 1.12.** Monitoring runs in 1NEON, keeping only the shape of a screen, and never where monitoring or recording waits for a yes. Until now it didn't run there.
 - **policies/cookies.md 4.24.** Says monitoring covers the shape of 1NEON's screens, and what `neon1.visit.typed` is now for.
 - Publish before any of it is switched on.
