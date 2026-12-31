@@ -15,9 +15,9 @@ Every substantive change to the legal pages, newest first, so a lawyer can revie
 - **policies/privacy.md 7.40, privacy-1neon.md 1.12, privacy-bright.md 1.6.** Each request to Neo, 1NEON, bright, and the services behind neon1.tech's pages is checked for signs that a program sent it, from browser and network details and the sender's rate over the last minute. The check refuses nothing, and only hourly totals that name no one are kept, for about 13 months. Publish before the first production deploy that counts.
 - For a lawyer: none.
 
-## How neon1 uses AI 2.17, January 1, 2027: the AI tools by name
+## How neon1 uses AI 2.17, January 1, 2027: limits, stops, and approval
 
-- **policies/ai-use.md.** Names the AI tools neon1 builds with (Claude Code, Codex, and ChatGPT) and what each is used for, to match the map in the post on autonomous engineering. The rules for confidential, payment, and health information are unchanged.
+- **policies/ai-use.md.** Against production's edition 2.13, says the limits AI works inside, where it stops for a person, that only a person's own words count as approval, that a release is approved for that release after its checks pass, and that changes to sign-in, payments, privacy, and client data get separate AI reviews. The rules for confidential, payment, and health information are unchanged.
 - For a lawyer: none.
 
 ## How neon1 uses AI 2.16, January 1, 2027: where AI stops for a person
