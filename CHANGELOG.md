@@ -8,7 +8,6 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 - Why bright exists (1.0): why it was built, why the courses cost nothing, where they come from, and what an account is for.
 - Why 1NEON exists (1.0): why it was built, what costs nothing, and why it needs a sign-in.
-- Four blog posts (1.0): whether a dental office's IT person needs a BAA, seven questions before hiring a technology consultant, testing a backup, and asking for three sizes of a job.
 - Products: Tally, which records how long coding sessions, commands, and deploys took.
 
 ### Changed
