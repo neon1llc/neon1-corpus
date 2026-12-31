@@ -6,7 +6,7 @@ type: guide
 status: adopted
 updated: 2026-12-30
 created: 2026-11-10
-edition: "1.38"
+edition: "1.40"
 consumers: [portal, ai]
 audience: "People signed in to 1NEON, and Neo inside it"
 pdf: false
@@ -27,7 +27,7 @@ Home is a grid of cards. It starts with **Needs you**, **Coming up**, and **Proj
 - **Visuals** holds the charts, each off until turned on in View: **Projects at a glance**, **Projects by phase**, **Numbers**, **Finished per week** (eight weeks), **Project health**, and **Delivery** (open and overdue work, the on-time rate, days to a decision, and measures at target). Hovering a number says how it's counted. The old Insights address, `/1NEON/o/{org}/insights`, opens Home at these charts. View also offers **Overdue and blocked**, **Away this week**, **Activity log**, and **Quick links**.
 
 - **Needs you** lists what's waiting on you, most pressing first, each with its action: **See and pay** (an invoice due, overdue, or whose bank payment failed, but not one clearing, for the one person asked to pay it), **Compare options**, **Review and approve** (a change or purchase waiting on the decision maker), **Review and accept**, **Review it** (work handed over with no steps to sign for, until its review date), **Upload file**, or **Open**. neon1 sees invoice drafts with **Check it**. Empty, it says "You're all caught up".
-- **Coming up** is the calendar. It shows a month at a time: work due, targets, invoices someone else is asked to pay, and the organization's events. Choose a day to see it. Times are in the organization's time zone, which shows beside each one. Editors add leave, closures, meetings, or care plan dates. Under it are **Past**, **Overdue**, **Upcoming**, and **Repeated**.
+- **Coming up** is the calendar. It shows a month at a time: work due, targets, invoices someone else is asked to pay, and the organization's events. Choose a day to see it. Times are in the organization's time zone, which shows beside each one. **Add to calendar** beside a date makes a calendar file with that one date for your own calendar; the file is a copy and doesn't follow later changes. **Subscribe** gives a client's own people a private address that a calendar app reads their dates from and keeps current: titles and dates only, shown once, made after a second step, and ended by **Turn off**, **Replace**, or signing out everywhere. Editors add leave, closures, meetings, or care plan dates. Under it are **Past**, **Overdue**, **Upcoming**, and **Repeated**.
 - **Get started** is a setup checklist that disappears once done: the tour, a first project (editors), inviting the team, and a second step for admin actions (admins).
 - **Your account**, in a free account only, shows the date it's deleted if nothing changes, with **Keep it 30 more days** (once) and **Download a copy**.
 - **Get to know 1NEON**, on in a free account and under View for clients, has **Message neon1**, **A sample project**, **From sign-up to client** (**The guided walkthrough** for clients), **Try the demo**, **FAQs**, and, in a free account, **How accounts work**. View hides it, and the profile's Tutorial setting brings it back.
