@@ -2,6 +2,14 @@
 
 Every substantive change to the legal pages, newest first, so a lawyer can review it. The terms of use and privacy policy mirror `apps/web/src/legal/` in the 1NEON repo, and the service agreement mirrors `packages/domain/src/agreement.ts`, so a change here is made there too.
 
+## Monitoring after typing, in 1NEON, and of searches and Neo, January 1, 2027
+
+- **policies/privacy.md 7.40.** Monitoring counts searches and how many pages matched, and that Neo was opened, asked, or answered, with no words. After someone types, a recording goes on with only pointer, presses, scrolling, and window size, and later pages in that tab have their words hidden. Until now it stopped.
+- **policies/privacy.md 7.40 and privacy-1neon.md 1.12.** Monitoring runs in 1NEON, keeping only the shape of a screen, and never where monitoring or recording waits for a yes. Until now it didn't run there.
+- **policies/cookies.md 4.24.** Says monitoring covers the shape of 1NEON's screens, and what `neon1.visit.typed` is now for.
+- Publish before any of it is switched on.
+- For a lawyer: none.
+
 ## Privacy 7.40, Privacy in 1NEON 1.12, and Privacy in bright 1.6, January 1, 2027: a count of automated requests
 
 - **policies/privacy.md 7.40, privacy-1neon.md 1.12, privacy-bright.md 1.6.** Each request to Neo, 1NEON, bright, and the services behind neon1.tech's pages is checked for signs that a program sent it, from browser and network details and the sender's rate over the last minute. The check refuses nothing, and only hourly totals that name no one are kept, for about 13 months. Publish before the first production deploy that counts.
