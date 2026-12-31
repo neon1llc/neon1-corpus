@@ -7,6 +7,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 ### Added
 
 - The first hour after something goes wrong (1.2): "Try the first hour", four mornings by the clock to practice the six steps on.
+- 1NEON FAQ: a short walkthrough of writing on a project's page.
 
 ### Changed
 
