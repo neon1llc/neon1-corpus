@@ -11,6 +11,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- How neon1 is built (1.29): 1NEON's release starts from a merge to main, after every check passes on the merged commit. How neon1 uses AI: releases go to separate reviewers too. The names (1.11): N1 Supply LLC is owned by neon1 LLC. AI at work (1.3): the one-page rules are to fill in. Terms of use: deleting a project is no longer listed as an admin action, since the portal has none.
 - Lines corrected where two documents disagreed and the code settled it: 1NEON help (changing an option ends at any accepted handover step, a free account's invites need a 10 minute confirmation, who gets an invoice with no billing contact, removing neon1 once projects are closed or archived), the 1NEON guides for projects, people, and the overview, How neon1 is built (text-message codes), Terms of use (when a parent can leave, what a guardian sees), Mission, 1NEON, How neon1 runs itself, How neon1 uses AI and the glossary (Neo also answers general technology questions), and the tax preparers post (the written exception for multi-factor authentication).
 - How neon1 is built (1.28): the dev diagram is gone, since the release diagram below it draws the same path. The section and its address stay.
 - bright help (1.7) and bright (1.21): accounts for children under 13 aren't open yet, as bright's Family page says.

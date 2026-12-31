@@ -34,7 +34,7 @@ neon1.tech describes neon1's services. The information is general and isn't prof
 1NEON is where neon1 and its clients plan, run, measure, and hand over projects. You can join by invitation, or make your own free account (section 3).
 
 - **Your account.** Sign in with a code sent to your email, or with a passkey.
-- Admin actions (inviting people, changing access or settings, and deleting a project or someone else's comment or file) also need a recent confirmation with a passkey, an authenticator app, or a text-message code.
+- Admin actions (inviting people, changing access or settings, and deleting someone else's comment or file) also need a recent confirmation with a passkey, an authenticator app, or a text-message code.
 - Approving, signing, and accepting a handover need a confirmation from the last 10 minutes. If your account has no passkey, a code sent to your email can be that confirmation.
 - Keep your sign-in methods secure and don't share your account.
 - Tell neon1 right away at the address below if you think someone else has used it.

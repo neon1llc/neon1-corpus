@@ -294,12 +294,12 @@ dev.neon1.tech is a private copy of neon1.tech, with its own 1NEON, bright, Neo,
 
 ### How a change ships
 
-Each batch is reviewed and merged to main, which ships nothing by itself. A release is two runs of GitHub Actions, started by hand:
+Each batch is reviewed and merged to main. For 1NEON, that merge starts the release: every check runs on the merged commit, and it ships only if all pass. For the rest, the merge ships nothing, and a release is two runs of GitHub Actions, started by hand:
 
 1. **Check and build.** The first run tests the release, builds it, plans any infrastructure change, and prints an approval.
 2. **Ship.** The second takes that approval, deploys those same files, confirms the live version, and tags the release.
 
-The website, the Knowledge Center, 1NEON, bright, Neo, and neon1's internal tools have this pipeline. What its role may not change, such as sign-in and permissions, is applied by hand first, from a reviewed plan. A release signs in to AWS with short-lived OpenID Connect credentials, and each role trusts only its own repository, so no repository holds AWS keys.
+The website, the Knowledge Center, bright, Neo, and neon1's internal tools have this pipeline. What its role may not change, such as sign-in and permissions, is applied by hand first, from a reviewed plan. A release signs in to AWS with short-lived OpenID Connect credentials, and each role trusts only its own repository, so no repository holds AWS keys.
 
 Each product keeps its own Terraform, with separate state for production and dev.
 

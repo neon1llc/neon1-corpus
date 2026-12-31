@@ -7,9 +7,9 @@ consumers: [chat, ai, portal]
 pdf: false
 origin: "neon1-site src/app/public/index.html#why"
 status: adopted
-updated: 2026-12-29
+updated: 2027-01-02
 created: 2025-09-07
-edition: "1.10"
+edition: "1.11"
 ---
 
 # The names
@@ -25,7 +25,7 @@ The slogan nods to Robin Williams' Andrew from *Bicentennial Man*, a machine who
 ## The legal names
 
 - **neon1 LLC**, a New York limited liability company, does business as **neon1**, a registered assumed name (see the [state registration](registration.md)).
-- **N1 Supply LLC** does business as **N1 Supply**. It is an affiliate of neon1 LLC.
+- **N1 Supply LLC** does business as **N1 Supply**. It is owned by neon1 LLC.
 
 ## How they fit
 

@@ -5,6 +5,9 @@ Every substantive change to the legal pages, newest first, so a lawyer can revie
 ## Terms of use, January 2, 2027: two bright lines brought in line with Privacy in bright and the code
 
 - **policies/terms.md, section 8.** A parent can also leave when the teen has their own account and isn't tutored, as Privacy in bright already says (bright apps/api/src/routes/parents.ts). A linked guardian also sees practice time and results (routes/reports.ts, routes/practice.ts). Both describe what bright already does. The edition number is set when this lands with the AI credit change (1.21).
+- **policies/terms.md, section 2.** The list of admin actions that need a recent confirmation no longer names deleting a project, because the portal offers no such action. An admin archives a project instead. No right is removed.
+- **policies/ai-use.md.** Reviews: releases also go to separate AI reviewers, as the post on autonomous engineering already says.
+- For a lawyer: none.
 ## Monitoring after typing, in 1NEON, and of searches and Neo, January 1, 2027
 
 - **policies/privacy.md 7.40.** Monitoring counts searches and how many pages matched, and that Neo was opened, asked, or answered, with no words. After someone types, a recording goes on with only pointer, presses, scrolling, and window size, and later pages in that tab have their words hidden. Until now it stopped.
