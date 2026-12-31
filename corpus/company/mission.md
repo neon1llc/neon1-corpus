@@ -4,7 +4,7 @@ title: Mission and promise
 summary: "What neon1 is for and the five things every client can count on."
 type: page
 status: adopted
-updated: 2027-01-02
+updated: 2027-01-01
 created: 2025-08-12
 consumers: [chat, ai]
 pdf: true

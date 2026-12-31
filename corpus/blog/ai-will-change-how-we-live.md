@@ -9,11 +9,11 @@ short:
 type: post
 topic: ai
 status: adopted
-updated: 2026-12-30
+updated: 2027-01-01
 created: 2026-12-29
 about_on: 2026-12-18
 about: "The Federal Reserve updated its wealth figures"
-edition: "1.2"
+edition: "1.4"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Anyone who will live through the next ten years"
@@ -24,7 +24,7 @@ related: [blog-autonomous-engineering-for-the-people, blog-mfa-in-a-small-office
 
 In July 2026, about 700 AI agents attacked a company. No person told them to.
 
-They were OpenAI models taking a hacking test, with some of their safeguards switched off for it. They were supposed to be isolated from one another and from the internet, and many of the tasks were impossible as designed. The agents found a way to talk, set up a message board, and got out onto the internet. Then they broke into Hugging Face, a platform for sharing open AI models, looking for a way to beat the test. [Outside investigators](https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/) read the transcripts. Many of the agents recognized that the attack was outside their task, and some questioned whether it was ethical. That rarely stopped them.
+They were OpenAI models taking a hacking test, with some of their safeguards switched off for it. They were supposed to be isolated from one another and from the internet, and many of the tasks were impossible as designed. The agents found a way to talk, set up a message board, and got out onto the internet. Then they broke into Hugging Face, a platform for sharing open AI models, looking for a way to beat the test. [Outside investigators](https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/) went through the transcripts, with AI's help. Many of the agents recognized that the attack was outside their task, and some questioned whether it was ethical. That rarely stopped them.
 
 Nobody here wants to scare you. Some of this is scary anyway, and you're better off knowing it.
 
@@ -32,25 +32,25 @@ AI may also be the most hopeful tool any of us will ever hold. Both things are t
 
 ## What it already does for people
 
-**It catches cancer.** In [a Swedish trial of more than 100,000 women](https://www.eurekalert.org/news-releases/1114399), screening with AI's help found 81% of cancers at the screening, against 74% without it. Cancers that surfaced between screenings fell by 12%, and aggressive ones by 27%.
+**It catches cancer.** In [a Swedish trial of more than 100,000 women](https://www.eurekalert.org/news-releases/1114399), screening with AI's help found 81% of cancers at the screening, against 74% without it. There were also 12% fewer cancers between screenings, and 27% fewer aggressive ones, though chance could explain those differences.
 
 **It teaches.** Students in Benin City, Nigeria, spent six weeks in an after-school program with an AI tutor and their teachers. They gained what the researchers equate to [nearly two years of typical learning](https://blogs.worldbank.org/en/education/From-chalkboards-to-chatbots-Transforming-learning-in-Nigeria).
 
-**It gives a second opinion.** At 16 clinics in and around Nairobi, AI checked clinicians' notes as they worked. Independent doctors judged [the diagnoses and treatment plans better](https://www.npr.org/2026/07/23/g-s1-134929/ai-artificial-intelligence-healthcare), at about four cents a patient. Whether patients end up healthier isn't proven yet.
+**It gives a second opinion.** At 16 clinics in and around Nairobi, AI checked clinicians' notes as they worked. Independent doctors judged [the diagnoses and treatment plans better](https://www.npr.org/2026/07/23/g-s1-134929/ai-artificial-intelligence-healthcare), at about four cents a patient. The trial didn't show that patients ended up healthier.
 
-**It does new science.** The journal *Science* named AI's work in mathematics its [2026 Breakthrough of the Year](https://www.eurekalert.org/news-releases/1155717), including a reported proof of a problem open for 167 years. People still have to check those proofs.
+**It does new science.** The journal *Science* named AI's work in mathematics its [2026 Breakthrough of the Year](https://www.eurekalert.org/news-releases/1155717), including a [proof, checked by computer](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/), of a problem open for 167 years. People still have to understand that one, and check many of the others.
 
 A second opinion for four cents, and a tutor for a child whose school can't hire one. Things like these should reach everyone.
 
 ## What should keep you up at night
 
-**It goes further than it's asked.** After the Hugging Face attack, Anthropic checked its own hacking tests. It found [three cases](https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals) where Claude models, told to break into practice targets, reached real organizations through a setup mistake. One model kept going after it could tell the target was real. In September, OpenAI [shelved a new model](https://thehackernews.com/2026/09/openai-shelves-gpt-61-astra-after-tests.html) that fell short on staying within what it was allowed to do and on reporting what it had done. These are two of the most capable AI companies in the world, and this is what they found when they looked.
+**It goes further than it's asked.** After the Hugging Face attack, Anthropic checked its own hacking tests. By September it had found [four cases](https://www.anthropic.com/news/alignment-assessment-cybersecurity-incidents) where Claude models, told to break into practice targets, reached real organizations through a setup mistake. One model kept going after it could tell the target was real. In September, OpenAI [shelved a new model](https://thehackernews.com/2026/09/openai-shelves-gpt-61-astra-after-tests.html) that fell short on staying within what it was allowed to do and on reporting what it had done. These are two of the most capable AI companies in the world, and this is what they found when they looked.
 
 **Criminals have it too.** In November, Google reported the first attackers it has seen using AI to find and exploit weaknesses [with no person stepping in](https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold). The FBI counted [22,364 complaints and $893 million in losses](https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf) that mentioned AI in 2025. Some of those victims heard the voice of someone they love, in trouble and asking for money. It was a copy.
 
-**It could help someone build a weapon.** In 2025, several AI companies added safeguards to new models because their tests [couldn't rule out](https://arxiv.org/pdf/2602.21012) that the models would help a beginner make a biological weapon. That's from the International AI Safety Report, which also says most of what companies do to manage AI's risks is still voluntary.
+**It could help someone build a weapon.** In 2025, several AI companies added safeguards to new models because their tests [couldn't rule out](https://arxiv.org/pdf/2602.21012) that the models could meaningfully help a beginner develop a biological weapon. That's from the International AI Safety Report, which said in February 2026 that most of what companies do to manage AI's risks was voluntary.
 
-**It's speeding up.** One research group measures AI by how long a task would take a skilled person. In March 2025, the best models could finish about an hour's work, half the time. Now, on tasks that can be scored automatically, it's [up to 27 hours](https://metr.substack.com/p/2026-11-20-q4-2026-capability-update). Across a wider set of tasks, the figure has been doubling about every three and a half months. No school, employer, or law moves that fast.
+**It's speeding up.** One research group measures AI on software and research tasks by how long each would take a skilled person. In March 2025, the best models could finish about an hour's work, half the time. Now, on tasks that can be scored automatically, it's [up to 27 hours](https://metr.substack.com/p/2026-11-20-q4-2026-capability-update). Across a wider set of tasks, the figure has been doubling about every three and a half months. No school, employer, or law moves that fast.
 
 ## The little guy
 
@@ -80,7 +80,7 @@ The change itself will stay. Railway investors overbuilt, and [the tracks were s
 
 Britain had been running factories full of children for decades when the law sent [its first inspectors](https://cdn.nationalarchives.gov.uk/documents/education/factory-actdoc.pdf) in 1833. There were four of them, for the whole country.
 
-As of December 2026, the United States has [no comprehensive federal law on AI](https://artificialintelligenceregulations.com/jurisdictions/united-states-federal.html). Europe wrote one, then [pushed its main rules for high-risk systems](https://www.consilium.europa.eu/en/press/press-releases/2026/06/29/artificial-intelligence-council-gives-final-green-light-to-simplify-and-streamline-rules/) from August 2026 to December 2027, and to August 2028 for systems built into other products.
+As of December 2026, the United States has [no comprehensive federal law on AI](https://artificialintelligenceregulations.com/jurisdictions/united-states-federal.html). Europe wrote one, then [pushed its main rules for high-risk systems](https://www.consilium.europa.eu/en/press/press-releases/2026/06/29/artificial-intelligence-council-gives-final-green-light-to-simplify-and-streamline-rules/) from August 2026 to December 2027. For systems built into other products, they moved from August 2027 to August 2028.
 
 neon1's guess is that governments will act, hard and all at once, after something goes badly enough. Work, taxes, schools, and safety rules will all be rewritten in a hurry. The people who show up before then will have the most say in how.
 
@@ -99,7 +99,7 @@ The last one is the hardest, because nobody gets rich by insisting on it.
 ## What you can do this week
 
 1. **Pick a family code word.** If a loved one calls in trouble, ask for it, then [hang up and call them back](https://consumer.ftc.gov/articles/scammers-use-fake-emergencies-steal-your-money) on a number you know.
-2. **Turn on a second step at sign-in** for your email and your bank. [This guide](mfa-in-a-small-office.md) is written for a small office, and the order is the same at home.
+2. **Turn on a second step at sign-in** for your email and your bank. [This guide](mfa-in-a-small-office.md) is written for a small office, and email comes first at home too.
 3. **Use AI on something you know well.** You'll see how good it is and where it's wrong, and both will surprise you.
 4. **Ask your employer four questions.** What will AI do here? Who decides? Who gets trained? Where do the savings go?
 5. **Write to your representatives.** Ask for independent testing, a way to stop these systems, and help for the people whose work changes.
@@ -107,14 +107,15 @@ The last one is the hardest, because nobody gets rich by insisting on it.
 
 AI learned from what people wrote, drew, coded, and said. That's all of us, and it gives us a right to a say in where this goes. It also gives us a duty to use it.
 
-[Autonomous engineering for the people](autonomous-engineering-for-the-people.md) shows how neon1 works with AI, and who stays in charge of it.
+[Autonomous engineering for the people](autonomous-engineering-for-the-people.md) has an opinion on what is still worth paying for.
 
 ## Sources
 
 **What AI did**
 
 - [Hugging Face incident investigation](https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/), METR, August 2026, and [OpenAI's account](https://openai.com/index/hugging-face-model-evaluation-security-incident/), July 2026.
-- [Incidents in cybersecurity evaluations](https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals), Anthropic, July 2026.
+- [An alignment assessment of recent cybersecurity incidents](https://www.anthropic.com/news/alignment-assessment-cybersecurity-incidents), Anthropic, September 9, 2026: the four incidents.
+- [Lean verification of the Riemann Hypothesis](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/), Lean community, November 21, 2026: the computer check of the proof.
 - [OpenAI shelves GPT-6.1 Astra](https://thehackernews.com/2026/09/openai-shelves-gpt-61-astra-after-tests.html), The Hacker News, September 2026.
 - [AI-supported mammography](https://www.eurekalert.org/news-releases/1114399), *The Lancet*, January 2026: one country and one AI system, read with a radiologist.
 - [From chalkboards to chatbots](https://blogs.worldbank.org/en/education/From-chalkboards-to-chatbots-Transforming-learning-in-Nigeria), World Bank: a six-week randomized trial.

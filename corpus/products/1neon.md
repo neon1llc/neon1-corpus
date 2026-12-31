@@ -8,7 +8,7 @@ pdf: false
 published: "https://neon1.tech/1NEON/"
 origin: neon1-1NEON README.md
 status: adopted
-updated: 2027-01-02
+updated: 2027-01-01
 created: 2026-11-06
 edition: "1.16"
 row_group: site

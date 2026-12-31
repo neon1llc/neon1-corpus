@@ -4,7 +4,7 @@ title: "1NEON guide: overview, names, and addresses"
 summary: "What 1NEON is, how its frame works, every kind of ID and name it shows, and the address of every page."
 type: guide
 status: adopted
-updated: 2027-01-02
+updated: 2027-01-01
 created: 2026-11-10
 edition: "1.22"
 consumers: [portal, ai]

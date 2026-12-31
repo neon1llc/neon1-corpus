@@ -7,7 +7,8 @@ status: adopted
 updated: 2026-12-28
 created: 2026-12-08
 edition: "1.3"
-consumers: [site, chat, knowledge, ai]
+consumers: [site, knowledge, ai]
+listed: false
 pdf: true
 audience: "People, families, and small offices with technology that needs setting up, fixing, or explaining"
 related: [services, guides-password-manager-for-family, guides-backups-you-can-trust, guides-use-case-networks, case-cameras-to-grandmas-email]

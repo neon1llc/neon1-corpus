@@ -9,11 +9,11 @@ short:
 type: post
 topic: office
 status: adopted
-updated: 2026-12-29
+updated: 2026-12-31
 created: 2026-12-29
 about_on: 2027-01-26
 about: "Tax filing season"
-edition: "1.0"
+edition: "1.1"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Owners of small tax, bookkeeping, and accounting offices"
@@ -26,7 +26,7 @@ A client photographs their W-2, attaches it to an email, and writes "here you go
 
 The IRS doesn't want that email either. It tells taxpayers [not to email it](https://www.irs.gov/privacy-disclosure/irs-privacy-guidance-about-email-contact) a Social Security or bank account number, and to use a secure method instead.
 
-Your office has a legal reason as well. The FTC's Safeguards Rule, which [covers tax preparers](tax-preparers-are-financial-institutions.md), asks you to [encrypt client information](https://www.ecfr.gov/current/title-16/section-314.4) when it travels outside your network and wherever you keep it.
+Your office has a legal reason as well. The FTC's Safeguards Rule, which [covers tax preparers](tax-preparers-are-financial-institutions.md), requires you to [encrypt client information](https://www.ecfr.gov/current/title-16/section-314.4) when it travels outside your network and wherever you keep it.
 
 ## Pick one way
 
@@ -38,7 +38,7 @@ Clients follow one instruction better than four. Go down this list and stop at t
 
 Whichever you choose, check five things before the first client uses it:
 
-- [ ] Everyone in your office signs in with [a second step](mfa-in-a-small-office.md).
+- [ ] Everyone in your office signs in with [a second step](mfa-in-a-small-office.md), and so does every client who has a portal account.
 - [ ] One client can never see another's files.
 - [ ] You can see who uploaded what, and when.
 - [ ] You can delete a client's files, and you know when you will.

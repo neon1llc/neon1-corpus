@@ -187,7 +187,7 @@ const files = docs.map((doc, order) => {
 // means nothing to a reader of one exported file. Neo is such a reader, so its bundle lists every document that has
 // a page on the site, by corpus path, with what names that page: its id and its folder. That covers documents Neo
 // doesn't carry, such as the templates, so it can still link them
-const hasPage = (d) => ["adopted", "draft"].includes(d.data.status) && !waiting(d) && (d.data.consumers.includes("knowledge") || d.data.consumers.includes("blog"))
+const hasPage = (d) => ["adopted", "draft"].includes(d.data.status) && !waiting(d) && (d.data.consumers.includes("knowledge") || d.data.consumers.includes("blog")) && d.data.listed !== false
 const pages = Object.fromEntries(load().filter(hasPage).map((d) => [`corpus/${d.path}`, { id: d.data.id, section: d.section }]))
 
 const manifest = {

@@ -7,7 +7,7 @@ consumers: [chat, ai, portal]
 pdf: false
 origin: "neon1-site src/app/public/index.html#why"
 status: adopted
-updated: 2027-01-02
+updated: 2027-01-01
 created: 2025-09-07
 edition: "1.11"
 ---

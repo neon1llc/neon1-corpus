@@ -10,7 +10,7 @@ type: standard
 status: adopted
 updated: 2026-12-30
 created: 2025-08-26
-consumers: [knowledge, chat, ai]
+consumers: [chat, ai]
 pdf: true
 edition: "1.12"
 order: 14

@@ -10,7 +10,7 @@ type: page
 status: adopted
 updated: 2027-01-01
 created: 2025-09-07
-edition: "1.13"
+edition: "1.14"
 consumers: [knowledge, chat, ai]
 pdf: false
 audience: "Clients, partners, and anyone checking how long neon1 has been working and on what"
@@ -28,10 +28,8 @@ The records are the [state registration](registration.md), case studies, release
 | December 28, 2026 | bright opened to everyone | [bright](../products/bright.md) |
 | December 21, 2026 | bright, free courses and tutoring for any age, started | [bright](../products/bright.md) |
 | November 12, 2026 | First blog post | [Tax preparers are financial institutions](https://neon1.tech/blog/tax-preparers-are-financial-institutions/) |
-| November 10, 2026 | neon1's AWS infrastructure moved to code, in public | [Infrastructure release notes](https://github.com/neon1llc/neon1-aws-core/blob/main/CHANGELOG.md), v0.1.0 |
 | November 10, 2026 | Neo, the site's assistant, first released | [Neo release notes](https://github.com/neon1llc/neon1-chat/blob/main/CHANGELOG.md), v0.1.0 |
 | November 10, 2026 | 1NEON, the client portal, first released | [1NEON release notes](https://github.com/neon1llc/neon1-1NEON/blob/main/CHANGELOG.md), v0.1.0 |
-| November 9, 2026 | neon1's writing gathered into one public library, shared by the site, 1NEON, and Neo | [neon1-corpus](https://github.com/neon1llc/neon1-corpus) |
 | October 2026 | Postgraduate program in AI and machine learning completed, University of Texas at Austin | Certificate |
 | September to October 2026 | A patient intake portal for a dermatology practice, as a subcontractor | [Patient intake portal](../case-studies/intake-out-of-the-inbox.md) |
 | September to October 2026 | A permission-aware document assistant for an accounting firm, as a subcontractor | [Permission-aware document assistant](../case-studies/answers-in-seconds.md) |
@@ -48,8 +46,6 @@ The records are the [state registration](registration.md), case studies, release
 | September 7, 2025 | neon1.tech first published | [Site release notes](https://github.com/neon1llc/neon1-site/blob/main/CHANGELOG.md), v0.1.0 |
 | August to October 2025 | Point-of-sale and order tracking joined into one view for a small local business, managed remotely since | [Operations integration and monitoring](../case-studies/one-view-of-the-shop.md) |
 | August 18, 2025 | NEON1 registered as the name the company does business under | [Certificate of assumed name](registration.md), assumed name ID 7690257 |
-| August 14, 2025 | GitHub organization opened | [github.com/neon1llc](https://github.com/neon1llc) |
-| August 13, 2025 | neon1's AWS account opened, the home of everything it runs | Account record |
 | August 13, 2025 | neon1.tech registered | [Domain registry](https://rdap.org/domain/neon1.tech) |
 | **July 24, 2025** | **neon1 LLC formed in New York** | [Articles of organization](registration.md), filing 250724003758 |
 | September 2024 to July 2025 | Free projects for family, schools, nonprofits, and small businesses | Free work |

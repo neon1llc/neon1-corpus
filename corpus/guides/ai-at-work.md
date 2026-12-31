@@ -8,7 +8,7 @@ short:
   - "A person checks anything before it leaves the business. [Copy the one-page rules](#one-page-rules)."
 type: guide
 status: adopted
-updated: 2027-01-02
+updated: 2027-01-01
 created: 2026-12-22
 edition: "1.3"
 consumers: [chat, knowledge, ai]

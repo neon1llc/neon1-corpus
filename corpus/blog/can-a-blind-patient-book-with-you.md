@@ -9,11 +9,11 @@ short:
 type: post
 topic: office
 status: adopted
-updated: 2026-12-29
+updated: 2026-12-31
 created: 2026-12-29
 about_on: 2026-07-26
 about: "Anniversary of the Americans with Disabilities Act"
-edition: "1.0"
+edition: "1.1"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Owners and office managers of medical, dental, and other appointment-based offices"
@@ -41,7 +41,7 @@ Whatever stopped you can stop a patient. That could be someone who can't see the
 
 ## What usually breaks
 
-In February 2026, [WebAIM checked a million home pages](https://webaim.org/projects/million/). It found detectable problems on 95.9 percent of them, more than the year before. The common ones look like this in a booking form:
+In February 2026, [WebAIM checked a million home pages](https://webaim.org/projects/million/). It found detectable problems on 95.9 percent of them, more than the year before. Three of the common ones, and one that Taylor describes, look like this in a booking form:
 
 - **Fields with no label.** Half the pages had at least one. Gray text inside the box that vanishes when you type doesn't count.
 - **Buttons with no name.** The arrow that changes the month is often a picture with nothing for a screen reader to say.
@@ -52,9 +52,9 @@ A phone number near the top helps too, as long as someone answers it.
 
 ## What the law says, and when
 
-The Americans with Disabilities Act was signed on July 26, 1990, before most offices had a website. In 2024, federal agencies finally set out what an accessible website means for government offices and health care. In spring 2026, as the first deadlines arrived, [they pushed them back a year](https://nfb.org/images/nfb/publications/bm/bm26/bm2607/bm260703.htm). The National Federation of the Blind sued over the delay in May.
+The Americans with Disabilities Act was signed on July 26, 1990, before most offices had a website. In 2024, federal agencies finally set out what an accessible website means for government offices and health care. In spring 2026, as the first deadlines arrived, [they pushed them back a year](https://nfb.org/images/nfb/publications/bm/bm26/bm2607/bm260703.htm). The National Federation of the Blind sued in May 2026 to bring the old dates back, and [the court hasn't ruled](https://www.pacermonitor.com/public/case/64778075/National_Federation_of_the_Blind_v_Department_of_Justice_et_al), so these dates could move.
 
-If your practice takes Medicare, Medicaid, or other federal health funding, [the new dates](https://www.texmed.org/Template.aspx?id=67217) are May 11, 2027, with 15 or more employees, and May 10, 2028, with fewer. The rule covers what patients use: your website, your app, and the kiosk at the front desk.
+If your practice takes Medicare, Medicaid, or other federal health funding, [the new dates](https://www.federalregister.gov/documents/2026/05/11/2026-09266/extension-of-compliance-dates-for-nondiscrimination-on-the-basis-of-disability-accessibility-of-web) are May 11, 2027, with 15 or more employees, and May 10, 2028, with fewer. Those dates are for your website and your app. The older duty to serve patients with disabilities still applies today. So does [the rule on front-desk kiosks](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-A/part-84/subpart-I): if yours doesn't work for a patient, check them in at the desk, just as quickly and privately.
 
 Buying a product that adds a floating accessibility button won't settle it. The form underneath has to work.
 
@@ -67,7 +67,7 @@ Buying a product that adds a floating accessibility button won't settle it. The 
 > 3. The whole booking works from a keyboard, and you can always see where you are.
 > 4. Open times are listed as text, and full ones are left out.
 > 5. Errors say what to fix, beside the field.
-> 6. Text has at least 4.5 to 1 contrast against its background.
+> 6. Text has at least 4.5 to 1 contrast against its background (3 to 1 for large text).
 >
 > Please test with VoiceOver or NVDA and tell us what you found. We're aiming for WCAG 2.1, level AA.
 
@@ -80,4 +80,7 @@ Then ask a patient who uses a screen reader or large text how booking goes for t
 - [Scheduling healthcare appointments as a blind patient](https://blog.usablenet.com/healthcare-digital-accessibility-appointment-scheduling), Michael Taylor, UsableNet, February 2026: the checkbox, the calendar arrows, and the grayed-out times. UsableNet sells accessibility services.
 - [The WebAIM Million, 2026](https://webaim.org/projects/million/), WebAIM, March 2026: how many home pages had problems, and which.
 - [Federation sues government agencies over delayed web accessibility rules](https://nfb.org/images/nfb/publications/bm/bm26/bm2607/bm260703.htm), National Federation of the Blind, July 2026: the 2024 rules, the delay, and the lawsuit.
-- [HHS delays digital accessibility standards](https://www.texmed.org/Template.aspx?id=67217), Texas Medical Association, 2026: who is covered, what counts, and the new dates.
+- [Extension of compliance dates](https://www.federalregister.gov/documents/2026/05/11/2026-09266/extension-of-compliance-dates-for-nondiscrimination-on-the-basis-of-disability-accessibility-of-web), Federal Register, May 11, 2026: the new dates, and the duty that applies now.
+- [45 CFR 84.83 and 84.84](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-A/part-84/subpart-I), Electronic Code of Federal Regulations: websites, apps, and kiosks.
+- [Court docket, case 1:26-cv-02007](https://www.pacermonitor.com/public/case/64778075/National_Federation_of_the_Blind_v_Department_of_Justice_et_al), a public copy: the lawsuit over the delay.
+- [Consent order against accessiBe](https://search.ftc.gov/system/files/ftc_gov/pdf/d-o.222_3156_-_accessibe_final_consent_package_without_signatures-2.pdf), Federal Trade Commission: no unproven claims that a tool makes any website meet the standard.

@@ -9,12 +9,12 @@ short:
 type: post
 topic: websites
 status: adopted
-updated: 2026-12-29
+updated: 2026-12-31
 created: 2026-11-12
 about_on: 2026-12-01
-about: "The Optimizely attack was explained"
+about: "InfoQ reported on the Optimizely attack"
 covers: "November 2026"
-edition: "1.0"
+edition: "1.1"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Developers, and anyone who runs a small website"
@@ -23,7 +23,7 @@ related: [standards-security-and-data, company-architecture, blog-switching-a-wh
 
 # How to make a website run only its own code
 
-On September 14, 2026, attackers used a stolen key to change the scripts that Brevo, an email marketing company, serves for its sign-up forms and chat widget. For [about five and a half hours](https://www.bleepingcomputer.com/news/security/brevo-supply-chain-attack-injected-clickfix-scripts-on-customer-sites/), websites that loaded those scripts could show visitors a fake "verify you are human" page that told them to run a command on their computer. One security firm estimated that up to 100,000 sites may have been affected.
+On September 14, 2026, attackers used a stolen key to change the scripts that Brevo, an email marketing company, serves for its sign-up forms and chat widget. For [more than four hours](https://www.bleepingcomputer.com/news/security/brevo-supply-chain-attack-injected-clickfix-scripts-on-customer-sites/), websites that loaded those scripts could show visitors a fake "verify you are human" page that told them to run a command on their computer. One security firm, Sansec, [put the number of affected sites](https://sansec.io/research/brevo-supply-chain-attack) at more than 100,000.
 
 The owners of those sites had pasted in one line from a company they trusted. That's how most small sites get a newsletter box.
 
@@ -31,7 +31,7 @@ Two months later it happened to large ones. On November 16, attackers changed sc
 
 ## The header that limits it
 
-A [Content Security Policy](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CSP), or CSP, is a response header that tells the browser where a page may load things from. A strict one starts like this:
+A [Content Security Policy](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CSP), or CSP, is a response header that tells the browser where a page may load things from. A tight one, for a site that serves all its own files, starts like this:
 
 ```text
 default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:;
@@ -41,13 +41,13 @@ form-action 'self'; frame-ancestors 'none'
 
 `'self'` means your own address. With this policy, a script from anywhere else won't load, and neither will one written directly into the page. If someone finds a way to slip code into your HTML, the browser refuses to run it, which is why [OWASP recommends a CSP](https://cheatsheetseries.owasp.org/cheatsheets/Content_Security_Policy_Cheat_Sheet.html) as a second layer against cross-site scripting.
 
-Know its limit. If your policy names a vendor's address so that their widget works, then whatever that address serves will run. A policy that allowed Brevo's scripts would have let the changed ones through. The Optimizely script came from an allowed address too, but it fetched the rest of the attack from somewhere else, and researchers noted that a strict enough policy could have blocked that part. The protection comes from how short the list is.
+Know its limit. If your policy names a vendor's address so that their widget works, then whatever that address serves will run. A policy that allowed Brevo's or Optimizely's address would have let the changed script load. In both attacks that script then fetched the rest from somewhere else, and a short enough list could have blocked that part. The protection comes from how short the list is.
 
 ## What it costs
 
 You give up inline `<script>` blocks, `style="..."` attributes, `onclick` handlers, and any widget you don't name. Analytics, chat bubbles, embedded maps, and newsletter boxes each have to earn a line in the policy or go. A plain HTML form that posts to your own address can replace many of them.
 
-neon1.tech sends a policy like the one above, set once at the content delivery network so that every page gets it, including pages added later.
+neon1.tech's main site sends a policy like the one above, set once at the content delivery network so that every page there gets it, including pages added later. The client portal and bright have their own.
 
 ## The bug it caused
 
@@ -74,3 +74,5 @@ The policies neon1 uses are in [neon1-aws-core](https://github.com/neon1llc/neon
 - [Content Security Policy](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CSP), MDN: what each directive does, and report-only mode.
 - [Content Security Policy cheat sheet](https://cheatsheetseries.owasp.org/cheatsheets/Content_Security_Policy_Cheat_Sheet.html), OWASP: CSP as defense in depth.
 - [Mermaid](https://mermaid.js.org/): the diagram language.
+- [Brevo supply chain attack](https://sansec.io/research/brevo-supply-chain-attack), Sansec, September 16, 2026: the number of sites, and what the changed scripts loaded.
+- [Post-mortem on the ClickFix script](https://status.brevo.com/incidents/01M2QBC4EZ24ZACW6SWQYVW8N3/write-up), Brevo: the hours the scripts were changed.

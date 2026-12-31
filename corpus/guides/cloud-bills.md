@@ -10,7 +10,8 @@ status: adopted
 updated: 2026-12-30
 created: 2026-12-22
 edition: "1.1"
-consumers: [chat, knowledge, ai]
+consumers: [knowledge, ai]
+listed: false
 pdf: true
 audience: "Owners and teams with a cloud account, or AI tools billed by use"
 related: [guides-use-case-cloud, guides-before-you-buy, guides-ai-at-work]

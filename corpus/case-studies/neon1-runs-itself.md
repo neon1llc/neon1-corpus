@@ -9,48 +9,45 @@ area: operations
 kind: own
 role: "Design, build, and operation"
 when: "2026"
-updated: 2027-01-02
+updated: 2027-01-01
 created: 2026-12-29
 edition: "1.1"
-consumers: [site, chat, knowledge, ai]
+consumers: [site, knowledge, ai]
+listed: false
 pdf: true
 key: neon1
 order: 9
 stat_key: "written once"
 stat: "· read everywhere"
 short_problem: "One business, many places for its words, work, and records."
-short_work: "One source for public words, a client portal, infrastructure as code, and dev before live."
-short_results: "The website, 1NEON, bright, and Neo are live."
+short_work: "One source for public words, a client portal, and dev before live."
+short_results: "The website, 1NEON, and Neo are live."
 short_after: "neon1 runs it."
 ---
 
 # How neon1 runs itself
 
-neon1 is the client in this study. It is work neon1 did for itself.
+neon1 is the client in this study.
 
 ## Needs
 
-neon1 needed a public website, answers for visitors, a place for client work, and one view of its own operations. The same facts appear in many of those places, and they have to agree. Changes have to be tried before anyone depends on them.
+neon1 needed a public website, answers for visitors, and a place for client work. The same facts appear in many of those places, and they have to agree. Changes have to be tried before anyone depends on them.
 
 ## Execute
 
-- **One source for public words.** The website, the Knowledge Center, its PDFs, and Neo read [the same files](../company/architecture.md#one-source-for-every-word).
-- **A portal for client work.** [1NEON holds projects, approvals, and invoices](neon1-client-portal.md).
-- **Infrastructure as code.** It runs on [AWS](../company/architecture.md#the-whole-picture), defined in Terraform.
-- **Dev before live.** A change is [tried on dev](../company/architecture.md#trying-a-change-on-dev-first), then [shipped](../company/architecture.md#how-a-change-ships).
-- **Sign-in without passwords.** [One account](neon1-sign-in.md) for 1NEON and bright.
-- **Monitoring with a choice.** neon1 wrote its own [visit monitoring](neon1-visit-monitoring.md). Visitors choose what it records.
-- **Recovery, tested.** [Targets and a timed restore](neon1-recovery.md) for client records.
-- **One view of the business.** A private portal brings visitors, money, and work boards together.
-
-![Visitors in neon1's private portal, with made-up data](../../images/admin-visitors.png "Visitors. Made-up data.")
-![Work boards in neon1's private portal, with made-up data](../../images/admin-boards.png "Boards. Made-up data.")
-![Money in neon1's private portal, with made-up data](../../images/admin-money.png "Money. Made-up data.")
+- **One source for public words.** The website, the Knowledge Center, its PDFs, and Neo read the same files.
+- **A portal for client work.** [1NEON](../products/1neon.md) holds projects, approvals, and invoices.
+- **Sign-in without passwords.** One account for 1NEON and bright, by emailed code or passkey.
+- **Monitoring with a choice.** neon1 wrote its own visit monitoring, and [visitors choose](../company/monitoring.md) what it records.
+- **Dev before live.** A change is tried on a private copy of the site before it ships.
+- **Recovery, tested.** Backups are restored and timed.
 
 ## Observe
 
-The website, the [Knowledge Center](https://neon1.tech/knowledge/), [1NEON](https://neon1.tech/1NEON/), [bright](https://neon1.tech/bright/), and [Neo](../company/architecture.md#asking-neo) are live. A public fact is changed in one file. Releases carry version numbers and changelogs you can read in public, such as the [website's](https://github.com/neon1llc/neon1-site/blob/main/CHANGELOG.md).
+The website, the [Knowledge Center](https://neon1.tech/knowledge/), [1NEON](https://neon1.tech/1NEON/), and Neo are live. A public fact is changed in one file.
+
+On December 29, 2026, the portal's records and files were restored from backup on a development copy with test data. The records took 8 minutes and the files 16.
 
 ## Normalize
 
-There is no handover: neon1 keeps running it. See [how neon1 is built](../company/architecture.md), the [privacy and data policy](../policies/privacy.md), and the public code on [GitHub](https://github.com/neon1llc).
+There is no handover: neon1 keeps running it. See [how neon1 is built](../company/architecture.md) and the public code on [GitHub](https://github.com/neon1llc).

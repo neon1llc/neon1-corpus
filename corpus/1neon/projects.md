@@ -4,7 +4,7 @@ title: "1NEON guide: projects, phases, lanes, and work"
 summary: "How projects move through phases and lanes, how work is planned, and how options, approvals, hours, purchases, handover, invoices, and payments work."
 type: guide
 status: adopted
-updated: 2027-01-02
+updated: 2027-01-01
 created: 2026-11-10
 edition: "2.45"
 consumers: [portal, ai]

@@ -2,6 +2,11 @@
 
 Every substantive change to the legal pages, newest first, so a lawyer can review it. The terms of use and privacy policy mirror `apps/web/src/legal/` in the 1NEON repo, and the service agreement mirrors `packages/domain/src/agreement.ts`, so a change here is made there too.
 
+## How neon1 uses AI 2.18, January 1, 2027: shorter
+
+- **policies/ai-use.md.** Says in one paragraph and three lines what 2.17 said in eight: AI is used throughout, facts are checked and changes tested, a person approves each production release, payment, outside email, and step that can't be undone, and client data is never deleted automatically. The rules for confidential, payment, and health information are unchanged.
+- For a lawyer: none.
+
 ## Monitoring after typing, in 1NEON, and of searches and Neo, January 1, 2027
 
 - **policies/privacy.md 7.40.** Monitoring counts searches and how many pages matched, and that Neo was opened, asked, or answered, with no words. After someone types, a recording goes on with only pointer, presses, scrolling, and window size, and later pages in that tab have their words hidden. Until now it stopped. Visit records also say yes or no to whether a browser's name belongs to a program, such as a search crawler, even with sources off.

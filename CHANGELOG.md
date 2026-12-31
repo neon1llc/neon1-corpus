@@ -11,6 +11,8 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- The Knowledge Center lists fewer pages, for what a visitor needs; the rest keep their addresses. Repeated text is cut, How neon1 is built and How neon1 uses AI (2.18) are shorter, and policies show an effective date in place of an edition number.
+- Five case studies about neon1's own systems are one, How neon1 runs itself.
 - Autonomous engineering for the people: the direction it quotes no longer says to work around a blocker.
 - bright help (1.7) and bright (1.21): accounts for children under 13 aren't open yet, as bright's Family page says.
 - Checked against the code: Neo's directive (3.26) says Neo has only a blog post's summary; bright (1.20) names Scam or not? as the first course for adults and teams; bright help (1.6) lists it among what opens without signing in; 1NEON help (2.80) gives the calendar address's range, a month back to a year ahead and anything overdue; the pages guide (1.41) says Coming up shows each invoice still owed.

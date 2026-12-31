@@ -7,6 +7,7 @@ status: adopted
 updated: 2026-11-27
 created: 2025-08-19
 consumers: [knowledge, ai]
+listed: false
 pdf: true
 edition: "2.0"
 origin: "neon1's internal handbook, evidence and publication form and the planning notes, working templates"

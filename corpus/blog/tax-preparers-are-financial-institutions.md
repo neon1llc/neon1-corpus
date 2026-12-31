@@ -9,7 +9,7 @@ short:
 type: post
 topic: office
 status: adopted
-updated: 2027-01-02
+updated: 2027-01-01
 created: 2026-11-12
 about_on: 2026-11-12
 about: "The blog opened"

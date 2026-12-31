@@ -10,7 +10,8 @@ status: adopted
 updated: 2026-12-30
 created: 2026-12-22
 edition: "1.1"
-consumers: [chat, knowledge, ai]
+consumers: [knowledge, ai]
+listed: false
 pdf: true
 audience: "Owners and anyone who manages a business email domain"
 related: [guides-security-baseline, guides-payment-fraud, guides-own-your-accounts]

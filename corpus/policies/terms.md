@@ -34,7 +34,7 @@ neon1.tech describes neon1's services. The information is general and isn't prof
 1NEON is where neon1 and its clients plan, run, measure, and hand over projects. You can join by invitation, or make your own free account (section 3).
 
 - **Your account.** Sign in with a code sent to your email, or with a passkey.
-- Admin actions (inviting people, changing access or settings, and deleting someone else's comment or file) also need a recent confirmation with a passkey, an authenticator app, or a text-message code.
+- Admin actions (inviting people, changing access or settings, and deleting a project or someone else's comment or file) also need a recent confirmation with a passkey, an authenticator app, or a text-message code.
 - Approving, signing, and accepting a handover need a confirmation from the last 10 minutes. If your account has no passkey, a code sent to your email can be that confirmation.
 - Keep your sign-in methods secure and don't share your account.
 - Tell neon1 right away at the address below if you think someone else has used it.
@@ -66,7 +66,7 @@ neon1 works to keep the portal available and secure, but it's provided "as is" a
 ### 5. Ending access
 
 - Your organization can stop using 1NEON at any time, and anyone with a free account can ask neon1 to delete it.
-- An admin can download its data from Settings (Download everything) while the organization is open, and can ask neon1 for it at any time. The download leaves out private messages between someone else and neon1, and options and invoices neon1 hasn't shared yet. neon1 keeps access to your organization while work is under way; once every project is closed or archived, an admin can remove that access from People, and give it back later.
+- An admin can download its data from Settings (Download everything) while the organization is open, and can ask neon1 for it at any time. The download leaves out private messages between someone else and neon1, and options and invoices neon1 hasn't shared yet. neon1 keeps access to your organization while work is under way; once every project is closed, an admin can remove that access from People, and give it back later.
 - neon1 may suspend or turn off an account that breaks these terms or puts others at risk, and will tell you why unless the law or a security reason prevents it.
 - Two suspensions happen automatically.
 - A client organization with no sign-in or change for 60 days is suspended, after reminder emails to its admins at 30, 45, and 53 days. A paused project, a care plan, or an invoice still owing holds that count.
@@ -100,11 +100,11 @@ bright, at neon1.tech/bright, is neon1's place to learn and be tutored. It uses 
 - A child under 13 joins only through a parent's or guardian's own verified account, after the parent agrees to each use of the child's information.
 - That parent can invite the other parent, or approve one who uses a parent code, and that parent then has the same choices.
 - A sign-in card or PIN opens the child's account, so keep it as you would a key.
-- A parent can leave while another parent is linked, or when the teen has their own account and isn't tutored, and can't remove another parent.
+- A parent can leave while another parent is linked, and can't remove another parent.
 - From 13, a parent can move the child to their own account.
 - A parent or guardian who links a learner under 18 accepts these terms for that learner and is responsible for how the learner uses bright.
 
-- **Teens.** A linked guardian sees a teen's sessions, assignments, messages, recaps, skill levels, and practice time and results, and the tutor sees the teen's practice. A teen's notebook and pages stay private unless the teen shares them, and what a teen shares with the tutor, the guardian sees too. A teen with their own account decides whether to delete their data. A guardian's access ends when the learner turns 18. The [privacy policy](https://neon1.tech/knowledge/policies/privacy/) says who sees what.
+- **Teens.** A linked guardian sees a teen's sessions, assignments, messages, recaps, and skill levels, and the tutor sees the teen's practice. A teen's notebook and pages stay private unless the teen shares them, and what a teen shares with the tutor, the guardian sees too. A teen with their own account decides whether to delete their data. A guardian's access ends when the learner turns 18. The [privacy policy](https://neon1.tech/knowledge/policies/privacy/) says who sees what.
 - **Courses and tutoring.** The courses are free. Tutoring is arranged with neon1 directly, and its price and schedule are agreed before it starts. Live sessions aren't recorded, and you agree not to record one without the consent of everyone in it and, for a learner under 18, of a guardian.
 - **AI tools.** These aren't turned on yet in bright. A tutor's AI drafts and the assistant are automated and can be wrong, so check what matters against the lesson or with your tutor. AI drafts about a learner under 18 stay off until a parent or guardian allows them, and a teen can stop them. The assistant answers adults only. The [AI use policy](https://neon1.tech/knowledge/policies/ai-use/) says what each tool sends to a model.
 - **AI credit.** AI tools are paid from one balance on your neon1 account, shared with Neo in 1NEON.

@@ -7,6 +7,7 @@ status: adopted
 updated: 2026-12-28
 created: 2025-09-16
 consumers: [knowledge, ai]
+listed: false
 pdf: true
 featured: true
 edition: "1.3"
