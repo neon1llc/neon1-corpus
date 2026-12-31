@@ -7,9 +7,9 @@ short:
   - "You can try the walkthrough, sample project, and demo without signing in."
 type: faq
 status: adopted
-updated: 2027-01-02
+updated: 2027-01-01
 created: 2026-11-07
-edition: "2.80"
+edition: "2.81"
 consumers: [site, chat, knowledge, ai, portal]
 pdf: false
 published: "https://neon1.tech/1NEON/"

@@ -8,7 +8,7 @@ short:
   - "Card and bank details go to Stripe, not neon1."
 type: policy
 status: adopted
-updated: 2027-01-02
+updated: 2027-01-01
 created: 2026-12-26
 edition: "1.13"
 consumers: [knowledge, ai]
