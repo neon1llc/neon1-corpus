@@ -6,12 +6,13 @@
 // on GitHub (corpus/standards/documentation.md lists them): steps (a numbered list whose every item opens in bold), key figures
 // (> [!figures] over "- **value** label" items), a bar list (> [!bars], the same items drawn to one scale), number columns (right-aligned), and before-and-after tables
 // (a Before and an After column gain a row of paired bars when both values are comparable). Raw HTML in a document is escaped, never passed through.
-// A ```cycles fence is a set of cycles, each a name, its steps in order, and what each step covers (cycles below). A ```mermaid fence becomes its diagram, drawn ahead of time by tools/diagrams.mjs into diagrams/<key>.svg,
+// A ```cycles fence is a set of cycles, each a name, its steps in order, who moves each on, and what each step covers (tools/cycles.mjs). A ```mermaid fence becomes its diagram, drawn ahead of time by tools/diagrams.mjs into diagrams/<key>.svg,
 // as an image with its alt text; without a drawing it stays a code block. Exports
 // copy the drawings their documents use into <bundle>/diagrams/.
 
 import { createHash } from "node:crypto"
 import { existsSync, readFileSync } from "node:fs"
+import { cycles } from "./cycles.mjs"
 
 
 // Escaping for text and attribute values
@@ -249,38 +250,6 @@ function valueItems(inner) {
 }
 const figuresTitle = (title) => (title ? `<p class="figures-title">${inline(title)}</p>` : "")
 
-// A ```cycles fence is a map in four levels, and every line has one shape:
-//   Name: what it asks                                          a cycle
-//   - Phase (a person): what it does. | covers | tools | back   one of its phases, back being where a failed check goes
-//   => what it hands the next cycle
-//   + Tool (kind): why it's used. | parts                       a tool, practice, service, or standard, in one part of neon1 or more
-//   * Part: what it is                                          a part of neon1
-// "Everything" stands for every part. It renders as nested lists, which the site's js/cycles.js draws. A line of any other shape, or a
-// name that nothing defines, leaves it a code block
-function cycles(lines) {
-  const all = [], tools = [], parts = [], split = (s) => s.split(", ")
-  for (const line of lines.filter((l) => l.trim())) {
-    const step = line.match(/^- ([^:|(]+?)( \(a person\))?: ([^|]+) \| ([^|]+?) \| ([^|]+?)(?: \| ([^|]+))?$/), tool = line.match(/^\+ ([^:|(]+) \(([^)]+)\): ([^|]+) \| ([^|]+)$/)
-    const part = line.match(/^\* ([^:|]+): ([^|]+)$/), hands = line.match(/^=> ([^|]+)$/), name = line.match(/^([^-+*=:|][^:|]*): ([^|]+)$/)
-    if (step && all.length) all.at(-1).steps.push(step)
-    else if (tool) tools.push({ name: tool[1], kind: tool[2], line: tool[3], parts: tool[4] })
-    else if (part) parts.push({ name: part[1], line: part[2] })
-    else if (hands && all.length) all.at(-1).hands = hands[1]
-    else if (name) all.push({ name: name[1], line: name[2], steps: [] })
-    else return null
-  }
-  const names = parts.map((p) => p.name), used = new Set(all.flatMap((c) => c.steps.flatMap((s) => split(s[5]))))
-  for (const t of tools) t.parts = t.parts === "Everything" ? names : split(t.parts)
-  if (!all.length || all.some((c) => c.steps.length < 3) || tools.some((t) => !used.has(t.name) || t.parts.some((p) => !names.includes(p))) || [...used].some((n) => !tools.find((t) => t.name === n))) return null
-  const list = (words, tag) => words.map((w) => `<span ${tag}>${inline(w)}</span>`).join(", ")
-  const step = ([, word, person, does, pieces, uses, back]) => `<li data-step${person ? " data-person" : ""}${back ? ` data-back="${attr(back)}"` : ""}><strong data-word>${inline(word)}</strong>. <span data-does>${inline(does)}</span>${person ? " A person decides." : ""}${back ? ` If it fails, back to ${inline(back)}.` : ""} <small class="cy-covers">Covers ${list(split(pieces), "data-piece")}. Uses ${list(split(uses), "data-uses")}.</small></li>`
-  const lists = all.map((c, i) => `<li data-cycle><strong data-name>${inline(c.name)}</strong>: <span data-line>${inline(c.line)}</span><ol>${c.steps.map(step).join("")}</ol>${c.hands ? `<p>Then ${inline(all[(i + 1) % all.length].name)} gets: <span data-hands>${inline(c.hands)}</span></p>` : ""}</li>`).join("")
-  const inside = (p) => tools.filter((t) => t.parts.includes(p.name)).map((t) => t.name).join(", ")
-  const why = `<p><strong>Tools, practices, and standards</strong></p><ul>${tools.map((t) => `<li data-tool data-kind="${attr(t.kind)}"><strong data-name>${inline(t.name)}</strong> (${inline(t.kind)}). <span data-line>${inline(t.line)}</span> <small class="cy-covers">In ${t.parts.length === names.length ? `every part<span data-every></span>` : list(t.parts, "data-in")}.</small></li>`).join("")}</ul>`
-  const where = `<p><strong>Parts of neon1</strong></p><ul>${parts.map((p) => `<li data-part><strong data-name>${inline(p.name)}</strong>. <span data-line>${inline(p.line)}</span> <small class="cy-covers">Uses ${inline(inside(p))}.</small></li>`).join("")}</ul>`
-  return `<div class="cy"><details class="cy-list" open><summary>The whole map in words</summary><ul>${lists}</ul>${tools.length ? why + where : ""}</details></div>`
-}
-
 // "> [!figures] Optional title" over "- **value** label" items: a row of key figures, each a value over its label.
 // Any other line makes it an ordinary callout's list, so nothing is lost
 function figures(inner, title) {
@@ -317,7 +286,7 @@ export function render(markdown) {
       const code = []
       for (i++; i < lines.length && !isFence(lines[i]); i++) code.push(lines[i])
       i++
-      const drawn = lang === "mermaid" ? diagram(code.join("\n")) : lang === "cycles" ? cycles(code) : null
+      const drawn = lang === "mermaid" ? diagram(code.join("\n")) : lang === "cycles" ? cycles(code, { inline, attr }) : null
       out.push(drawn ?? `<pre><code${lang ? ` class="language-${attr(lang)}"` : ""}>${escape(code.join("\n"))}</code></pre>`)
     } else if (isHeading(line)) {
       const [, hashes, text] = line.trim().match(/^(#+) +(.*?)( +#+)?$/)

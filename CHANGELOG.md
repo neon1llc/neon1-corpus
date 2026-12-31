@@ -21,6 +21,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- Autonomous engineering for the people (1.9): the cycles say who does each phase and who moves it on (AI, a person, or both), add the phases a person does (Ask and Complain), and say that a person can steer any phase or send it back to the one before. The map in words is grouped, with tools by kind.
 - Autonomous engineering for the people (1.6): four lines about checks and access say only what holds today.
 - Testing and review (2.9): says a person approves each release, which is the step a person approves.
 - AI at work (1.2) and the AI answer in Working with neon1 (1.52): an AI tool that can act starts read-only, a person approves what it sends, pays, or deletes, and neon1's AI works alone only where a mistake can be undone.

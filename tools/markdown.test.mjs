@@ -86,17 +86,26 @@ test("lists: an indented paragraph or list after a blank line stays in its item,
 })
 
 test("a cycles fence is nested lists the site draws as rings, and any other shape stays code", () => {
-  const map = "Build: How it's made.\n- Plan (a person): Settle it. | Scope, Cost | Notes\n- Make: Do it. | Code | Editor, Notes\n- Check: Try it. | Tests | Editor | Make\n=> A tested build.\n\n+ Notes (practice): Written first. | Everything\n+ Editor (tool): Where it's typed. | Site\n\n* Site: The pages.\n* Shop: The till."
+  const map = "Build: How it's made.\n- Plan (a person): Settle it. | Scope, Cost | Notes\n- Make (AI, then both; One drafts, one agrees.): Do it. | Code | Editor, Notes\n- Check: Try it. | Tests | Editor | Make\n=> A tested build.\n\n+ Notes (practice): Written first. | Everything\n+ Editor (tool): Where it's typed. | Site\n\n* Site: The pages.\n* Shop: The till."
   const fence = (text) => render("```cycles\n" + text + "\n```"), html = fence(map)
   assert.match(html, /^<div class="cy"><details class="cy-list" open>/)
   assert.equal(html.match(/data-step/g).length, 3)
-  assert.match(html, /<li data-step data-person><strong data-word>Plan<\/strong>/)
-  assert.match(html, /data-back="Make">.*If it fails, back to Make\. <small/)
+  assert.match(html, /<li data-step data-who="person" data-moves="person" data-person><strong data-word>Plan<\/strong>.*?<b>Who<\/b> <span data-whose>A person does it, and moves it on\./)
+  // Who does each phase and who moves it on, with its note, and both ways back: a person's to the phase before, a failed check's to the one named
+  assert.match(html, /<li data-step data-who="ai" data-moves="both"><strong data-word>Make<\/strong>.*<b>Who<\/b> <span data-whose>AI does it\. AI and a person together move it on\.<\/span> <span data-note>One drafts, one agrees\.<\/span>/)
+  assert.match(html, /data-who="ai" data-moves="ai" data-back="Make" data-backs="ai\|Make">.*<b>Who<\/b> <span data-whose>AI does it, and moves it on by itself\..*<span data-sent>A person can steer it at any point, or send it back to Make\.<\/span> A failed check sends it back to Make\./)
+  assert.match(html, /Plan<\/strong>.*?or send it back to Build\.<\/span>/)
+  // Several ways back, each with who sends it: the first of AI's is all an older site reads, and one that names nothing leaves a code block
+  const more = fence(map.replace("| Editor | Make", "| Editor | Make; Plan (a person); Build (both)"))
+  assert.match(more, /data-back="Make" data-backs="ai\|Make;person\|Plan;both\|Build">.*A failed check sends it back to Make\. A person can also send it back to Plan\. AI and a person together can send it back to Build\./)
+  assert.match(fence(map.replace("| Editor | Make", "| Editor | Mend")), /^<pre><code class="language-cycles">/)
   assert.match(html, /<p>Then Build gets: <span data-hands>A tested build\.<\/span><\/p>/)
-  assert.match(html, /Covers <span data-piece>Scope<\/span>, <span data-piece>Cost<\/span>\. Uses <span data-uses>Notes<\/span>\./)
+  assert.match(html, /<b>Covers<\/b> <span data-piece>Scope<\/span>, <span data-piece>Cost<\/span>\.<\/span><span class="cy-row"><b>Uses<\/b> <span data-uses>Notes<\/span>\./)
   assert.match(html, /data-kind="practice"><strong data-name>Notes<\/strong>.*In every part/)
+  // Tools come grouped by kind
+  assert.match(html, /<strong>Tools<\/strong><\/p><ul class="cy-cols"><li data-tool data-kind="tool"><strong data-name>Editor.*<strong>Practices<\/strong><\/p><ul class="cy-cols"><li data-tool data-kind="practice">/)
   assert.match(html, /In <span data-in>Site<\/span>\./)
   assert.match(html, /<li data-part><strong data-name>Shop<\/strong>\. <span data-line>The till\.<\/span> <small class="cy-covers">Uses Notes\./)
   // A tool nobody defined, a tool no phase uses, and a part that isn't there
-  for (const bad of [map.replace("+ Editor", "+ Edits"), map.replace("| Scope, Cost | Notes", "| Scope, Cost | Editor").replace("Editor, Notes", "Editor"), map.replace("| Site", "| Stie"), "Build: How.\n- Plan without its pieces"]) assert.match(fence(bad), /^<pre><code class="language-cycles">/)
+  for (const bad of [map.replace("+ Editor", "+ Edits"), map.replace("| Scope, Cost | Notes", "| Scope, Cost | Editor").replace("Editor, Notes", "Editor"), map.replace("| Site", "| Stie"), "Build: How.\n- Plan without its pieces", map.replace("(AI, then both;", "(AI, then nobody;")]) assert.match(fence(bad), /^<pre><code class="language-cycles">/)
 })

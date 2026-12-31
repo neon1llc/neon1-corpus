@@ -70,7 +70,7 @@ Documents are plain Markdown that reads well on GitHub. A few patterns are drawn
 | A table with a Before and an After column | Paired bars beside each row whose two values measure the same thing |
 | `> [!note]`, `[!tip]`, `[!important]`, `[!warning]`, `[!caution]`, `[!example]` | A callout box, as on GitHub |
 | A `mermaid` code fence with a `%% alt:` line | A drawn diagram with its description |
-| A `cycles` code fence: `Name: what it is` over `- Step: what it does \| piece, piece` lines | One loop of every step, with what each covers around it and threads between repeated words, and the same words as a list |
+| A `cycles` code fence: `Name: what it is` over `- Step (who): what it does \| piece, piece \| tool, tool` lines, where who is `a person`, `both`, or left out for AI, and `AI, then both` names who moves it on when that differs | One loop of every step, with who moves each one on, what each covers around it, and threads between repeated words, and the same words as a list |
 | A line holding only `![description](../../images/name.png "Caption")` | A captioned picture; lines in a row sit side by side |
 
 Use a block only when the content already has that shape: a table for facts compared across rows, a list for parallel items, steps for an order that matters, key figures for two to four numbers the reader should remember, bars for a few values whose sizes matter more than their digits, and a diagram for a flow, a timeline, or how parts connect.
