@@ -146,14 +146,14 @@ Exploration: What's worth trying next?
 
 + Primary sources (practice): Open the original document, because a summary drops the conditions. | Everything
 + Open source first (practice): Look for something proven and freely licensed before writing anything new. | Everything
-+ Design tokens (practice): Each color, size, and space is named once, so changing it there changes it everywhere. | Website, 1NEON, bright, Operations, Shared parts
++ Design tokens (practice): Each color, size, and space is named once, so changing it there changes it everywhere. | Website, Knowledge Center, 1NEON, bright, Neo, Operations, Shared parts
 + WCAG (standard): The international guidelines for pages people with disabilities can use. | Website, Knowledge Center, 1NEON, bright, Neo, Operations, Shared parts
 + Well-Architected (standard): Amazon's guide to weighing security, reliability, and cost in the same design. | Website, Knowledge Center, 1NEON, bright, Neo, Operations
 + Open design (standard): Kerckhoffs's principle. Anyone may read how it works, because only the keys are secret. | Everything
 + Done in writing (practice): What has to be true at the end, agreed before the work starts. | Everything
 + Spending limit (practice): Costly work gets an estimate and a hard stop before it runs. | Everything
 + Storybook (tool): Shows every shared control in all its states, so a new screen starts from a working one. | Shared parts
-+ Tiptap (tool): An open source writing editor, fitted to neon1's pages. | 1NEON, bright
++ Tiptap (tool): An open source writing editor, fitted to neon1's pages. | Knowledge Center, 1NEON, bright
 + Excalidraw (tool): The open source whiteboard in a bright notebook. | bright
 + Hono (tool): A small server framework that runs the same on a laptop and in the cloud. | 1NEON, bright
 + Zod (tool): Turns away requests that aren't the shape the server expects. | 1NEON, bright
@@ -161,41 +161,41 @@ Exploration: What's worth trying next?
 + DynamoDB (service): Keeps the records, with no database server to patch. | 1NEON, bright, Neo, Operations
 + React (tool): Builds screens from parts, so fixing a part fixes every screen that has it. | 1NEON, bright, Operations, Shared parts
 + TypeScript (tool): Catches a wrong name or a missing value before the code runs. | 1NEON, bright, Operations, Shared parts
-+ No framework (practice): Public pages are plain HTML, CSS, and JavaScript, so there is less to load and less to break. | Website, Knowledge Center
++ No framework (practice): Public pages are plain HTML, CSS, and JavaScript, so there is less to load and less to break. | Website, Knowledge Center, Neo
 + NIST SSDF (standard): The US government's list of habits that keep flaws out of software. | Everything
-+ Playwright (tool): Drives real browsers through a page the way a person would. | Website, Knowledge Center, 1NEON, bright, Operations, Shared parts
++ Playwright (tool): Drives real browsers through a page the way a person would. | Everything
 + Vitest (tool): Checks one rule at a time, in seconds. | 1NEON, bright, Shared parts
-+ Chaos runs (practice): Double clicks, reused codes, and odd orders have to end where a careful visit does. | 1NEON, bright
-+ axe (tool): Finds missing labels, weak contrast, and other things that shut people out. | Website, 1NEON, bright, Operations
++ Chaos runs (practice): Double clicks, reused codes, and odd orders have to end where a careful visit does. | Website, Knowledge Center, 1NEON, bright, Neo, Operations, Agent rules
++ axe (tool): Finds missing labels, weak contrast, and other things that shut people out. | Website, Knowledge Center, 1NEON, bright, Operations, Shared parts, Agent rules
 + Blind review (practice): For sensitive changes and releases, separate reviewers judge the work without the builder's reasons. | Everything
 + OWASP ASVS (standard): The list of requirements a security review reads an application against. | Website, 1NEON, bright, Neo, Operations, Shared parts
 + MITRE ATT&CK (standard): A catalog of how real break-ins happen, for asking which could happen here. | Everything
 + Fix every case (practice): One fault starts a search for the same mistake in every other part. | Everything
 + Dependabot (tool): Proposes the update when a library has a newer or safer version. | Everything
 + Convention check (practice): A rule missed twice becomes a script that stops the change. | Everything
-+ Version numbers (standard): Semantic Versioning. The number says how much changed, and a changelog says what. | Website, Knowledge Center, 1NEON, bright, Neo, Operations, Shared parts
-+ Terraform (tool): Servers and permissions written as code, so a change can be read before it happens. | Website, Knowledge Center, 1NEON, bright, Neo, Operations
-+ AWS Backup (service): Copies the records every day, with a second copy in a separate account. | 1NEON, bright
++ Version numbers (standard): Semantic Versioning. The number says how much changed, and a changelog says what. | Everything
++ Terraform (tool): Servers and permissions written as code, so a change can be read before it happens. | Website, Knowledge Center, 1NEON, bright, Neo, Operations, Agent rules
++ AWS Backup (service): Copies the records every day, with a second copy in a separate account. | 1NEON, bright, Operations
 + Dev copy (practice): A second copy of each product, where a mistake reaches nobody. | Website, Knowledge Center, 1NEON, bright, Neo, Operations
 + Gitleaks (tool): Searches the code for a password or key committed by mistake. | Everything
 + GitHub Actions (service): Runs the same checks in the same order on every change. | Everything
 + Short-lived keys (practice): A release borrows access that expires, so no repository holds a cloud key. | Website, Knowledge Center, 1NEON, bright, Neo, Operations
-+ AWS Lambda (service): Runs code only when someone asks for it, so there is no server sitting idle. | 1NEON, bright, Neo, Operations
++ AWS Lambda (service): Runs code only when someone asks for it, so there is no server sitting idle. | Website, 1NEON, bright, Neo, Operations
 + CloudFront (service): Serves every page from a place near the reader. | Website, Knowledge Center, 1NEON, bright, Neo, Operations
-+ WebKit (tool): Runs the tests again in the engine behind Safari, the browser on every iPhone. | Website, 1NEON, bright, Operations
-+ Visitor pass (practice): Someone who didn't build the screen uses it cold and lists every fault. | Website, Knowledge Center, 1NEON, bright, Operations
-+ CloudWatch (service): Watches errors and speed, and raises the alarm. | 1NEON, bright, Neo, Operations
-+ AWS Budgets (service): Warns when spending passes a set amount. | Website, Knowledge Center, 1NEON, bright, Neo, Operations
++ WebKit (tool): Runs the tests again in the engine behind Safari, the browser on every iPhone. | Website, Knowledge Center, 1NEON, bright, Neo, Operations, Agent rules
++ Visitor pass (practice): Someone who didn't build the screen uses it cold and lists every fault. | Website, Knowledge Center, 1NEON, bright, Neo, Operations, Agent rules
++ CloudWatch (service): Watches errors and speed, and raises the alarm. | Website, Knowledge Center, 1NEON, bright, Neo, Operations
++ AWS Budgets (service): Warns when spending passes a set amount. | Website, Knowledge Center, 1NEON, bright, Neo, Operations, Agent rules
 + Visit monitoring (practice): neon1 wrote its own, with no outside trackers, and visitors choose what it records. | Website, Knowledge Center, Operations
 + Lighthouse (tool): Measures how quickly a page becomes usable. | Website, Knowledge Center
-+ Timing log (practice): Each step records how long it took and whether it passed, failures included. | Agent rules
-+ Request cards (practice): Each request gets a card, which closes when the result has been seen working. | Operations
++ Timing log (practice): Each step records how long it took and whether it passed, failures included. | Operations, Agent rules
++ Request cards (practice): Each request gets a card, which closes when the result has been seen working. | Operations, Agent rules
 + NIST AI RMF (standard): Asks who answers for an AI's mistakes, before anyone relies on it. | 1NEON, Neo, Agent rules
 + Rule files (practice): Every agent reads the same written rules before it starts. | Agent rules
-+ Model matching (practice): Each task goes to the model that fits it, and high-stakes checks go to the strongest. | Agent rules
++ Model matching (practice): Each task goes to the model that fits it, and high-stakes checks go to the strongest. | 1NEON, bright, Neo, Agent rules
 + Short handovers (practice): A job that grows long ends in one page, and a fresh agent starts from it. | Agent rules
-+ Answer tests (practice): Questions with known answers and a few traps, asked of every model considered for Neo. | Neo
-+ Amazon Bedrock (service): Runs the models behind Neo and bright's writing tools. | Neo, bright, 1NEON
++ Answer tests (practice): Questions with known answers and a few traps, asked of every model considered for Neo. | 1NEON, Neo, Agent rules
++ Amazon Bedrock (service): Runs the models behind Neo and bright's writing tools. | 1NEON, bright, Neo
 + Mermaid (tool): Diagrams written as text, so a change to one can be reviewed like any sentence. | Knowledge Center
 + Vale (tool): Reads a draft for tired phrases. | Agent rules
 + Real products (practice): Open the best examples and use them before judging ours. | Everything
@@ -206,7 +206,7 @@ Exploration: What's worth trying next?
 + Claude Code (tool): Anthropic's coding agent. The conversation where a person asks, steers, and complains, and where most of the building is done. | Everything
 + Codex (tool): OpenAI's coding agent, for small, well-defined jobs: research, audits, and narrow fixes. | Everything
 + ChatGPT (tool): A second company's model audits finished work, so one model's blind spots meet another's. | Website, Knowledge Center, 1NEON
-+ Decision records (practice): A choice is kept with its reasons, so it can be reopened fairly. | Knowledge Center, 1NEON, bright, Agent rules
++ Decision records (practice): A choice is kept with its reasons, so it can be reopened fairly. | Knowledge Center, 1NEON, Neo, Operations, Agent rules
 
 * Website: The public pages at neon1.tech.
 * Knowledge Center: Guides, policies, and this post, written once and read by every other part.
