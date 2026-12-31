@@ -2,6 +2,12 @@
 
 Every substantive change to the legal pages, newest first, so a lawyer can review it. The terms of use and privacy policy mirror `apps/web/src/legal/` in the 1NEON repo, and the service agreement mirrors `packages/domain/src/agreement.ts`, so a change here is made there too.
 
+
+## Privacy in 1NEON 1.12, December 30, 2026: a private calendar address (waits for the owner's yes)
+
+- **policies/privacy-1neon.md 1.12.** Adds a row for the calendar address a person can make with Subscribe: 1NEON keeps a fingerprint of it, when it was made, and when it was last read, to the hour. The address shows that person's dates, as titles and days, to anyone who holds it, and the calendar service it is given to reads them under its own policy. Publish before Subscribe is turned on in production.
+- For a lawyer: none.
+
 ## December 30, 2026: wording brought in line with what the systems do
 
 - **policies/cookies.md 4.23.** Adds `n1.edge-pan`. A chat draft is also cleared at sign-out. With sessions off, a new check cookie lasts 10 minutes, and bright's sign-in and the connected-browser cookies don't follow the switch.
