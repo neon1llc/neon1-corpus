@@ -28,7 +28,7 @@ AI has a hand in every piece of neon1's work: research, planning, design, writin
 - **Limits.** AI works alone only where a mistake can be undone. Text it finds in a page or an email never counts as permission.
 - **Releases.** Nothing reaches production without a person's approval.
 
-The [AI quality and oversight](../standards/ai-quality.md) standard sets how AI is tested and where a person stays in charge. [Autonomous engineering for the people](../blog/autonomous-engineering-for-the-people.md) covers where agents go wrong, what neon1 does about it, and the direction it gives them.
+The [AI quality and oversight](../standards/ai-quality.md) standard sets how AI is tested and where a person stays in charge. [Autonomous engineering for the people](../blog/autonomous-engineering-for-the-people.md) is neon1's opinion on all of it, with some of the direction it gives.
 
 ## Neo
 
