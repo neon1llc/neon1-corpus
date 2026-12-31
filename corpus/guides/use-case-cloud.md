@@ -11,7 +11,8 @@ status: adopted
 updated: 2026-12-29
 created: 2025-09-10
 edition: "2.9"
-consumers: [site, chat, knowledge, ai]
+consumers: [site, knowledge, ai]
+listed: false
 pdf: true
 audience: "Engineering leads, technical founders, and businesses running software in the cloud"
 related: [services, standards-technology-decisions, standards-reliability-and-recovery, standards-development, standards-ai-quality, guides-cloud-bills, guides-ai-at-work]

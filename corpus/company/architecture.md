@@ -8,6 +8,7 @@ short:
   - "Changes are tried on dev before they reach the live site."
 type: page
 consumers: [site, knowledge, ai]
+listed: false
 pdf: false
 origin: "neon1-aws-core, neon1-site, neon1-1NEON, neon1-bright, neon1-chat, neon1-amplify, neon1-notify, and neon1-corpus"
 status: adopted

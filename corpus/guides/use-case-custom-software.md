@@ -11,7 +11,8 @@ status: adopted
 updated: 2026-12-28
 created: 2025-09-10
 edition: "1.3"
-consumers: [site, chat, knowledge, ai]
+consumers: [site, knowledge, ai]
+listed: false
 pdf: true
 audience: "Businesses, teams, and individuals who need software that doesn't exist yet, or that has outgrown what they bought"
 related: [services, guides-use-case-workflows, guides-use-case-cloud, standards-technology-decisions, examples-proposal]

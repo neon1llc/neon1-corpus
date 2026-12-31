@@ -10,7 +10,8 @@ status: adopted
 updated: 2027-01-02
 created: 2026-12-30
 edition: "1.1"
-consumers: [chat, knowledge, ai]
+consumers: [knowledge, ai]
+listed: false
 pdf: false
 audience: "Anyone wondering why so much of neon1 is open, and what the paid part is"
 origin: "The owner's direction of December 30, 2026, and the pages this one links"

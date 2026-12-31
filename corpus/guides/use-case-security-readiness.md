@@ -11,7 +11,8 @@ status: adopted
 updated: 2026-12-30
 created: 2025-09-10
 edition: "1.10"
-consumers: [site, chat, knowledge, ai]
+consumers: [site, knowledge, ai]
+listed: false
 pdf: true
 audience: "Organizations facing a security review, a customer requirement, or a risk they want closed"
 related: [services, guides-security-baseline, guides-first-hour, guides-payment-fraud, standards-security-and-data, standards-reliability-and-recovery, product-ready-secure-go, product-soc-it-2-me, guides-do-you-need-a-baa, guides-password-manager-for-family]

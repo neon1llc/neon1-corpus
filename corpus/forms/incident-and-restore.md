@@ -7,6 +7,7 @@ status: adopted
 updated: 2026-11-15
 created: 2025-09-04
 consumers: [knowledge, ai]
+listed: false
 pdf: true
 edition: "1.2"
 origin: "neon1's internal handbook, incident and restore form"

@@ -20,6 +20,7 @@ export const GROUPS = {
   about: ["About neon1", "What neon1 does, how to hire it, what it has made, and its policies."],
 }
 
+// An unlisted document (listed: false) keeps its shelf, for the path its page shows, and no card.
 // The Knowledge Center's shelves, by what a reader came to do. docs names every document by id, in the order its cards
 // show. tools/lint.mjs fails when a Knowledge Center document is on no shelf, or on two, or when a shelf holds only one
 export const SHELVES = {
@@ -85,7 +86,7 @@ export function shelfProblems(docs, shelves = SHELVES) {
       else on.set(id, key)
       if (!shown.has(id)) problems.push(`shelf ${key} names ${id}, which isn't a Knowledge Center document`)
     }
-    const cards = shelf.docs.filter((id) => shown.has(id) && shown.get(id).data.type !== "example").length
+    const cards = shelf.docs.filter((id) => shown.has(id) && shown.get(id).data.type !== "example" && shown.get(id).data.listed !== false).length
     if (cards < 2) problems.push(`shelf ${key} shows ${cards} document(s); put them on a shelf with others`)
   }
   for (const id of shown.keys()) if (!on.has(id)) problems.push(`${id} is on no shelf; add it to SHELVES in tools/corpus.mjs`)

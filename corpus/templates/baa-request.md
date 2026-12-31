@@ -7,6 +7,7 @@ status: adopted
 updated: 2026-12-28
 created: 2025-09-16
 consumers: [knowledge, ai]
+listed: false
 pdf: true
 edition: "1.5"
 origin: "Written for neon1-corpus, based on 45 CFR 160.103 and the HHS guidance on business associates"

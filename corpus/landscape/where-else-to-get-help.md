@@ -12,7 +12,8 @@ updated: 2026-12-29
 created: 2026-11-09
 edition: "2.7"
 reviewed: 2026-11-18
-consumers: [chat, knowledge, ai]
+consumers: [knowledge, ai]
+listed: false
 pdf: true
 featured: true
 related: [guides-changing-it-providers, company-charter, services]

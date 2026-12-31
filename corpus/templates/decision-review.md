@@ -7,6 +7,7 @@ status: adopted
 updated: 2026-12-22
 created: 2025-09-16
 consumers: [knowledge, ai]
+listed: false
 pdf: true
 edition: "1.4"
 origin: "neon1's planning notes, working templates"

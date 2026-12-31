@@ -11,7 +11,8 @@ status: adopted
 updated: 2026-12-28
 created: 2025-09-10
 edition: "1.8"
-consumers: [site, chat, knowledge, ai]
+consumers: [site, knowledge, ai]
+listed: false
 pdf: true
 audience: "Businesses with sites, devices, or cameras to connect, and households that want their network built properly"
 related: [services, standards-security-and-data, standards-reliability-and-recovery, product-home-is-where-the-smart-is]

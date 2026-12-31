@@ -11,7 +11,8 @@ status: adopted
 updated: 2026-12-29
 created: 2025-09-10
 edition: "1.8"
-consumers: [chat, knowledge, ai]
+consumers: [knowledge, ai]
+listed: false
 pdf: true
 audience: "Health practices and their vendors"
 related: [blog-does-your-it-person-need-a-baa, templates-baa-request, templates-business-associate-agreement, examples-baa-request]

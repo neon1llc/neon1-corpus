@@ -12,7 +12,8 @@ when: "2026"
 updated: 2027-01-02
 created: 2026-12-29
 edition: "1.1"
-consumers: [site, chat, knowledge, ai]
+consumers: [site, knowledge, ai]
+listed: false
 pdf: true
 key: neon1
 order: 9

@@ -11,7 +11,8 @@ status: adopted
 updated: 2026-12-28
 created: 2025-09-10
 edition: "2.7"
-consumers: [site, chat, knowledge, ai]
+consumers: [site, knowledge, ai]
+listed: false
 pdf: true
 audience: "Businesses and organizations whose systems need to work together, and the people who run them"
 related: [services, standards-discovery-and-delivery, standards-technology-decisions, examples-proposal]

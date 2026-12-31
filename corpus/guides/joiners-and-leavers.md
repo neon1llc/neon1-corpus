@@ -10,7 +10,8 @@ status: adopted
 updated: 2026-12-22
 created: 2026-12-22
 edition: "1.0"
-consumers: [chat, knowledge, ai]
+consumers: [knowledge, ai]
+listed: false
 pdf: true
 audience: "Owners and office managers"
 related: [guides-security-baseline, guides-own-your-accounts, guides-password-manager-for-family]

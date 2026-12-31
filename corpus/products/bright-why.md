@@ -11,7 +11,8 @@ status: adopted
 updated: 2026-12-31
 created: 2026-12-30
 edition: "1.0"
-consumers: [chat, knowledge, ai]
+consumers: [knowledge, ai]
+listed: false
 pdf: false
 audience: "Learners, parents, and teachers deciding whether to use bright"
 origin: "neon1-bright docs/plan.md and NOTICE, and the owner's direction of December 30, 2026"

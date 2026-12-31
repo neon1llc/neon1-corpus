@@ -11,7 +11,8 @@ status: adopted
 updated: 2027-01-02
 created: 2026-12-30
 edition: "1.1"
-consumers: [chat, knowledge, ai, portal]
+consumers: [knowledge, ai, portal]
+listed: false
 pdf: false
 audience: "Anyone deciding whether to start a project in 1NEON"
 origin: "The portal case study, neon1-1NEON README.md, and the owner's direction of December 30, 2026"
