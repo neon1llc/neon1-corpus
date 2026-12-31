@@ -69,13 +69,15 @@ An adult can take these courses alone or lead one live for a team. Joining a liv
 
 - The leader sees the first name of each person who joins, how many have answered, and the group's answers as totals, with no names beside them. In a very small group, the totals can give away what someone chose.
 - For a course taken alone, bright keeps your place and answers with your learning. **Start again** clears them. They're in your download and erased with your bright data.
+- **Account** shows your recent sign-ins and sign-outs, and the days in the last 90 with a refused try.
+- In **Scam or not?**, answers given without signing in aren't kept.
 
 ## Withdrawing consent and erasure
 
 - If a parent withdraws consent for a child under 13 without asking to erase, data is erased 30 days later, with an email 7 days before and a download meanwhile. Consenting again cancels it, unless a parent also asked to erase: that request is cancelled on its own. If the email can't be sent, the erasure waits for it, so it can be up to 14 days later.
 - Asking to erase starts 14 days in which you can change your mind. For a child under 13, keeping the data also takes a parent's consent. Downloads are immediate.
 - Once erasure starts, it can't be stopped. It removes records, the learner's name and birth month in bright, files, device sign-ins, and invitations. An adult who also uses bright as a parent, helper, or tutor keeps their name for that, and that they're an adult, but not their birth month. The consent record, a note of the erasure, and the security log (sign-ins and changes, no lessons, messages, or notes) stay for three years.
-- A teen with their own account downloads and deletes their data; their guardian can download what they can see, can't delete, and is emailed if the teen asks to. For a child or teen on a parent's code, the parent does both. Parents can also write to [privacy@neon1.tech](mailto:privacy@neon1.tech).
+- A teen with their own account downloads and deletes their data; their guardian can download what they can see, can't delete, and is emailed if the teen asks to. For a child on a parent's code, the parent does both. A teen on a parent's code can also download their own data, which the parent's copy may not fully include; deleting stays with the parent. Parents can also write to [privacy@neon1.tech](mailto:privacy@neon1.tech).
 - Deleting a note, page, or board removes it and every earlier version at once. Backups drop it within 35 days. A project's words go when the learner starts it over.
 
 ## Inactive learners
