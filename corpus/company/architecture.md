@@ -11,9 +11,9 @@ consumers: [site, knowledge, ai]
 pdf: false
 origin: "neon1-aws-core, neon1-site, neon1-1NEON, neon1-bright, neon1-chat, neon1-amplify, neon1-notify, and neon1-corpus"
 status: adopted
-updated: 2026-12-30
+updated: 2027-01-02
 created: 2026-11-11
-edition: "1.27"
+edition: "1.28"
 repo_rows:
   - "tools | 2 | refmark | refmark | MIT | Flags changed sources your documents cite, for review."
   - "tools | 3 | tally | Tally | MIT | Records how long coding sessions, commands, and deploys took."
@@ -291,22 +291,6 @@ flowchart LR
 ### Trying a change on dev first
 
 dev.neon1.tech is a private copy of neon1.tech, with its own 1NEON, bright, Neo, and made-up data. Website branches each get a preview, and finished work gathers on the dev branch until it ships.
-
-```mermaid
-%% alt: Flowchart of the dev to production workflow. A pushed work branch gets its checks, and a website branch also gets its own private preview. Finished work joins the dev branch, which is live at the private dev.neon1.tech. If it doesn't look right, the work goes back to a branch. When it looks right and has been reviewed, it merges to main. A release is then started by hand in two runs: the first checks and builds it, and the second deploys it to neon1.tech and tags vX.Y.Z. After that, main is merged back into the dev branch, so dev always starts from what is live.
-flowchart TD
-  branch["Push a work branch<br/>checks, website preview"]:::step --> dev["Join the dev branch<br/>dev.neon1.tech"]:::dev
-  dev --> look{"Looks right?"}:::decision
-  look -->|not yet| branch
-  look -->|"reviewed"| main["Merge to main"]:::step
-  main -->|"started by hand"| prod["Check and build, then<br/>deploy to neon1.tech,<br/>tag vX.Y.Z"]:::prod
-  prod -->|"main merged back into dev"| dev
-
-  classDef step fill:#e8f5ea,stroke:#3b8f4a,color:#123d1b
-  classDef dev fill:#efe9fb,stroke:#7a4fd0,color:#2b1a52
-  classDef decision fill:#fff8e6,stroke:#d9b44a,color:#3d2f05
-  classDef prod fill:#fff1e3,stroke:#e07b14,color:#4a2700
-```
 
 ### How a change ships
 
