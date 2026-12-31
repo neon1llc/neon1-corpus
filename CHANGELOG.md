@@ -12,6 +12,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- bright (1.19) and bright help (1.5): the notebook's whiteboards, table graphs, and kept simulation work, and levels in Study skills. Release these with the bright version that adds the new lessons.
 - Autonomous engineering for the people (1.9): the cycles say who does each phase and who moves it on (AI, a person, or both), add the phases a person does (Ask and Complain), and say that a person can steer any phase or send it back to the one before. The map in words is grouped, with tools by kind.
 - Autonomous engineering for the people (1.6): four lines about checks and access say only what holds today.
 - Testing and review (2.9): says a person approves each release, which is the step a person approves.
