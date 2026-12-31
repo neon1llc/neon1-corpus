@@ -7,9 +7,9 @@ short:
   - "You can try the walkthrough, sample project, and demo without signing in."
 type: faq
 status: adopted
-updated: 2026-12-30
+updated: 2027-01-01
 created: 2026-11-07
-edition: "2.78"
+edition: "2.79"
 consumers: [site, chat, knowledge, ai, portal]
 pdf: false
 published: "https://neon1.tech/1NEON/"
@@ -34,7 +34,7 @@ Your organization's members, the people you invite, and neon1. [Privacy in 1NEON
 ### Can I try it first?
 Yes, without signing in: the [guided walkthrough](https://neon1.tech/1NEON/live) (about four minutes; the full story takes 20), the [sample project](https://neon1.tech/1NEON/example), and the [interactive demo](https://neon1.tech/1NEON/demo/), where changes stay in your browser.
 
-Short walkthroughs cover [sign-up to client](https://neon1.tech/1NEON/live?play=free), [invitations](https://neon1.tech/1NEON/live?play=invite), [passkeys](https://neon1.tech/1NEON/live?play=passkey), [authenticator apps](https://neon1.tech/1NEON/live?play=authenticator), [texts](https://neon1.tech/1NEON/live?play=texts), the [calendar](https://neon1.tech/1NEON/live?play=calendar), and [Neo's Project tab](https://neon1.tech/1NEON/live?play=trin).
+Short walkthroughs cover [sign-up to client](https://neon1.tech/1NEON/live?play=free), [invitations](https://neon1.tech/1NEON/live?play=invite), [passkeys](https://neon1.tech/1NEON/live?play=passkey), [authenticator apps](https://neon1.tech/1NEON/live?play=authenticator), [texts](https://neon1.tech/1NEON/live?play=texts), the [calendar](https://neon1.tech/1NEON/live?play=calendar), [playing a project back](https://neon1.tech/1NEON/live?play=playback), and [Neo's Project tab](https://neon1.tech/1NEON/live?play=trin).
 
 ### How do I get in?
 When sign-up is open, choose **Create an account** on the sign-in screen. Otherwise, open the link in an invite email. Sign in with a code sent to your email, or with a passkey. There's no password. Watch [creating an account](https://neon1.tech/1NEON/live?play=free) or [joining from an invite](https://neon1.tech/1NEON/live?play=invite).
@@ -126,6 +126,11 @@ On a project's **Overview**, under Status. It's one page you can print or downlo
 
 ### What does the timeline show?
 Under **Projects**, **Timeline** draws each project from start to target date. The line is today, the diamond the target, and the red stretch time past it. In a project, **Work** has a Timeline of its items. [Watch it](https://neon1.tech/1NEON/live?play=care).
+
+### Can I see how a project got here?
+Yes. In a project's **Work**, choose **Play it back**. A date line opens under the board. Drag it, or on a computer press Play, and the board shows each past day: which cards existed, where each stood, and who had it. The marks on the line are decisions, approvals, deliveries, and dates that moved, each in the words recorded then. A phone shows one line of what changed that day, and a tap opens the rest. Nothing can be changed while a past day shows, and **Back to today** returns. [Watch it](https://neon1.tech/1NEON/live?play=playback).
+
+It is read from the activity 1NEON already records, so the line starts where that record does. You see only work you can open today, and no amounts.
 
 ### What can search find?
 Projects, work items such as tasks and risks by title or details, people, and files in your organization, and any page of 1NEON. Choose search in the top bar, or press **Ctrl K** or **⌘K**, and type two letters or more. On an open item or project, it also lists what you can do there, such as set the status or due date.
