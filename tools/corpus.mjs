@@ -65,7 +65,7 @@ export const SHELVES = {
   },
   company: {
     group: "about", label: "The practice",
-    description: "Who is behind neon1, what it gives away, how its systems are built, and the state record.",
+    description: "Who is behind neon1, and what it has done since 2024.",
     docs: ["company-about", "company-history", "company-gives-away", "company-architecture", "company-registration"],
   },
   policies: {
