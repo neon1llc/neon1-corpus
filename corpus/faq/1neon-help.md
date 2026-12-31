@@ -9,7 +9,7 @@ type: faq
 status: adopted
 updated: 2026-12-30
 created: 2026-11-07
-edition: "2.77"
+edition: "2.78"
 consumers: [site, chat, knowledge, ai, portal]
 pdf: false
 published: "https://neon1.tech/1NEON/"
@@ -107,11 +107,11 @@ The bell glows. Tap it to see what changed and who changed it. Important changes
 Yes. On Home's calendar, choose a day, then **Add to calendar** beside a date. You get a calendar file (.ics), the kind Google Calendar, Outlook, and Apple Calendar import, with a title, the day or the time in your organization's time zone, and a link back to 1NEON. An invoice is named by its number, never its amount. The file is a copy: if the date moves in 1NEON, your calendar keeps the old one.
 
 ### Can my own calendar keep 1NEON's dates current?
-Yes, if you're on a client's team. On Home's calendar, choose **Subscribe**, then **Get the address**, and paste it where your calendar app adds a calendar by address. It shows every date you can see in 1NEON as a title and a day or time, with a link back, and no amounts. Calendar apps look for changes on their own schedule, from minutes to a day.
+Yes, if you're on a client's team. On Home's calendar, choose **Subscribe**, then **Get the address**, and paste it where your calendar app adds a calendar by address. It shows every date you can see in 1NEON as a title and a day or time, with a link back, and no amounts. Calendar apps look for changes on their own schedule, from minutes to more than a day.
 
 Where to paste it:
 
-- **Google Calendar**, on a computer: beside **Other calendars**, choose **+**, then **From URL**.
+- **Google Calendar**, on a computer: beside **Other calendars**, choose **Add other calendars**, then **From URL**.
 - **Outlook**: in the calendar, choose **Add calendar**, then **Subscribe from web**.
 - **iPhone or iPad**: in Calendar, choose **Calendars**, **Add Calendar**, then **Add Subscription Calendar**.
 - **Mac**: in Calendar, choose **File**, then **New Calendar Subscription**.
