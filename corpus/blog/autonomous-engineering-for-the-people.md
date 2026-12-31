@@ -9,13 +9,13 @@ short:
 type: post
 topic: ai
 status: adopted
-updated: 2027-01-01
+updated: 2027-01-02
 created: 2026-12-29
 about_on: 2026-12-29
 about: "The day it was written"
 public_on: 2026-12-29
 landing_read: 8
-edition: "1.12"
+edition: "1.13"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Anyone building with AI, hiring someone who does, or doubting the whole thing"
@@ -181,7 +181,7 @@ Exploration: What's worth trying next?
 + Model matching (practice): Each task goes to the model that fits it, and high-stakes checks go to the strongest. | 1NEON, bright, Neo, Agent rules
 + Short handovers (practice): A job that grows long ends in one page, and a fresh agent starts from it. | Agent rules
 + Answer tests (practice): Questions with known answers and a few traps, asked of every model considered for Neo. | 1NEON, Neo, Agent rules
-+ Amazon Bedrock (service): Runs the models behind Neo and bright's writing tools. | 1NEON, bright, Neo
++ Amazon Bedrock (service): Runs the models behind Neo and a bright tutor's drafts. | 1NEON, bright, Neo
 + Mermaid (tool): Diagrams written as text, so a change to one can be reviewed like any sentence. | Knowledge Center
 + Vale (tool): Reads a draft for tired phrases. | Agent rules
 + Real products (practice): Open the best examples and use them before judging ours. | Everything
