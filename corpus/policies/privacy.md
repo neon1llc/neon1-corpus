@@ -33,7 +33,7 @@ There are no accounts on neon1.tech. neon1 monitors its public pages, and the sh
 | Item | What it covers | Kept |
 |---|---|---|
 | **security** | Logs of each request: IP address, browser, country, network, the page or file, and the response. A passed human check is also remembered 90 days, and a browser you've signed in to 1NEON on 180 days, to warn you of new ones | 90 days, or up to a year after an attack |
-| **privacy** | Your privacy choices | Until you clear them, or 400 days after your last visit |
+| **privacy** | Your privacy choices. A cookie copy lasts 400 days after your last visit | Until you clear them |
 | **sessions** | Staying signed in to 1NEON. Switched off, you stay signed in only until you close the browser, a remembered browser or passed check doesn't outlast it, and a saved email is cleared | Up to 30 days |
 | **preferences** | Your display settings. Switched off, saved ones are cleared and your picks last only in that tab | Until you clear them |
 
