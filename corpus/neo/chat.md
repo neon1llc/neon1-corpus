@@ -6,7 +6,7 @@ type: directive
 consumers: [chat, ai]
 pdf: false
 status: adopted
-updated: 2027-01-02
+updated: 2027-01-01
 created: 2026-11-08
 edition: "3.27"
 ---

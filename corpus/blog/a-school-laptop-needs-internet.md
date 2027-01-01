@@ -9,11 +9,11 @@ short:
 type: post
 topic: learning
 status: adopted
-updated: 2026-12-29
+updated: 2026-12-31
 created: 2026-12-29
 about_on: 2026-08-27
 about: "New York City ended its student internet deal"
-edition: "1.0"
+edition: "1.1"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Families with children in New York City schools, and the people who help them"
@@ -42,13 +42,13 @@ A plan on the laptop covers one child. The rest of the house still needs to look
 
 - **You live in NYCHA housing.** [Big Apple Connect](https://access.nyc.gov/programs/big-apple-connect/?print=1) brings home internet and basic cable down to as little as $0 in many developments. If you already pay Optimum or Spectrum there, call and ask why.
 - **Someone at home gets SNAP, Medicaid, school lunch benefits, or a senior or disability rent freeze.** New York's [Affordable Broadband Act](https://access.nyc.gov/programs/affordable-broadband-act/) makes large internet companies offer you a plan at $15 a month or less, or a faster one at $20 or less, with taxes and equipment included. Ask for it by the law's name, because the regular sales page may not mention it.
-- **Your child qualifies for school lunch, SNAP, or EBT.** The Education Department also lists [T-Mobile's Project 10Million](https://www.schools.nyc.gov/internet), a free hotspot with a yearly amount of data. Check that it's still taking applications.
+- **Your child qualifies for school lunch, SNAP, or EBT.** The Education Department also lists [T-Mobile's Project 10Million](https://www.schools.nyc.gov/internet), a [free hotspot with 200 GB of data a year for five years](https://www.t-mobile.com/brand/project-10-million). Check that it's still taking applications.
 
 If you can't tell which one fits, call 311 and say "low-cost internet."
 
 ## For tonight
 
-Every New York Public Library branch has [free Wi-Fi](https://www.schools.nyc.gov/internet). Teachers can usually let a student download the week's work on Friday or take it home on paper. Ask early in the year, before a missed assignment turns into a grade.
+Every public library branch in the city has free Wi-Fi, whether it's [New York](https://www.nypl.org/get-help), [Brooklyn](https://www.bklynlibrary.org/use-the-library/wi-fi), or [Queens Public Library](https://www.queenslibrary.org/about-us/services/computers). Teachers can usually let a student download the week's work on Friday or take it home on paper. Ask early in the year, before a missed assignment turns into a grade.
 
 A phone can share its connection as a hotspot. Watch the data, since one video lesson can use up a small plan.
 

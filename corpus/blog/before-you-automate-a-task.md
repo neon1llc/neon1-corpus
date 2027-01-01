@@ -9,11 +9,11 @@ short:
 type: post
 topic: ai
 status: adopted
-updated: 2027-01-02
+updated: 2027-01-01
 created: 2026-12-08
 about_on: 2026-10-20
 about: "A survey counted AI agents' mistakes"
-edition: "1.1"
+edition: "1.2"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Anyone building, buying, or working beside automation and AI"
@@ -28,7 +28,7 @@ Nobody took that job to copy text between windows. Handing it to a machine gives
 
 Two kinds of tool can share the work. Ordinary software is best where the rules are clear: a calendar knows if 2 p.m. is open. AI is best where the input is messy, like "sometime Thursday afternoon." Many good automations use both, and give AI the smaller part.
 
-They're also in use before they're ready. In [a survey of 1,030 people](https://www.financialcontent.com/article/bizwire-2026-10-20-54-of-companies-report-an-ai-agent-error-in-the-past-90-days-nylas-survey-finds) who build or buy AI systems, published October 20, 2026, 54 percent said an AI agent had made a mistake in the past 90 days. Most often it had set off work the team had to undo.
+They're also in use before they're ready. In [a survey of 1,030 US professionals](https://www.nylas.com/agentic-ai-report-h2-2026) who build, buy, or influence AI systems, published October 20, 2026, 54 percent said an AI agent had made a mistake in the past 90 days. Most often it had set off work the team had to undo.
 
 Before you build one or buy one, settle four things.
 
@@ -42,7 +42,7 @@ There should be one place where a person sees everything the automation couldn't
 
 Treat the automation like a new hire on the first day. It gets its own account, access to what the job needs and nothing else, and a record of what it does. A program that prepares invoices has no reason to be able to move money.
 
-AI needs one more limit. Whoever writes an email to your office is also writing to the AI that reads it, and they can slip in instructions of their own. Security people call that prompt injection, and it's first again on this year's [OWASP list](https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/) of risks in AI applications.
+AI needs one more limit. Whoever writes an email to your office is also writing to the AI that reads it, and they can slip in instructions of their own. Security people call that prompt injection, and it's first again on the 2026 [OWASP list](https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/) of risks in AI applications.
 
 The list's authors have [plain advice](https://www.helpnetsecurity.com/2026/08/06/owasp-2026-llm-top-10-released/): "Stop trying to build a model that cannot be fooled. Build the system around it, so that when the model is fooled, and it will be, nothing important breaks."
 

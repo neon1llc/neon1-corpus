@@ -9,12 +9,12 @@ short:
 type: post
 topic: websites
 status: adopted
-updated: 2026-12-29
+updated: 2026-12-31
 created: 2026-11-12
 about_on: 2026-11-25
 about: "The week of Black Friday"
 covers: "November 2026"
-edition: "1.0"
+edition: "1.1"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Developers, and anyone who runs a small website"
@@ -46,12 +46,12 @@ releases/9ba352e72ba3/index.html
 releases/9ba352e72ba3/js/frame.js
 ```
 
-Then one write makes it live. A [CloudFront KeyValueStore](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/kvs-with-functions.html) holds a single key, `release`, with the name of the live folder. A small [CloudFront Function](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/cloudfront-functions.html) reads it on each request and points the address into that folder. When the key changes, the next page and its script both come from the new release.
+Then one write makes it live. A [CloudFront KeyValueStore](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/kvs-with-functions.html) has one key, `release`, that holds the name of the live folder. A small [CloudFront Function](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/cloudfront-functions.html) reads it on each request and points the address into that folder. When the key changes, the next page and its script both come from the new release.
 
 Some details that matter in practice:
 
 - **New folders mean new cache addresses,** so there's nothing to clear.
-- **Fonts and images stay outside the folders,** because they never change at a given address. A page left open from an older release can still load them.
+- **Fonts, photos, and screenshots stay outside the folders,** because they never change at a given address. A page left open from an older release can still load them.
 - **If the key can't be read,** the function serves the top of the bucket instead of failing.
 - **Old folders are deleted,** after the last five.
 
@@ -61,7 +61,7 @@ A changed key takes a moment to reach every location, so two visitors may briefl
 
 The same switch works in reverse. A rollback writes the previous folder's name into the key, and since that folder is still there, nothing has to be rebuilt or uploaded.
 
-Test it on a quiet day. Release something small, roll it back, and time it. Make sure whatever publishes your site automatically won't put the bad release straight back. neon1's deploy writes a second key that holds a rolled-back release in place until someone decides to move on.
+Test it on a quiet day. Release something small, roll it back, and time it. Make sure whatever publishes your site automatically won't put the bad release straight back. neon1's rollback also writes a `hold` key, which keeps the earlier release in place until someone decides to move on.
 
 ## The idea is older than the tools
 

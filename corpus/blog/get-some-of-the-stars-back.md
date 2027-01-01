@@ -9,11 +9,11 @@ short:
 type: post
 topic: earth
 status: adopted
-updated: 2026-12-30
+updated: 2026-12-31
 created: 2026-12-30
 about_on: 2027-04-05
 about: "International Dark Sky Week begins"
-edition: "1.0"
+edition: "1.1"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Homeowners, renters, landlords, and shop owners, and anyone who'd like to show a child the stars"
@@ -60,7 +60,7 @@ If you work on a high floor, turn off your lights when you leave in spring and f
 
 The same project that measured the change, [Globe at Night](https://globeatnight.org/), still needs people.
 
-1. Pick a clear night with no moon. [Dark Sky Week](https://darksky.org/what-we-do/events/dark-sky-week/) runs April 5 to 11, 2027, around the new moon for that reason.
+1. Pick a clear night with no moon, inside one of [Globe at Night's campaign dates](https://globeatnight.org/campaigns). In spring 2027 that's March 29 to April 7, which covers the first three nights of [Dark Sky Week](https://darksky.org/what-we-do/events/dark-sky-week/), April 5 to 11.
 2. Go out more than an hour after sunset, and give your eyes ten minutes away from your phone.
 3. Find the constellation of the month. A night sky app will point you to it.
 4. Compare what you see with the charts on the site, choose the closest one, and send it.

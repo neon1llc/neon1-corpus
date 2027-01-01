@@ -4,16 +4,16 @@ title: "What do school apps know about your child?"
 summary: "The rights New York families already have, and one email that puts them to work."
 short:
   - "In New York, a company that gets student records from a school can't sell them or use them for marketing."
-  - "Schools must publish what each app company gets, why, and what happens to it afterward."
+  - "Schools must publish why each company gets student records, how they're protected, and what happens to them afterward."
   - "[Copy the email](#one-email-to-send) to ask your school for its list."
 type: post
 topic: learning
 status: adopted
-updated: 2026-12-30
+updated: 2026-12-31
 created: 2026-12-29
 about_on: 2027-02-09
 about: "Safer Internet Day"
-edition: "1.1"
+edition: "1.2"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Parents and guardians of children in New York public schools"
@@ -39,15 +39,15 @@ New York's student privacy law, [Education Law section 2-d](https://www.nysenate
 
 A federal law adds [a right to see your child's records](https://www.law.cornell.edu/cfr/text/34/99.10), within 45 days of asking.
 
-New York City posts [its company list](https://www.schools.nyc.gov/about-us/policies/data-privacy-and-security-policies/supplemental-information-for-parents-about-doe-agreements-with-outside-entities/vendors-i-q) and says it isn't a full list of approved vendors. For what your own school uses, it tells you to ask the principal.
+New York City posts [its company list](https://www.schools.nyc.gov/about-us/policies/data-privacy-and-security-policies/supplemental-information-for-parents-about-doe-agreements-with-outside-entities) and says it isn't a full list of approved vendors. For what your own school uses, it tells you to ask the principal.
 
 ## Where the promise is thinner
 
-An app a teacher found online may never have gone through any of that. Neither has the free game your child opened from a link in class.
+An app a teacher found online is [supposed to go through the same review](https://www.schools.nyc.gov/about-us/policies/guidance-on-artificial-intelligence), even if signing up took one click. Some never do. Neither has the free game your child opened from a link in class.
 
-For children under 13, federal rules apply to the company itself. Since April 22, 2026, an online service [can't keep a child's information indefinitely](https://www.law.cornell.edu/cfr/text/16/312.10). It has to publish how long it keeps it. It also needs [separate permission from a parent](https://www.finnegan.com/en/insights/articles/coppas-amended-rule-is-now-in-full-effect-what-operators-need-to-know.html) to share the information for things like targeted ads or training AI.
+For children under 13, federal rules apply to the company itself, if its service is made for children or it knows a child is using it. Since April 22, 2026, an online service [can't keep a child's information indefinitely](https://www.law.cornell.edu/cfr/text/16/312.10). It has to publish how long it keeps it. It also needs [separate permission from a parent](https://www.finnegan.com/en/insights/articles/coppas-amended-rule-is-now-in-full-effect-what-operators-need-to-know.html) to share the information for things like targeted ads or training AI.
 
-When the Federal Trade Commission wrote those rules, it proposed more for school apps, then [left that part out](https://www.govinfo.gov/content/pkg/FR-2025-04-22/html/2025-05904.htm) for now. So the school's own care is most of the protection, and schools take more care when parents ask.
+When the Federal Trade Commission wrote those rules, it proposed more for school apps, then [left that part out](https://www.govinfo.gov/content/pkg/FR-2025-04-22/html/2025-05904.htm) for now. So a lot rests on the school's own care, and schools take more care when parents ask.
 
 ## One email to send
 
@@ -75,7 +75,7 @@ Bring it up at a parents' meeting as well. One parent asking gets a reply. Ten p
 
 - [Education Law section 2-d](https://www.nysenate.gov/legislation/laws/EDN/2-D), New York State Senate: the parents' bill of rights and what schools must publish.
 - [Data privacy and security quick reference](https://www.nysed.gov/sites/default/files/programs/data-privacy-security/2026-data-privacy-and-security-quick-reference.pdf), New York State Education Department, 2026: what districts owe families.
-- [Agreements with outside entities](https://www.schools.nyc.gov/about-us/policies/data-privacy-and-security-policies/supplemental-information-for-parents-about-doe-agreements-with-outside-entities/vendors-i-q), New York City Public Schools: the list, its limits, and who to ask.
+- [Agreements with outside entities](https://www.schools.nyc.gov/about-us/policies/data-privacy-and-security-policies/supplemental-information-for-parents-about-doe-agreements-with-outside-entities), New York City Public Schools: the list, its limits, and who to ask.
 - [34 CFR 99.10](https://www.law.cornell.edu/cfr/text/34/99.10), Cornell Legal Information Institute: the right to see a child's records within 45 days.
 - [16 CFR 312.10](https://www.law.cornell.edu/cfr/text/16/312.10), Cornell Legal Information Institute: no indefinite keeping of children's information.
 - [COPPA's amended rule is now in full effect](https://www.finnegan.com/en/insights/articles/coppas-amended-rule-is-now-in-full-effect-what-operators-need-to-know.html), Finnegan, May 2026: the April 22 deadline, and separate consent for ads and AI training.

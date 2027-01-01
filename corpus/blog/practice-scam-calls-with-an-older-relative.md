@@ -3,18 +3,18 @@ id: blog-practice-scam-calls-with-an-older-relative
 title: "Practice a scam call with someone you love"
 summary: "Half an hour of rehearsal, on the phone and at the front door, for you and an older relative."
 short:
-  - "In a 2022 study, practicing on fake scam messages helped people catch real ones. Reading warnings didn't."
+  - "In a 2022 study, practicing on fake scam emails helped people spot fakes days later. Reading warnings didn't."
   - "Agree on a family code word and one sentence for hanging up."
   - "[Run the four rehearsals](#four-rehearsals) together, and again in a few months."
 type: post
 topic: community
 status: adopted
-updated: 2026-12-29
+updated: 2026-12-31
 created: 2026-12-29
 about_on: 2026-06-15
 about: "World Elder Abuse Awareness Day"
 covers: "September 2025 onward"
-edition: "1.0"
+edition: "1.1"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Families, and older adults who want to stay independent"
@@ -25,15 +25,15 @@ related: [product-home-is-where-the-smart-is, case-security-for-non-security-peo
 
 The phone rings, and it's your grandson. He's crying. He's been in an accident, he needs money within the hour, and he begs you not to tell his mother. It sounds exactly like him.
 
-A short clip of someone's voice is now enough [to make a copy](https://www.ic3.gov/PSA/2024/PSA241203) that asks for help. In 2025, people 60 and older reported losing [more than $7.7 billion](https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf) to online crime, 59 percent more than the year before.
+A short clip of someone's voice is now enough [to make a copy](https://consumer.ftc.gov/consumer-alerts/2023/03/scammers-use-ai-enhance-their-family-emergency-schemes) that asks for help. In 2025, people 60 and older reported losing [more than $7.7 billion](https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf) to online crime, 59 percent more than the year before.
 
 These callers are good at their job. They do it all day, and the person who answers has had no practice at all. You can fix that part.
 
 ## Why practice beats a warning
 
-Researchers tested [four kinds of short training](https://crr.bc.edu/squared-away/people-can-spot-a-scam-after-seeing-fakes/) with more than 1,000 people. Three gave them something to read. The fourth showed them real and fake emails, asked which was which, and explained the answer. It took under five minutes, and days later only that group was better at spotting the fakes.
+Researchers tested [four kinds of short training](https://crr.bc.edu/squared-away/people-can-spot-a-scam-after-seeing-fakes/) with more than 1,000 people. Two gave them warnings to read, and one was unrelated reading for comparison. The fourth showed them real and fake emails, asked which was which, and explained the answer. It took under five minutes, and days later only that group was better at spotting the fakes.
 
-The same researchers found that the effect [fades, and stays with the kind of message you practiced](https://pmc.ncbi.nlm.nih.gov/articles/PMC9786522). They tested email. Nobody can promise the same result for a phone call, but it's a good reason to rehearse the call itself, and to do it more than once.
+The same researchers found that the effect [fades, and stays with the kind of message you practiced](https://pmc.ncbi.nlm.nih.gov/articles/PMC9786522). They trained people mostly on email, and it didn't help with texts or letters. They didn't test phone calls. Nobody can promise the same result for a phone call, but it's a good reason to rehearse the call itself, and to do it more than once.
 
 ## Before you start
 
@@ -59,7 +59,7 @@ Every one of them asks for speed or secrecy. When you hear either, stop.
 
 - [ ] Save family, doctors, and the pharmacy as contacts, then silence unknown callers. Anyone real can leave a message.
 - [ ] Turn on bank alerts for large withdrawals and transfers.
-- [ ] Name a [trusted contact](https://www.finra.org/investors/insights/trusted-contact) on any investment account. The firm can call that person if something looks wrong. It gives them no access to the money.
+- [ ] Name a [trusted contact](https://www.finra.org/investors/insights/trusted-contact) on any brokerage account. The firm can call that person if something looks wrong. It gives them no access to the money.
 - [ ] Write the bank's number, the code word rule, and a relative's number on a card by the phone. Leave the code word itself off.
 - [ ] Look at who can open the front door camera and the smart lock, and remove anyone who shouldn't.
 
@@ -77,6 +77,7 @@ Skills fade, so choose a date now. June 15, World Elder Abuse Awareness Day, is 
 
 ## Sources
 
+- [Scammers use AI to enhance their family emergency schemes](https://consumer.ftc.gov/consumer-alerts/2023/03/scammers-use-ai-enhance-their-family-emergency-schemes), Federal Trade Commission, March 2023: how little audio a copy needs.
 - [2025 Internet Crime Report](https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf), FBI: 201,266 complaints and $7.748 billion in losses reported by people 60 and older.
 - [Criminals use generative artificial intelligence to facilitate financial fraud](https://www.ic3.gov/PSA/2024/PSA241203), FBI, December 2024: copied voices, and the advice to choose a secret word.
 - [Scammers use couriers to retrieve cash and precious metals](https://www.ic3.gov/PSA/2024/PSA240129), FBI, January 2024: how the courier scam works, and the hotline number.

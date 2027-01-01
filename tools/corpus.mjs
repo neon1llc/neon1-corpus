@@ -66,7 +66,7 @@ export const SHELVES = {
   company: {
     group: "about", label: "The practice",
     description: "Who is behind neon1, and what it has done since 2024.",
-    docs: ["company-about", "company-history", "company-gives-away", "company-architecture", "company-registration"],
+    docs: ["company-about", "company-history", "company-architecture", "company-registration"],
   },
   policies: {
     group: "about", label: "Privacy and policies",

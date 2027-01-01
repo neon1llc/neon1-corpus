@@ -12,7 +12,7 @@ listed: false
 pdf: false
 origin: "neon1-aws-core, neon1-site, neon1-1NEON, neon1-bright, neon1-chat, neon1-amplify, neon1-notify, and neon1-corpus"
 status: adopted
-updated: 2027-01-02
+updated: 2027-01-01
 created: 2026-11-11
 edition: "1.29"
 repo_rows:
@@ -35,7 +35,7 @@ repo_uses:
 
 # How neon1 is built
 
-neon1 runs on AWS. Most of its code is public on [GitHub](https://github.com/neon1llc).
+neon1 runs on AWS. Most of its code is public on GitHub.
 
 ## The parts
 

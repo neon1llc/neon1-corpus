@@ -9,11 +9,11 @@ short:
 type: post
 topic: office
 status: adopted
-updated: 2026-12-29
+updated: 2026-12-31
 created: 2026-11-12
 about_on: 2026-01-28
 about: "Data Privacy Day"
-edition: "1.0"
+edition: "1.1"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Owners deciding what to put on their website, and anyone judging a vendor"
@@ -30,7 +30,7 @@ There's an old test for which secrets are worth keeping.
 
 In 1883, Auguste Kerckhoffs published [six rules for military codes](https://www.petitcolas.net/kerckhoffs/). The second says a system must not depend on secrecy, and that the enemy should be able to steal it without causing trouble. The third says the key must be easy to change. Assume the other side has your machine and your manual. If your messages are still safe, you built it well.
 
-In 1975, Jerome Saltzer and Michael Schroeder [carried the idea into computing](https://web.mit.edu/Saltzer/www/publications/protection/Basic.html) and called it open design. They gave a reason that applies to any customer: when a design isn't secret, a skeptical user can check it before relying on it.
+In 1975, Jerome Saltzer and Michael Schroeder [made it a rule for computer systems](https://web.mit.edu/Saltzer/www/publications/protection/Basic.html) and called it open design. They gave a reason that applies to any customer: when a design isn't secret, a skeptical user can check it before relying on it.
 
 The encryption in your phone and your browser was chosen that way. In 1998, NIST [published fifteen candidates](https://csrc.nist.gov/projects/cryptographic-standards-and-guidelines/archived-crypto-projects/aes-development) and asked the world to find their faults. After two years of trying, it picked one. It's called AES, anyone can read exactly how it works, and it's still trusted.
 

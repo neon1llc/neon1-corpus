@@ -76,7 +76,7 @@ Closing the notice isn't agreement. neon1 doesn't change what it monitors for a 
 - If requests look like an attack, neon1 may keep their times, addresses, and requests up to a year and report them to their network.
 - To protect the site, neon1 may look up an IP address with services such as IPinfo, ARIN, and AbuseIPDB, which then receive it.
 - neon1 may name the organization behind a visit's network from public registries such as Wikidata and GLEIF, using the network's number and name, never your IP address. A home, mobile, VPN, or hosting network leads only to its provider, never to a person.
-- A form may ask for a short puzzle or an emailed code. Counts of key presses, pointer moves, and touches, and whether your browser is automated, are checked, not stored, and not sent once you've turned monitoring off.
+- The forms and Neo check in the background that a person is sending. You may be asked for a short puzzle or an emailed code if your browser looks automated, a message is sent too fast or with no sign of typing or touch, or your network has sent many requests, failed many checks, or scanned the site. A network noted for that is kept as a one-way code for 24 hours. Counts of key presses, pointer moves, and touches, and whether your browser is automated, are checked, not stored, and not sent once you've turned monitoring off.
 - Security records are used only for security, and keep addresses and networks as one-way codes unless requests from one look like an attack, or neon1 blocks one, logs that, or gets your review request. The one other use: neon1 counts requests in the logs, by hour and by part of the site, and pages AI services read, and keeps only totals that name no one. Refused by mistake? Email [security@neon1.tech](mailto:security@neon1.tech).
 - Rain display preferences stay on your device.
 
@@ -130,6 +130,7 @@ bright (neon1.tech/bright) is neon1's place to learn and be tutored. [Privacy in
 
 Neo, the website's assistant, answers from neon1's public pages with a model (Qwen3 Next 80B) in Amazon Bedrock, US East (N. Virginia). Don't type anything sensitive.
 
+- Neo uses the same check as [the forms](#logs-abuse-and-forms), and reads the two cookies that say this browser has passed it. Inside 1NEON it doesn't ask.
 - Questions and answers aren't stored. Logs hold timing, length, and errors for 14 days, and Bedrock's logs hold none of your words.
 - Question limits use a one-way code, not your IP address.
 - Amazon says Bedrock doesn't train on them, and may keep them for abuse detection depending on model and settings ([Amazon's documentation](https://docs.aws.amazon.com/bedrock/latest/userguide/data-retention.html)).

@@ -9,11 +9,11 @@ short:
 type: post
 topic: community
 status: adopted
-updated: 2026-12-30
+updated: 2026-12-31
 created: 2026-12-08
 about_on: 2025-12-02
 about: "GivingTuesday"
-edition: "1.1"
+edition: "1.2"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "People who want to learn or talk about technology locally, in any line of work"
@@ -65,3 +65,4 @@ If someone leaves understanding a tool well enough to decide against it, the eve
 - [Permacomputing NYC](https://nyc.permacomputing.net/): the meeting place, the schedule, and who it's for.
 - [Events](https://www.nytech.org/events), NY Tech Alliance: the NY Tech Meetup and its schedule.
 - [Cornell Learning Machines Seminar](https://lmss.tech.cornell.edu/), Cornell Tech: topics and how to attend.
+- [GivingTuesday](https://www.givingtuesday.org/): the day and what it asks.

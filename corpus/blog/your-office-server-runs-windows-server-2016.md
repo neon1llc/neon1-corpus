@@ -9,12 +9,12 @@ short:
 type: post
 topic: office
 status: adopted
-updated: 2026-12-29
+updated: 2026-12-31
 created: 2026-12-29
 about_on: 2027-01-05
 about: "A week before Windows Server 2016 support ends"
 covers: "October to November 2025"
-edition: "1.0"
+edition: "1.1"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Owners and managers of small offices with their own server"
@@ -25,7 +25,7 @@ related: [case-two-offices-off-local-servers, guides-backups-you-can-trust, guid
 
 On January 12, 2027, Microsoft [ends regular support](https://techcommunity.microsoft.com/t5/windows-it-pro-blog/plan-for-windows-server-2016-and-windows-10-2016-ltsb-end-of/ba-p/4496136) for Windows Server 2016. Your server will start up the next morning and open the same files. It won't get any more security fixes, so a hole discovered in February is still there in June, and anyone can read about it.
 
-To check whether this is you, sign in on the server, press the Windows key and R together, type `winver`, and press Enter. If you'd rather not touch it, ask whoever looks after it for the version and the edition.
+To check whether this is you, sign in on the server, press the Windows key and R together, type `winver`, and press Enter. If you only see a command window, type `systeminfo` instead. If you'd rather not touch it, ask whoever looks after it for the version and the edition.
 
 ## Ask what it still does
 
@@ -46,7 +46,7 @@ A server bought in 2016 may have had five jobs. Some of them have probably moved
 | Move to a new server, in the office or rented in the cloud | The machine is old, or your program has to stay as it is | The most work, and the easiest to undo, since the old one stays until you're happy |
 | Pay Microsoft for more updates | You need time to finish one of the others | [Up to three years](https://learn.microsoft.com/en-us/lifecycle/faq/extended-security-updates) of security fixes only, with conditions |
 
-Check the conditions on that last one before you count on it. It covers the Standard and Datacenter editions, so an Essentials server can't get it. A server in your office also needs an active Software Assurance plan or a subscription license. And while moving to Microsoft's cloud made the extra updates free for older versions, for 2016 [you pay there too](https://learn.microsoft.com/en-us/lifecycle/faq/extended-security-updates).
+Check the conditions on that last one before you count on it. It covers the Standard and Datacenter editions, so an Essentials server can't get it. A server in your office also needs an active Software Assurance plan or a subscription license, and so do the access licenses for the people who use it. And while moving to Microsoft's cloud made the extra updates free for older versions, for 2016 [you pay there too](https://learn.microsoft.com/en-us/lifecycle/faq/extended-security-updates).
 
 For most small offices, the best first move is to shrink the job: put files and email on a service that someone else keeps updated, then decide what to do with the one program that's left.
 

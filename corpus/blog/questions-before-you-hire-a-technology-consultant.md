@@ -9,11 +9,11 @@ short:
 type: post
 topic: hiring
 status: adopted
-updated: 2026-12-29
+updated: 2026-12-31
 created: 2026-12-08
 about_on: 2025-12-30
 about: "New York City audited its MyCity website"
-edition: "1.0"
+edition: "1.1"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Business owners and managers choosing a consultant or consultancy"
@@ -83,7 +83,7 @@ If nobody can explain the problem yet, buy a small piece of discovery first from
 
 A vague answer isn't always a warning. Ask once more, plainly. How someone takes that second question tells you something about how they'll bring you bad news.
 
-neon1's [proposal template](../templates/proposal.md) has a place for each of these answers, and you can hand it to anyone you're considering. The [filled-in example](../examples/proposal-options.md) shows what complete answers look like. neon1 should be asked all seven, too.
+neon1's [proposal template](../templates/proposal.md) covers the options, their hours, and how you'd leave, and you can hand it to anyone you're considering. Ask for the rest beside it. The [filled-in example](../examples/proposal-options.md) shows hours listed task by task. neon1 should be asked all seven, too.
 
 ## Sources
 

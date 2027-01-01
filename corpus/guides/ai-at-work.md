@@ -8,9 +8,9 @@ short:
   - "A person checks anything before it leaves the business. [Copy the one-page rules](#one-page-rules)."
 type: guide
 status: adopted
-updated: 2026-12-30
+updated: 2027-01-01
 created: 2026-12-22
-edition: "1.2"
+edition: "1.3"
 consumers: [chat, knowledge, ai]
 pdf: true
 audience: "Owners and teams starting to use AI assistants"
@@ -47,7 +47,7 @@ AI assistants save real time on drafting, summarizing, and research. They also i
 
 ## One-page rules
 
-Copy and adapt:
+Fill in the blanks for your business:
 
 > [!example]
 > 1. Use only the AI tools and accounts on our approved list: ____.

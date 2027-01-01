@@ -2,9 +2,17 @@
 
 Every substantive change to the legal pages, newest first, so a lawyer can review it. The terms of use and privacy policy mirror `apps/web/src/legal/` in the 1NEON repo, and the service agreement mirrors `packages/domain/src/agreement.ts`, so a change here is made there too.
 
-## How neon1 uses AI 2.18, January 2, 2027: a shorter opening
+## Terms 1.21, How neon1 uses AI 2.19, Privacy in bright 1.7, and Privacy in 1NEON 1.13, January 1, 2027: bright has no assistant and uses no AI credit
 
-- **policies/ai-use.md.** The opening list of nine items is now one sentence and three lines: work is checked, a person approves each production release, payment, outside email, and step that can't be undone, and client data is never deleted automatically. The named tools, separate reviewers, spending limits, and secret store lines are out of the policy. They describe working method, and none was a promise to a client. Neo, AI credit, and the rules for confidential, payment, and health information are unchanged.
+- **policies/terms.md 1.21.** bright's course assistant is removed, so section 8 no longer mentions it. The AI credit and refund terms move from section 8 (bright) to section 2 (1NEON), where Neo's Project tab is the only tool that uses credit. Every credit term is kept: $0.75 free a month, the $15 shared cap, $5 to $500 added, priced at cost, each use listed, paid credit never expires and is refunded on request, fees aren't refunded, free credit has no cash value, credit can't be moved. "If bright closes" becomes "If 1NEON closes". "Each adult account" becomes "Each account", since 1NEON accounts are adults'. Dropped as moot: "Accounts for learners under 18 have no AI credit." A tutor's AI drafts stay as written, still off, and the terms now say neon1 pays for them.
+- **policies/ai-use.md 2.19.** AI credit pays for Neo's Project tab only, and is added only in 1NEON. A short "AI in bright" section points to Privacy in bright for the full account.
+- **policies/privacy-bright.md 1.7.** "AI in bright" drops the assistant, and says neon1 pays for a tutor's drafts.
+- **policies/privacy-1neon.md 1.13.** AI credit records are kept for each use of Neo's Project tab.
+- For a lawyer: none. No production account has bought credit or used bright's AI tools.
+
+## How neon1 uses AI 2.18, January 1, 2027: shorter
+
+- **policies/ai-use.md.** Says in one paragraph and three lines what 2.17 said in eight: AI is used throughout, facts are checked and changes tested, a person approves each production release, payment, outside email, and step that can't be undone, and client data is never deleted automatically. The rules for confidential, payment, and health information are unchanged.
 - For a lawyer: none.
 
 ## Monitoring after typing, in 1NEON, and of searches and Neo, January 1, 2027
@@ -20,9 +28,9 @@ Every substantive change to the legal pages, newest first, so a lawyer can revie
 - **policies/privacy.md 7.40, privacy-1neon.md 1.12, privacy-bright.md 1.6.** Each request to Neo, 1NEON, bright, and the services behind neon1.tech's pages is checked for signs that a program sent it, from browser and network details and the sender's rate over the last minute. The check refuses nothing, and only hourly totals that name no one are kept, for about 13 months. Publish before the first production deploy that counts.
 - For a lawyer: none.
 
-## How neon1 uses AI 2.17, January 1, 2027: the AI tools by name
+## How neon1 uses AI 2.17, January 1, 2027: limits, stops, and approval
 
-- **policies/ai-use.md.** Names the AI tools neon1 builds with (Claude Code, Codex, and ChatGPT) and what each is used for, to match the map in the post on autonomous engineering. The rules for confidential, payment, and health information are unchanged.
+- **policies/ai-use.md.** Against production's edition 2.13, says the limits AI works inside, where it stops for a person, that only a person's own words count as approval, that a release is approved for that release after its checks pass, and that changes to sign-in, payments, privacy, and client data get separate AI reviews. The rules for confidential, payment, and health information are unchanged.
 - For a lawyer: none.
 
 ## How neon1 uses AI 2.16, January 1, 2027: where AI stops for a person
@@ -42,7 +50,7 @@ Every substantive change to the legal pages, newest first, so a lawyer can revie
 
 ## December 31, 2026: wording brought in line with what the systems do
 
-- **policies/privacy.md 7.39.** Says request totals are kept by hour and by part of the site. Drops a fingerprint for repeats, which Neo doesn't keep.
+- **policies/privacy.md 7.39.** Says when the forms and Neo ask for a puzzle or an emailed code, that a network noted for abuse is kept as a one-way code for 24 hours, that Neo reads the two check cookies, and that request totals are kept by hour and by part of the site. Drops a fingerprint for repeats, which Neo doesn't keep.
 - **policies/cookies.md 4.23.** Adds `n1.edge-pan`. A chat draft is also cleared at sign-out. With sessions off, a new check cookie lasts 10 minutes, and bright's sign-in and the connected-browser cookies don't follow the switch.
 - **policies/terms.md 1.20.** An emailed code confirms an approval only on an account with no passkey. Download everything works while the organization is open and leaves out other people's private messages and unshared drafts. A paused project, a care plan, or an invoice still owing holds the 60-day count. The age of 18 is for 1NEON, since bright takes teens.
 - **engagement/service-agreement.md 2.8, blank agreement 2.4.** An invoice is due on the day it names, 15 days after issue unless agreed otherwise. neon1 sends data on request when a portal organization is suspended or closed. A deletion leaves a record that it was made, and backup copies are gone within 35 days.

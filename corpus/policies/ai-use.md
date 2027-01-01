@@ -8,9 +8,9 @@ short:
   - "[AI credit](#ai-credit) costs what the use costs neon1, with no markup."
 type: policy
 status: adopted
-updated: 2027-01-02
+updated: 2027-01-01
 created: 2026-11-09
-edition: "2.18"
+edition: "2.19"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/knowledge/policies/ai-use/"
@@ -44,14 +44,18 @@ What it sends to its model, and for how long its search index lasts, is in the [
 
 ## AI credit
 
-AI credit starts when the tools that use it are turned on. Where an AI tool asks a model to work for you, it's paid for from AI credit: bright's writing tools, and Neo in 1NEON. One balance covers both, on one account. Neo on neon1.tech stays free.
+AI credit pays for Neo's Project tab in 1NEON, and starts when that is turned on. Neo on neon1.tech stays free, and bright uses no AI credit.
 
-- **Free each month:** every adult account gets $0.75 of credit. Free credit is shared across accounts and can run out before the month does.
-- **Adding more:** in 1NEON on your profile, or in bright. Choose $5, $10, $20, or $50, or any whole dollar from $5 to $500.
+- **Free each month:** every account gets $0.75 of credit. Free credit is shared across accounts and can run out before the month does.
+- **Adding more:** in 1NEON on your profile. Choose $5, $10, $20, or $50, or any whole dollar from $5 to $500.
 - **Price:** what the use costs neon1 and nothing more: what Amazon charges for the words the model read and wrote, a fraction of a cent for the servers that run it, and the card or bank fee on what you paid.
 - **Fees:** adding $10 by bank costs $10.08 and by card $10.61 (the card fee is 2.9% plus 30 cents, the bank fee 0.8%). Your account shows that breakdown before you pay.
 - **Keeping it:** credit doesn't expire, and what you haven't used is refunded on request.
-- **Seeing it:** each answer shows what it cost, and your account lists every use. Children's accounts never reach it.
+- **Seeing it:** each answer shows what it cost, and your profile lists every use.
+
+## AI in bright
+
+AI helps write bright's courses, and a person approves every release. bright has no AI assistant. A tutor's AI drafts aren't turned on yet: [Privacy in bright](privacy-bright.md#ai-in-bright) says how they work and who decides.
 
 ## AI in what neon1 builds for you
 

@@ -10,9 +10,9 @@ consumers: [site, chat, knowledge, ai, portal]
 pdf: true
 origin: "neon1-site src/app/public/index.html#faq"
 status: adopted
-updated: 2027-01-02
+updated: 2026-12-30
 created: 2026-11-07
-edition: "1.53"
+edition: "1.52"
 ---
 
 # Working with neon1
@@ -31,7 +31,7 @@ By the hours the work needs. You get a written estimate with the hours behind it
 
 ## Why is so much of neon1 free?
 
-Because most of it comes from knowledge that was already public, and neon1 doesn't think gathering it is worth a paywall. What's paid is a person's time on your own problem. [What neon1 gives away, and why](../company/gives-away.md) has the list.
+Because the knowledge in it was already public, and neon1 doesn't think that is worth a paywall. What's paid is a person's time on your own problem.
 
 ## How long does a project take?
 
@@ -67,7 +67,7 @@ neon1 uses only the access the job needs, keeps your information confidential, a
 
 ## Do you use AI?
 
-Yes, throughout the work: research, writing, code, and tests. A person directs it and approves every release. Your confidential information stays out of AI services unless you approve one in writing. [How neon1 uses AI](../policies/ai-use.md) says more.
+Yes, in every piece of the work: research, design, writing, code, and tests. A person decides what gets built and what done means, and approves every release. AI works alone only where a mistake can be undone. Work counts as done once it has been tested and used, whatever the AI says about it. Your confidential information stays out of AI services unless you approve one in writing. [How neon1 uses AI](../policies/ai-use.md) has the detail.
 
 ## What if a project needs a specialist?
 

@@ -9,7 +9,7 @@ short:
 type: post
 topic: ai
 status: adopted
-updated: 2027-01-02
+updated: 2027-01-01
 created: 2026-12-29
 about_on: 2026-12-29
 about: "The day it was written"
@@ -65,11 +65,11 @@ It can't be overstated how much of humanity's future, survival included, is bein
 
 That work needs people who understand people: teachers, nurses, historians, social workers, parents, and anyone willing to say no. AI is within their reach now too.
 
-Judge anyone who builds with AI, neon1 included, by what they make, who it helps, and what they refuse to make. [AI will change how we live, ready or not](ai-will-change-how-we-live.md) covers what's coming.
+Judge anyone who builds with AI, neon1 included, by what they make, who it helps, and what they refuse to make.
 
 ## What a client pays for
 
-**Free:** the [Knowledge Center](https://neon1.tech/knowledge/) and its templates, the [public code](https://github.com/neon1llc) under each project's license, and a [1NEON account](../guides/free-accounts.md). [What neon1 gives away, and why](../company/gives-away.md) has the whole list.
+**Free:** the [Knowledge Center](https://neon1.tech/knowledge/) and its templates, the [public code](https://github.com/neon1llc) under each project's license, and a [1NEON account](../guides/free-accounts.md).
 
 **Paid:** a person's time on your problem: learning how your work gets done today, deciding what to build and what to leave alone, fitting it to what you already have, testing it on your real cases, and answering for it afterward. You own the result.
 

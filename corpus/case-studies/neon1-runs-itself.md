@@ -9,7 +9,7 @@ area: operations
 kind: own
 role: "Design, build, and operation"
 when: "2026"
-updated: 2027-01-02
+updated: 2027-01-01
 created: 2026-12-29
 edition: "1.1"
 consumers: [site, knowledge, ai]

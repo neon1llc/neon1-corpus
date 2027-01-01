@@ -8,7 +8,7 @@ short:
   - "It needs a sign-in because it holds your project, your signatures, and your invoices."
 type: page
 status: adopted
-updated: 2027-01-02
+updated: 2027-01-01
 created: 2026-12-30
 edition: "1.1"
 consumers: [knowledge, ai, portal]
@@ -16,7 +16,7 @@ listed: false
 pdf: false
 audience: "Anyone deciding whether to start a project in 1NEON"
 origin: "The portal case study, neon1-1NEON README.md, and the owner's direction of December 30, 2026"
-related: [product-1neon, guides-free-accounts, policy-privacy-1neon, company-gives-away, product-bright-why]
+related: [product-1neon, guides-free-accounts, policy-privacy-1neon, product-bright-why]
 ---
 
 # Why 1NEON exists
@@ -39,7 +39,7 @@ neon1 built [1NEON](1neon.md) to keep them together from the first call to hando
 - **A look before signing up.** The [walkthrough](https://neon1.tech/1NEON/live), a [sample project](https://neon1.tech/1NEON/example), and the [demo](https://neon1.tech/1NEON/demo/) open without an account.
 - **The code.** It's [public](https://github.com/neon1llc/neon1-1NEON) under the MIT license, so anyone can read how it handles their information, or run their own.
 
-The portal itself is not what a client pays for. [What neon1 gives away, and why](../company/gives-away.md) has the reasoning.
+The portal itself is not what a client pays for.
 
 ## What is paid
 

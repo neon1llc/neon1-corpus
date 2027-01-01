@@ -10,7 +10,7 @@ type: page
 consumers: [site, chat, knowledge, ai]
 pdf: false
 status: adopted
-updated: 2027-01-02
+updated: 2027-01-01
 created: 2025-09-07
 edition: "2.24"
 ---
