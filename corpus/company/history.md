@@ -10,7 +10,7 @@ type: page
 status: adopted
 updated: 2027-01-01
 created: 2025-09-07
-edition: "1.14"
+edition: "1.15"
 consumers: [knowledge, chat, ai]
 pdf: false
 audience: "Clients, partners, and anyone checking how long neon1 has been working and on what"
@@ -42,7 +42,7 @@ The records are the [state registration](registration.md), case studies, release
 |---|---|---|
 | November 2025 | AWS Certified Cloud Practitioner renewed | Certificate |
 | October to November 2025 | Two offices' servers moved to AWS for an automotive business | [Two-site server migration](../case-studies/two-offices-off-local-servers.md) |
-| September 2025 | Security awareness sessions for schools, families, and teams begin | [Security awareness sessions](../case-studies/security-for-non-security-people.md) |
+| September 2025 | Security awareness seminars begin, at retirement homes and a grade school | [Security awareness sessions](../case-studies/security-for-non-security-people.md) |
 | September 7, 2025 | neon1.tech first published | [Site release notes](https://github.com/neon1llc/neon1-site/blob/main/CHANGELOG.md), v0.1.0 |
 | August to October 2025 | Point-of-sale and order tracking joined into one view for a small local business, managed remotely since | [Operations integration and monitoring](../case-studies/one-view-of-the-shop.md) |
 | August 18, 2025 | NEON1 registered as the name the company does business under | [Certificate of assumed name](registration.md), assumed name ID 7690257 |
