@@ -38,7 +38,7 @@ Home is a grid of cards. It starts with **Needs you**, **Coming up**, and **Proj
   - A saved request goes to neon1 30 minutes after its last change, and never within an hour of the previous email. Until then **Edit** unlocks it and **Withdraw** stops it. After it goes, the card says "Sent" with the date, and an edit sends neon1 "First read request updated". The reply comes by email.
   - In a free account, **message neon1**, **book a 30-minute call**, or **ask for an email** (a call request with an optional note, once a week). A client organization sees **Message neon1** or **contact neon1**. Neither the call nor the first read needs the other first.
 
-How the first read and outline work is in [how 1NEON accounts work](../guides/free-accounts.md#what-to-write).
+How the first read and outline work is in [how neon1 accounts work](../guides/free-accounts.md#what-to-write).
 
 ## Projects, the board, and phases
 

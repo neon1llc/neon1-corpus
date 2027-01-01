@@ -19,7 +19,7 @@ edition: "1.53"
 
 ## Can I start without a call?
 
-Yes. [Start a 1NEON account](https://neon1.tech/1NEON/?signup=1), outline up to three projects, and ask for a first read. The reply comes by email. [How 1NEON accounts work](https://neon1.tech/knowledge/guides/free-accounts/).
+Yes. [Start a 1NEON account](https://neon1.tech/1NEON/?signup=1), outline up to three projects, and ask for a first read. The reply comes by email. [How neon1 accounts work](https://neon1.tech/knowledge/guides/free-accounts/).
 
 Rather talk? [Book a call](https://calendly.com/book-neon1/initial).
 

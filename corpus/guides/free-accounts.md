@@ -1,27 +1,63 @@
 ---
 id: guides-free-accounts
-title: "How 1NEON accounts work"
-summary: "Start a project in 1NEON, neon1's client portal, before any call."
+title: "How neon1 accounts work"
+summary: "What 1NEON and bright share, what stays apart, and the free account limits."
 short:
-  - "Free, no payment card. Write down your project and get back a likely approach and first questions."
-  - "Room for 3 projects, with 50 open items each and files up to 25 MB."
-  - "Deleted 30 days after your last change. You can [keep it longer](#how-long-it-lasts) once."
+  - "One email signs you in to 1NEON, the client portal, and bright, for learning and tutoring. No password."
+  - "Each keeps its own records. Deleting your bright data leaves 1NEON alone."
+  - "Free 1NEON accounts are deleted 30 days after your last change. You can [keep one longer](#free-1neon-accounts) once."
 type: guide
 status: adopted
-updated: 2026-12-30
+updated: 2027-01-01
 created: 2026-11-15
-edition: "1.26"
+edition: "1.28"
 consumers: [chat, knowledge, ai, portal]
 pdf: false
-audience: "Anyone with a project in mind who'd rather write it down first"
-related: [product-1neon, faq-working-with-neon1, policy-terms, policy-privacy]
+audience: "Anyone who signs in to 1NEON or bright, or is about to"
+related: [product-1neon, product-bright, faq-working-with-neon1, policy-terms, policy-privacy]
 ---
 
-# How 1NEON accounts work
+# How neon1 accounts work
 
-[Create an account](https://neon1.tech/1NEON/?signup=1)
+## One sign-in
 
-## How it goes
+Your email is your account. Sign in with a code sent to it, or with a passkey. There's no password.
+
+- **Signed in separately.** Signing in or out of 1NEON or bright leaves the other as it is. **Sign out everywhere** in 1NEON ends both, bright within 15 minutes.
+- **Passkeys.** If you use both, add your passkey in 1NEON. One added in bright signs you in to 1NEON but can't confirm approvals or admin actions there.
+- **1NEON's extra checks.** An authenticator app or text-message code set up in 1NEON is used only there.
+- **Separate records.** Your 1NEON organization doesn't see your learning, and parents linked in bright don't see your projects.
+
+### Adding the other one
+
+- **You have 1NEON.** Sign in to [bright](https://neon1.tech/bright/) with the same email, then give your birth month.
+- **You have bright.** Choose [Create an account](https://neon1.tech/1NEON/?signup=1) in 1NEON with the same email, or open an invite. You must be 18 or older.
+
+### How they differ
+
+| | 1NEON | bright |
+| --- | --- | --- |
+| Age | 18 and up | 13 and up |
+| Stays signed in | Up to 30 days; ends after 14 unused, or 4 hours without **remember me** | Adults: 30 days if they choose. Teens: until the browser closes |
+| Deleted when quiet | Free accounts, after 30 days without a change | Learning data, after 12 months without study |
+
+Deleting your data in bright keeps your sign-in and 1NEON. If 1NEON deletes a free account, the sign-in stays when you've used bright. To delete the sign-in itself, email [privacy@neon1.tech](mailto:privacy@neon1.tech).
+
+## bright accounts
+
+The courses are free, and many open without signing in. An account keeps your levels and notebook.
+
+- **Adults** learn alone or with a tutor.
+- **Teens 13 to 17** learn alone. Tutoring needs a linked parent or guardian, who sees sessions, messages, levels, and shared work until 18.
+- **Children under 13** can't join yet. When they can, it will be through a parent's account.
+
+[bright help](../faq/bright-help.md) has courses, families, and tutoring, and [Privacy in bright](../policies/privacy-bright.md) has who sees what.
+
+## Free 1NEON accounts
+
+[Create an account](https://neon1.tech/1NEON/?signup=1) to write down a project before any call.
+
+### How it goes
 
 1. **Sign up.** Give your email, your name, and which describes you best. A code emailed to you finishes it.
    - Organization name unless you're an individual (optional for "Something else"), and, if you like, a website or location.
@@ -35,7 +71,7 @@ related: [product-1neon, faq-working-with-neon1, policy-terms, policy-privacy]
 
 Work is remote across the US, and on site by arrangement. Outside the US, ask.
 
-## What it holds
+### What it holds
 
 | | Free | Client |
 | --- | --- | --- |
@@ -50,7 +86,7 @@ Work is remote across the US, and on site by arrangement. Outside the US, ask.
 - **Free file limit:** 10 files, 50 MB in all: PDFs, pictures, text, CSV, Word, Excel, and PowerPoint.
 - **Both can** sign the service agreement, approve an option, initial a change, and accept a handover (free accounts confirm it's you first), message neon1 in the chat, and, where it's turned on, use Neo's Project tab (free accounts from their free AI credit).
 
-## How long it lasts
+### How long it lasts
 
 ```mermaid
 %% alt: Timeline of a free account. The clock starts at your last change. Reminders come on days 7 and 14, a final notice on day 21, and the account is deleted on day 30. Keep it 30 more days, pressed once, adds 30 days to the deletion date shown.
@@ -67,7 +103,7 @@ flowchart TD
 - **Any change** starts the clock again. Home shows the date your account is kept until, with **Keep it 30 more days** (once), which adds 30 days to that date. **Download a copy** any time.
 - **Outline tips** come by email about 3 and 7 days after your last change, while an outline is unfinished and nothing is waiting on neon1. Turn them off under Outline tips in your profile's Notifications.
 
-## What to write
+### What to write
 
 Every part is optional, and a short answer is enough: about a dozen real characters counts, an unanswered starter question doesn't. The first three parts make a project outlined, all six fully outlined. The examples are made up, for a building-supply yard.
 
