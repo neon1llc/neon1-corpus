@@ -23,6 +23,8 @@ Old accounts are a common way in, and nobody watches them. Keep a written list o
 
 ## When someone joins
 
+**Who is joining:** ____ **First day:** ____
+
 - [ ] Their own email and accounts, never a shared login
 - [ ] A seat in the team password manager
 - [ ] A second sign-in step set up, with a backup method
@@ -32,9 +34,13 @@ Old accounts are a common way in, and nobody watches them. Keep a written list o
 - [ ] Ten minutes on the payment call-back rule and how to report something odd
 - [ ] Their accounts written into the list
 
+**Their accounts:** ____
+
 ## When someone leaves
 
 Do these on the last day, or at once if the parting is sudden.
+
+**Who is leaving:** ____ **Last day:** ____
 
 - [ ] Turn off their sign-in to email, files, and every business app. Turn off, don't delete, so you keep their mail and files
 - [ ] Sign them out of every session and remove their phone from email
@@ -44,6 +50,8 @@ Do these on the last day, or at once if the parting is sudden.
 - [ ] Collect laptops, phones, keys, and security keys, and wipe them before reuse
 - [ ] Remove them from bank, payroll, and vendor contacts
 - [ ] Mark the list done, with the date
+
+**Done by:** ____ **Date:** ____
 
 ## Review every quarter
 

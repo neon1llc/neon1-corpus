@@ -218,7 +218,7 @@ The work is accepted when these checks pass in front of you and you record your 
 
 ## How it turned out
 
-The first dry run flagged 118 items, and 61 weren't real. neon1 had assumed the warehouse's file showed stock on hand, but it counts only stock available to sell, so anything allocated to an order or still being received looked missing. Reading the warehouse's second daily file was outside what Priya approved, so neon1 sent revised terms, 0039-r2-A: 10 more hours, a range of 34 to 44, and nothing else changed. She approved them.
+The first dry run flagged 118 items, and 61 weren't real. neon1 had assumed the warehouse's file showed stock on hand, but it counts only stock available to sell, so anything allocated to an order or still being received looked missing. Reading the warehouse's second daily file was outside what Priya approved, so neon1 sent revised terms, 0039-r2-A: 10 more hours, a range of 36 to 44, and nothing else changed. She approved them.
 
 With the second file, the same week flagged 57 items, 53 with a reason and 4 for Tomas to check, which meets the target. Two weeks beside the Monday count agreed on every flagged item. The work took 39.5 hours, inside the revised range, and the final invoice listed each one. Option B stays on hold until the POS's write limit changes.
 

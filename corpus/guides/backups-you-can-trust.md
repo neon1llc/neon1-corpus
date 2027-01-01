@@ -24,15 +24,15 @@ Find out whether your backups work before you need them.
 
 ## Know what you'd lose
 
-List what would hurt to lose:
+For each thing it would hurt to lose, note how much recent work you could lose (an hour, a day, a week) and how long you could manage without it.
 
-- Documents and shared folders
-- Email
-- Accounting, customer, or patient records
-- Photos
-- Settings and passwords for important systems
-
-Next to each, note how much recent work you could lose (an hour, a day, a week) and how long you could manage without it.
+| What would hurt to lose | Recent work you could lose | How long you could manage without it |
+|---|---|---|
+| Documents and shared folders | ____ | ____ |
+| Email | ____ | ____ |
+| Accounting, customer, or patient records | ____ | ____ |
+| Photos | ____ | ____ |
+| Settings and passwords for important systems | ____ | ____ |
 
 ## The 3-2-1 idea
 
@@ -55,7 +55,7 @@ Dropbox, OneDrive, and iCloud Drive keep files the same everywhere, so a deleted
 - [ ] Time how long it takes
 - [ ] Check you can do it without the person who set it up
 
-Write down anything confusing or slow.
+**Anything confusing or slow:** ____
 
 ## Make it a habit
 

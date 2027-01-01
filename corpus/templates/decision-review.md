@@ -1,7 +1,7 @@
 ---
 id: templates-decision-review
 title: Decision review
-summary: "A two-page written review of one technology decision: the situation, the options with their costs, a recommendation, and the next step."
+summary: "A written review of one technology decision: the situation, the options with their costs, a recommendation, and the next step."
 type: template
 status: adopted
 updated: 2026-12-22
