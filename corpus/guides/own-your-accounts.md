@@ -7,7 +7,7 @@ short:
   - "Keep one written list of systems, accounts, and who can change them. [What to list](#keep-one-list)."
 type: guide
 status: adopted
-updated: 2027-01-02
+updated: 2027-01-01
 created: 2026-12-22
 edition: "1.1"
 consumers: [knowledge, ai]

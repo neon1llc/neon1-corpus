@@ -4,7 +4,7 @@ title: "1NEON page help: the words behind ? on every page"
 summary: "The help 1NEON shows from ? on each signed-in page: what the page is for, how to use it, its tour, and what differs on a free account."
 type: guide
 status: adopted
-updated: 2027-01-02
+updated: 2027-01-01
 created: 2026-11-10
 edition: "1.30"
 consumers: [portal]

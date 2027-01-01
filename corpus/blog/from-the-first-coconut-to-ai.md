@@ -10,7 +10,7 @@ created: 2026-12-31
 about_on: 2026-12-31
 about: "The day it was written"
 byline: "Pradeep Tathineni"
-public_on: 2027-01-02
+public_on: 2027-01-01
 edition: "1.0"
 landing_read: 2
 consumers: [blog]

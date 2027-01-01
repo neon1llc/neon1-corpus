@@ -8,7 +8,7 @@ short:
   - "It needs a sign-in because it holds your project, your signatures, and your invoices."
 type: page
 status: adopted
-updated: 2027-01-02
+updated: 2027-01-01
 created: 2026-12-30
 edition: "1.2"
 consumers: [knowledge, ai, portal]

@@ -8,7 +8,7 @@ short:
   - "Awareness sessions take about an hour and are hands-on."
 type: guide
 status: adopted
-updated: 2027-01-02
+updated: 2027-01-01
 created: 2025-09-10
 edition: "1.11"
 consumers: [site, knowledge, ai]

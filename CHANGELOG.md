@@ -2,7 +2,7 @@
 
 neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, and a correction or clarification is a patch (see the [versioning standard](corpus/standards/versioning.md)). Releases up to v0.23.1 are listed with their bundles on GitHub's releases page. From v0.24.1, the deploy workflow tags each version in this file and publishes its bundles.
 
-## v0.62.0 - 2027-01-02
+## v0.62.0 - 2027-01-01
 
 ### Added
 
@@ -16,6 +16,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 - The backups guide (1.9), joiners and leavers (1.1), and the proposal template (2.7) have places to write where they ask for an answer. The service profile (1.3), decision review (1.5), and proposal options (4.5) have small corrections.
 - Free accounts is now How neon1 accounts work (1.28): one sign-in for 1NEON and bright, what each keeps and deletes, and the free 1NEON account below. Same address.
+- 1NEON help (2.82) and the 1NEON guide's projects (2.46): when neon1's answer to a dispute leaves some of the amount owed, that part is due 15 days after the answer.
 - AI credit is gone. Neo's Project tab in 1NEON is free, within a daily and a monthly limit that neon1 pays for. Terms of use (1.23), How neon1 uses AI (2.20), Privacy in 1NEON (1.14), Privacy in bright (1.8), and the 1NEON pages and help that named it.
 - Capability statement: gives the month the AI and machine learning program was completed, October 2026, and adds the agentic AI program in progress.
 - Working with neon1 (FAQ), the capability statement, Free accounts, Contact, and two shelf descriptions speak to the reader and name neon1 less.

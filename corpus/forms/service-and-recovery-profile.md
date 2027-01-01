@@ -4,7 +4,7 @@ title: Service and recovery profile
 summary: "What a running service must do, how it's measured, who supports it, and how it comes back after a failure."
 type: form
 status: adopted
-updated: 2027-01-02
+updated: 2027-01-01
 created: 2025-09-04
 consumers: [knowledge, ai]
 listed: false

@@ -7,7 +7,7 @@ consumers: [site, chat, knowledge, ai]
 pdf: false
 origin: "neon1-bright apps/web/src and docs, v0.1.0"
 status: adopted
-updated: 2027-01-02
+updated: 2027-01-01
 created: 2026-12-28
 edition: "1.8"
 ---

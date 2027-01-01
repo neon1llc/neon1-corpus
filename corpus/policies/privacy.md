@@ -8,7 +8,7 @@ short:
   - "1NEON keeps clients' work until they ask to delete it. Free accounts are deleted 30 days after the last change."
 type: policy
 status: adopted
-updated: 2027-01-02
+updated: 2027-01-01
 created: 2026-11-06
 edition: "7.41"
 consumers: [site, knowledge, ai]

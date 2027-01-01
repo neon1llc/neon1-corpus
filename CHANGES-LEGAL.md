@@ -2,7 +2,7 @@
 
 Every substantive change to the legal pages, newest first, so a lawyer can review it. The terms of use and privacy policy mirror `apps/web/src/legal/` in the 1NEON repo, and the service agreement mirrors `packages/domain/src/agreement.ts`, so a change here is made there too.
 
-## Terms 1.23, How neon1 uses AI 2.20, Privacy in 1NEON 1.14, and Privacy in bright 1.8, January 2, 2027: AI credit is gone
+## Terms 1.23, How neon1 uses AI 2.20, Privacy in 1NEON 1.14, and Privacy in bright 1.8, January 1, 2027: AI credit is gone
 
 - **policies/terms.md 1.23.** Section 2 no longer has AI credit: no free allowance, no adding credit, no prices, and no refund terms for it. Neo's Project tab is free, with 40 questions a day for each person, one monthly limit for everyone together, and a smaller one for free accounts. neon1 may change the limits. Section 8 drops "bright uses no AI credit".
 - **policies/ai-use.md 2.20.** The AI credit section is removed. The Project tab's cost line says neon1 pays, within a fixed monthly amount.

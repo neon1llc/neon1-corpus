@@ -4,7 +4,7 @@ title: "General tech support"
 summary: "Help with the devices, accounts, and Wi-Fi a person, family, or small office runs on."
 type: guide
 status: adopted
-updated: 2027-01-02
+updated: 2027-01-01
 created: 2026-12-08
 edition: "1.4"
 consumers: [site, knowledge, ai]

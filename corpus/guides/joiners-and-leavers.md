@@ -7,7 +7,7 @@ short:
   - "On the last day, turn off accounts, collect devices, and change any shared passwords they knew. [See the checklists](#when-someone-leaves)."
 type: guide
 status: adopted
-updated: 2027-01-02
+updated: 2027-01-01
 created: 2026-12-22
 edition: "1.1"
 consumers: [knowledge, ai]
