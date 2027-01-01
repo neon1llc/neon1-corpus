@@ -87,7 +87,7 @@ Consumers never parse Markdown. The export does it once and writes each document
 To use it, pin a tag and export at build time:
 
 ```
-git clone --quiet --depth 1 --branch v0.2.0 https://github.com/neon1llc/neon1-corpus .corpus
+git clone --quiet --depth 1 --branch v0.60.0 https://github.com/neon1llc/neon1-corpus .corpus
 node .corpus/tools/export.mjs --target site
 ```
 
