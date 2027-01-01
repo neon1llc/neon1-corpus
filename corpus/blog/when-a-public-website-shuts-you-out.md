@@ -22,7 +22,7 @@ related: [blog-can-a-blind-patient-book-with-you, blog-what-school-apps-know-abo
 
 # What to do when a public website shuts you out
 
-Picture a school whose enrollment form is a scanned page. A parent who can see it prints it and fills it in. A parent who's blind hears one word from the screen reader, "image," and then nothing.
+The school's enrollment form is a scanned page. A parent who can see it prints it and fills it in. A parent who's blind hears one word from the screen reader, "image," and then nothing.
 
 The usual ending is that a sister fills it in for her. The school never finds out, and the next parent hears "image" too.
 
