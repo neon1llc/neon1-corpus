@@ -16,7 +16,7 @@ listed: false
 pdf: false
 audience: "Learners, parents, and teachers deciding whether to use bright"
 origin: "neon1-bright docs/plan.md and NOTICE, and the owner's direction of December 30, 2026"
-related: [product-bright, faq-bright-help, policy-privacy-bright, company-gives-away, product-1neon-why]
+related: [product-bright, faq-bright-help, policy-privacy-bright, product-1neon-why]
 ---
 
 # Why bright exists
@@ -40,7 +40,7 @@ The courses are open to anyone, tutored or not.
 
 The courses come from three places: neon1's own lessons, open textbooks, and AI, which helps write lessons under a person's direction. Automated tests recheck the sums.
 
-The textbooks were written to be shared, and the subjects belong to everyone, so neon1 doesn't charge for them. [What neon1 gives away, and why](../company/gives-away.md) has the reasoning.
+The textbooks were written to be shared, and the subjects belong to everyone, so neon1 doesn't charge for them.
 
 bright copies only from books whose licenses allow it. Each reading ends with its credit: the book, its authors, the license, and what bright changed.
 
