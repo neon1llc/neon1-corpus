@@ -23,7 +23,7 @@ related: [product-1neon, product-bright, faq-working-with-neon1, policy-terms, p
 
 Your email is your account. Sign in with a code sent to it, or with a passkey. There's no password.
 
-- **Signed in separately.** Signing in or out of 1NEON or bright leaves the other as it is. **Sign out everywhere** and **This wasn't me** in 1NEON end both, in bright within 15 minutes.
+- **Signed in separately.** Signing in or out of 1NEON or bright leaves the other as it is. **Sign out everywhere** in 1NEON ends both, bright within 15 minutes.
 - **Passkeys.** If you use both, add your passkey in 1NEON. One added in bright signs you in to 1NEON but can't confirm approvals or admin actions there.
 - **1NEON's extra checks.** An authenticator app or text-message code set up in 1NEON is used only there.
 - **Separate records.** Your 1NEON organization doesn't see your learning, and parents linked in bright don't see your projects.
