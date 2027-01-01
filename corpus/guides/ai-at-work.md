@@ -15,7 +15,7 @@ consumers: [chat, knowledge, ai]
 pdf: true
 audience: "Owners and teams starting to use AI assistants"
 related: [policy-ai-use, standards-ai-quality, guides-before-you-buy, guides-cloud-bills]
-landing_read: 6
+landing_read: 7
 ---
 
 # Using AI tools at work

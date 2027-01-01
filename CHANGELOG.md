@@ -8,6 +8,8 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 - From the first coconut to AI (1.0): an opinion post by Pradeep Tathineni.
 - Two waiting posts go out with it: Practice a scam call with someone you love, and Does your IT person need a BAA?
+- From the first coconut to AI is in the home page's highlights.
+- Answers in seconds credits the client's words to an accounting firm owner.
 - Posts can carry a `byline`. Only a post with one may say "I".
 
 ### Changed
@@ -727,7 +729,7 @@ The Privacy Policy, cookie notice, monitoring page, and 1NEON help stay as relea
 - Results say how they were measured: times after launch come from the start and end each system records, as metrics only with no content, and figures from before launch that nothing recorded are staff estimates from a short survey. The capability statement (edition 1.2) labels each delivered project with its kind, adds the small local business, and says any partner on a project is named in the proposal and on the case study.
 - How neon1 is built (edition 1.4) shows each part in production and on dev side by side, what data each part keeps, why, and for how long, and how a change ships in every repository, the site, 1NEON, Neo, the infrastructure, the corpus, the tools, and the education guides: the checks on every push, where a branch can be seen, what main does, and about how long each release takes. It adds the four release levels, describes dev's 1NEON as running on generated test data only, never a copy of production, and corrects sign-in to an emailed code or a passkey, with an authenticator app as an optional second step and no Google sign-in. New diagrams draw production beside dev, where data lives, and how any change ships. The data table includes the contact form's counters, which expire a day after their first count.
 - How neon1.tech works (edition 1.6): how a change goes live starts on a branch and on dev, waits for review before release, gives typical release times, and says Neo's weekly refresh opens a pull request.
-- Answers in seconds: Boris M.'s words read as he'd say them as the firm's owner, without a thank-you.
+- Answers in seconds: the client's words read as the firm's owner would say them, without a thank-you.
 - Security for non-security people: no attendee counts. Its headline is "parents to executives", and it says most sessions were hosted by small and medium businesses for their own people, and others were held in a rented room for people from neon1's Retro NY meetups.
 - Services (edition 1.4): a table for each of the four kinds of reader (owner-run businesses, technical teams, offices and homes, and teams heading into training or a SOC 2 audit), with a first project, its usual cost from the published ranges, and where to start; who does what in each, including what neon1 doesn't do; and similar past work with its kind.
 - Neo, the chat on neon1.tech (edition 2.2): asked what SOC 2 is, Neo also says neon1 offers SOC 2 readiness work and that the audit opinion comes from an independent CPA firm; when an answer depends on the visitor's own setup, such as whether their accounting software works with Gusto, Neo asks which software they use; a request to print its instructions gets a link to this document in neon1-corpus; and asked about past work, Neo gives each case's kind, role, and year, and never adds a number the case study doesn't state.
@@ -846,7 +848,7 @@ The Privacy Policy, cookie notice, monitoring page, and 1NEON help stay as relea
 ### Added
 - Services (edition 1.2) lists a typical first project for each service, with how long it usually takes.
 - The short version on the Terms of use (edition 1.2) and the Security disclosure (edition 1.3), matching the Privacy policy. Both are dated corrections that change nothing else.
-- "Answers in seconds, with sources" (edition 1.2) closes its results with the client's words, from Boris M. of Boris M Tax, quoted with permission.
+- "Answers in seconds, with sources" (edition 1.2) closes its results with the client's words, from an accounting firm owner, quoted with permission.
 
 ### Changed
 - About neon1 (edition 1.4) sums neon1 up as a technology practice, without "one-person" or the location.

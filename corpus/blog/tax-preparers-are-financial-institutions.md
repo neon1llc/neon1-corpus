@@ -19,7 +19,7 @@ consumers: [chat, blog, ai]
 pdf: false
 audience: "Owners of small tax, bookkeeping, and accounting offices"
 related: [product-you-have-20-seconds-to-comply, product-phish-out-of-water, guides-backups-you-can-trust]
-landing_read: 7
+landing_read: 8
 ---
 
 # Tax preparers are financial institutions to the FTC

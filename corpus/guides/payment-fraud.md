@@ -14,7 +14,7 @@ consumers: [chat, knowledge, ai]
 pdf: true
 audience: "Owners, office managers, and anyone who pays bills"
 related: [guides-security-baseline, guides-first-hour, guides-email-authentication, blog-mfa-in-a-small-office]
-landing_read: 4
+landing_read: 5
 ---
 
 # Stop fake invoices and payment changes

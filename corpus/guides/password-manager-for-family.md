@@ -15,7 +15,7 @@ consumers: [chat, knowledge, ai]
 pdf: true
 audience: "Families and households"
 related: [case-cameras-to-grandmas-email, standards-security-and-data, guides-security-baseline]
-landing_read: 5
+landing_read: 6
 ---
 
 # A password manager for your family

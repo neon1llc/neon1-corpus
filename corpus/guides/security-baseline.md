@@ -16,7 +16,7 @@ pdf: true
 featured: true
 audience: "Owners and office managers of offices with 1 to 50 people"
 related: [guides-use-case-security-readiness, guides-backups-you-can-trust, guides-payment-fraud, guides-joiners-and-leavers, guides-first-hour, blog-mfa-in-a-small-office]
-landing_read: 3
+landing_read: 4
 ---
 
 # A security baseline for a small office
