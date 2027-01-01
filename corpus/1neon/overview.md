@@ -6,7 +6,7 @@ type: guide
 status: adopted
 updated: 2027-01-02
 created: 2026-11-10
-edition: "1.22"
+edition: "1.23"
 consumers: [portal, ai]
 audience: "People signed in to 1NEON, and Neo inside it"
 pdf: false

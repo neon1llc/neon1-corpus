@@ -14,6 +14,7 @@ created: 2026-12-29
 about_on: 2026-06-15
 about: "World Elder Abuse Awareness Day"
 covers: "September 2025 onward"
+public_on: 2027-01-02
 edition: "1.1"
 consumers: [chat, blog, ai]
 pdf: false
