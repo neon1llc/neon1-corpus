@@ -8,7 +8,7 @@ short:
   - "Your systems of record stay in place, and your accounts and data stay yours."
 type: guide
 status: adopted
-updated: 2027-01-02
+updated: 2027-01-01
 created: 2025-09-10
 edition: "2.8"
 consumers: [site, knowledge, ai]

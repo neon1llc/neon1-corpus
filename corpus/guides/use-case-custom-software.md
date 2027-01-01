@@ -8,7 +8,7 @@ short:
   - "Plan for someone who knows the work, real examples, and time to try it at each milestone."
 type: guide
 status: adopted
-updated: 2027-01-02
+updated: 2027-01-01
 created: 2025-09-10
 edition: "1.4"
 consumers: [site, knowledge, ai]

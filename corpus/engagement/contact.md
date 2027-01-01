@@ -11,7 +11,7 @@ consumers: [site, chat, knowledge, ai, portal]
 pdf: false
 origin: "neon1-site src/app/public/index.html#contact"
 status: adopted
-updated: 2027-01-02
+updated: 2027-01-01
 created: 2025-09-07
 edition: "1.27"
 related: [company-process, forms-intake]

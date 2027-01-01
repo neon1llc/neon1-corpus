@@ -4,7 +4,7 @@ title: "1NEON guide: every page, what it shows, and who can do what"
 summary: "Each signed-in 1NEON page: what it's for, what's on it, its states, and the actions on it with the access each one needs."
 type: guide
 status: adopted
-updated: 2027-01-02
+updated: 2027-01-01
 created: 2026-11-10
 edition: "1.42"
 consumers: [portal, ai]

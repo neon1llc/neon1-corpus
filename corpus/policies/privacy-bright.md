@@ -4,7 +4,7 @@ title: Privacy in bright
 summary: "What bright holds about learners, who sees it, how long it stays, and the choices parents, teens, and adults have."
 type: policy
 status: adopted
-updated: 2027-01-02
+updated: 2027-01-01
 created: 2026-12-26
 edition: "1.8"
 consumers: [knowledge, ai]

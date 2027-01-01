@@ -4,7 +4,7 @@ title: Writing
 summary: "How everything neon1 writes is written, from policies and proposals to READMEs, commit messages, code comments, and interface text."
 type: standard
 status: adopted
-updated: 2027-01-02
+updated: 2027-01-01
 created: 2025-08-05
 edition: "2.11"
 order: 1

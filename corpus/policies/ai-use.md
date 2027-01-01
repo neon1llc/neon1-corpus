@@ -8,7 +8,7 @@ short:
   - "Neo is free to use. neon1 pays for it, within limits."
 type: policy
 status: adopted
-updated: 2027-01-02
+updated: 2027-01-01
 created: 2026-11-09
 edition: "2.20"
 consumers: [site, chat, knowledge, ai]

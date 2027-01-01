@@ -9,7 +9,7 @@ area: security
 kind: community
 role: "Community education"
 when: "2025"
-updated: 2027-01-02
+updated: 2027-01-01
 created: 2025-09-22
 edition: "2.4"
 consumers: [site, chat, knowledge, ai]

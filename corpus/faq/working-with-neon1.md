@@ -10,7 +10,7 @@ consumers: [site, chat, knowledge, ai, portal]
 pdf: true
 origin: "neon1-site src/app/public/index.html#faq"
 status: adopted
-updated: 2027-01-02
+updated: 2027-01-01
 created: 2026-11-07
 edition: "1.53"
 ---

@@ -8,7 +8,7 @@ short:
   - "You get a diagram, an inventory, recovery steps, and a record of who has admin access."
 type: guide
 status: adopted
-updated: 2027-01-02
+updated: 2027-01-01
 created: 2025-09-10
 edition: "1.9"
 consumers: [site, knowledge, ai]

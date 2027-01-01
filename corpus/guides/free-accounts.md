@@ -8,7 +8,7 @@ short:
   - "Free 1NEON accounts are deleted 30 days after your last change. You can [keep one longer](#free-accounts) once."
 type: guide
 status: adopted
-updated: 2027-01-02
+updated: 2027-01-01
 created: 2026-11-15
 edition: "1.29"
 consumers: [chat, knowledge, ai, portal]

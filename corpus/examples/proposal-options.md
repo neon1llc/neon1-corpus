@@ -4,7 +4,7 @@ title: "Proposal with options, filled in"
 summary: "A complete neon1 proposal with three options for a fictional retailer whose stock counts disagree, from discovery to the agreement."
 type: example
 status: adopted
-updated: 2027-01-02
+updated: 2027-01-01
 created: 2026-11-11
 edition: "4.5"
 consumers: [knowledge, ai]

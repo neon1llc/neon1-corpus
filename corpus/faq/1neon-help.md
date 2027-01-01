@@ -7,7 +7,7 @@ short:
   - "You can try the walkthrough, sample project, and demo without signing in."
 type: faq
 status: adopted
-updated: 2027-01-02
+updated: 2027-01-01
 created: 2026-11-07
 edition: "2.82"
 consumers: [site, chat, knowledge, ai, portal]

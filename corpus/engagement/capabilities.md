@@ -8,7 +8,7 @@ short:
   - "New York LLC, formed in July 2025, working remotely across the US."
 type: page
 status: adopted
-updated: 2027-01-02
+updated: 2027-01-01
 created: 2025-08-05
 consumers: [chat, knowledge, ai]
 pdf: true

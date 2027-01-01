@@ -8,7 +8,7 @@ short:
   - "For the portal, neon1's liability is capped at the fees your organization paid in the 12 months before a claim."
 type: policy
 status: adopted
-updated: 2027-01-02
+updated: 2027-01-01
 created: 2026-11-06
 edition: "1.23"
 consumers: [site, chat, knowledge, ai]

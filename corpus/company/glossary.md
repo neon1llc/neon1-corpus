@@ -4,7 +4,7 @@ title: Glossary
 summary: "The names and technical terms used across neon1's documents, each in a sentence or two."
 type: page
 status: adopted
-updated: 2027-01-02
+updated: 2027-01-01
 created: 2025-08-05
 edition: "1.21"
 consumers: [ai]

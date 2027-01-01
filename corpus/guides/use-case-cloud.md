@@ -8,7 +8,7 @@ short:
   - "If a managed platform or existing product does the job for less, neon1 recommends that."
 type: guide
 status: adopted
-updated: 2027-01-02
+updated: 2027-01-01
 created: 2025-09-10
 edition: "2.10"
 consumers: [site, knowledge, ai]
