@@ -1,7 +1,7 @@
 ---
 id: blog-a-strict-security-policy-on-a-small-site
 title: "How to make a website run only its own code"
-summary: "One response header limits whose code runs on your pages. What it blocks, what it costs, and a bug it caused."
+summary: "One response header limits whose code runs on your pages. What it blocks, what it costs, and how to add one."
 short:
   - "Every outside script on your site can change your pages, even when you've done nothing wrong."
   - "A Content Security Policy tells the browser whose code may run."
@@ -49,14 +49,6 @@ You give up inline `<script>` blocks, `style="..."` attributes, `onclick` handle
 
 neon1.tech's main site sends a policy like the one above, set once at the content delivery network so that every page there gets it, including pages added later. The client portal and bright have their own.
 
-## The bug it caused
-
-A strict policy also shows you things you didn't know a file was doing. The diagrams in the [Knowledge Center](https://neon1.tech/knowledge/) are written as [Mermaid](https://mermaid.js.org/) text and drawn as SVG images. Inside their pages they looked right. Opened on their own on a phone, every box was solid black.
-
-Mermaid keeps its colors in a `<style>` block inside the SVG. Shown through an `<img>` tag, the file is treated as a picture and its styles apply. Opened directly, it's a document like any page. It gets the same header, and `style-src 'self'` blocks the inline styles. Without them, every shape falls back to black.
-
-Loosening the policy would have fixed the picture and weakened every page. The better fix was in the drawing: a build step now writes each style as a plain attribute, such as `fill` and `stroke`, on the shape itself, and a check fails if any drawing carries a `<style>` block again.
-
 ## How to add one
 
 1. **List the outside code.** Open your site with the browser's developer tools on the Network tab, and note every script from another address. Remove the ones nobody uses.
@@ -65,7 +57,7 @@ Loosening the policy would have fixed the picture and weakened every page. The b
 4. **Enforce it.** Then visit every kind of page, including a form, a file opened directly, and your error page.
 5. **Ask the vendors you kept.** Find out how they protect the code they serve you, and who can change it.
 
-The policies neon1 uses are in [neon1-aws-core](https://github.com/neon1llc/neon1-aws-core), and the diagram step is in [neon1-corpus](https://github.com/neon1llc/neon1-corpus/blob/main/tools/diagrams.mjs).
+The policies neon1 uses are in [neon1-aws-core](https://github.com/neon1llc/neon1-aws-core).
 
 ## Sources
 
@@ -73,6 +65,5 @@ The policies neon1 uses are in [neon1-aws-core](https://github.com/neon1llc/neon
 - [Optimizely supply-chain attack](https://www.infoq.com/news/2026/12/optimizely-malware-attack/), InfoQ, December 1, 2026: the sites affected, and what a policy could have stopped.
 - [Content Security Policy](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CSP), MDN: what each directive does, and report-only mode.
 - [Content Security Policy cheat sheet](https://cheatsheetseries.owasp.org/cheatsheets/Content_Security_Policy_Cheat_Sheet.html), OWASP: CSP as defense in depth.
-- [Mermaid](https://mermaid.js.org/): the diagram language.
 - [Brevo supply chain attack](https://sansec.io/research/brevo-supply-chain-attack), Sansec, September 16, 2026: the number of sites, and what the changed scripts loaded.
 - [Post-mortem on the ClickFix script](https://status.brevo.com/incidents/01M2QBC4EZ24ZACW6SWQYVW8N3/write-up), Brevo: the hours the scripts were changed.

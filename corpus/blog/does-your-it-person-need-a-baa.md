@@ -75,7 +75,7 @@ A separate proposal would have business associates [prove their safeguards in wr
 
 List everyone outside the practice who can reach patient information: IT, practice software, imaging, backups, billing, and email. Put the date of each signed BAA beside the name. Every blank is a phone call to make this week.
 
-[Do you need a business associate agreement?](../guides/do-you-need-a-baa.md) is the one-page version to keep. The [BAA request](../templates/baa-request.md) and [example agreement](../templates/business-associate-agreement.md) work with any vendor.
+[Do you need a business associate agreement?](../guides/do-you-need-a-baa.md) is the one-page version to keep. The [BAA request](../templates/baa-request.md) and [example agreement](../templates/business-associate-agreement.md) are how neon1 handles this, with neon1 named as the vendor. Others can adapt them.
 
 ## Sources
 

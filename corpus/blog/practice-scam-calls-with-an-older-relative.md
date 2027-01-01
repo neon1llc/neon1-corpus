@@ -73,7 +73,7 @@ Then move quickly. Call the bank and ask it to stop or reverse the payment. Chan
 
 ## Do it again in a few months
 
-Skills fade, so choose a date now. June 15, World Elder Abuse Awareness Day, is an easy one to remember. The free [household tech handbook](../products/home-is-where-the-smart-is.md) has a checklist for the rest of a visit, and the [phishing awareness kit](../products/phish-out-of-water.md) has a page to leave by the phone. neon1 has led sessions on this for [schools, families, and teams](../case-studies/security-for-non-security-people.md) since September 2025. [Ask for one](../engagement/contact.md) for your group, building, or community center.
+Skills fade, so choose a date now. June 15, World Elder Abuse Awareness Day, is an easy one to remember. The free [household tech handbook](../products/home-is-where-the-smart-is.md) has a checklist for the rest of a visit, and the [phishing awareness kit](../products/phish-out-of-water.md) has a page to leave by the phone. neon1 has led [seminars](../case-studies/security-for-non-security-people.md) at a couple of retirement homes and at a grade school, where a session for teachers, parents, and staff led to one for the kids after school. [Ask for one](../engagement/contact.md) for your group, building, or community center.
 
 ## Sources
 
