@@ -20,7 +20,6 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 - How neon1 is built (1.29): one drawing, the parts, and how a change reaches people. Ten flow drawings are out.
 - How neon1 runs itself (1.1): now the one study of neon1's own systems. The portal, sign-in, visit monitoring, and recovery studies are retired into it.
 - AI quality and oversight: out of the Knowledge Center, with the other standards. It stays in this repository and with Neo.
-- What neon1 gives away, and why (1.1): the lists, a short reason, and what a sign-in is for.
 - Saga (1.14): four entries about neon1's own accounts and repositories are out.
 - Why 1NEON exists, AI will change how we live, and Four checks before you automate a task: links follow the pages above.
 
