@@ -35,7 +35,7 @@ repo_uses:
 
 # How neon1 is built
 
-neon1 runs on AWS. Most of its code is public on [GitHub](https://github.com/neon1llc).
+neon1 runs on AWS. Most of its code is public on GitHub.
 
 ## The parts
 
