@@ -16,7 +16,7 @@ pdf: true
 featured: true
 audience: "Owners and office managers"
 related: [standards-technology-decisions, templates-decision-review, guides-ai-at-work, guides-cloud-bills]
-landing_read: 2
+landing_read: 3
 ---
 
 # Before you buy a new tool

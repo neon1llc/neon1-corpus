@@ -12,6 +12,7 @@ about: "The day it was written"
 byline: "Pradeep Tathineni"
 public_on: 2027-01-01
 edition: "1.0"
+landing_read: 2
 consumers: [blog]
 pdf: false
 audience: "Anyone wondering where AI is going"
