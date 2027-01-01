@@ -5,7 +5,7 @@ summary: "What 1NEON and bright share, what stays apart, and the free account li
 short:
   - "One email signs you in to 1NEON, the client portal, and bright, for learning and tutoring. No password."
   - "Each keeps its own records. Deleting your bright data leaves 1NEON alone."
-  - "Free 1NEON accounts are deleted 30 days after your last change. You can [keep one longer](#free-1neon-accounts) once."
+  - "Free 1NEON accounts are deleted 30 days after your last change. You can [keep one longer](#free-accounts) once."
 type: guide
 status: adopted
 updated: 2027-01-02
@@ -53,7 +53,7 @@ The courses are free, and many open without signing in. An account keeps your le
 
 [bright help](../faq/bright-help.md) has courses, families, and tutoring, and [Privacy in bright](../policies/privacy-bright.md) has who sees what.
 
-## Free 1NEON accounts
+## Free accounts
 
 [Create an account](https://neon1.tech/1NEON/?signup=1) to write down a project before any call.
 
