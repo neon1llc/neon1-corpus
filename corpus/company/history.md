@@ -8,9 +8,9 @@ short:
   - "Since November 2026: 1NEON, the Neo assistant, bright, and public releases."
 type: page
 status: adopted
-updated: 2027-01-02
+updated: 2027-01-01
 created: 2025-09-07
-edition: "1.15"
+edition: "1.14"
 consumers: [knowledge, chat, ai]
 pdf: false
 audience: "Clients, partners, and anyone checking how long neon1 has been working and on what"
