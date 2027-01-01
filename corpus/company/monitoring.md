@@ -6,7 +6,7 @@ short:
   - "neon1.tech monitors and records visits to its public pages, and the shape of 1NEON's screens, with its own code. You can turn it off in your privacy choices, linked from the foot of a page."
 type: page
 status: adopted
-updated: 2027-01-01
+updated: 2027-01-02
 created: 2026-12-26
 edition: "2.15"
 consumers: [site, chat, knowledge, ai]
