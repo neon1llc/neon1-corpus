@@ -4,9 +4,9 @@ title: Writing
 summary: "How everything neon1 writes is written, from policies and proposals to READMEs, commit messages, code comments, and interface text."
 type: standard
 status: adopted
-updated: 2026-12-30
+updated: 2026-12-31
 created: 2025-08-05
-edition: "2.10"
+edition: "2.11"
 order: 1
 consumers: [ai]
 pdf: true
@@ -23,7 +23,7 @@ related: [standards-development, standards-documentation, standards-code-style]
 3. **Be concrete.** Name who does what, when, and what happens next.
 4. **Say only what's true and supported.** Keep planned, built, tested, released, and shown to help distinct. Don't invent experience, numbers, quotes, or results. Say when something is unknown.
 5. **Use the fewest words that keep the full meaning.**
-6. **Keep the voices straight.** "You" is the reader and comes first. neon1 is the actor for what the business does, promises, and requires. The owner's name and "I" appear only on [About](../company/about.md). "We" means you and neon1 together, never a team.
+6. **Keep the voices straight.** "You" is the reader and comes first. neon1 is the actor for what the business does, promises, and requires. The owner's name and "I" appear only on [About](../company/about.md) and in an opinion post under the owner's byline. "We" means you and neon1 together, never a team.
 7. **Write for people first.** A page is for the person reading it. What AI consumers need lives in structure, such as the consumers list, the short box, and directives, never in prose aimed at a machine.
 
 ## Voice

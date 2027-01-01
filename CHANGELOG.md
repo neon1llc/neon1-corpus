@@ -2,6 +2,17 @@
 
 neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, and a correction or clarification is a patch (see the [versioning standard](corpus/standards/versioning.md)). Releases up to v0.23.1 are listed with their bundles on GitHub's releases page. From v0.24.1, the deploy workflow tags each version in this file and publishes its bundles.
 
+## Unreleased
+
+### Added
+
+- From the first coconut to AI (1.0): an opinion post by Pradeep Tathineni. It needs `public_on` in the release that publishes it.
+- Posts can carry a `byline`. Only a post with one may say "I".
+
+### Changed
+
+- Writing standard (2.11): the owner's name and "I" also appear in an opinion post under the owner's byline.
+
 ## v0.61.0 - 2027-01-01
 
 ### Added
