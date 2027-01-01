@@ -8,7 +8,7 @@ type: page
 status: adopted
 updated: 2027-01-01
 created: 2026-12-26
-edition: "2.14"
+edition: "2.15"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 origin: "neon1-site, neon1-amplify, and neon1-aws-core source code"
@@ -81,43 +81,18 @@ Each has an automated test, and a release fails if one breaks.
 
 ## Your choices
 
-| Where you are | Starts |
-|---|---|
-| The EU, the rest of the EEA, the UK, Switzerland, or a country that can't be told | Off until you allow it. Finer detail also waits for Allow, or for turning on activity or sources |
-| California, or a US region that can't be told | Visit statistics and returns are on. Session recordings, sources, and finer detail wait until you press OK or turn on activity or sources |
-| Elsewhere | On until you turn it off |
-
-Open [your privacy choices](https://neon1.tech/#privacy-settings), also linked from the foot of a page. Of the **essential** parts, **security** (security logs) and **privacy** (your privacy choices, kept until you clear them or 400 days after your last visit) stay on. You can switch off **sessions** (staying signed in to 1NEON, up to 30 days; off, only until you close the browser) and **preferences** (your display settings; off, saved ones are cleared and picks last only in that tab). Each **optional** switch works on its own:
-
-- **Visits**, the visit statistics. With it off and activity on, the visit is recorded but not counted.
-- **Activity**, the session recordings, which still show pages and clicks, with typing masked.
-- **Sources**, which covers the site or campaign you came from, your device and browser, including language, time zone, and screen, your IP address, and rough area. Off keeps them out of visit records, apart from a yes or no on whether your browser's name belongs to a program, such as a search crawler. A recording still shows your window size.
-- **Returns**, which recognizes a return visit. Off removes the random ID. Pages in one tab are still grouped as one visit.
-
-With visits and activity both off, the page sends nothing about your visit. If you turned off pages and actions before, all four optional switches stay off. Turning something off stops new records. Earlier ones expire on the schedule above, or sooner [if you ask](https://neon1.tech/knowledge/policies/privacy/#getting-a-copy-or-deleting). Security logs stay on. Your choices are saved for up to 400 days. neon1 doesn't change them for a Global Privacy Control or Do Not Track signal.
+Open [your privacy choices](https://neon1.tech/#privacy-settings), also linked from the foot of a page. Visits, activity, sources, and returns each turn off on their own, and with visits and activity both off, the page sends nothing about your visit. Where monitoring starts off or waits for a yes is in the promises above. The [Privacy Policy](https://neon1.tech/knowledge/policies/privacy/#visiting-neon1-tech) says what each switch covers, what stays on, and how long a choice is saved.
 
 ## Connect this browser
 
-Where your privacy choices show **connect this browser**, you can tell neon1 which visits are yours. Enter your email. neon1 sends a 6-digit code, good for 10 minutes, and entering it links that browser's visits from then on to your email address while **returns** is on. Your earlier visits aren't linked, and your visits still count in neon1's totals. neon1's own browsers are left out of them.
-
-neon1 keeps the email, a name for the browser such as "Safari on iPhone", and the date for up to 400 days. **Turn off** in the same place deletes them, and past visits can no longer be matched to you. If you clear your cookies first, email [privacy@neon1.tech](mailto:privacy@neon1.tech) to have them deleted sooner. A record of the code email stays with neon1's mail, and a one-way code of your address limits how many are sent each day and is kept about two days.
+Where your privacy choices show **connect this browser**, you can tell neon1 which visits are yours by confirming your email address with a code. **Turn off** in the same place deletes the link. The [Privacy Policy](https://neon1.tech/knowledge/policies/privacy/#visiting-neon1-tech) says what is kept and for how long.
 
 ## Organizations and people
 
 A business's own network can show which organization a visit came from. A home, mobile, VPN, or hosting network leads only to its provider. Neither leads to a person.
 
-## Who sees it, and security evidence
+## Who sees it
 
 neon1 runs this on its own AWS account in the United States, with no analytics or advertising tool from another company. Only neon1's owner has access to the records. They aren't sold or used for advertising.
 
-If requests look like an attack, neon1 may keep that incident's times, addresses, and requests for up to a year, and report them to the network they came from. Nothing is reported automatically.
-
-## Outside services
-
-| Service | What it receives | When |
-|---|---|---|
-| Amazon Web Services | The records, which it stores and serves | Always |
-| Wikidata and GLEIF | A network number or an organization's name | To work out an organization |
-| IPinfo, ARIN, AbuseIPDB, and similar | An IP address | When neon1 looks one up to protect the site |
-| The network an attack came from | The times, addresses, and requests involved | When neon1 reports it |
-| Cloudflare Turnstile | Your IP address and browser details, to tell a person from a script | While you fill in the 1NEON sign-up form |
+The [Privacy Policy](https://neon1.tech/knowledge/policies/privacy/#logs-abuse-and-forms) says what neon1 keeps when requests look like an attack, and names each outside service that receives anything and when. Monitoring never sends your IP address to one automatically.
