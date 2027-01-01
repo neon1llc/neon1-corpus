@@ -30,6 +30,7 @@ The records are the [state registration](registration.md), case studies, release
 | November 12, 2026 | First blog post | [Tax preparers are financial institutions](https://neon1.tech/blog/tax-preparers-are-financial-institutions/) |
 | November 10, 2026 | Neo, the site's assistant, first released | [Neo release notes](https://github.com/neon1llc/neon1-chat/blob/main/CHANGELOG.md), v0.1.0 |
 | November 10, 2026 | 1NEON, the client portal, first released | [1NEON release notes](https://github.com/neon1llc/neon1-1NEON/blob/main/CHANGELOG.md), v0.1.0 |
+| October 2026 | Postgraduate program in AI and machine learning completed, University of Texas at Austin | Certificate |
 | September to October 2026 | A patient intake portal for a dermatology practice, as a subcontractor | [Patient intake portal](../case-studies/intake-out-of-the-inbox.md) |
 | September to October 2026 | A permission-aware document assistant for an accounting firm, as a subcontractor | [Permission-aware document assistant](../case-studies/answers-in-seconds.md) |
 | September 13, 2026 | AWS CLIP, which checks AWS commands against a policy before they run, first released | [AWS CLIP release notes](https://github.com/neon1llc/aws-clip/blob/main/CHANGELOG.md), v0.1.0 |
@@ -40,7 +41,6 @@ The records are the [state registration](registration.md), case studies, release
 | When | What happened | Record |
 |---|---|---|
 | November 2025 | AWS Certified Cloud Practitioner renewed | Certificate |
-| October 2025 | Postgraduate program in AI and machine learning completed, University of Texas at Austin | Certificate |
 | October to November 2025 | Two offices' servers moved to AWS for an automotive business | [Two-site server migration](../case-studies/two-offices-off-local-servers.md) |
 | September 2025 | Security awareness sessions for schools, families, and teams begin | [Security awareness sessions](../case-studies/security-for-non-security-people.md) |
 | September 7, 2025 | neon1.tech first published | [Site release notes](https://github.com/neon1llc/neon1-site/blob/main/CHANGELOG.md), v0.1.0 |

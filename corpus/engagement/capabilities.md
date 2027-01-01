@@ -58,7 +58,7 @@ neon1 is an independent engineering and technology consulting practice. Its [own
 | **New York DOS ID** | 7668765, active ([state registration](../company/registration.md)) |
 | **Business address** | 418 Broadway, Ste R, Albany, NY 12207 |
 | **Service area** | Remote across the US, or on site by arrangement. Outside the US, ask |
-| **Credentials** | AWS Certified Cloud Practitioner (renewed November 2025), a postgraduate program in AI and machine learning, University of Texas at Austin (completed October 2025), and a program in agentic AI there (in progress) |
+| **Credentials** | AWS Certified Cloud Practitioner (renewed November 2025), a postgraduate program in AI and machine learning, University of Texas at Austin (completed October 2026), and a program in agentic AI there (in progress) |
 | **Email** | hello@neon1.tech |
 | **Phone** | [(424) 32-neon1](tel:+14243263661), that's (424) 326-3661 |
 | **Website** | [neon1.tech](https://neon1.tech) |
