@@ -8,9 +8,9 @@ short:
   - "Card and bank details go to Stripe, not neon1."
 type: policy
 status: adopted
-updated: 2027-01-01
+updated: 2027-01-02
 created: 2026-12-26
-edition: "1.13"
+edition: "1.14"
 consumers: [knowledge, ai]
 published: "https://neon1.tech/knowledge/policies/privacy-1neon/"
 pdf: true
@@ -60,7 +60,7 @@ Where turned on, Neo's Project tab answers from your organization's work.
 - An Amazon model turns text into numbers to find matches, kept per organization up to 120 days and deleted with your data.
 - It reads no files, comments, chat, proposals, or invoices, sees no other organization, and changes nothing.
 - Questions and answers aren't stored; logs hold counts, timing, and cost. Bedrock's logs hold none of your words, and Amazon says it doesn't train on them.
-- **AI credit:** each use of Neo's Project tab (time, tokens, cost) and each payment on Stripe's page are recorded, never the text.
+- To keep to its limits, 1NEON counts each person's questions by day, and what all questions cost by month.
 
 ## Free accounts
 
@@ -130,7 +130,7 @@ Clients' projects and files are never deleted on a schedule.
 | Server logs (time, page or route, IP address, browser, country, network, status, errors, never content) | 90 days, or up to a year after an attack |
 | Crash reports: when a page breaks, the time, the kind of error, the lines of neon1's code, the type of page, and your browser's name and version. The report never holds what was on the page, your name, or your account. Sending it is a request like any other, so the server logs above keep its IP address | 90 days, or up to a year after an attack |
 | Chat network-address counters | Two days |
-| AI credit records (date, tool, tokens, cost, payments) | 7 years, then erased within about a month. Credit you bought and haven't used stays yours, as one balance |
+| How many questions each person asked Neo's Project tab in a day; what a month's questions cost, for everyone and for each free account | About 3 days; about 2 months |
 | Information copied from your systems | Deleted when the project ends, unless you ask neon1 to keep it |
 | Unconfirmed sign-up; sign-up counters | One day; two days |
 | Blocked addresses | Until no longer needed, or you ask and neon1 agrees |

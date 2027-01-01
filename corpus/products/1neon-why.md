@@ -8,9 +8,9 @@ short:
   - "It needs a sign-in because it holds your project, your signatures, and your invoices."
 type: page
 status: adopted
-updated: 2027-01-01
+updated: 2027-01-02
 created: 2026-12-30
-edition: "1.1"
+edition: "1.2"
 consumers: [knowledge, ai, portal]
 listed: false
 pdf: false
@@ -45,7 +45,7 @@ The portal itself is not what a client pays for.
 
 The work: the time it takes to discover, design, and develop for you, scoped and priced in writing before it begins ([ways to engage](../engagement/ways-to-engage.md)).
 
-Where it's turned on, Neo's Project tab is paid from [AI credit](../policies/ai-use.md#ai-credit): a monthly allowance, then what the use costs neon1.
+Where it's turned on, Neo's Project tab is free too, within [limits](../policies/ai-use.md#neo-inside-1neon).
 
 ## Why it needs a sign-in
 

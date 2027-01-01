@@ -2,6 +2,15 @@
 
 Every substantive change to the legal pages, newest first, so a lawyer can review it. The terms of use and privacy policy mirror `apps/web/src/legal/` in the 1NEON repo, and the service agreement mirrors `packages/domain/src/agreement.ts`, so a change here is made there too.
 
+## Terms 1.23, How neon1 uses AI 2.20, Privacy in 1NEON 1.14, and Privacy in bright 1.8, January 2, 2027: AI credit is gone
+
+- **policies/terms.md 1.23.** Section 2 no longer has AI credit: no free allowance, no adding credit, no prices, and no refund terms for it. Neo's Project tab is free, with 40 questions a day for each person, one monthly limit for everyone together, and a smaller one for free accounts. neon1 may change the limits. Section 8 drops "bright uses no AI credit".
+- **policies/ai-use.md 2.20.** The AI credit section is removed. The Project tab's cost line says neon1 pays, within a fixed monthly amount.
+- **policies/privacy-1neon.md 1.14.** No AI credit record is made or kept for seven years. 1NEON keeps a count of each person's questions for about 3 days, and monthly totals of what questions cost, for everyone and for each free organization, for about 2 months.
+- **policies/privacy-bright.md 1.8.** Drops the mention of AI credit.
+- Publish with the 1NEON version that removes it, and change the date to that day.
+- For a lawyer: none. No production account ever had or bought credit.
+
 ## Privacy 7.41, cookie notice 4.25, and terms 1.22: monitoring and bright's privacy detail said once
 
 - **policies/privacy.md 7.41.** Takes in every fact the other pages repeated or alone stated, so nothing is dropped: the connection's technical signature, that location stops at the city, that visits sharing a return ID, connection, or device setup are linked, that a connection is noted as a hosting service, VPN, Tor, or automated, search words, autofilled words, and file names among what's never recorded, that ticked boxes can show, that page addresses keep only campaign tags, the 6-digit code and its 10 minutes, that earlier visits aren't linked, the two-day limit on code emails, that bright's pages aren't monitored, and that nothing is reported to a network automatically. No practice changes.

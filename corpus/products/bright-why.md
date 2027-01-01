@@ -8,9 +8,9 @@ short:
   - "An account keeps what is yours, and it is how a parent agrees before a child's information is kept."
 type: page
 status: adopted
-updated: 2027-01-01
+updated: 2027-01-02
 created: 2026-12-30
-edition: "1.1"
+edition: "1.2"
 consumers: [knowledge, ai]
 listed: false
 pdf: false
