@@ -33,7 +33,7 @@ related: [product-1neon, faq-working-with-neon1, policy-terms, policy-privacy]
 4. **Talk, if you like.** Message neon1 in the chat (the round Neo button, then **neon1**), or book a call from **Next step** ([other ways and hours](../engagement/contact.md)). Options come afterward, in writing.
 5. **Become a client, if it fits.** You and neon1 agree on the work, and your account becomes a client account. Everything you wrote stays, and the outline becomes the plan.
 
-neon1 works remotely across the US, and on site by arrangement. Outside the US, ask.
+Work is remote across the US, and on site by arrangement. Outside the US, ask.
 
 ## What it holds
 

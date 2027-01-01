@@ -17,7 +17,7 @@ export const SECTIONS = ["company", "engagement", "standards", "guides", "faq", 
 // Shelves fall into two groups in the Knowledge Center: resources a reader can use, and what neon1 is
 export const GROUPS = {
   resources: ["For you", "Guides to follow yourself, and documents to copy."],
-  about: ["About neon1", "What neon1 does, how to hire it, what it has made, and its policies."],
+  about: ["About neon1", "The services, how hiring works, past work, and the policies."],
 }
 
 // An unlisted document (listed: false) keeps its shelf, for the path its page shows, and no card.
@@ -45,7 +45,7 @@ export const SHELVES = {
   },
   services: {
     group: "about", label: "Services",
-    description: "What neon1 does, when each service is worth it, and what you get.",
+    description: "The services, when each is worth it, and what you get.",
     docs: ["services", "guides-use-case-custom-software", "guides-use-case-workflows", "guides-use-case-cloud", "guides-use-case-modernization", "guides-use-case-networks", "guides-use-case-security-readiness", "guides-use-case-tech-support", "company-capabilities"],
   },
   engagement: {

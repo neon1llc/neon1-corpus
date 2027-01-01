@@ -11,6 +11,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- Working with neon1 (FAQ), the capability statement, Free accounts, Contact, and two shelf descriptions speak to the reader and name neon1 less.
 - The seven service cards say less: a shorter line and three situations each, written to the reader.
 - Unlisted pages (`listed: false`): 29 documents keep their addresses and leave the Knowledge Center's lists, the sitemap, search engines, and what Neo offers: the seven service guides, three studies, six guides, eight templates and forms, the two "why" pages, What neon1 gives away, How neon1 is built, and the state registration. Each still opens from the pages that link it. Unlisted is not private.
 

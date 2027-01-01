@@ -42,7 +42,7 @@ landing_steps:
 - **Business hours:** Monday to Thursday 6pm to 9pm, Friday 6pm to 8pm, and weekends 8am to 8pm, Eastern time, by appointment.
 - **Size:** from a [quick fix](pricing.md#quick-fixes) of a few hours to about six weeks for one piece of work. Larger efforts split into parts.
 - **First call:** free, 30 minutes, about your needs. A short proposal follows in writing.
-- **Before the call, if you like:** outline up to three projects in a [1NEON account](../guides/free-accounts.md), and neon1 reads them first.
+- **Before the call, if you like:** outline up to three projects in a [1NEON account](../guides/free-accounts.md), and they get read first.
 
 ## Urgent issues
 

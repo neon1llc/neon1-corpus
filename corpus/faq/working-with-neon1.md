@@ -10,16 +10,16 @@ consumers: [site, chat, knowledge, ai, portal]
 pdf: true
 origin: "neon1-site src/app/public/index.html#faq"
 status: adopted
-updated: 2026-12-30
+updated: 2027-01-02
 created: 2026-11-07
-edition: "1.52"
+edition: "1.53"
 ---
 
 # Working with neon1
 
 ## Can I start without a call?
 
-Yes. [Start a 1NEON account](https://neon1.tech/1NEON/?signup=1), outline up to three projects, and ask for a first read. neon1 replies by email. [How 1NEON accounts work](https://neon1.tech/knowledge/guides/free-accounts/).
+Yes. [Start a 1NEON account](https://neon1.tech/1NEON/?signup=1), outline up to three projects, and ask for a first read. The reply comes by email. [How 1NEON accounts work](https://neon1.tech/knowledge/guides/free-accounts/).
 
 Rather talk? [Book a call](https://calendly.com/book-neon1/initial).
 
@@ -31,7 +31,7 @@ By the hours the work needs. You get a written estimate with the hours behind it
 
 ## Why is so much of neon1 free?
 
-Because the knowledge in it was already public, and neon1 doesn't think that is worth a paywall. What's paid is a person's time on your own problem.
+Because the knowledge in it was already public, and that isn't worth a paywall. What's paid is a person's time on your own problem.
 
 ## How long does a project take?
 
@@ -39,15 +39,15 @@ A quick fix takes a few hours, and a project up to about six weeks. Larger work 
 
 ## Can you finish or fix something someone else built?
 
-Yes. neon1 starts with an [assessment](../engagement/ways-to-engage.md#assessment) of what exists, then finishes, repairs, or replaces it as a scoped project. One small thing that's broken can go straight to a [quick fix](../engagement/pricing.md#quick-fixes).
+Yes. It starts with an [assessment](../engagement/ways-to-engage.md#assessment) of what exists, then finishes, repairs, or replaces it as a scoped project. One small thing that's broken can go straight to a [quick fix](../engagement/pricing.md#quick-fixes).
 
 ## Who owns what you build?
 
-You do, once it's paid for: what neon1 makes for you, down to the configurations, scripts, documents, and training material. Where it uses one of neon1's own tools, you get a permanent license to that tool. Your data and accounts are yours throughout. The [service agreement](../engagement/service-agreement.md#ownership) has the terms.
+You do, once it's paid for: everything made for you, down to the configurations, scripts, documents, and training material. Where it uses one of neon1's own tools, you get a permanent license to that tool. Your data and accounts are yours throughout. The [service agreement](../engagement/service-agreement.md#ownership) has the terms.
 
 ## What happens after it's finished?
 
-You run it, with a runbook, a walkthrough, and every account in your name. If something doesn't work as agreed, tell neon1 within 30 days of handover and the fix is free. To have it looked after, add a [care plan](../engagement/ways-to-engage.md#ongoing-care).
+You run it, with a runbook, a walkthrough, and every account in your name. If something doesn't work as agreed, say so within 30 days of handover and the fix is free. To have it looked after, add a [care plan](../engagement/ways-to-engage.md#ongoing-care).
 
 ## When do you work?
 
@@ -63,7 +63,7 @@ For an outage or incident in progress, call a provider with emergency coverage f
 
 ## How do you treat our data and accounts?
 
-neon1 uses only the access the job needs, keeps your information confidential, and removes its access when the work is done. A short [service agreement](../engagement/service-agreement.md) covers it, and health data starts with a Business Associate Agreement.
+Access is limited to what the job needs, your information stays confidential, and the access is removed when the work is done. A short [service agreement](../engagement/service-agreement.md) covers it, and health data starts with a Business Associate Agreement.
 
 ## Do you use AI?
 
@@ -71,15 +71,15 @@ Yes, in every piece of the work: research, design, writing, code, and tests. A p
 
 ## What if a project needs a specialist?
 
-neon1 helps source and vet the right one, such as a licensed installer, an independent auditor, or a penetration tester, and their role goes into the proposal. neon1 also works with your lawyer, accountant, or auditor on the technical side.
+neon1 helps source and vet the right one, such as a licensed installer, an independent auditor, or a penetration tester, and their role goes into the proposal. Your lawyer, accountant, or auditor gets help on the technical side too.
 
 ## What do we keep if a project stops partway?
 
-What you need to carry on: the work done so far with its records, accounts in your name, and vendors that already bill you. neon1 returns your access and credentials and refunds any unearned balance. The [service agreement](../engagement/service-agreement.md) has the terms.
+What you need to carry on: the work done so far with its records, accounts in your name, and vendors that already bill you. Your access and credentials come back, and any unearned balance is refunded. The [service agreement](../engagement/service-agreement.md) has the terms.
 
 ## Do you earn anything from what you recommend?
 
-neon1 adds no markup to anything it buys for you, and tells you about any referral fee or benefit before you decide.
+Nothing bought for you is marked up, and you hear about any referral fee or benefit before you decide.
 
 ## Will you publish our project?
 
@@ -87,7 +87,7 @@ Only with your permission. Naming you, quoting you, or showing identifying mater
 
 ## Do you tutor?
 
-Yes, with [bright](../products/bright.md) for the sessions and lessons. neon1 tutors math, physics, electricity and magnetism, coding, and computer logic, one-on-one or in a small group, for any age. Children under 13 join through a parent's account. Sessions fit the same [working hours](#when-do-you-work). [bright help](bright-help.md) answers more. To ask about tutoring, [book a first call](../engagement/contact.md).
+Yes, with [bright](../products/bright.md) for the sessions and lessons. Tutoring covers math, physics, electricity and magnetism, coding, and computer logic, one-on-one or in a small group, for any age. Children under 13 join through a parent's account. Sessions fit the same [working hours](#when-do-you-work). [bright help](bright-help.md) answers more. To ask about tutoring, [book a first call](../engagement/contact.md).
 
 ## Do you run security training?
 

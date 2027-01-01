@@ -21,7 +21,7 @@ related: [company-mission, company-registration, company-contact, services, comp
 
 neon1 is an independent engineering and technology consulting practice. Its [owner](../company/about.md) is a cloud and AI engineer with more than eight years in cloud infrastructure, automation, and software delivery, with recent work in AI evaluation and operations.
 
-## What neon1 does
+## Services
 
 - [Custom software](../guides/use-case-custom-software.md)
 - [Workflow automation](../guides/use-case-workflows.md)
@@ -36,7 +36,7 @@ neon1 is an independent engineering and technology consulting practice. Its [own
 - **Defined scope.** Deliverables, acceptance criteria, and a price are agreed before work starts.
 - **Measured results.** Work is checked against agreed criteria, and a published figure says how it was measured.
 - **Partners named.** A partner on your project is named in its proposal.
-- **Open code.** neon1's tools and this site are public on [GitHub](https://github.com/neon1llc).
+- **Open code.** The tools and this site are public on [GitHub](https://github.com/neon1llc).
 
 ## Delivered work and education
 
