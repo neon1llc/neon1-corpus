@@ -8,9 +8,9 @@ short:
   - "Every step is checked and has a way back."
 type: guide
 status: adopted
-updated: 2026-12-30
+updated: 2027-01-02
 created: 2025-09-10
-edition: "1.4"
+edition: "1.5"
 consumers: [site, knowledge, ai]
 listed: false
 pdf: true
@@ -18,10 +18,9 @@ audience: "Businesses and organizations running systems that are aging, fragile,
 related: [services, guides-use-case-cloud, guides-use-case-custom-software, guides-use-case-networks, examples-proposal]
 card_order: 4
 card_key: modernization
-card_line: "Renew an aging system: rebuild it, migrate it, add what it lacks, upgrade it, or repair it."
+card_line: "Rebuild, move, upgrade, or repair a system that is showing its age."
 card_when:
   - "A server, application, or device is near the end of its support."
-  - "Running costs keep rising while the system does the same job."
   - "One person knows how it works, and it isn't written down."
   - "Something that used to work has stopped working properly."
 card_facts:

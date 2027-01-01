@@ -8,9 +8,9 @@ short:
   - "You get a diagram, an inventory, recovery steps, and a record of who has admin access."
 type: guide
 status: adopted
-updated: 2026-12-28
+updated: 2027-01-02
 created: 2025-09-10
-edition: "1.8"
+edition: "1.9"
 consumers: [site, knowledge, ai]
 listed: false
 pdf: true
@@ -18,12 +18,11 @@ audience: "Businesses with sites, devices, or cameras to connect, and households
 related: [services, standards-security-and-data, standards-reliability-and-recovery, product-home-is-where-the-smart-is]
 card_order: 5
 card_key: networks
-card_line: "Design and integrate networks, devices, and connected environments, weighing reliability, security, and visibility."
+card_line: "Plan and set up networks, cameras, sensors, and smart devices that work together."
 card_when:
-  - "A flat network carries point-of-sale, cameras, guests, staff, and smart devices and should be segmented."
-  - "A second location or remote staff need consistent design and secure access."
-  - "Sensors, IoT devices, cameras, or building systems need hardware and software integrated and monitored."
-  - "A home network or lab needs a higher standard, with local storage and private recording."
+  - "One network carries the register, cameras, guests, and staff, and should be split."
+  - "A second location or remote staff need the same setup and safe access."
+  - "A home network needs a higher standard, with recordings kept private."
 card_facts:
   - "You get: A network diagram, an asset inventory, the configuration with ownership and admin access recorded, access boundaries, recovery steps, and a maintenance schedule."
   - "Who does what: neon1 designs and configures. A qualified installer handles cabling and physical installation, and a licensed installer handles electrical or alarm work, arranged per project around the design."

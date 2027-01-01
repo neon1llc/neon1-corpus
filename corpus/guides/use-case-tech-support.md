@@ -4,9 +4,9 @@ title: "General tech support"
 summary: "Help with the devices, accounts, and Wi-Fi a person, family, or small office runs on."
 type: guide
 status: adopted
-updated: 2026-12-28
+updated: 2027-01-02
 created: 2026-12-08
-edition: "1.3"
+edition: "1.4"
 consumers: [site, knowledge, ai]
 listed: false
 pdf: true
@@ -14,11 +14,10 @@ audience: "People, families, and small offices with technology that needs settin
 related: [services, guides-password-manager-for-family, guides-backups-you-can-trust, guides-use-case-networks, case-cameras-to-grandmas-email]
 card_order: 7
 card_key: support
-card_line: "Set up, fix, and explain the computers, phones, accounts, Wi-Fi, and smart-home devices you run on."
+card_line: "Set up, fix, and explain the computers, phones, accounts, and Wi-Fi you rely on."
 card_when:
   - "Something stopped working, and searching hasn't fixed it."
-  - "A new computer, phone, or device needs setting up, or its data moved."
-  - "An account or password is locked, lost, or shared in a way that worries you."
+  - "A new computer or phone needs setting up, or its data moved."
   - "A family member or colleague needs patient help with their own devices."
 card_facts:
   - "You get: The fix or the setup, recovery details and backups checked, and a short note of what changed. When you can do it yourself, you're shown how."

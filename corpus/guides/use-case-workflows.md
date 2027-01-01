@@ -8,9 +8,9 @@ short:
   - "Your systems of record stay in place, and your accounts and data stay yours."
 type: guide
 status: adopted
-updated: 2026-12-28
+updated: 2027-01-02
 created: 2025-09-10
-edition: "2.7"
+edition: "2.8"
 consumers: [site, knowledge, ai]
 listed: false
 pdf: true
@@ -18,12 +18,11 @@ audience: "Businesses and organizations whose systems need to work together, and
 related: [services, standards-discovery-and-delivery, standards-technology-decisions, examples-proposal]
 card_order: 2
 card_key: workflow
-card_line: "Connect your systems, automate what crosses them, and build what's missing."
+card_line: "Connect your systems and automate the work that crosses them."
 card_when:
-  - "Inventory, orders, customers, or invoices disagree across systems and get reconciled by hand."
-  - "A vendor sync or script broke quietly and nobody owns it."
-  - "Reporting needs data your systems don't export cleanly."
-  - "Documents arrive in volume and need extraction with human review."
+  - "Orders, customers, or invoices disagree across systems and get fixed by hand."
+  - "A sync or script broke quietly and nobody owns it."
+  - "Reports need data your systems don't export cleanly."
 card_facts:
   - "You get: An integration map, data ownership rules, a working implementation in your accounts, tests including failure cases, monitoring, and a runbook for each integration."
   - "The lightest tool that works: A native integration or a platform such as n8n, Zapier, or Make, when it covers the need, set up for you. A documented manual step, when volume is low. Custom code for the rest. Your systems of record stay in place, and your accounts and data stay yours."

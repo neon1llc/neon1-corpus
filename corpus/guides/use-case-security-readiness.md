@@ -8,9 +8,9 @@ short:
   - "Awareness sessions take about an hour and are hands-on."
 type: guide
 status: adopted
-updated: 2026-12-30
+updated: 2027-01-02
 created: 2025-09-10
-edition: "1.10"
+edition: "1.11"
 consumers: [site, knowledge, ai]
 listed: false
 pdf: true
@@ -19,11 +19,10 @@ related: [services, guides-security-baseline, guides-first-hour, guides-payment-
 card_order: 6
 card_key: security
 card_title: "Security readiness and awareness"
-card_line: "Assess risks, strengthen controls, prepare for reviews and audits, and teach people of any age or audience to spot threats."
+card_line: "Find the gaps, fix them, get ready for a review, and teach people to spot scams."
 card_when:
   - "A customer or insurer sent a security questionnaire, and the answers need to be true."
-  - "A SOC 2, HIPAA, or PCI DSS review is coming, and controls or evidence aren't ready."
-  - "Access has grown loose, with shared accounts, missing MFA, unreviewed admin rights, or slow offboarding."
+  - "A SOC 2, HIPAA, or PCI DSS review is coming."
   - "Backups exist, but a restore has never been tested."
 card_facts:
   - "You get: Prioritized findings, a remediation plan, the changes made and verified, and evidence of the checks performed."

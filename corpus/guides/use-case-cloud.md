@@ -8,9 +8,9 @@ short:
   - "If a managed platform or existing product does the job for less, neon1 recommends that."
 type: guide
 status: adopted
-updated: 2026-12-29
+updated: 2027-01-02
 created: 2025-09-10
-edition: "2.9"
+edition: "2.10"
 consumers: [site, knowledge, ai]
 listed: false
 pdf: true
@@ -18,12 +18,11 @@ audience: "Engineering leads, technical founders, and businesses running softwar
 related: [services, standards-technology-decisions, standards-reliability-and-recovery, standards-development, standards-ai-quality, guides-cloud-bills, guides-ai-at-work]
 card_order: 3
 card_key: cloud
-card_line: "Design, build, and improve cloud infrastructure, delivery, and AI applications, weighing reliability, security, and cost."
+card_line: "Set up, move, or improve what you run in the cloud, and add AI that answers from your own data."
 card_when:
-  - "A launch or migration needs an independent review and a rollback plan."
-  - "An architecture or cost decision is coming, such as a renewal, a new region, or a platform choice."
-  - "Hand-built infrastructure should move to infrastructure as code."
-  - "An AI feature must answer from your data, respect who may see what, cite sources, and be evaluated first."
+  - "A launch or migration needs a second look and a way back."
+  - "A cloud bill, renewal, or platform choice is coming up."
+  - "An AI feature has to answer from your data and respect who may see what."
 card_facts:
   - "You get: Written findings and options, reviewed changes in your repositories, test and evaluation results, rollback and recovery procedures, and a handover to the engineers who run it."
   - "How it fits your team: The work happens in your repositories and change process, with the team's review agreed up front. The team keeps ownership and on-call."
