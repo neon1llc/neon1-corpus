@@ -50,7 +50,7 @@ Your browser keeps preferences on your device only. The shared appearance choice
 | `neon1.prefs.` and a product's name (local storage) | Your own choice for that one product, when you turn on **Use here only** | Until you turn it off, or clear it |
 | `neon1.pill.last` (local storage) | The theme you had before switching to Matrix with the pill, so the pill takes you back to it | Until you clear it |
 | `neon1.theme.shared` (local storage) | That you picked a look in this browser, so older pages follow it | Until you clear it |
-| `neon1.fill.` and a document's id (local storage) | What you write in a Knowledge Center form or template, so it's there when you come back. It never leaves this browser | Until you press **Start over** on that page, or clear it |
+| `neon1.fill.` and a document's id (local storage) | What you write or tick in a Knowledge Center form, template, guide, or the service agreement page, so it's there when you come back. It never leaves this browser | Until you press **Start over** on that page, or clear it |
 | `neon1.fill.view` (local storage) | That you chose one column for forms and templates on a phone | Until you switch back, or clear it |
 | `neon1.reload:` and a page's path (session storage) | That a page whose styles failed to load was already reloaded once, so it can't loop | Until the page loads cleanly or the tab closes |
 | `neon1.retried:` and a page's path (session storage) | The same, for a Knowledge Center form or template that didn't finish loading | Until the page loads cleanly or the tab closes |
