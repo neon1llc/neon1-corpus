@@ -87,7 +87,7 @@ Only with your permission. Naming you, quoting you, or showing identifying mater
 
 ## Do you tutor?
 
-Yes, with [bright](../products/bright.md) for the sessions and lessons. Tutoring covers math, physics, electricity and magnetism, coding, and computer logic, one-on-one or in a small group, for any age. Children under 13 join through a parent's account. Sessions fit the same [working hours](#when-do-you-work). [bright help](bright-help.md) answers more. To ask about tutoring, [book a first call](../engagement/contact.md).
+Yes, with [bright](../products/bright.md) for the sessions and lessons. Tutoring covers math, physics, electricity and magnetism, coding, and computer logic, one-on-one or in a small group, for any age. Accounts for children under 13 aren't open yet. When they are, a child joins through a parent's account. Sessions fit the same [working hours](#when-do-you-work). [bright help](bright-help.md) answers more. To ask about tutoring, [book a first call](../engagement/contact.md).
 
 ## Do you run security training?
 
