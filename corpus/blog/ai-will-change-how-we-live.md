@@ -72,7 +72,7 @@ Nobody should have to wait sixty years this time.
 
 ## There is no AI bubble
 
-That's neon1's opinion, and share prices may still fall. The Bank of England calls the way AI is being paid for ["increasingly complex, circular and opaque"](https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026), and some investors could lose a great deal.
+That's neon1's opinion. A market bubble is about money and prices, and what the technology can do is a separate matter. Share prices may still fall. The Bank of England calls the way AI is being paid for ["increasingly complex, circular and opaque"](https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026), and some investors could lose a great deal.
 
 The change itself will stay. Railway investors overbuilt, and [the tracks were still useful](https://www.bankofengland.co.uk/bank-insights/2026/technological-change-and-asset-valuation-is-ai-different). Internet stocks crashed in 2000, and you're reading this on the internet. If you're waiting for AI to blow over, please stop waiting.
 
@@ -82,7 +82,7 @@ Britain had been running factories full of children for decades when the law sen
 
 As of December 2026, the United States has [no comprehensive federal law on AI](https://artificialintelligenceregulations.com/jurisdictions/united-states-federal.html). Europe wrote one, then [pushed its main rules for high-risk systems](https://www.consilium.europa.eu/en/press/press-releases/2026/06/29/artificial-intelligence-council-gives-final-green-light-to-simplify-and-streamline-rules/) from August 2026 to December 2027. For systems built into other products, they moved from August 2027 to August 2028.
 
-neon1's guess is that governments will act, hard and all at once, after something goes badly enough. Work, taxes, schools, and safety rules will all be rewritten in a hurry. The people who show up before then will have the most say in how.
+Work, taxes, schools, and safety rules are all likely to change. The people who show up early will have the most say in how.
 
 ## What a good version looks like
 

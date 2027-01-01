@@ -1,7 +1,7 @@
 ---
 id: blog-switching-a-whole-website-at-once
 title: "How to update a whole website at once"
-summary: "A page that went blank during a deploy, why it happened, and a switch that prevents it."
+summary: "How a deploy can leave a page blank, why it happens, and a switch that prevents it."
 short:
   - "Copying new files over old ones leaves a few seconds when a page gets some of each."
   - "Upload each release to its own folder, then change one value to make it live."
@@ -23,17 +23,17 @@ related: [company-architecture, standards-reliability-and-recovery, blog-a-stric
 
 # How to update a whole website at once
 
-In November 2026, neon1.tech opened as a blank page on a phone. A refresh fixed it a few seconds later. It happened only while a new version was going out, and someone visiting for the first time wouldn't know to refresh.
+A website can open as a blank page for a few seconds while a new version is going out. A refresh fixes it, but someone visiting for the first time wouldn't know to refresh.
 
 A few seconds is easy to shrug off in a quiet week. In the week of Black Friday, a shop could lose a sale to it.
 
 If your site is a folder of files that you copy to a server or a bucket, yours can do the same.
 
-## Why the page was blank
+## Why a page goes blank
 
-The site is static: HTML, scripts, styles, and images in an Amazon S3 bucket, served through CloudFront. Each deploy copied new files over the old ones.
+neon1.tech is a static site: HTML, scripts, styles, and images in an Amazon S3 bucket, served through CloudFront. The simplest deploy copies new files over the old ones.
 
-Copying takes time. For a few seconds the bucket held a new page that expected a new script, beside an old script that hadn't been replaced yet. The phone arrived in that gap and got one of each. Caches can stretch the gap, since a browser may hold on to one half longer than the other.
+Copying takes time. For a few seconds the bucket can hold a new page that expects a new script, beside an old script that hasn't been replaced yet. A phone that arrives in that gap gets one of each. Caches can stretch the gap, since a browser may hold on to one half longer than the other.
 
 Two quick fixes don't close it. A "back soon" page shows every visitor an interruption at each release. Clearing the whole cache after a deploy still leaves the seconds while the files copy.
 
