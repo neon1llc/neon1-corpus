@@ -7,9 +7,9 @@ short:
   - "Keep one written list of systems, accounts, and who can change them. [What to list](#keep-one-list)."
 type: guide
 status: adopted
-updated: 2026-12-22
+updated: 2027-01-01
 created: 2026-12-22
-edition: "1.0"
+edition: "1.1"
 consumers: [knowledge, ai]
 listed: false
 pdf: true
@@ -43,9 +43,19 @@ One page, kept where two people can find it, and copied offline.
 
 | System | What it does | Who's admin | Where to sign in | Renews |
 |---|---|---|---|---|
+| Domain | ____ | ____ | ____ | ____ |
+| Email | ____ | ____ | ____ | ____ |
+| Website host | ____ | ____ | ____ | ____ |
+| Accounting | ____ | ____ | ____ | ____ |
+| Payroll | ____ | ____ | ____ | ____ |
+| Banking | ____ | ____ | ____ | ____ |
+| Router and Wi-Fi | ____ | ____ | ____ | ____ |
+| Backups | ____ | ____ | ____ | ____ |
+| ____ | ____ | ____ | ____ | ____ |
+| ____ | ____ | ____ | ____ | ____ |
 | ____ | ____ | ____ | ____ | ____ |
 
-Include the domain, email, website host, accounting, payroll, banking portals, the router and Wi-Fi, backups, and any software you pay for. The [service and recovery profile](../forms/service-and-recovery-profile.md) goes further for systems you'd need to restore.
+Add any other software you pay for. The [service and recovery profile](../forms/service-and-recovery-profile.md) goes further for systems you'd need to restore.
 
 ## If you've already lost access
 
