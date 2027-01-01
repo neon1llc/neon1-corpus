@@ -79,7 +79,7 @@ for (const doc of docs) {
   if (d.kind !== undefined && !P.kind.enum.includes(d.kind)) err(`kind "${d.kind}" isn't one of ${P.kind.enum.join(", ")}`)
   if (d.updated && !new RegExp(P.updated.pattern).test(d.updated)) err("updated should be YYYY-MM-DD")
   if (d.created && d.updated && d.created > d.updated) err("created is after updated")
-  if ((d.public_on || d.covers || d.about_on || d.about) && d.type !== "post") err("public_on, covers, about_on, and about are only for a post")
+  if ((d.public_on || d.covers || d.about_on || d.about || d.byline) && d.type !== "post") err("public_on, covers, about_on, about, and byline are only for a post")
   if (d.public_on && d.created && d.public_on < d.created) err("public_on is before created")
   // A "Last updated" line in the text must say the same day as updated
   const stated = doc.body.match(/Last updated (\w+) (\d{1,2}), (\d{4})/)
@@ -184,10 +184,11 @@ for (const doc of docs) {
     for (const [re, why] of PRIVATE) if (re.test(withoutPublic(text))) err(`line ${i + 1}: ${why}`)
   })
 
-  // Voice: front matter the reader sees, then the body
+  // Voice: front matter the reader sees, then the body. An opinion post under a byline says "I" in its text, never in
+  // its title or summary, which the blog's index shows without the byline
   if (!FIRST_PERSON_PAGES.has(doc.path)) {
     const shown = [d.title, d.summary, ...[d.short, d.section_notes, d.home].flat()].filter((x) => typeof x === "string").map((x) => ["front matter", x])
-    for (const [where, line] of [...shown, ...doc.body.split("\n").map((l, i) => [`line ${i + 1}`, l])]) {
+    for (const [where, line] of [...shown, ...(d.byline ? [] : doc.body.split("\n").map((l, i) => [`line ${i + 1}`, l]))]) {
       if (OWNER_NAME.test(line)) err(`${where}: names the owner; say neon1 (his name is only on About)`)
       // A quoted line in a post is a message for the reader to copy, so "I" is the reader
       if (d.type === "post" && /^> /.test(line)) continue

@@ -120,6 +120,10 @@
       "type": "string",
       "description": "Post: what happened on about_on, in a few words, such as \"World Water Day\". Shown beside the date, so a reader knows whose date it is."
     },
+    "byline": {
+      "type": "string",
+      "description": "Post: the person whose opinion it is, shown in place of neon1. Only a post with a byline may say I."
+    },
     "consumers": {
       "type": "array",
       "items": {
