@@ -17,7 +17,7 @@ related: [examples-proposal-options, examples-proposal, policy-service-agreement
 # Proposal
 
 > [!note] How to use this template
-> Fill every blank. An empty blank is an open question to settle before signing. This proposal works under the [services agreement](../engagement/service-agreement.md#the-blank-agreement-template) and doesn't replace it. For one way to do the work, fill in "Included" and "Not included." For two or three, fill in "Options" instead, one block each. Hours are estimated task by task for one experienced person, with no padding.
+> Fill every blank. An empty blank is an open question to settle before signing. This proposal works under the [services agreement](../engagement/service-agreement.md#the-blank-agreement-template) and doesn't replace it. For one way to do the work, fill in "Included" and "Not included." For two or three, fill in "Options" instead, one block each. For a third, add a heading and fields under the second. Hours are estimated task by task for one experienced person, with no padding.
 
 **neon1 proposal for:** ____
 
@@ -58,7 +58,7 @@ neon1 notes today's number before the work starts and measures it the same way a
 
 ## Options
 
-### Option ____
+### Option 1: ____
 
 **What it is, in a sentence:** ____
 
@@ -72,7 +72,21 @@ neon1 notes today's number before the work starts and measures it the same way a
 
 **neon1's time (hours):** ____ **Timeline:** ____ **Paid directly by you:** ____
 
-**Which to choose:** one line per option on when it's the right one.
+### Option 2: ____
+
+**What it is, in a sentence:** ____
+
+**Includes:** ____
+
+**Not included:** ____
+
+**Depends on:** ____
+
+**Target result:** ____
+
+**neon1's time (hours):** ____ **Timeline:** ____ **Paid directly by you:** ____
+
+**Which to choose:** one line per option on when it's the right one. ____
 
 ## What each of us will do
 

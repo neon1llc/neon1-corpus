@@ -70,9 +70,11 @@ A target needs a believable design, an operator, and a tested restore behind it.
 
 **Backup scope, destination, separation, retention, and key recovery:** ____
 
-| Last restore test | Date | Actual recovery time | Actual recovery point | Evidence |
-|---|---|---|---|---|
-| ____ | ____ | ____ | ____ | ____ |
+**Last restore test**
+
+| Date | Actual recovery time | Actual recovery point | Evidence |
+|---|---|---|---|
+| ____ | ____ | ____ | ____ |
 
 **Scenarios not yet tested:** ____
 
