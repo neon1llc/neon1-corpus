@@ -2,7 +2,7 @@
 
 neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, and a correction or clarification is a patch (see the [versioning standard](corpus/standards/versioning.md)). Releases up to v0.23.1 are listed with their bundles on GitHub's releases page. From v0.24.1, the deploy workflow tags each version in this file and publishes its bundles.
 
-## Unreleased
+## v0.62.0 - 2027-01-02
 
 ### Added
 
@@ -12,8 +12,13 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- Free accounts is now How neon1 accounts work (1.28): one sign-in for 1NEON and bright, what each keeps and deletes, and the free 1NEON account below. Same address.
+- AI credit is gone. Neo's Project tab in 1NEON is free, within a daily and a monthly limit that neon1 pays for. Terms of use (1.23), How neon1 uses AI (2.20), Privacy in 1NEON (1.14), Privacy in bright (1.8), and the 1NEON pages and help that named it.
+- Capability statement: gives the month the AI and machine learning program was completed, October 2026, and adds the agentic AI program in progress.
+- Working with neon1 (FAQ), the capability statement, Free accounts, Contact, and two shelf descriptions speak to the reader and name neon1 less.
+- The seven service cards say less: a shorter line and three situations each, written to the reader.
+- Security awareness sessions, History, and Capabilities: past sessions are named as they happened, at retirement homes and a grade school.
 - Own your accounts (1.1) has a row for each system to list, and the cookie and storage notice (4.24) covers what you write in a guide or the service agreement page.
-- How neon1 accounts work: one page for 1NEON and bright, with the 1NEON and bright help pages pointing to it.
 - Writing standard (2.11): the owner's name and "I" also appear in an opinion post under the owner's byline.
 - Monitoring, cookies, and bright's terms say less and point to the Privacy Policy, which now holds every monitoring fact once.
 
@@ -26,29 +31,12 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
-- Free accounts is now How neon1 accounts work (1.28): one sign-in for 1NEON and bright, what each keeps and deletes, and the free 1NEON account below. Same address.
-- Capability statement: gives the month the AI and machine learning program was completed, October 2026, and adds the agentic AI program in progress.
-- Working with neon1 (FAQ), the capability statement, Free accounts, Contact, and two shelf descriptions speak to the reader and name neon1 less.
-- The seven service cards say less: a shorter line and three situations each, written to the reader.
-- Security awareness sessions, History, and Capabilities: past sessions are named as they happened, at retirement homes and a grade school.
-- Unlisted pages (`listed: false`): 29 documents keep their addresses and leave the Knowledge Center's lists, the sitemap, search engines, and what Neo offers: the seven service guides, three studies, six guides, eight templates and forms, the two "why" pages, What neon1 gives away, How neon1 is built, and the state registration. Each still opens from the pages that link it. Unlisted is not private.
-
-- Autonomous engineering for the people (1.13): back to the opinion, about 810 words. The briefs, the cycles figure, and the list of where agents go wrong are out, and the post is off the home page's reading list.
-- How neon1 uses AI (2.18): the opening is one sentence and three lines. The named tools and the working method are out. The rules for confidential, payment, and health information are unchanged.
-- Working with neon1 (1.53), About (2.24), and Neo's directive (3.27): the same short answer on AI as the policy.
-- How neon1 is built (1.29): one drawing, the parts, and how a change reaches people. Ten flow drawings are out.
-- How neon1 runs itself (1.1): now the one study of neon1's own systems. The portal, sign-in, visit monitoring, and recovery studies are retired into it.
-- AI quality and oversight: out of the Knowledge Center, with the other standards. It stays in this repository and with Neo.
-- Saga (1.14): four entries about neon1's own accounts and repositories are out.
-- Why 1NEON exists, AI will change how we live, and Four checks before you automate a task: links follow the pages above.
-
 - The Knowledge Center lists fewer pages, for what a visitor needs; the rest keep their addresses. Repeated text is cut, How neon1 is built and How neon1 uses AI (2.18) are shorter, and policies show an effective date in place of an edition number.
 - Five case studies about neon1's own systems are one, How neon1 runs itself.
 - Autonomous engineering for the people: the direction it quotes no longer says to work around a blocker.
 - bright help (1.7) and bright (1.21): accounts for children under 13 aren't open yet, as bright's Family page says.
 - Checked against the code: Neo's directive (3.26) says Neo has only a blog post's summary; bright (1.20) names Scam or not? as the first course for adults and teams; bright help (1.6) lists it among what opens without signing in; 1NEON help (2.80) gives the calendar address's range, a month back to a year ahead and anything overdue; the pages guide (1.41) says Coming up shows each invoice still owed.
 - bright has no AI assistant and uses no AI credit. Release with the bright version that removes them, never before: How neon1 uses AI (2.19), Terms of use (1.21, AI credit and refunds move to 1NEON's section), Privacy in bright (1.7), Privacy in 1NEON (1.13), Why bright is free (1.1), Glossary (1.20), 1NEON help (2.80), and Autonomous engineering for the people (1.13).
-- AI credit is gone. Neo's Project tab in 1NEON is free, within a daily and a monthly limit that neon1 pays for. Release with the 1NEON version that removes AI credit, never before, and set these documents' dates to that day: Terms of use (1.23), How neon1 uses AI (2.20), Privacy in 1NEON (1.14), Privacy in bright (1.8), 1NEON help (2.82), 1NEON overview, pages guide, and page help (1.22, 1.42, 1.30), Glossary (1.21), Free accounts (1.29), Why 1NEON (1.2), and Why bright (1.2).
 - Privacy (7.40), Privacy in 1NEON (1.12), and Privacy in bright (1.6): requests are checked for signs that a program sent them, counted by the hour, and never refused for it.
 - Privacy and data policy (7.40), Privacy in 1NEON (1.12), Cookies (4.24), How neon1 monitors (2.14), How neon1 is built (1.28), and the visit monitoring case study (1.1): searches and Neo are counted without their words, a recording goes on without words after someone types, and 1NEON is monitored by shape only. Publish before those parts are switched on.
 - Free work before neon1 (1.4) and History (1.13): the farm irrigation example is gone, and the free work now starts in September 2024.
