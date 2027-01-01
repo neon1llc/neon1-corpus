@@ -12,6 +12,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- The backups guide (1.9), joiners and leavers (1.1), and the proposal template (2.7) have places to write where they ask for an answer. The service profile (1.3), decision review (1.5), and proposal options (4.5) have small corrections.
 - Free accounts is now How neon1 accounts work (1.28): one sign-in for 1NEON and bright, what each keeps and deletes, and the free 1NEON account below. Same address.
 - AI credit is gone. Neo's Project tab in 1NEON is free, within a daily and a monthly limit that neon1 pays for. Terms of use (1.23), How neon1 uses AI (2.20), Privacy in 1NEON (1.14), Privacy in bright (1.8), and the 1NEON pages and help that named it.
 - Capability statement: gives the month the AI and machine learning program was completed, October 2026, and adds the agentic AI program in progress.

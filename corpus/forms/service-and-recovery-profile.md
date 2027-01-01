@@ -4,12 +4,12 @@ title: Service and recovery profile
 summary: "What a running service must do, how it's measured, who supports it, and how it comes back after a failure."
 type: form
 status: adopted
-updated: 2026-12-31
+updated: 2027-01-02
 created: 2025-09-04
 consumers: [knowledge, ai]
 listed: false
 pdf: true
-edition: "1.2"
+edition: "1.3"
 origin: "neon1's internal handbook, service and recovery profile form"
 related: [standards-reliability-and-recovery, forms-incident-and-restore]
 ---

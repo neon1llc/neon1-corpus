@@ -8,9 +8,9 @@ short:
   - "Sync isn't backup. Do a test restore every few months."
 type: guide
 status: adopted
-updated: 2026-12-30
+updated: 2027-01-02
 created: 2025-09-10
-edition: "1.8"
+edition: "1.9"
 consumers: [chat, knowledge, ai]
 pdf: true
 featured: true
