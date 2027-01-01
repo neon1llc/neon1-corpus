@@ -13,6 +13,9 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 - Own your accounts (1.1) has a row for each system to list, and the cookie and storage notice (4.24) covers what you write in a guide or the service agreement page.
 - Writing standard (2.11): the owner's name and "I" also appear in an opinion post under the owner's byline.
+### Changed
+
+- Monitoring, cookies, and bright's terms say less and point to the Privacy Policy, which now holds every monitoring fact once.
 
 ## v0.61.0 - 2027-01-01
 

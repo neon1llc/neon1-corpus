@@ -10,7 +10,7 @@ type: policy
 status: adopted
 updated: 2027-01-01
 created: 2026-11-06
-edition: "7.40"
+edition: "7.41"
 consumers: [site, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/knowledge/policies/privacy/"
@@ -43,17 +43,19 @@ There are no accounts on neon1.tech. neon1 monitors its public pages, and the sh
 |---|---|---|
 | **visits** | Pages viewed and how you reached them, clicks, scrolling, time on a page, loading speed, how quickly a page answers a press, how much it shifts while open, errors, pointer moves and rests, repeated or unanswered clicks, time away from the tab, idle time, form fields used, for how long, and whether filled in (not what you enter), that a form was sent, that you searched and how many pages matched (not the words), that you opened Neo, asked it, or got an answer (not what was said), that you copied or pasted (not the words), how much you copied, and whether your browser's name belongs to a program, such as a search crawler (a yes or no, kept even with sources off) | 90 days |
 | **activity** | Session recordings: a replay of pages as you see and use them, to find what's confusing, improve the site, and spot abuse | 30 days |
-| **sources** | The site or campaign you came from, device and browser (operating system, language, time zone, screen and window size, and similar details), IP address, network, connection details, and approximate location (country, region, city) | 90 days |
+| **sources** | The site or campaign you came from, device and browser (operating system, language, time zone, screen and window size, and similar details), IP address, network, connection details including a technical signature of your browser's connection, and approximate location (country, region, and city, never coordinates or a postal code) | 90 days |
 | **returns** | A random ID in your browser, so a return visit is recognized | 90 days after your last visit |
 
 - The four optional switches work on their own. With visits off and activity on, a visit is recorded but not counted, and the recording still shows pages and clicks.
 - With visits and activity both off, the page sends nothing about your visit.
 - If you turned off "pages and actions" before, all four stay off.
-- Where your privacy choices show **connect this browser**, you can link a browser to your email address with a code sent to it. neon1 then knows that browser's visits are yours while returns is on. The email, the browser's name, and the date are kept up to 400 days, or until you choose **Turn off**, which deletes them. neon1 keeps no copy of the code email, unless its mail service fails and the code goes from neon1's Gmail, where it stays in sent mail.
-- It never records passwords, sign-in codes, payment details, or what you type or paste. Recordings mask typing and leave out Neo's panel and Knowledge Center forms.
+- Turning something off stops new records. Earlier ones expire as listed, or sooner [if you ask](#getting-a-copy-or-deleting).
+- Visits that share a return ID, a connection, or a device setup are linked, and neon1 notes whether a connection is a hosting service, a VPN, Tor, or automated. With returns off, a visit is never linked to another, though pages in one tab are still grouped as one visit.
+- Where your privacy choices show **connect this browser**, you can link a browser to your email address with a 6-digit code sent to it, good for 10 minutes. neon1 then knows that browser's visits from then on are yours while returns is on. Earlier visits aren't linked, and your visits still count in neon1's totals. The email, a name for the browser such as "Safari on iPhone", and the date are kept up to 400 days, or until you choose **Turn off**, which deletes them, and past visits can no longer be matched to you. If you cleared your cookies first, email [privacy@neon1.tech](mailto:privacy@neon1.tech) to have them deleted sooner. A one-way code of your address limits how many codes are sent each day and is kept about two days. neon1 keeps no copy of the code email, unless its mail service fails and the code goes from neon1's Gmail, where it stays in sent mail.
+- It never records passwords, sign-in codes, payment details, what you type, paste, or search for, autofilled words, or the names of files you choose. Recordings mask form fields and menu choices, and leave out editable areas, Neo's panel, and Knowledge Center forms. Boxes you tick can show, in recordings and in the record of clicks. Page addresses are recorded without anything after a "?", apart from campaign tags (utm_).
 - Once you type, paste, or choose a file, the recording keeps at most your pointer, presses, scrolling, and window size on that page. Later pages in that tab are recorded with every word on them hidden.
 - Inside 1NEON, its sign-in screen included, visits and activity keep only the shape of a screen: what kind of screen it is, pointer, presses, scrolling, timing, errors, that something was filled in, pasted, copied, or sent, and that Neo was opened, asked, or answered. Every word, name, image, and record ID is left out, in recordings too, and each screen counts as a page. Returns, and sources except the site or campaign you came from, work as on the public pages. neon1 doesn't link any of it to your 1NEON account, but if you connected this browser to your email, its visits to 1NEON are known as yours too.
-- Your privacy choices turn it off in 1NEON as well. It never runs there in the EU, EEA, UK, Switzerland, California, or where the country or region can't be told, nor in the demo or walkthroughs.
+- Your privacy choices turn it off in 1NEON as well. It never runs there in the EU, EEA, UK, Switzerland, California, or where the country or region can't be told, nor in the demo or walkthroughs. bright's pages don't run it.
 
 [How neon1 monitors and records activity](https://neon1.tech/knowledge/company/monitoring/) explains it.
 
@@ -73,7 +75,7 @@ Closing the notice isn't agreement. neon1 doesn't change what it monitors for a 
 - Security logs come from the servers that deliver neon1.tech and 1NEON (Amazon CloudFront), whatever you choose, and leave out cookies, query strings, and the page you came from. Only neon1 sees them.
 - Requests to Neo, 1NEON, and bright, and those that pages on neon1.tech send to neon1, are also checked as they arrive for signs that a program sent them. The check uses the browser and network details each request carries, and how often the same sender asked, repeated a request, or was refused in the last minute, which stays in memory and is never saved. It refuses nothing, and neon1 keeps only hourly totals that name no one, for about 13 months.
 - Website records are in neon1's AWS account in the United States. Daily totals that name no address or visitor are kept indefinitely.
-- If requests look like an attack, neon1 may keep their times, addresses, and requests up to a year and report them to their network.
+- If requests look like an attack, neon1 may keep their times, addresses, and requests up to a year and report them to their network. Nothing is reported automatically.
 - To protect the site, neon1 may look up an IP address with services such as IPinfo, ARIN, and AbuseIPDB, which then receive it.
 - neon1 may name the organization behind a visit's network from public registries such as Wikidata and GLEIF, using the network's number and name, never your IP address. A home, mobile, VPN, or hosting network leads only to its provider, never to a person.
 - The forms and Neo check in the background that a person is sending. You may be asked for a short puzzle or an emailed code if your browser looks automated, a message is sent too fast or with no sign of typing or touch, or your network has sent many requests, failed many checks, or scanned the site. A network noted for that is kept as a one-way code for 24 hours. Counts of key presses, pointer moves, and touches, and whether your browser is automated, are checked, not stored, and not sent once you've turned monitoring off.

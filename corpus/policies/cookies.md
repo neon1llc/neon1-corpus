@@ -6,7 +6,7 @@ type: policy
 status: adopted
 updated: 2027-01-01
 created: 2026-11-06
-edition: "4.24"
+edition: "4.25"
 consumers: [site, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/1NEON/cookies"
@@ -21,7 +21,7 @@ This notice is part of the [privacy and data policy](https://neon1.tech/knowledg
 
 ## neon1.tech
 
-neon1.tech monitors its public pages for security and to see how they're used, as the [privacy policy](https://neon1.tech/knowledge/policies/privacy/) says. A notice on your first visit says so, and **preferences** at the foot of a page (**cookies: manage** on a few pages) lets you switch off **sessions** and **preferences** and turn off each **optional** part: **visits** (visit statistics), **activity** (session recordings), **sources** (the site you came from, device and browser, including language, time zone, and screen, IP address, and rough area), and **returns** (return visits). In the EU, the EEA, the UK, Switzerland, and countries that can't be told, it stays off unless you allow it. In California, or where the region can't be told, session recordings, sources, and finer detail wait until you press **OK** or turn on **activity** or **sources**. Where monitoring starts off, the finer detail waits until you press **Allow** or turn on **activity** or **sources**, even if you allowed monitoring before this edition. A Global Privacy Control or Do Not Track signal from your browser doesn't change this. [How neon1 monitors and records activity](https://neon1.tech/knowledge/company/monitoring/) explains it.
+neon1.tech monitors its public pages for security and to see how they're used. A notice on your first visit says so, and **preferences** at the foot of a page (**cookies: manage** on a few pages) opens your privacy choices. The [privacy policy](https://neon1.tech/knowledge/policies/privacy/#visiting-neon1-tech) says what each switch covers, where monitoring starts off, and what waits for a yes. [How neon1 monitors and records activity](https://neon1.tech/knowledge/company/monitoring/) explains it.
 
 | Saved item, on monitored pages | What it's for | How long it lasts |
 |---|---|---|

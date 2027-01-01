@@ -2,6 +2,15 @@
 
 Every substantive change to the legal pages, newest first, so a lawyer can review it. The terms of use and privacy policy mirror `apps/web/src/legal/` in the 1NEON repo, and the service agreement mirrors `packages/domain/src/agreement.ts`, so a change here is made there too.
 
+## Privacy 7.41, cookie notice 4.25, and terms 1.22: monitoring and bright's privacy detail said once
+
+- **policies/privacy.md 7.41.** Takes in every fact the other pages repeated or alone stated, so nothing is dropped: the connection's technical signature, that location stops at the city, that visits sharing a return ID, connection, or device setup are linked, that a connection is noted as a hosting service, VPN, Tor, or automated, search words, autofilled words, and file names among what's never recorded, that ticked boxes can show, that page addresses keep only campaign tags, the 6-digit code and its 10 minutes, that earlier visits aren't linked, the two-day limit on code emails, that bright's pages aren't monitored, and that nothing is reported to a network automatically. No practice changes.
+- **company/monitoring.md 2.15.** "Your choices", "Connect this browser", attack evidence, and the outside services table become short pointers to the Privacy Policy. The tables of what is recorded, what is never recorded, and the tested promises stay.
+- **policies/cookies.md 4.25.** The paragraph on monitoring's switches and regions points to the Privacy Policy. Every cookie row is unchanged.
+- **policies/terms.md 1.22.** Section 8 points to Privacy in bright for when a parent can leave and for who sees a teen's work, which ends two disagreements: the terms said a parent can leave only while another is linked, and left practice results off what a guardian sees. Section 5 points to the Privacy Policy for what Download everything leaves out.
+- Not for release until January 1's releases are out. 1NEON's copies of the terms, privacy policy, and cookie notice follow.
+- For a lawyer: none. Each right, period, and disclosure is still stated, once.
+
 ## Terms 1.21, How neon1 uses AI 2.19, Privacy in bright 1.7, and Privacy in 1NEON 1.13, January 1, 2027: bright has no assistant and uses no AI credit
 
 - **policies/terms.md 1.21.** bright's course assistant is removed, so section 8 no longer mentions it. The AI credit and refund terms move from section 8 (bright) to section 2 (1NEON), where Neo's Project tab is the only tool that uses credit. Every credit term is kept: $0.75 free a month, the $15 shared cap, $5 to $500 added, priced at cost, each use listed, paid credit never expires and is refunded on request, fees aren't refunded, free credit has no cash value, credit can't be moved. "If bright closes" becomes "If 1NEON closes". "Each adult account" becomes "Each account", since 1NEON accounts are adults'. Dropped as moot: "Accounts for learners under 18 have no AI credit." A tutor's AI drafts stay as written, still off, and the terms now say neon1 pays for them.
