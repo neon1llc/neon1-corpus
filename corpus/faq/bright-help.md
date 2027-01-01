@@ -9,7 +9,7 @@ origin: "neon1-bright apps/web/src and docs, v0.1.0"
 status: adopted
 updated: 2027-01-01
 created: 2026-12-28
-edition: "1.7"
+edition: "1.8"
 ---
 
 # FAQs
@@ -74,7 +74,7 @@ Anyone 13 and up. Accounts for children under 13 aren't open yet. When they are,
 
 ### How do I sign in?
 
-By email or with a passkey. There's no password. It's the same neon1 account as [1NEON](https://neon1.tech/1NEON/). [Watch a passkey sign-in](https://neon1.tech/bright/live?play=passkey).
+By email or with a passkey. There's no password. It's the same neon1 account as [1NEON](https://neon1.tech/1NEON/). [How neon1 accounts work](https://neon1.tech/knowledge/guides/free-accounts/) says what's shared. [Watch a passkey sign-in](https://neon1.tech/bright/live?play=passkey).
 
 ### My parent set me up. Where do I start?
 

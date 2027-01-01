@@ -11,6 +11,7 @@ neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, a
 
 ### Changed
 
+- Free accounts is now How neon1 accounts work (1.28): one sign-in for 1NEON and bright, what each keeps and deletes, and the free 1NEON account below. Same address.
 - Capability statement: gives the month the AI and machine learning program was completed, October 2026, and adds the agentic AI program in progress.
 - Working with neon1 (FAQ), the capability statement, Free accounts, Contact, and two shelf descriptions speak to the reader and name neon1 less.
 - The seven service cards say less: a shorter line and three situations each, written to the reader.
