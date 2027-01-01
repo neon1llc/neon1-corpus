@@ -306,6 +306,7 @@
     "landing_fit": { "type": "array", "items": { "type": "string", "pattern": "^[^:]+: ." }, "description": "Contact: the landing's facts list, each as label: parts, the parts divided by a backslash." },
     "quote": { "type": "string", "description": "Client case study: the client's own words, exactly as they approved them in writing, shown beside the landing's cases." },
     "quote_by": { "type": "string", "description": "Client case study: who the quote is from, as they approved it, such as a name and business." },
+    "listed": { "type": "boolean", "description": "false keeps a Knowledge Center page at its address but off the Knowledge Center's lists, its search, the sitemap, and search engines, and out of what Neo offers. For a page someone reaches from a link in another page, an email, 1NEON, or an agreement. Unlisted is not private: anyone with the address can read it." },
     "landing_read": { "type": "integer", "minimum": 1, "description": "Blog post or guide: its place in the landing's highlights, 1 first." },
     "landing_steps": { "type": "array", "items": { "type": "string", "pattern": "^[^:]+: ." }, "maxItems": 3, "description": "Contact: the landing's steps from first call to the work, each as title: text, with Markdown links." }
   },

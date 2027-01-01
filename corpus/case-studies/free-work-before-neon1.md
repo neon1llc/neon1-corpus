@@ -12,7 +12,8 @@ when: "2024 to 2025"
 updated: 2027-01-01
 created: 2025-10-01
 edition: "1.4"
-consumers: [site, chat, knowledge, ai]
+consumers: [site, knowledge, ai]
+listed: false
 pdf: true
 key: free-work
 other_order: 4

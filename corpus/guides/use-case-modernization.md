@@ -11,7 +11,8 @@ status: adopted
 updated: 2026-12-30
 created: 2025-09-10
 edition: "1.4"
-consumers: [site, chat, knowledge, ai]
+consumers: [site, knowledge, ai]
+listed: false
 pdf: true
 audience: "Businesses and organizations running systems that are aging, fragile, costly, or hard to change"
 related: [services, guides-use-case-cloud, guides-use-case-custom-software, guides-use-case-networks, examples-proposal]

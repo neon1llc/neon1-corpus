@@ -1,7 +1,7 @@
 ---
 id: blog-keep-your-whole-tax-refund
 title: "Keep your whole tax refund"
-summary: "Why a refund can take until mid-February, what a faster one really costs, and where to file without a fee."
+summary: "Why a refund can take until early March, what a faster one really costs, and where to file without a fee."
 short:
   - "If you claim the Earned Income Tax Credit, the IRS can't send your refund before mid-February, whoever files it."
   - "A \"refund advance\" is a loan against your own money."
@@ -9,11 +9,11 @@ short:
 type: post
 topic: community
 status: adopted
-updated: 2026-12-30
+updated: 2026-12-31
 created: 2026-12-30
 about_on: 2027-02-16
 about: "Refunds with the Earned Income Tax Credit can start"
-edition: "1.0"
+edition: "1.1"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Working families, students, and older adults, and anyone who helps them file"
@@ -32,7 +32,7 @@ If your return claims the Earned Income Tax Credit or the Additional Child Tax C
 
 Nobody can get around it. A preparer who charges you more is standing in the same line.
 
-After that, a return filed online usually takes [about three weeks](https://www.irs.gov/refunds) from the day it was sent. The IRS refund tracker tells you where yours is, and it's the same information a preparer would see.
+Last year the IRS expected most of these refunds [in the bank by March 2](https://www.irs.gov/newsroom/irs-opens-2026-filing-season). For everyone else, a return filed online usually takes [about three weeks](https://www.irs.gov/refunds) from the day it was sent. The IRS refund tracker tells you where yours is, and it's the same information a preparer would see.
 
 ## What "today" costs
 
@@ -51,7 +51,7 @@ The city puts the average cost of having a return prepared in New York at [about
 
 **In New York City,** [NYC Free Tax Prep](https://www.nyc.gov/site/dca/talk-money/file-your-taxes-faqs.page) covers people who live or work in the city and earned $102,000 or less in 2026 with children or other dependents, or $71,000 or less without. You can sit down with someone, drop off your papers, or do it online. Call 311 or go to nyc.gov/taxprep.
 
-**Anywhere else,** call the IRS at 800-906-9887 to find [a volunteer site near you](https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers). Some specialize in pensions and retirement questions for people 60 and older.
+**Anywhere else,** call the IRS at 800-906-9887 to find [a volunteer site near you](https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers). Many sites serve people who make about $70,000 or less. Some specialize in pensions and retirement questions for people 60 and older.
 
 **On your own,** [IRS Free File](https://www.irs.gov/file-your-taxes-for-free) offers guided software up to an income limit. The IRS lists $89,000 in adjusted gross income, and the number can change each year. Start from the IRS page. A search result with a similar name may charge you at the end.
 
@@ -67,7 +67,7 @@ In New York City, tax preparers have to follow [these rules](https://www.nyc.gov
 - [ ] They sign the return too, and hand you a copy.
 - [ ] You're told that any loan or transfer is optional.
 
-Look at the bank account number on the last page before you sign. The refund goes wherever that number says.
+Look at the bank account number on line 35d of your Form 1040 before you sign. The refund goes wherever that number says.
 
 If something's wrong, call 311 and file a complaint. Outside the city, your state's tax department or attorney general takes them.
 
@@ -79,7 +79,7 @@ The IRS is [ending most paper checks](https://www.nyc.gov/site/dca/talk-money/fi
 
 You probably know someone who paid for this last year: a cousin with two jobs, a neighbor who drives for an app, a grandparent who's gone to the same storefront since 1998. Offer to make the appointment and sit with them. Sites fill up in February, so call now.
 
-You could also become the volunteer. The city [offers the training](https://www.nyc.gov/mayors-office/news/2026/09/mayor-mamdani-puts--226-6-million-back-in-new-yorkers--pockets-w) and asks for a few hours a week through April.
+You could also become the volunteer next year. The city [trains people from November to January](https://www.nyc.gov/assets/dca/downloads/pdf/talk-money/TP26-Volunteer-flyer-English.pdf) and asks for one shift a week through April.
 
 ## Sources
 
@@ -87,5 +87,6 @@ You could also become the volunteer. The city [offers the training](https://www.
 - [Refunds](https://www.irs.gov/refunds), IRS: the usual wait, the refund tracker, and why the hold exists.
 - [Consumer Bill of Rights Regarding Tax Preparers](https://www.nyc.gov/site/dca/talk-money/file-your-taxes-rights.page), New York City Department of Consumer and Worker Protection: loans, transfers, written charges, and paper checks.
 - [FAQ about NYC Free Tax Prep](https://www.nyc.gov/site/dca/talk-money/file-your-taxes-faqs.page), New York City Department of Consumer and Worker Protection: income limits for the 2027 season, the average fee, and what volunteers can't prepare.
-- [NYC Free Tax Prep results](https://www.nyc.gov/mayors-office/news/2026/09/mayor-mamdani-puts--226-6-million-back-in-new-yorkers--pockets-w), New York City Mayor's Office, September 30, 2026: volunteering and training.
+- [Become a volunteer preparer](https://www.nyc.gov/assets/dca/downloads/pdf/talk-money/TP26-Volunteer-flyer-English.pdf), New York City Department of Consumer and Worker Protection: the training months and the weekly shift.
+- [IRS opens 2026 filing season](https://www.irs.gov/newsroom/irs-opens-2026-filing-season), IRS, January 2026: when refunds with the two credits arrived.
 - [Free tax return preparation](https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers) and [File your taxes for free](https://www.irs.gov/file-your-taxes-for-free), IRS: volunteer sites, the phone number, and the Free File limit.

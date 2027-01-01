@@ -9,11 +9,11 @@ short:
 type: post
 topic: community
 status: adopted
-updated: 2026-12-30
+updated: 2026-12-31
 created: 2026-12-30
 about_on: 2027-04-26
 about: "The federal web accessibility rule reaches large cities, counties, and states"
-edition: "1.0"
+edition: "1.1"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Anyone who uses a public website with a disability, and the family, teachers, and neighbors who help"
@@ -37,12 +37,14 @@ A newer federal rule says what "works" means. It names a published standard, WCA
 | States, cities, counties, and school systems with 50,000 people or more | April 26, 2027 |
 | Smaller ones, and special districts | April 26, 2028 |
 
+The number that counts is residents, not students. These dates could move again: the National Federation of the Blind [has sued to undo the delay](https://www.pacermonitor.com/public/case/64778075/National_Federation_of_the_Blind_v_Department_of_Justice_et_al), and the court hasn't ruled.
+
 The delay didn't pause the older duty. The same notice says governments have "an ongoing obligation" to be accessible, whatever the date.
 
 ## What the rule covers
 
 - **Tools they rent.** If the city hires a company for its payment page or parking app, that page still has to work.
-- **Forms still in use.** An old PDF can stay as it is if nobody needs it. One you have to fill in to get a service can't.
+- **Forms still in use.** A PDF posted before the deadline can usually stay as it is. One that people still use to apply for something, or to take part, can't.
 - **Not every page.** Some archived records and other people's posts are left out. You can still ask for any of it in a form you can use.
 
 ## A message to send
@@ -57,15 +59,15 @@ The delay didn't pause the older duty. The same notice says governments have "an
 >
 > Please reply with the name of the person handling it. Thank you.
 
-Look for a link that says "Accessibility" at the bottom of the site, or for the ADA coordinator. New York City agencies have a disability service facilitator, and calling 311 will get you the right one. If you find nobody, write to the main office and copy the person whose program it is.
+Look for a link that says "Accessibility" at the bottom of the site, or for the ADA coordinator. New York City agencies have a [disability service facilitator](https://www.nyc.gov/site/mopd/resources/dsf.page), and calling 311 will get you the right one. If you find nobody, write to the main office and copy the person whose program it is.
 
 Save a screenshot, and the date. The people who write the web's standards have [more examples](https://www.w3.org/WAI/teach-advocate/contact-inaccessible-websites/) of how to describe a problem so that it gets fixed.
 
 ## If nothing happens
 
-Give it two weeks and write again, to the same person and to their supervisor. Then use the office's grievance procedure, which most larger ones publish. New York City's consumer agency, for one, [asks for a grievance within 60 days](https://www.nyc.gov/site/dca/about/dcwp-accessibility-statement.page) of the problem, so note the date early.
+Give it two weeks and write again, to the same person and to their supervisor. Then use the office's grievance procedure. Any with 50 or more employees [has to publish one](https://www.ecfr.gov/current/title-28/section-35.107). New York City's consumer agency, for one, [asks for a grievance within 60 days](https://www.nyc.gov/site/dca/about/dcwp-accessibility-statement.page) of the problem, so note the date early.
 
-You can also [file a complaint with the Justice Department](https://www.ada.gov/file-a-complaint/), online or by mail. Its review can take three months, and it can't investigate every one, though it says each one helps it see where the problems are. The ADA Information Line, 800-514-0301, answers questions in plain language.
+You can also [file a complaint with the Justice Department](https://www.ada.gov/file-a-complaint/), online or by mail. You generally have [180 days from the problem](https://www.law.cornell.edu/cfr/text/28/35.170), so don't wait for the office's process to finish. The department's review can take up to three months, and it can't investigate every one, though it says each one helps it see where the problems are. Specialists on the [ADA Information Line](https://www.ada.gov/infoline/), 800-514-0301 (TTY 1-833-610-1264), answer questions Monday to Friday.
 
 ## If the website is yours
 
@@ -73,7 +75,7 @@ You may be the person who gets that message, in a school office or a small town 
 
 Start with the five pages people can't avoid, such as enrollment, payments, the calendar, the contact page, and emergency notices. Put the mouse in a drawer and try each one. Turn scanned forms into pages with real fields. Ask every vendor, in writing, for their accessibility report before you renew.
 
-And thank whoever wrote. Most people who hit that wall give up quietly. This one told you where it is.
+And thank whoever wrote. Many people who hit that wall give up quietly. This one told you where it is.
 
 ## Sources
 
@@ -82,3 +84,5 @@ And thank whoever wrote. Most people who hit that wall give up quietly. This one
 - [Contacting organizations about inaccessible websites](https://www.w3.org/WAI/teach-advocate/contact-inaccessible-websites/), World Wide Web Consortium: how to describe a problem and follow up.
 - [Accessibility statement and grievance procedure](https://www.nyc.gov/site/dca/about/dcwp-accessibility-statement.page), New York City Department of Consumer and Worker Protection: one agency's contacts and time limit.
 - [File a complaint](https://www.ada.gov/file-a-complaint/), US Department of Justice: what happens after you send one.
+- [28 CFR 35.170](https://www.law.cornell.edu/cfr/text/28/35.170), Cornell Legal Information Institute: the time limit for a complaint.
+- [Court docket, case 1:26-cv-02007](https://www.pacermonitor.com/public/case/64778075/National_Federation_of_the_Blind_v_Department_of_Justice_et_al), a public copy: the lawsuit over the delay.

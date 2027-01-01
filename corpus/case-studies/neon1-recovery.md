@@ -3,7 +3,7 @@ id: case-neon1-recovery
 title: "Recovery, timed and tested"
 summary: "Recovery targets for the client portal's data, and a timed restore to test them."
 type: case-study
-status: adopted
+status: retired
 client: neon1
 area: recovery
 kind: own

@@ -8,14 +8,15 @@ short:
   - "It needs a sign-in because it holds your project, your signatures, and your invoices."
 type: page
 status: adopted
-updated: 2026-12-30
+updated: 2027-01-01
 created: 2026-12-30
-edition: "1.0"
-consumers: [chat, knowledge, ai, portal]
+edition: "1.1"
+consumers: [knowledge, ai, portal]
+listed: false
 pdf: false
 audience: "Anyone deciding whether to start a project in 1NEON"
 origin: "The portal case study, neon1-1NEON README.md, and the owner's direction of December 30, 2026"
-related: [product-1neon, guides-free-accounts, case-neon1-client-portal, policy-privacy-1neon, product-bright-why]
+related: [product-1neon, guides-free-accounts, policy-privacy-1neon, product-bright-why]
 ---
 
 # Why 1NEON exists
@@ -24,7 +25,7 @@ related: [product-1neon, guides-free-accounts, case-neon1-client-portal, policy-
 
 A client project produces a proposal, options, a signed decision, files, invoices, and results. Spread across email threads and shared folders, they're hard to find and easy to dispute.
 
-neon1 built [1NEON](1neon.md) to keep them together from the first call to handover, and runs every client project in it. [A portal for client work](../case-studies/neon1-client-portal.md) has what it needed to do and how it was built.
+neon1 built [1NEON](1neon.md) to keep them together from the first call to handover, and runs every client project in it.
 
 ## Who it's for
 

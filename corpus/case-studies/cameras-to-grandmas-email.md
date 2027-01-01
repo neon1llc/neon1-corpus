@@ -12,7 +12,8 @@ when: "2025"
 updated: 2026-12-28
 created: 2025-09-22
 edition: "2.2"
-consumers: [site, chat, knowledge, ai]
+consumers: [site, knowledge, ai]
+listed: false
 pdf: true
 key: home
 other_order: 3

@@ -13,6 +13,7 @@ created: 2026-11-11
 reviewed: 2026-11-11
 edition: "1.8"
 consumers: [knowledge, ai]
+listed: false
 pdf: true
 audience: "Clients, partners, and anyone confirming that neon1 LLC is a registered, active business"
 origin: "The New York Department of State's public inquiry record for DOS ID 7668765, read on November 11, 2026"

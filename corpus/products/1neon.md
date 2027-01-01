@@ -1,16 +1,16 @@
 ---
 id: product-1neon
 title: 1NEON
-summary: "The neon1 client portal that comes with a client engagement, where each project runs from the first call to handover."
+summary: "The neon1 client portal, where each project runs from the first call to handover."
 type: page
 consumers: [site, chat, knowledge, ai, portal]
 pdf: false
 published: "https://neon1.tech/1NEON/"
 origin: neon1-1NEON README.md
 status: adopted
-updated: 2026-12-30
+updated: 2027-01-01
 created: 2026-11-06
-edition: "1.15"
+edition: "1.16"
 row_group: site
 row_order: 6
 row_repo: neon1-1NEON

@@ -1,40 +1,41 @@
 ---
 id: blog-autonomous-engineering-for-the-people
 title: "Autonomous engineering for the people"
-summary: "How neon1 works with AI, and an opinion on what is worth charging for."
+summary: "Anyone can build with AI now. An opinion on what that changes, and on what is worth charging for."
 short:
-  - "Anyone can build now. AI has a hand in every piece of neon1's work, and a person directs all of it."
+  - "Anyone can build now. What's scarce is knowing what to ask for, and telling whether the answer is right."
   - "Gathering public knowledge with AI is no reason for a paywall."
   - "[What a neon1 client pays for](#what-a-client-pays-for) is work on their own problem."
 type: post
-status: adopted
-updated: 2026-12-31
-created: 2026-12-29
 topic: ai
+status: adopted
+updated: 2027-01-01
+created: 2026-12-29
 about_on: 2026-12-29
 about: "The day it was written"
 public_on: 2026-12-29
-landing_read: 8
-edition: "1.0"
+edition: "1.13"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Anyone building with AI, hiring someone who does, or doubting the whole thing"
-related: [policy-ai-use, case-neon1-runs-itself, standards-ai-quality, guides-ai-at-work]
+related: [blog-ai-will-change-how-we-live, policy-ai-use, guides-ai-at-work]
 ---
 
 # Autonomous engineering for the people
 
-Anyone can build now. An idea, a laptop, and an AI tool will take you from a question to a working product, and AI can do every piece of the work in between: the research, the plan, the design, the code, the tests, and the words.
+Anyone can build now. AI can do every piece of the work between an idea and a working product.
 
-neon1 works this way every day, and it's a thrill. The curiosity that used to end at "that would take months" now gets an answer the same afternoon.
+That moves the hard part. When code is cheap to write, what's scarce is knowing what to ask for, and being able to tell whether what came back is right.
 
-Plenty of people hate it, and "AI slop" is a fair name for a lot of what comes out. The tools are still this good, and they're within everyone's reach.
+"AI slop" is a fair name for a lot of what comes out. Slop is what arrives when nobody said what good looked like beforehand and nobody checked afterward. Google's DORA team [called AI an amplifier](https://cloud.google.com/blog/products/ai-machine-learning/announcing-the-2025-dora-report): it magnifies what a team already does well, and what it doesn't.
 
 ## Knowledge moved within reach
 
-For most of history, knowing how a thing is done well took years, a teacher, or a job at the right company. Much of it was public all along, scattered across manuals, standards, forums, and source code.
+Knowing how a thing is done well used to take years, a teacher, or a job at the right company. Much of it was public all along, scattered across manuals, forums, and source code.
 
-AI pulls that together around your question. It finds the practices, the designs, the small requirements nobody mentions, and the order to do it all in. A shop owner can plan a stock system with it. A parent can build a reading app. That is the best thing about this era.
+AI pulls that together around your question. A shop owner can plan a stock system with it, and a parent can build a reading app. That is the best thing about this era.
+
+It states a wrong requirement as smoothly as a right one, so open the source for any that would be expensive to get wrong.
 
 ## Push it somewhere else
 
@@ -44,47 +45,46 @@ A lot of AI products are Patrick's plan. Take what's already public, have AI gat
 
 neon1 disagrees with that last step. If AI did the gathering and the knowledge was everyone's to begin with, share it.
 
-The paywall won't hold for long anyway. Developers use AI to study and rebuild existing products every day. One Cloudflare engineer [rebuilt 94% of the interface of Next.js](https://blog.cloudflare.com/vinext), a widely used web framework, in under a week. Even the law hesitates over who made what: the US Copyright Office says [prompts alone](https://www.copyright.gov/newsnet/2025/1060.html) don't make someone the author of what AI returns. Licenses, names, and other people's work still deserve respect. "I asked an AI for it" is a thin reason to charge.
+The paywall won't hold for long anyway. One Cloudflare engineer [rebuilt 94% of the interface of Next.js](https://blog.cloudflare.com/vinext) in about a week, because its public documentation and tests told the AI what correct meant.
+
+Even the law hesitates: the US Copyright Office says [prompts alone](https://www.copyright.gov/newsnet/2025/1060.html) don't make someone the author of what AI returns. Licenses, names, and other people's work still deserve respect. "I asked an AI for it" is a thin reason to charge.
 
 ## The person operating it
 
-None of this happens by itself. AI doesn't wake up wanting a better way to sign in, or notice that a menu feels wrong. A person has the idea, the taste, and the stubbornness to say "again."
+An agent is a model in a loop. It reads, acts, checks the result, and goes again until told to stop. It will build the wrong feature with great care, and it won't mention that nobody needed it.
 
-At neon1, the meaning of a page, the look of a screen, what a feature does, how the parts fit, and when it's good enough all start in a human mind. AI answers fast, fails fast, and tries again.
+So a person brings the idea, the taste, and the stubbornness to say "again." neon1 calls it autonomous engineering: the work runs by itself between decisions, and the decisions that matter stay with a person. How far it can run alone depends on how precisely "done" was written down, and on how cheaply a mistake can be undone.
 
-The [website alone](https://github.com/neon1llc/neon1-site/blob/main/CHANGELOG.md) has had more than 200 releases since September 2025. That loop, a person's judgment and a tireless builder, is where the creative work happens.
+## Being good at AI is one skill
 
-neon1 calls it autonomous engineering. The work runs by itself between decisions, and the ones that matter stay with a person.
+Running AI well is a real skill, and a narrow one. It doesn't show that someone thinks critically, understands how societies work, or has basic morality.
 
-Here is some of the direction neon1 gives its AI, shortened and tidied:
+It can even hide the gap. When [Aalto University researchers](https://www.aalto.fi/en/news/ai-use-makes-us-overestimate-our-cognitive-performance) gave people logic problems and ChatGPT, they overrated how well they did. The more they knew about AI, the less accurately they judged their own work.
 
-> **To keep building:** "Unblock yourself every time. Take the most recommended route. Complete, review, revise, and enhance. Stop when the remaining work is less defined than you are comfortable with."
->
-> **To release, one release at a time:** "Don't quit or pause on blockers. Work them until you push through, and never set aside a security check. Ensure consistency is strong."
->
-> **To create:** "Test everything from the smallest thing, like a hover, to entire workflows. Use the simplest code that earns its quality. Build interest, curiosity, and confidence. I'm sure there's stuff I missed."
+It can't be overstated how much of humanity's future, survival included, is being left to people whose proven talents are wild promises and raising money.
 
-The last line matters most. It leaves room for the work to surprise the person who asked for it.
+That work needs people who understand people: teachers, nurses, historians, social workers, parents, and anyone willing to say no. AI is within their reach now too.
+
+Judge anyone who builds with AI, neon1 included, by what they make, who it helps, and what they refuse to make.
 
 ## What a client pays for
 
-neon1 charges for work, so here is where the line sits.
+**Free:** the [Knowledge Center](https://neon1.tech/knowledge/) and its templates, the [public code](https://github.com/neon1llc) under each project's license, and a [1NEON account](../guides/free-accounts.md).
 
-**Free to read, use, or try:** the [Knowledge Center](https://neon1.tech/knowledge/) and its templates, the [public code](https://github.com/neon1llc) under each project's license, and a [1NEON account](../guides/free-accounts.md).
-
-**Paid:** a person's time on your problem. That means learning how your work gets done today, deciding what to build and what to leave alone, fitting it to the systems you already have, testing it on your real cases, and answering for it afterward. You own the result.
+**Paid:** a person's time on your problem: learning how your work gets done today, deciding what to build and what to leave alone, fitting it to what you already have, testing it on your real cases, and answering for it afterward. You own the result.
 
 AI can tell anyone how a clinic's intake form should work. Someone still has to sit with the front desk, find out why the current one gets skipped, and make the new one hold up on a Monday morning.
 
 ## Build something
 
-If you've been waiting for permission or a budget, start with what you have. Pick a problem you know better than anyone, describe it plainly, and keep saying "again" until it's right. Then show people how you did it.
+Pick a problem you know better than anyone, because you'll be the one who can tell when the answer is wrong. Write three sentences that would each be true if it worked. Build the smallest version, check it against them yourself, and say "again" until all three hold. Keep passwords and other people's information out of it until someone who knows security has looked.
 
-[How neon1 uses AI](../policies/ai-use.md) says where AI is used and what stays out of it. [How neon1 runs itself](../case-studies/neon1-runs-itself.md) shows what came of it.
+Then show people how you did it.
 
 ## Sources
 
+- [Announcing the 2025 DORA report](https://cloud.google.com/blog/products/ai-machine-learning/announcing-the-2025-dora-report), Google Cloud: what AI does to strong and struggling software teams.
 - [Push It Somewhere Else Patrick](https://knowyourmeme.com/memes/push-it-somewhere-else-patrick), Know Your Meme: the line and its episode, "Sandy, SpongeBob, and the Worm."
 - [How we rebuilt Next.js with AI in one week](https://blog.cloudflare.com/vinext), Cloudflare: one engineer directing AI, what it covered, and how.
 - [Copyright and artificial intelligence, part 2: copyrightability](https://www.copyright.gov/newsnet/2025/1060.html), US Copyright Office: how much a person must contribute for copyright to apply.
-- [Website changelog](https://github.com/neon1llc/neon1-site/blob/main/CHANGELOG.md), neon1: every release, with its date.
+- [AI use makes us overestimate our cognitive performance](https://www.aalto.fi/en/news/ai-use-makes-us-overestimate-our-cognitive-performance), Aalto University: how people judged their own answers with and without ChatGPT.

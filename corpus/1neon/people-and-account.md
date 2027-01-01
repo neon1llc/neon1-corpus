@@ -4,9 +4,9 @@ title: "1NEON guide: sign-in, confirming it's you, notifications, and texts"
 summary: "How people get into 1NEON, why admin actions ask to confirm it's you, the three second steps, notifications, texts, and what to do when something is lost."
 type: guide
 status: adopted
-updated: 2026-12-29
+updated: 2027-01-01
 created: 2026-11-10
-edition: "1.30"
+edition: "1.31"
 consumers: [portal, ai]
 audience: "People signed in to 1NEON, and Neo inside it"
 pdf: false
@@ -66,7 +66,7 @@ A second one is a backup. If one is lost:
 2. Remove the lost one.
 3. Add a new one.
 
-If all are lost, email hello@neon1.tech from the account's address. neon1 confirms who it is by calling a number already on record (never one from the email), plus another admin's written OK if the organization has one. Then the lost methods are removed and dated, and the person is emailed to add a new one. Email codes still sign you in meanwhile. Only admin actions wait.
+If all are lost, email hello@neon1.tech from the account's address. neon1 confirms who it is by calling a number already on record (never one from the email), plus another admin's written OK if the organization has one. Then the lost methods are removed and dated, and the person is emailed to add a new one. Email codes still sign you in meanwhile. Admin actions wait, and with a passkey so do approvals, signatures, and payment changes.
 
 ## Notifications and texts
 

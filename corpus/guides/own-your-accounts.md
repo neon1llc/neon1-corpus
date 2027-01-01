@@ -10,7 +10,8 @@ status: adopted
 updated: 2026-12-22
 created: 2026-12-22
 edition: "1.0"
-consumers: [chat, knowledge, ai]
+consumers: [knowledge, ai]
+listed: false
 pdf: true
 audience: "Owners of small businesses and nonprofits"
 related: [guides-changing-it-providers, guides-security-baseline, guides-joiners-and-leavers, guides-email-authentication, forms-service-and-recovery-profile]

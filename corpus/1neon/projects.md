@@ -4,9 +4,9 @@ title: "1NEON guide: projects, phases, lanes, and work"
 summary: "How projects move through phases and lanes, how work is planned, and how options, approvals, hours, purchases, handover, invoices, and payments work."
 type: guide
 status: adopted
-updated: 2026-12-30
+updated: 2027-01-01
 created: 2026-11-10
-edition: "2.44"
+edition: "2.45"
 consumers: [portal, ai]
 audience: "People signed in to 1NEON, and Neo inside it"
 pdf: false
@@ -190,7 +190,7 @@ Invoices are in Execute (`#billing`), and every issued one is also listed on Fil
 | Care plan | The monthly fee for ongoing care |
 | Credit | Reduces an issued invoice it names. The credited amount isn't billed again, even if that invoice is voided. Unless it's marked as a refund, it's a discount: you pay for the work less your discounts. A refund gives back what was asked above that, with its sales tax. While a bank payment is on its way, only what it won't cover can be credited |
 
-**Issue** numbers an invoice (**INV-0039-01**: the proposal's number, or the project key, and its place in the project), sets a due date (15 days by default), addresses it to the billing contact, or else an approver or a client admin, fixes its contents with a SHA-256 fingerprint, and tells the client by bell and email. Each invoice has its own page (`/1NEON/o/{org}/projects/{KEY}/invoices/{id}`) with lines, sales tax, total, credits, payments, balance due, terms, and how to pay, ready to print or save as a PDF. If the work comes to less than a deposit paid, neon1 refunds the difference as a credit.
+**Issue** numbers an invoice (**INV-0039-01**: the proposal's number, or the project key, and its place in the project), sets a due date (15 days by default), addresses it to the billing contact, or else the member whose email gets invoices, an approver, or a client admin, fixes its contents with a SHA-256 fingerprint, and tells the client by bell and email. Each invoice has its own page (`/1NEON/o/{org}/projects/{KEY}/invoices/{id}`) with lines, sales tax, total, credits, payments, balance due, terms, and how to pay, ready to print or save as a PDF. If the work comes to less than a deposit paid, neon1 refunds the difference as a credit.
 
 An invoice reads as **Draft**, **Open**, **Partly paid**, **Bank payment clearing**, **Disputed with the bank**, **Overdue** (past due with an undisputed balance), **Paid in full**, **Credited**, **Void**, or **Credit**. The business day after an invoice is due, a reminder goes by email unless a saved card or bank account is about to be charged. It's one of the agreement's notices, so turning **Agreements, invoices, and payments** off doesn't stop it.
 
@@ -223,7 +223,7 @@ If nothing applies, it says "Nothing needs doing right now." In neon1's own orga
 
 Health has four states:
 
-- **Not assessed** (the start). A client sees no health until neon1 sets one.
+- **Not assessed** (the start). A client sees no health on Overview until one is set.
 - **On track**.
 - **At risk**.
 - **Off track**.

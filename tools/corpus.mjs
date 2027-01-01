@@ -20,6 +20,7 @@ export const GROUPS = {
   about: ["About neon1", "What neon1 does, how to hire it, what it has made, and its policies."],
 }
 
+// An unlisted document (listed: false) keeps its shelf, for the path its page shows, and no card.
 // The Knowledge Center's shelves, by what a reader came to do. docs names every document by id, in the order its cards
 // show. tools/lint.mjs fails when a Knowledge Center document is on no shelf, or on two, or when a shelf holds only one
 export const SHELVES = {
@@ -55,7 +56,7 @@ export const SHELVES = {
   "case-studies": {
     group: "about", label: "Case studies",
     description: "Client work first, then other work. Each is labeled by kind and says whose work it was.",
-    docs: ["case-answers-in-seconds", "case-intake-out-of-the-inbox", "case-one-view-of-the-shop", "case-two-offices-off-local-servers", "case-security-for-non-security-people", "case-cameras-to-grandmas-email", "case-free-work-before-neon1", "case-neon1-runs-itself", "case-neon1-client-portal", "case-neon1-sign-in", "case-neon1-visit-monitoring", "case-neon1-recovery"],
+    docs: ["case-answers-in-seconds", "case-intake-out-of-the-inbox", "case-one-view-of-the-shop", "case-two-offices-off-local-servers", "case-security-for-non-security-people", "case-cameras-to-grandmas-email", "case-free-work-before-neon1", "case-neon1-runs-itself"],
   },
   products: {
     group: "about", label: "Products and help",
@@ -64,8 +65,8 @@ export const SHELVES = {
   },
   company: {
     group: "about", label: "The practice",
-    description: "Who is behind neon1, how its systems are built, how it checks AI, and the state record.",
-    docs: ["company-about", "company-history", "company-architecture", "standards-ai-quality", "company-registration"],
+    description: "Who is behind neon1, and what it has done since 2024.",
+    docs: ["company-about", "company-history", "company-architecture", "company-registration"],
   },
   policies: {
     group: "about", label: "Privacy and policies",
@@ -85,7 +86,7 @@ export function shelfProblems(docs, shelves = SHELVES) {
       else on.set(id, key)
       if (!shown.has(id)) problems.push(`shelf ${key} names ${id}, which isn't a Knowledge Center document`)
     }
-    const cards = shelf.docs.filter((id) => shown.has(id) && shown.get(id).data.type !== "example").length
+    const cards = shelf.docs.filter((id) => shown.has(id) && shown.get(id).data.type !== "example" && shown.get(id).data.listed !== false).length
     if (cards < 2) problems.push(`shelf ${key} shows ${cards} document(s); put them on a shelf with others`)
   }
   for (const id of shown.keys()) if (!on.has(id)) problems.push(`${id} is on no shelf; add it to SHELVES in tools/corpus.mjs`)

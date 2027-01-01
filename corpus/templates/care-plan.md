@@ -7,6 +7,7 @@ status: adopted
 updated: 2026-12-28
 created: 2025-09-16
 consumers: [knowledge, ai]
+listed: false
 pdf: true
 edition: "1.5"
 related: [policy-service-agreement, templates-proposal, forms-service-and-recovery-profile, forms-incident-and-restore, standards-reliability-and-recovery]
