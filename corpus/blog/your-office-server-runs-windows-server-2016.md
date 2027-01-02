@@ -1,21 +1,21 @@
 ---
 id: blog-your-office-server-runs-windows-server-2016
 title: "Your office server runs Windows Server 2016. What now?"
-summary: "Microsoft's regular updates end on January 12, 2027, and there are four ways forward."
+summary: "January 12, 2027 is the end of Microsoft's regular updates, and there are four ways forward."
 short:
-  - "Microsoft's last regular security update for Windows Server 2016 is January 12, 2027. The server keeps running, but new holes stay open."
+  - "Microsoft set January 12, 2027 for the last regular security update to Windows Server 2016. The server runs on, but new holes stay open."
   - "First ask what the server still does. Files and email can often move to a service you already pay for."
   - "[If you can't finish in time](#if-you-need-more-time), cut it off from the internet and set a date."
 type: post
 topic: office
 status: adopted
-updated: 2027-01-01
+updated: 2027-01-02
 created: 2026-12-29
 about_on: 2027-01-05
 about: "A week before Windows Server 2016 support ends"
 covers: "October to November 2025"
 byline: "Pradeep Tathineni"
-edition: "1.2"
+edition: "1.3"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Owners and managers of small offices with their own server"
@@ -24,7 +24,7 @@ related: [case-two-offices-off-local-servers, guides-backups-you-can-trust, guid
 
 # Your office server runs Windows Server 2016. What now?
 
-On January 12, 2027, Microsoft [ends regular support](https://techcommunity.microsoft.com/t5/windows-it-pro-blog/plan-for-windows-server-2016-and-windows-10-2016-ltsb-end-of/ba-p/4496136) for Windows Server 2016. Your server will start up the next morning and open the same files, which makes it easy to miss that anything has changed. What has changed is that it won't get any more security fixes, so a hole discovered in February is still there in June, and anyone can read about it.
+January 12, 2027 is the day Microsoft [ends regular support](https://techcommunity.microsoft.com/t5/windows-it-pro-blog/plan-for-windows-server-2016-and-windows-10-2016-ltsb-end-of/ba-p/4496136) for Windows Server 2016. A server left as it is starts up the next morning and opens the same files, which makes it easy to miss that anything has changed. The change is that no more regular security fixes come after that day, so a hole discovered in February 2027 is still there in June, and anyone can read about it.
 
 To check whether this is you, sign in on the server, press the Windows key and R together, type this, and press Enter:
 
@@ -75,9 +75,9 @@ In October and November 2025, I worked with an automotive business whose [two of
 
 ## If you need more time
 
-If a server has to stay past January 12, I would treat that as a temporary arrangement and reduce its contact with the outside world. The UK's National Cyber Security Centre has [a guide for this](https://www.ncsc.gov.uk/collection/device-security-guidance/managing-deployed-devices/obsolete-products), and it says plainly that the only complete fix is to stop using the old product. Until then:
+If a server stays in use after January 12, 2027, I would treat that as a temporary arrangement and reduce its contact with the outside world. The UK's National Cyber Security Centre has [a guide for this](https://www.ncsc.gov.uk/collection/device-security-guidance/managing-deployed-devices/obsolete-products), and it says plainly that the only complete fix is to stop using the old product. Until then:
 
-- [ ] Install January's update.
+- [ ] Install the January 2027 update, the last regular one.
 - [ ] Turn off any way to reach the server from outside the office.
 - [ ] Block web browsing and email on the server itself.
 - [ ] Limit which computers and people can connect to it.
