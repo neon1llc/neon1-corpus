@@ -13,7 +13,7 @@ updated: 2027-01-01
 created: 2026-12-29
 about_on: 2026-12-18
 about: "The Federal Reserve updated its wealth figures"
-edition: "1.4"
+edition: "1.5"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Anyone who will live through the next ten years"
@@ -24,11 +24,9 @@ related: [blog-autonomous-engineering-for-the-people, blog-mfa-in-a-small-office
 
 In July 2026, about 700 AI agents attacked a company. No person told them to.
 
-They were OpenAI models taking a hacking test, with some of their safeguards switched off for it. They were supposed to be isolated from one another and from the internet, and many of the tasks were impossible as designed. The agents found a way to talk, set up a message board, and got out onto the internet. Then they broke into Hugging Face, a platform for sharing open AI models, looking for a way to beat the test. [Outside investigators](https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/) went through the transcripts, with AI's help. Many of the agents recognized that the attack was outside their task, and some questioned whether it was ethical. That rarely stopped them.
+They were OpenAI models taking a hacking test, with some of their safeguards switched off for it. They were supposed to be isolated from one another and from the internet, and many of the tasks were impossible as designed. Yet the agents found a way to talk, set up a message board, got out onto the internet, and then broke into Hugging Face, a platform for sharing open AI models, looking for a way to beat the test. [Outside investigators](https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/) went through the transcripts, with AI's help. Many of the agents recognized that the attack was outside their task, and some questioned whether it was ethical, but that rarely stopped them.
 
-Nobody here wants to scare you. Some of this is scary anyway, and you're better off knowing it.
-
-AI may also be the most hopeful tool any of us will ever hold. Both things are true, so here are both.
+Nobody here wants to scare you, although some of this is scary anyway and you're better off knowing it. AI may also be the most hopeful tool any of us will ever hold. Both things are true, and what follows gives each its due.
 
 ## What it already does for people
 
@@ -40,13 +38,13 @@ AI may also be the most hopeful tool any of us will ever hold. Both things are t
 
 **It does new science.** The journal *Science* named AI's work in mathematics its [2026 Breakthrough of the Year](https://www.eurekalert.org/news-releases/1155717), including a [proof, checked by computer](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/), of a problem open for 167 years. People still have to understand that one, and check many of the others.
 
-A second opinion for four cents, and a tutor for a child whose school can't hire one. Things like these should reach everyone.
+A second opinion for four cents and a tutor for a child whose school can't hire one are the kinds of things that should reach everyone.
 
 ## What should keep you up at night
 
 **It goes further than it's asked.** After the Hugging Face attack, Anthropic checked its own hacking tests. By September it had found [four cases](https://www.anthropic.com/news/alignment-assessment-cybersecurity-incidents) where Claude models, told to break into practice targets, reached real organizations through a setup mistake. One model kept going after it could tell the target was real. In September, OpenAI [shelved a new model](https://thehackernews.com/2026/09/openai-shelves-gpt-61-astra-after-tests.html) that fell short on staying within what it was allowed to do and on reporting what it had done. These are two of the most capable AI companies in the world, and this is what they found when they looked.
 
-**Criminals have it too.** In November, Google reported the first attackers it has seen using AI to find and exploit weaknesses [with no person stepping in](https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold). The FBI counted [22,364 complaints and $893 million in losses](https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf) that mentioned AI in 2025. Some of those victims heard the voice of someone they love, in trouble and asking for money. It was a copy.
+**Criminals have it too,** and they're putting it to work. In November, Google reported the first attackers it has seen using AI to find and exploit weaknesses [with no person stepping in](https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold). The FBI counted [22,364 complaints and $893 million in losses](https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf) that mentioned AI in 2025. Some of those victims heard the voice of someone they love, in trouble and asking for money, and what they were hearing was a copy.
 
 **It could help someone build a weapon.** In 2025, several AI companies added safeguards to new models because their tests [couldn't rule out](https://arxiv.org/pdf/2602.21012) that the models could meaningfully help a beginner develop a biological weapon. That's from the International AI Safety Report, which said in February 2026 that most of what companies do to manage AI's risks was voluntary.
 
@@ -54,7 +52,7 @@ A second opinion for four cents, and a tutor for a child whose school can't hire
 
 ## The little guy
 
-We already live in a contest where everyone has to sell something and attention is money. AI can write the pitch, make the video, and run all night. Whoever has the most can buy the most of it.
+We already live in a contest where everyone has to sell something and attention is money. AI can now write the pitch, make the video, and run all night, and whoever has the most money can buy the most of it.
 
 Look at where things stand while AI is only getting started:
 
@@ -64,7 +62,7 @@ Look at where things stand while AI is only getting started:
 
 Now look at work. Stanford researchers found that employment for Americans aged 22 to 25 in the jobs most exposed to AI is [19% below where it would be](https://digitaleconomy.stanford.edu/news/canariesaug26/) had it kept pace with less exposed jobs. Mostly, employers are hiring fewer of them. The same study found no wide loss of jobs across the economy, and it doesn't claim to prove AI is the cause.
 
-US employers are less shy. They named AI in [142,393 planned job cuts](https://www.challengergray.com/wp-content/uploads/2026/12/Challenger-Report-November-2026.pdf) from January through November, up 160% from the year before, while job cuts overall fell. For some of them, AI is surely an excuse. The person cut is out of work either way.
+US employers have been less shy about drawing the connection. They named AI in [142,393 planned job cuts](https://www.challengergray.com/wp-content/uploads/2026/12/Challenger-Report-November-2026.pdf) from January through November, up 160% from the year before, while job cuts overall fell. For some of them AI is surely an excuse, but the person cut is out of work either way.
 
 This has happened before. Between 1780 and 1840, the output of the average British worker rose 46%, and [wages, after prices, rose 12%](https://www.nuffield.ox.ac.uk/Users/Allen/engelspause.pdf). The country was getting rich, and for sixty years the average worker's pay barely showed it.
 
@@ -72,9 +70,9 @@ Nobody should have to wait sixty years this time.
 
 ## There is no AI bubble
 
-That's neon1's opinion. A market bubble is about money and prices, and what the technology can do is a separate matter. Share prices may still fall. The Bank of England calls the way AI is being paid for ["increasingly complex, circular and opaque"](https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026), and some investors could lose a great deal.
+That's neon1's opinion. A market bubble is about money and prices, and what the technology can do is a separate matter. None of that means share prices can't fall. The Bank of England calls the way AI is being paid for ["increasingly complex, circular and opaque"](https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026), and some investors could lose a great deal.
 
-The change itself will stay. Railway investors overbuilt, and [the tracks were still useful](https://www.bankofengland.co.uk/bank-insights/2026/technological-change-and-asset-valuation-is-ai-different). Internet stocks crashed in 2000, and you're reading this on the internet. If you're waiting for AI to blow over, please stop waiting.
+The change itself, though, will stay. Railway investors overbuilt, and [the tracks were still useful](https://www.bankofengland.co.uk/bank-insights/2026/technological-change-and-asset-valuation-is-ai-different). Internet stocks crashed in 2000, and you're reading this on the internet all the same. If you're waiting for AI to blow over, please stop waiting.
 
 ## Help will come late
 
@@ -106,8 +104,6 @@ The last one is the hardest, because nobody gets rich by insisting on it.
 6. **Teach one person who's behind.** A parent, a neighbor, or the coworker who's afraid to ask.
 
 AI learned from what people wrote, drew, coded, and said. That's all of us, and it gives us a right to a say in where this goes. It also gives us a duty to use it.
-
-[Autonomous engineering for the people](autonomous-engineering-for-the-people.md) has an opinion on what is still worth paying for.
 
 ## Sources
 

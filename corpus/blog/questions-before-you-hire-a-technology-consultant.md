@@ -9,11 +9,11 @@ short:
 type: post
 topic: hiring
 status: adopted
-updated: 2026-12-31
+updated: 2027-01-01
 created: 2026-12-08
 about_on: 2025-12-30
 about: "New York City audited its MyCity website"
-edition: "1.1"
+edition: "1.2"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Business owners and managers choosing a consultant or consultancy"
@@ -22,9 +22,9 @@ related: [templates-proposal, examples-proposal-options, guides-own-your-account
 
 # Seven questions to ask before you hire a technology consultant
 
-The person who wins your trust in the sales meeting may not be the person who does the work. You find out in week three, when someone new asks you to explain the problem again.
+The person who wins your trust in the sales meeting may not be the person who does the work, and you often don't find out until week three, when someone new asks you to explain the problem all over again.
 
-A good consultant can answer these seven questions in writing before you sign. You don't need a technical background to ask them, or to notice when an answer goes around the question.
+That kind of surprise is avoidable, because a good consultant can answer the seven questions below in writing before you sign. You don't need a technical background to ask them, and you don't need one to notice when an answer goes around the question.
 
 ## About the work
 
@@ -42,7 +42,7 @@ A good consultant can answer these seven questions in writing before you sign. Y
 
 ## About the choice
 
-**4. What else did you consider, including keeping what I have?** Sometimes the slow computers are a backup running at 8 a.m., and nobody needs a new server.
+**4. What else did you consider, including keeping what I have?** Sometimes the computers are slow only because a backup is running at 8 a.m., in which case the fix is a change of schedule and nobody needs a new server.
 
 *A good answer* gives you at least one smaller option and says what it won't fix.
 
@@ -52,7 +52,7 @@ A good consultant can answer these seven questions in writing before you sign. Y
 
 ## About afterward
 
-**6. What will I depend on?** Some dependence is worth having. The UK government tells its own departments that the advantages of being tied to a cloud provider [can often outweigh the disadvantages](https://www.gov.uk/guidance/managing-technical-lock-in-in-the-cloud), since there's less for them to run. The time to weigh that is before you commit.
+**6. What will I depend on?** Depending on a product isn't automatically a mistake. The UK government tells its own departments that the advantages of being tied to a cloud provider [can often outweigh the disadvantages](https://www.gov.uk/guidance/managing-technical-lock-in-in-the-cloud), since there's less for them to run. The time to weigh that is before you commit.
 
 *A good answer* names the products you'd be tied to, and what leaving would take.
 
@@ -81,7 +81,7 @@ If nobody can explain the problem yet, buy a small piece of discovery first from
 > 6. What will we depend on, and what would it take to leave?
 > 7. Who holds the accounts, code, and data, and how would someone else take over?
 
-A vague answer isn't always a warning. Ask once more, plainly. How someone takes that second question tells you something about how they'll bring you bad news.
+A vague first answer isn't always a warning, so ask once more, plainly. How someone takes that second question tells you something about how they'll bring you bad news later.
 
 neon1's [proposal template](../templates/proposal.md) covers the options, their hours, and how you'd leave, and you can hand it to anyone you're considering. Ask for the rest beside it. The [filled-in example](../examples/proposal-options.md) shows hours listed task by task. neon1 should be asked all seven, too.
 

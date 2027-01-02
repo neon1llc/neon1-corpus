@@ -9,11 +9,11 @@ short:
 type: post
 topic: earth
 status: adopted
-updated: 2026-12-31
+updated: 2027-01-01
 created: 2026-12-29
 about_on: 2026-03-22
 about: "World Water Day"
-edition: "1.1"
+edition: "1.2"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Anyone who uses AI, and anyone who may get a data center for a neighbor"
@@ -22,44 +22,42 @@ related: [blog-ai-will-change-how-we-live, guides-ai-at-work, blog-what-to-do-wi
 
 # How much water and power does AI use?
 
-You may have heard that every question you ask AI pours out a bottle of water. You may also have heard that it's a few drops. Both numbers were published by people who did the math, and one is about two thousand times the other.
-
-Neither one tells you where the water comes from, and that turns out to matter most.
+You may have heard that every question you ask AI pours out a bottle of water, and you may also have heard that it costs only a few drops. Both figures were published by people who did the math, even though one is about two thousand times the other. Neither tells you where the water comes from, which turns out to matter most.
 
 ## One question
 
 In August 2025, Google [published measurements of its own service from that May](https://cloud.google.com/blog/products/infrastructure/measuring-the-environmental-impact-of-ai-inference). A typical text question to its Gemini apps used 0.24 watt-hours of electricity and 0.26 milliliters of water, or about five drops. MIT Technology Review compared the electricity to [one second of a microwave](https://www.technologyreview.com/2025/08/21/1122288/google.gemini.ai.energy/).
 
-Ask 50 of those a day and the water is less than a tablespoon.
+Even if you asked 50 of those a day, the water would come to less than a tablespoon.
 
-The bottle comes from a 2024 estimate by The Washington Post and researchers at the University of California, Riverside: [519 milliliters for GPT-4 to write one 100-word email](https://www.techrepublic.com/article/generative-ai-data-center-water-use/). It counted more than the cooling water at the data center. A figure like that depends on which model you study, how old it is, where it runs, and whether you count the water used at the power plant as well as at the data center. Google counted the data center.
+The bottle comes from a 2024 estimate by The Washington Post and researchers at the University of California, Riverside: [519 milliliters for GPT-4 to write one 100-word email](https://www.techrepublic.com/article/generative-ai-data-center-water-use/). The gap is less mysterious than it looks, because a figure like this depends on which model you study, how old it is, where it runs, and whether you count the water used at the power plant as well as at the data center. The bottle counted more than the cooling water at the data center, while Google counted only the data center.
 
 In December 2026, [OpenAI put its typical query](https://openai.com/index/how-much-water-and-electricity-does-ai-use/) at 0.33 watt-hours, with almost no water at the data center and about 0.9 milliliters to make the electricity.
 
-Google's figure has limits too. It's the company's own, it's the middle of the range, and it covers text. Long documents and models that reason step by step use more, and so do [pictures and video](https://www.technologyreview.com/2025/08/21/1122288/google.gemini.ai.energy/).
+Google's figure has limits too, since it's the company's own measurement of a middle-of-the-range text question. Long documents and models that reason step by step use more, and so do [pictures and video](https://www.technologyreview.com/2025/08/21/1122288/google.gemini.ai.energy/).
 
 ## All the questions together
 
-Small numbers add up. Data centers used about [1.7 percent of the world's electricity](https://www.iea.org/files/89d1ee44-1629-4c32-bf8f-1fa02fed074c/WorldEnergyOutlook2026.pdf) in 2025, for everything they do. The International Energy Agency expects that amount to double by 2030, with AI as the biggest reason.
+Small numbers still add up across billions of questions and everything else these buildings do. Data centers used about [1.7 percent of the world's electricity](https://www.iea.org/files/89d1ee44-1629-4c32-bf8f-1fa02fed074c/WorldEnergyOutlook2026.pdf) in 2025, for everything they do. The International Energy Agency expects that amount to double by 2030, with AI as the biggest reason.
 
 In the United States it was about 4.7 percent in 2024, and Berkeley Lab [projects between 9.5 and 15.3 percent](https://eta-publications.lbl.gov/publications/united-states-data-center-energy-2025) by 2030. A range that wide means nobody knows yet, including the companies building them.
 
 ## The town next door
 
-The averages hide where it lands. Nearly half of the country's data center capacity sits in [five regional clusters](https://www.iea.org/reports/energy-and-ai/executive-summary). A large one can take [1 to 5 million gallons of water a day](https://www.datacenterknowledge.com/sustainability/a-new-front-in-the-water-wars-your-internet-use), as much as a town of 10,000 to 50,000 people.
+National averages hide where the burden actually lands. Nearly half of the country's data center capacity sits in [five regional clusters](https://www.iea.org/reports/energy-and-ai/executive-summary). A large one can take [1 to 5 million gallons of water a day](https://www.datacenterknowledge.com/sustainability/a-new-front-in-the-water-wars-your-internet-use), as much as a town of 10,000 to 50,000 people.
 
 In a place with plenty of water and a strong grid, that may be a fair trade for the taxes it pays. In a dry county it's the same river the farms and the kitchens use. The people who live there should get to weigh it, with real numbers in front of them, before the permits are signed.
 
 ## What you can do from your desk
 
-Skipping one question saves almost nothing. A few habits do more:
+Skipping a single question saves almost nothing, so the effort is better spent on a few habits:
 
 - **Use the smaller model** when the job is small. Most services offer one, and it's faster.
 - **Ask once, clearly.** Five vague tries cost more than one good question.
 - **Leave out pictures and video** you don't need.
 - **Turn off AI features that run by themselves,** such as a summary of every meeting that nobody reads.
 
-A business can add one more. Ask your AI and cloud vendors for their water and energy figures by location. They're likelier to publish what customers ask about.
+A business has one more lever, which is to ask its AI and cloud vendors for their water and energy figures by location, since vendors are likelier to publish what customers ask about.
 
 ## What to ask when one is planned near you
 
@@ -72,7 +70,7 @@ A data center often needs local approval, and that often means a public hearing.
 5. How much will it use each month, and where will that be published?
 6. How many permanent jobs will there be after it's built?
 
-A company with good answers will be glad you asked in public. Get them written into the agreement.
+A company with good answers will be glad you asked in public, and it shouldn't object to having those answers written into the agreement.
 
 ## Sources
 

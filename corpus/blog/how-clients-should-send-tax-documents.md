@@ -9,11 +9,11 @@ short:
 type: post
 topic: office
 status: adopted
-updated: 2026-12-31
+updated: 2027-01-01
 created: 2026-12-29
 about_on: 2027-01-26
 about: "Tax filing season"
-edition: "1.1"
+edition: "1.2"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Owners of small tax, bookkeeping, and accounting offices"
@@ -22,7 +22,7 @@ related: [blog-tax-preparers-are-financial-institutions, product-phish-out-of-wa
 
 # How should clients send you their tax documents?
 
-A client photographs their W-2, attaches it to an email, and writes "here you go!" By summer you've filed the return and forgotten the email. The photo is still in their sent folder, in your inbox, and on every phone that checks either one. Anyone who gets into any of those accounts gets a name, an address, a Social Security number, and an income.
+A client photographs their W-2, attaches it to an email, and writes "here you go!" By summer you've filed the return and forgotten the email, but the photo is still in their sent folder, in your inbox, and on every phone that checks either one, where anyone who gets into one of those accounts will find a name, an address, a Social Security number, and an income.
 
 The IRS doesn't want that email either. It tells taxpayers [not to email it](https://www.irs.gov/privacy-disclosure/irs-privacy-guidance-about-email-contact) a Social Security or bank account number, and to use a secure method instead.
 
@@ -30,7 +30,7 @@ Your office has a legal reason as well. The FTC's Safeguards Rule, which [covers
 
 ## Pick one way
 
-Clients follow one instruction better than four. Go down this list and stop at the first that works for you.
+Clients follow one instruction far better than four, so go down this list and stop at the first option that works for you.
 
 1. **The portal in your tax software.** Many programs include one. The client signs in, uploads, and later finds the finished return in the same place.
 2. **An upload link from the storage service you already pay for.** Several business file services can make a link that lets a client add files without seeing anyone else's. Make one per client and close it after the season.
@@ -68,7 +68,7 @@ Criminals pose as new clients to get tax offices to [open attachments and links]
 
 ## When someone emails it anyway
 
-They will, and scolding them won't help. Save the file where client documents belong, then delete the email from your inbox and your trash. Reply in a fresh message, so their attachment doesn't travel again, and include the instructions.
+Some will, no matter how clear your message was, and scolding them won't help. Save the file where client documents belong, then delete the email from your inbox and your trash. Reply in a fresh message, so their attachment doesn't travel again, and include the instructions.
 
 If a client truly can't use anything else, they can lock the file with a password and tell you the password by phone. The IRS asks for the same when it accepts documents by email: [encrypt the file, and never email the password](https://www.irs.gov/help/sending-and-receiving-emails-securely).
 

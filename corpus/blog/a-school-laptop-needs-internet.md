@@ -9,11 +9,11 @@ short:
 type: post
 topic: learning
 status: adopted
-updated: 2026-12-31
+updated: 2027-01-01
 created: 2026-12-29
 about_on: 2026-08-27
 about: "New York City ended its student internet deal"
-edition: "1.1"
+edition: "1.2"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Families with children in New York City schools, and the people who help them"
@@ -22,11 +22,11 @@ related: [product-bright, product-home-is-where-the-smart-is, blog-ai-for-homewo
 
 # A school laptop needs internet to be useful
 
-On August 27, 2026, two weeks before school began, New York City [canceled the internet service](https://www.chalkbeat.org/newyork/2026/08/27/mamdani-cancels-adams-laptop-internet-plan-citing-waste/) on 350,000 student Chromebooks. It would end that Monday.
+On August 27, 2026, two weeks before school began, New York City [canceled the internet service](https://www.chalkbeat.org/newyork/2026/08/27/mamdani-cancels-adams-laptop-internet-plan-citing-waste/) on 350,000 student Chromebooks. The service would end that Monday.
 
-The city had a reason. It was paying about $3.5 million a month whether anyone went online or not, and one Brooklyn principal had dozens of the laptops sitting in a storage room. At a Manhattan high school, though, about one student in five used theirs to get online at home.
+The city had a reason, since it was paying about $3.5 million a month whether anyone went online or not, and one Brooklyn principal had dozens of the laptops sitting in a storage room. At a Manhattan high school, though, about one student in five used theirs to get online at home.
 
-One plan couldn't fit both schools. The new arrangement might, but a family that needs the connection has to ask for it. Here's how.
+No single blanket plan could suit both of those schools. The new arrangement might, provided that families who need the connection know to ask for it, and the steps below show how.
 
 ## Ask the school first
 
@@ -38,7 +38,7 @@ Send it in the language you're most comfortable in. If a week goes by, call and 
 
 ## Lower the bill at home
 
-A plan on the laptop covers one child. The rest of the house still needs to look for work, see a doctor, and call family.
+A plan on the laptop covers one child, while the rest of the household still needs to look for work, see a doctor, and call family.
 
 - **You live in NYCHA housing.** [Big Apple Connect](https://access.nyc.gov/programs/big-apple-connect/?print=1) brings home internet and basic cable down to as little as $0 in many developments. If you already pay Optimum or Spectrum there, call and ask why.
 - **Someone at home gets SNAP, Medicaid, school lunch benefits, or a senior or disability rent freeze.** New York's [Affordable Broadband Act](https://access.nyc.gov/programs/affordable-broadband-act/) makes large internet companies offer you a plan at $15 a month or less, or a faster one at $20 or less, with taxes and equipment included. Ask for it by the law's name, because the regular sales page may not mention it.
@@ -50,11 +50,11 @@ If you can't tell which one fits, call 311 and say "low-cost internet."
 
 Every public library branch in the city has free Wi-Fi, whether it's [New York](https://www.nypl.org/get-help), [Brooklyn](https://www.bklynlibrary.org/use-the-library/wi-fi), or [Queens Public Library](https://www.queenslibrary.org/about-us/services/computers). Teachers can usually let a student download the week's work on Friday or take it home on paper. Ask early in the year, before a missed assignment turns into a grade.
 
-A phone can share its connection as a hotspot. Watch the data, since one video lesson can use up a small plan.
+A phone can also share its connection as a hotspot in a pinch, though you'll want to watch the data, since one video lesson can use up a small plan.
 
 ## If you're the one who can help
 
-Homework is only part of this. The city's own plan says home internet in the Bronx averages [about $76 a month](https://www.nyc.gov/main/internet-affordability-and-adoption-plan), and that by a federal yardstick it's out of reach for nearly half the borough's households.
+Homework is only part of what a home connection is for, and many families go without one because of the price. The city's own plan says home internet in the Bronx averages [about $76 a month](https://www.nyc.gov/main/internet-affordability-and-adoption-plan), and that by a federal yardstick it's out of reach for nearly half the borough's households.
 
 If you run a shop, a clinic waiting room, or a community space, put up your guest Wi-Fi password where people can see it, and let kids sit. If you work in a school, ask every family about home internet on the September form, and ask again in January. If you're good with bills, spend an hour at a library or senior center helping people call their provider.
 

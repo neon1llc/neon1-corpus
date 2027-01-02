@@ -9,11 +9,11 @@ short:
 type: post
 topic: community
 status: adopted
-updated: 2026-12-31
+updated: 2027-01-01
 created: 2026-12-30
 about_on: 2027-04-26
 about: "The federal web accessibility rule reaches large cities, counties, and states"
-edition: "1.1"
+edition: "1.2"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Anyone who uses a public website with a disability, and the family, teachers, and neighbors who help"
@@ -22,7 +22,7 @@ related: [blog-can-a-blind-patient-book-with-you, blog-what-school-apps-know-abo
 
 # What to do when a public website shuts you out
 
-The school's enrollment form is a scanned page. A parent who can see it prints it and fills it in. A parent who's blind hears one word from the screen reader, "image," and then nothing.
+The school's enrollment form is a scanned page. A parent who can see it simply prints it and fills it in, while a parent who's blind hears one word from the screen reader, "image," and then nothing.
 
 The usual ending is that a sister fills it in for her. The school never finds out, and the next parent hears "image" too.
 
@@ -37,7 +37,7 @@ A newer federal rule says what "works" means. It names a published standard, WCA
 | States, cities, counties, and school systems with 50,000 people or more | April 26, 2027 |
 | Smaller ones, and special districts | April 26, 2028 |
 
-The number that counts is residents, not students. These dates could move again: the National Federation of the Blind [has sued to undo the delay](https://www.pacermonitor.com/public/case/64778075/National_Federation_of_the_Blind_v_Department_of_Justice_et_al), and the court hasn't ruled.
+For a school system, the number that counts is residents, not students. These dates could move again: the National Federation of the Blind [has sued to undo the delay](https://www.pacermonitor.com/public/case/64778075/National_Federation_of_the_Blind_v_Department_of_Justice_et_al), and the court hasn't ruled.
 
 The delay didn't pause the older duty. The same notice says governments have "an ongoing obligation" to be accessible, whatever the date.
 
@@ -61,21 +61,21 @@ The delay didn't pause the older duty. The same notice says governments have "an
 
 Look for a link that says "Accessibility" at the bottom of the site, or for the ADA coordinator. New York City agencies have a [disability service facilitator](https://www.nyc.gov/site/mopd/resources/dsf.page), and calling 311 will get you the right one. If you find nobody, write to the main office and copy the person whose program it is.
 
-Save a screenshot, and the date. The people who write the web's standards have [more examples](https://www.w3.org/WAI/teach-advocate/contact-inaccessible-websites/) of how to describe a problem so that it gets fixed.
+Before you send it, save a screenshot and note the date. The people who write the web's standards have [more examples](https://www.w3.org/WAI/teach-advocate/contact-inaccessible-websites/) of how to describe a problem so that it gets fixed.
 
 ## If nothing happens
 
-Give it two weeks and write again, to the same person and to their supervisor. Then use the office's grievance procedure. Any with 50 or more employees [has to publish one](https://www.ecfr.gov/current/title-28/section-35.107). New York City's consumer agency, for one, [asks for a grievance within 60 days](https://www.nyc.gov/site/dca/about/dcwp-accessibility-statement.page) of the problem, so note the date early.
+Give it two weeks and then write again, to the same person and to their supervisor. If that doesn't work, use the office's grievance procedure. Any with 50 or more employees [has to publish one](https://www.ecfr.gov/current/title-28/section-35.107). New York City's consumer agency, for one, [asks for a grievance within 60 days](https://www.nyc.gov/site/dca/about/dcwp-accessibility-statement.page) of the problem, so note the date early.
 
 You can also [file a complaint with the Justice Department](https://www.ada.gov/file-a-complaint/), online or by mail. You generally have [180 days from the problem](https://www.law.cornell.edu/cfr/text/28/35.170), so don't wait for the office's process to finish. The department's review can take up to three months, and it can't investigate every one, though it says each one helps it see where the problems are. Specialists on the [ADA Information Line](https://www.ada.gov/infoline/), 800-514-0301 (TTY 1-833-610-1264), answer questions Monday to Friday.
 
 ## If the website is yours
 
-You may be the person who gets that message, in a school office or a small town with nobody to call. Answer the first half the same day: get the person what they came for. Then fix the form.
+You may be the person who gets that message, in a school office or a small town with nobody to call. If so, answer the first half the same day by getting the person what they came for, and then turn to fixing the form.
 
 Start with the five pages people can't avoid, such as enrollment, payments, the calendar, the contact page, and emergency notices. Put the mouse in a drawer and try each one. Turn scanned forms into pages with real fields. Ask every vendor, in writing, for their accessibility report before you renew.
 
-And thank whoever wrote. Many people who hit that wall give up quietly. This one told you where it is.
+And thank whoever wrote. Many people who hit that wall give up quietly, and this one took the trouble to tell you where it is.
 
 ## Sources
 

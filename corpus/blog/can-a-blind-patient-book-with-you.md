@@ -9,11 +9,11 @@ short:
 type: post
 topic: office
 status: adopted
-updated: 2026-12-31
+updated: 2027-01-01
 created: 2026-12-29
 about_on: 2026-07-26
 about: "Anniversary of the Americans with Disabilities Act"
-edition: "1.1"
+edition: "1.2"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Owners and office managers of medical, dental, and other appointment-based offices"
@@ -26,7 +26,7 @@ Michael Taylor is blind and uses a screen reader, software that reads a page alo
 
 [Nothing came](https://blog.usablenet.com/healthcare-digital-accessibility-appointment-scheduling). When someone who could see the page looked with him, they found the box was announced as checked whether it was or not.
 
-To anyone who could see it, the form looked fine.
+To anyone who could see it, the form had looked fine all along.
 
 ## Try it yourself
 
@@ -37,7 +37,7 @@ This takes ten minutes, and you don't need any tools.
 3. **Make a mistake on purpose.** Leave out the phone number. Does the page tell you what's wrong, in words, near the field?
 4. **Close your eyes and listen.** On an iPhone, ask Siri to turn on VoiceOver, then swipe right to move from item to item. Listen for "button" with no name. That's what a blind patient hears.
 
-Whatever stopped you can stop a patient. That could be someone who can't see the screen, can't hold a mouse, has a broken wrist, or is 80 years old with the text turned up.
+Whatever stopped you can stop a patient, whether that patient is someone who can't see the screen, can't hold a mouse, has a broken wrist, or is 80 years old with the text turned up.
 
 ## What usually breaks
 
@@ -48,7 +48,7 @@ In February 2026, [WebAIM checked a million home pages](https://webaim.org/proje
 - **Times shown only by color.** If full slots are just gray, Taylor writes, he has to pick one and see whether it goes through. Listing only the open times fixes it for everyone.
 - **Pale text.** It was on 84 percent of pages.
 
-A phone number near the top helps too, as long as someone answers it.
+While those are being fixed, a phone number near the top of the page helps too, as long as someone answers it.
 
 ## What the law says, and when
 
@@ -56,7 +56,7 @@ The Americans with Disabilities Act was signed on July 26, 1990, before most off
 
 If your practice takes Medicare, Medicaid, or other federal health funding, [the new dates](https://www.federalregister.gov/documents/2026/05/11/2026-09266/extension-of-compliance-dates-for-nondiscrimination-on-the-basis-of-disability-accessibility-of-web) are May 11, 2027, with 15 or more employees, and May 10, 2028, with fewer. Those dates are for your website and your app. The older duty to serve patients with disabilities still applies today. So does [the rule on front-desk kiosks](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-A/part-84/subpart-I): if yours doesn't work for a patient, check them in at the desk, just as quickly and privately.
 
-Buying a product that adds a floating accessibility button won't settle it. The form underneath has to work.
+It's tempting to buy a product that adds a floating accessibility button and call the matter settled, but the button does nothing for a form underneath that still doesn't work.
 
 ## What to send your web person
 
@@ -71,7 +71,7 @@ Buying a product that adds a floating accessibility button won't settle it. The 
 >
 > Please test with VoiceOver or NVDA and tell us what you found. We're aiming for WCAG 2.1, level AA.
 
-If you rent your booking tool, send the same list to its maker and ask for their accessibility report. Do it before you renew.
+If you rent your booking tool, send the same list to its maker and ask for their accessibility report, ideally before you renew, while your question still carries some weight.
 
 Then ask a patient who uses a screen reader or large text how booking goes for them, and pay them for the hour.
 

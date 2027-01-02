@@ -9,11 +9,11 @@ short:
 type: post
 topic: earth
 status: adopted
-updated: 2026-12-31
+updated: 2027-01-01
 created: 2026-12-30
 about_on: 2027-03-16
 about: "National Agriculture Day"
-edition: "1.2"
+edition: "1.3"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Community gardeners, teachers with a school garden, and anyone growing food in a city"
@@ -24,13 +24,13 @@ related: [blog-what-the-space-station-gave-us, blog-how-much-water-and-power-ai-
 
 A big farm's tractor can steer itself by satellite. In 2023, [70 percent of large crop farms](https://ers.usda.gov/media/9120/eib-283.pdf) used that kind of guidance. Among small family farms it was 9 percent.
 
-The gap makes sense, since a self-steering tractor pays for itself across a thousand acres. A tomato bed on East 141st Street doesn't need one.
+The gap makes sense, since a self-steering tractor pays for itself across a thousand acres, and a tomato bed on East 141st Street has no use for one.
 
 What helps a small plot is what the tractor knows: when the frost is coming, how wet the week will be, and what's in the soil. You can get most of that without buying anything.
 
 ## Start with what's in the ground
 
-City soil remembers. Old paint, old gasoline, and whatever stood on the lot before you can all leave lead behind, and you can't see it or smell it. Small children are the most sensitive to it, and they're also the ones with their hands in the dirt.
+City soil remembers what happened on it. Old paint, old gasoline, and whatever stood on the lot before you can all leave lead behind, which you can't see or smell, and the small children who are most sensitive to it are also the ones with their hands in the dirt.
 
 The Environmental Protection Agency gives [plain advice by the number](https://www.epa.gov/lead/healthy-gardening-practices-reduce-exposure-lead-contaminated-soil) on your test:
 
@@ -56,7 +56,7 @@ In another state, call the extension office at your state university. Most of th
 
 A moisture sensor or a watering timer earns its place when the problem is people's time: the garden dries out in August because everyone is away, or two volunteers carry all the water. Ask what happens when its battery dies, who gets the alert, and whether it works without a subscription. Try one bed for a month before you buy six.
 
-For everything else, push a finger two inches into the soil. If it's dry down there, water.
+For everything else, your finger will do. Push it two inches into the soil, and if it's dry down there, water.
 
 ## Bring somebody
 

@@ -9,11 +9,11 @@ short:
 type: post
 topic: office
 status: adopted
-updated: 2026-12-31
+updated: 2027-01-01
 created: 2026-12-29
 about_on: 2026-10-02
 about: "Cybersecurity Awareness Month"
-edition: "1.1"
+edition: "1.2"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Owners and managers of small offices"
@@ -22,7 +22,7 @@ related: [guides-backups-you-can-trust, forms-incident-and-restore, blog-mfa-in-
 
 # Test your backup in half an hour
 
-It's 9:10 on a Monday, and the client folder is empty. Somebody says, "It's fine, we have backups." Then everyone looks at everyone else, because nobody in the room has ever got a file back from one.
+It's 9:10 on a Monday, and the client folder is empty. Somebody says, "It's fine, we have backups," and then everyone looks at everyone else, because nobody in the room has ever got a file back from one.
 
 In a 2026 survey of 1,000 small and midsize business leaders, [88 percent had backups](https://www.secureworld.io/industry-news/cybersecurity-awareness-month-2026) and 61 percent had tested them. Almost as many, 59 percent, said they were highly confident they could recover quickly from a day or more offline.
 
@@ -30,9 +30,9 @@ You can find out which group you're in before lunch.
 
 ## Before you start
 
-Pick a morning when nobody has a deadline. Choose one person to run the drill, and make it someone who didn't set up the backup. If your IT person is the only one who can do this, you've already found the first problem.
+Pick a morning when nobody has a deadline, and give the drill to someone who didn't set up the backup. If your IT person turns out to be the only one who can do it, you've already found the first problem.
 
-You're only copying things out, into a new folder called `restore test`. Nothing real gets deleted.
+There's no risk to your real files, because you're only copying things out into a new folder called `restore test`, and nothing gets deleted.
 
 ## The drill
 
@@ -66,7 +66,7 @@ The usual rule covers most of this: [three copies, on two kinds of storage, with
 > What we'll fix, who, and by when:
 > Next test:
 
-Print it. On the day you need it, the computer it's saved on may be the one that's down.
+Print it, since on the day you need it the computer it's saved on may be the one that's down.
 
 Put the next test on the calendar for three months from now and give it to a different person. Within a year, four people in your office will know how to get your work back.
 

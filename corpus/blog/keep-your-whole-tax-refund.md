@@ -9,11 +9,11 @@ short:
 type: post
 topic: community
 status: adopted
-updated: 2026-12-31
+updated: 2027-01-01
 created: 2026-12-30
 about_on: 2027-02-16
 about: "Refunds with the Earned Income Tax Credit can start"
-edition: "1.1"
+edition: "1.2"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Working families, students, and older adults, and anyone who helps them file"
@@ -22,21 +22,19 @@ related: [blog-tax-preparers-are-financial-institutions, blog-how-clients-should
 
 # Keep your whole tax refund
 
-A storefront sign says you could leave with money today. You worked all year, the rent is due, and the refund is the biggest payment you'll see until next winter. It's a hard sign to walk past.
-
-Before you go in, it helps to know what's behind it.
+A storefront sign says you could leave with money today. When you've worked all year, the rent is due, and the refund is the biggest payment you'll see until next winter, that's a hard sign to walk past. Before you go in, it helps to know what's behind it.
 
 ## Why the wait
 
 If your return claims the Earned Income Tax Credit or the Additional Child Tax Credit, the law [holds the whole refund until mid-February](https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/when-to-expect-your-refund-if-you-claimed-the-earned-income-tax-credit-or-additional-child-tax-credit). It's meant to stop fraud, and it lands on the families who can least afford to wait.
 
-Nobody can get around it. A preparer who charges you more is standing in the same line.
+Nobody can get around that hold, and a preparer who charges you more is standing in the same line.
 
 Last year the IRS expected most of these refunds [in the bank by March 2](https://www.irs.gov/newsroom/irs-opens-2026-filing-season). For everyone else, a return filed online usually takes [about three weeks](https://www.irs.gov/refunds) from the day it was sent. The IRS refund tracker tells you where yours is, and it's the same information a preparer would see.
 
 ## What "today" costs
 
-There are two common offers, and the names change from shop to shop.
+There are two common offers, although the names change from shop to shop.
 
 | What it's called | What it is | What to ask |
 |---|---|---|
@@ -77,7 +75,7 @@ The IRS is [ending most paper checks](https://www.nyc.gov/site/dca/talk-money/fi
 
 ## Pass it on
 
-You probably know someone who paid for this last year: a cousin with two jobs, a neighbor who drives for an app, a grandparent who's gone to the same storefront since 1998. Offer to make the appointment and sit with them. Sites fill up in February, so call now.
+You probably know someone who paid for this last year: a cousin with two jobs, a neighbor who drives for an app, a grandparent who's gone to the same storefront since 1998. Offer to make the appointment and sit with them. Sites fill up in February, which is a good reason to call now.
 
 You could also become the volunteer next year. The city [trains people from November to January](https://www.nyc.gov/assets/dca/downloads/pdf/talk-money/TP26-Volunteer-flyer-English.pdf) and asks for one shift a week through April.
 

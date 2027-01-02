@@ -13,7 +13,7 @@ updated: 2027-01-01
 created: 2026-12-08
 about_on: 2026-10-20
 about: "A survey counted AI agents' mistakes"
-edition: "1.2"
+edition: "1.3"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Anyone building, buying, or working beside automation and AI"
@@ -22,21 +22,21 @@ related: [guides-ai-at-work, guides-before-you-buy, policy-ai-use]
 
 # Four checks before you automate a task
 
-An email arrives at a busy front desk: "Can I come in sometime Thursday afternoon? Same as last time." Someone reads it, opens the calendar, looks up what last time was, types it all into a second system, and writes back. Then they do it forty more times.
+An email arrives at a busy front desk: "Can I come in sometime Thursday afternoon? Same as last time." Someone reads it, opens the calendar, looks up what last time was, types it all into a second system, writes back, and then does the same thing forty more times.
 
 Nobody took that job to copy text between windows. Handing it to a machine gives a person their afternoon back, and the tools to do it are better than they have ever been.
 
-Two kinds of tool can share the work. Ordinary software is best where the rules are clear: a calendar knows if 2 p.m. is open. AI is best where the input is messy, like "sometime Thursday afternoon." Many good automations use both, and give AI the smaller part.
+Two kinds of tool can share that work. Ordinary software is best where the rules are clear, since a calendar knows for certain whether 2 p.m. is open, while AI is best where the input is messy, like "sometime Thursday afternoon." Many good automations use both and give AI the smaller part.
 
-They're also in use before they're ready. In [a survey of 1,030 US professionals](https://www.nylas.com/agentic-ai-report-h2-2026) who build, buy, or influence AI systems, published October 20, 2026, 54 percent said an AI agent had made a mistake in the past 90 days. Most often it had set off work the team had to undo.
+Plenty of automations are also in use before they're ready. In [a survey of 1,030 US professionals](https://www.nylas.com/agentic-ai-report-h2-2026) who build, buy, or influence AI systems, published October 20, 2026, 54 percent said an AI agent had made a mistake in the past 90 days. Most often it had set off work the team had to undo.
 
 Before you build one or buy one, settle four things.
 
 ## 1. Where the odd cases go
 
-The usual case is the easy part. Ask what happens when the same message arrives twice, when two people want the same slot, or when the connection drops halfway through.
+The usual case is the easy part, so spend your attention on the unusual ones. Ask what happens when the same message arrives twice, when two people want the same slot, or when the connection drops halfway through.
 
-There should be one place where a person sees everything the automation couldn't handle. Without it, you learn about the failures from the people it failed.
+There should be one place where a person sees everything the automation couldn't handle, because without it you'll learn about the failures from the people it failed.
 
 ## 2. What it's allowed to touch
 
@@ -46,19 +46,19 @@ AI needs one more limit. Whoever writes an email to your office is also writing 
 
 The list's authors have [plain advice](https://www.helpnetsecurity.com/2026/08/06/owasp-2026-llm-top-10-released/): "Stop trying to build a model that cannot be fooled. Build the system around it, so that when the model is fooled, and it will be, nothing important breaks."
 
-So have a person approve anything that spends, sends, or deletes until you've seen it get the job right many times. Keep the switch that turns it off somewhere everyone can find.
+In practice, that means having a person approve anything that spends, sends, or deletes until you've seen the automation get the job right many times, and keeping the switch that turns it off somewhere everyone can find.
 
 ## 3. How you'll check its answers
 
-Take thirty real examples from last month, including the strange ones, with names taken out if the tool belongs to another company. Write down the right answer for each before the automation sees them. Then compare.
+Take thirty real examples from last month, including the strange ones, and remove the names if the tool belongs to another company. Write down the right answer for each one before the automation sees them, so that you're comparing its work with your judgment and not talking yourself into its answers.
 
-If it answers questions from your documents, ask it to show the passage it used, and read the passage. A real document can be cited for something it doesn't say. Try a question your documents can't answer, too. It should tell you it doesn't know.
+If it answers questions from your documents, ask it to show the passage it used, and then read the passage, because a real document can be cited for something it doesn't say. Try a question your documents can't answer as well, and expect it to tell you it doesn't know.
 
 Run the same thirty again whenever the tool or your documents change.
 
 ## 4. What stays with a person
 
-Software can sort the mail and draft the reply. It shouldn't be the one deciding who gets a job, a home, a loan, or medical care.
+Software can sort the mail and draft the reply, but it shouldn't be the one deciding who gets a job, a home, a loan, or medical care.
 
 The [OECD's AI principles](https://oecd.ai/en/dashboards/ai-principles/P7) call for giving the people an AI decision hurts enough information to challenge it. For that to mean anything, someone has to hear the challenge, with the time to look into it and the authority to change the outcome.
 
@@ -71,7 +71,7 @@ Name that person before you turn the system on.
 3. **Run the automation beside them.** For another week, a person still does the job. Compare the two.
 4. **Hand it over.** Do it once the odd cases have somewhere to go, and agree on what the saved hours are for.
 
-That last agreement deserves a real conversation. People help an automation succeed when they know what they're getting back.
+That last agreement deserves a real conversation, because people help an automation succeed when they know what they're getting back.
 
 [Using AI tools at work](../guides/ai-at-work.md) has one-page rules to copy for a team.
 

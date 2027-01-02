@@ -9,11 +9,11 @@ short:
 type: post
 topic: earth
 status: adopted
-updated: 2026-12-31
+updated: 2027-01-01
 created: 2026-12-29
 about_on: 2025-10-14
 about: "Windows 10 support ended"
-edition: "1.2"
+edition: "1.3"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Families and small offices with a computer that can't run Windows 11"
@@ -26,7 +26,7 @@ On October 14, 2025, Microsoft stopped supporting Windows 10. A home computer ca
 
 [More than 40 percent](https://pirg.org/iowa/articles/what-to-do-if-you-cant-upgrade-from-windows-10/) of the computers still running Windows 10 couldn't move to Windows 11, according to PIRG, a consumer group. PIRG estimated that throwing them out could make 1.6 billion pounds of waste.
 
-If one of them is yours, the computer didn't get worse that Tuesday. One company is winding down its repairs, and you have other ways to get them.
+If one of them is yours, it's worth remembering that the computer didn't get any worse that Tuesday. One company is winding down its repairs, and there are other ways to keep getting them.
 
 ## Check what you have
 
@@ -45,13 +45,13 @@ If it says no, ask what the computer is for:
 
 ChromeOS Flex, Linux Mint, and Ubuntu are free, and they get security updates. For ChromeOS Flex, look up your model on [Google's list](https://support.google.com/chromeosflex/answer/11513094) first, because each one has [an end date](https://support.google.com/chromeosflex/answer/11513815). You put one on a USB stick and start the computer from it. Linux Mint [runs straight from the stick](https://linuxmint-installation-guide.readthedocs.io/en/latest/boot.html), so you can test the Wi-Fi, the sound, the printer, and the sites you use before you install anything.
 
-Give it an evening, and let the person who'll use it do the clicking. A system that's safe and confusing will end up in a closet.
+Give it an evening, and let the person who'll use it do the clicking, because a system that's safe but confusing will end up in a closet.
 
 Installing it usually erases the drive, so copy your files somewhere else first and open a few to be sure they're all there.
 
 ## Clear it before it leaves
 
-Deleting files doesn't clear a computer. In Windows, use [Reset this PC](https://support.microsoft.com/en-us/windows/reset-your-pc-0ef73740-b927-549b-b7c9-e6f2b48d275e), choose **Remove everything**, and turn on **Clean data**.
+Deleting files isn't enough to clear a computer. In Windows, use [Reset this PC](https://support.microsoft.com/en-us/windows/reset-your-pc-0ef73740-b927-549b-b7c9-e6f2b48d275e), choose **Remove everything**, and turn on **Clean data**.
 
 Microsoft says that option isn't meant to meet government or industry standards. If the computer held patients' or clients' records, take the drive out and have it destroyed, and keep the receipt.
 

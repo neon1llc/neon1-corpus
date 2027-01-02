@@ -9,12 +9,12 @@ short:
 type: post
 topic: websites
 status: adopted
-updated: 2026-12-31
+updated: 2027-01-01
 created: 2026-11-12
 about_on: 2026-11-25
 about: "The week of Black Friday"
 covers: "November 2026"
-edition: "1.1"
+edition: "1.2"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Developers, and anyone who runs a small website"
@@ -25,7 +25,7 @@ related: [company-architecture, standards-reliability-and-recovery, blog-a-stric
 
 A website can open as a blank page for a few seconds while a new version is going out. A refresh fixes it, but someone visiting for the first time wouldn't know to refresh.
 
-A few seconds is easy to shrug off in a quiet week. In the week of Black Friday, a shop could lose a sale to it.
+A few seconds is easy to shrug off in a quiet week, but in the week of Black Friday a shop could lose a sale to it.
 
 If your site is a folder of files that you copy to a server or a bucket, yours can do the same.
 
@@ -33,13 +33,13 @@ If your site is a folder of files that you copy to a server or a bucket, yours c
 
 neon1.tech is a static site: HTML, scripts, styles, and images in an Amazon S3 bucket, served through CloudFront. The simplest deploy copies new files over the old ones.
 
-Copying takes time. For a few seconds the bucket can hold a new page that expects a new script, beside an old script that hasn't been replaced yet. A phone that arrives in that gap gets one of each. Caches can stretch the gap, since a browser may hold on to one half longer than the other.
+Copying takes time, so for a few seconds the bucket can hold a new page that expects a new script beside an old script that hasn't been replaced yet, and a phone that arrives in that gap gets one of each. Caches can stretch the gap, since a browser may hold on to one half longer than the other.
 
-Two quick fixes don't close it. A "back soon" page shows every visitor an interruption at each release. Clearing the whole cache after a deploy still leaves the seconds while the files copy.
+Neither of the two quick fixes really closes the gap. A "back soon" page trades a rare fault for an interruption that every visitor sees at each release, and clearing the whole cache after a deploy still leaves the seconds while the files copy.
 
 ## Upload beside, then switch
 
-The fix is to stop overwriting. Each release goes into a new folder named for its contents, next to the earlier ones, where no visitor can see it:
+The way out is to stop overwriting files at all. Each release goes into a new folder named for its contents, next to the earlier ones, where no visitor can see it:
 
 ```text
 releases/9ba352e72ba3/index.html
@@ -55,13 +55,13 @@ Some details that matter in practice:
 - **If the key can't be read,** the function serves the top of the bucket instead of failing.
 - **Old folders are deleted,** after the last five.
 
-A changed key takes a moment to reach every location, so two visitors may briefly see different releases. Two requests from one page can still cross the change in that moment. It's a far smaller gap than a file-by-file copy leaves.
+The method isn't perfect, because a changed key takes a moment to reach every location. Two visitors may briefly see different releases, and two requests from one page can still cross the change in that moment, though the gap is far smaller than the one a file-by-file copy leaves.
 
 ## Going back
 
 The same switch works in reverse. A rollback writes the previous folder's name into the key, and since that folder is still there, nothing has to be rebuilt or uploaded.
 
-Test it on a quiet day. Release something small, roll it back, and time it. Make sure whatever publishes your site automatically won't put the bad release straight back. neon1's rollback also writes a `hold` key, which keeps the earlier release in place until someone decides to move on.
+Test it on a quiet day. Release something small, roll it back, and time it. Make sure whatever publishes your site automatically won't put the bad release straight back.
 
 ## The idea is older than the tools
 

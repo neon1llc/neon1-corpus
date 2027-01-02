@@ -9,11 +9,11 @@ short:
 type: post
 topic: learning
 status: adopted
-updated: 2026-12-31
+updated: 2027-01-01
 created: 2026-12-29
 about_on: 2026-09-10
 about: "First day of school under New York City's new AI rules"
-edition: "1.2"
+edition: "1.3"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Parents, tutors, and students old enough to use AI on their own"
@@ -22,11 +22,11 @@ related: [product-bright, blog-a-school-laptop-needs-internet, guides-ai-at-work
 
 # How to use AI for homework without losing the learning
 
-The worksheet is finished in ten minutes, and every answer is right. Ask how number four works and you get a shrug.
+The worksheet is finished in ten minutes and every answer is right, but when you ask how number four works, you get a shrug.
 
 On September 10, 2026, New York City's public schools opened under [new AI rules](https://www.schools.nyc.gov/about-us/policies/guidance-on-artificial-intelligence). With a few exceptions, students through eighth grade don't use generative AI in class during the 2026-27 school year, and high schools are piloting five approved tools, in a limited number of classes. The rules say little about home, except that [handing in AI's work as your own is treated like plagiarism](https://gothamist.com/news/nyc-students-face-ai-ban-in-new-school-year-implementing-it-will-be-a-challenge). At home, the kitchen table has its own policy, whether or not anyone has said it aloud.
 
-There's good evidence for what that policy should be.
+Whatever yours currently says, there's good evidence for what it ought to say.
 
 ## Help that hurts, and help that doesn't
 
@@ -40,7 +40,7 @@ Researchers gave [nearly 1,000 high school math students](https://knowledge.whar
 
 The ordinary chatbot made students look as if they were learning while they learned less. They didn't notice, either. The researchers found that students using AI were too optimistic about how much they'd picked up.
 
-Look at the last row again. Even the good tutor didn't raise test scores. It made practice go better and did no damage. This was one subject in one school in Turkey, so don't expect the same numbers at your table. Do expect the pattern: whoever does the thinking gets the learning.
+Look at the last row again, because even the good tutor didn't raise test scores; it made practice go better and did no damage. This was one subject in one school in Turkey, so don't expect the same numbers at your table. What you can reasonably expect is the pattern, which is that whoever does the thinking gets the learning.
 
 ## Four house rules
 
@@ -59,11 +59,11 @@ For essays, do the thinking and the first draft yourself. AI can ask what you me
 >
 > Tell me the first place my thinking went wrong, and ask me one question that would help me fix it. Wait for my answer before you go on. When I get it right, give me a similar problem with no hints.
 
-It will sometimes slip and give the answer anyway, or be wrong with great confidence. Check it against the textbook. Catching the AI's mistake is excellent practice.
+Even with that prompt, it will sometimes slip and give the answer anyway, or be wrong with great confidence, so check it against the textbook. Catching the AI's mistake is excellent practice in itself.
 
 ## For younger children
 
-A chatbot will talk to a seven-year-old as long as the seven-year-old likes, and it has no idea when to stop. Sit beside them, hold the device yourself, and use it together for questions you're both curious about. Check the age limit on whatever you use. For reading, handwriting, and times tables, a person and a page still work.
+A chatbot will talk to a seven-year-old for as long as the seven-year-old likes, and it has no idea when to stop. It's better to sit beside them, hold the device yourself, and use it together for questions you're both curious about, after checking the age limit on whatever you use. For reading, handwriting, and times tables, a person and a page still work.
 
 If you've got 15 minutes and no idea how the math is taught now, say so: "Show me how your teacher does it." A child who explains the lesson to you has just studied.
 

@@ -9,11 +9,11 @@ short:
 type: post
 topic: learning
 status: adopted
-updated: 2026-12-31
+updated: 2027-01-01
 created: 2026-12-29
 about_on: 2027-02-09
 about: "Safer Internet Day"
-edition: "1.2"
+edition: "1.3"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Parents and guardians of children in New York public schools"
@@ -22,9 +22,7 @@ related: [product-bright, blog-ai-for-homework, blog-what-should-stay-secret]
 
 # What do school apps know about your child?
 
-Count the apps your child signs in to for school. There's one for grades, one for reading, one for math, one for messages, one for lunch money, and one the gym teacher likes. Each one has your child's name. Some have a birthday, a photo, reading level, voice, or a note about a disability.
-
-You probably never signed up for any of them. The school did.
+Count the apps your child signs in to for school, and you may find one for grades, one for reading, one for math, one for messages, one for lunch money, and one the gym teacher likes. Each one has your child's name, and some also hold a birthday, a photo, a reading level, a voice recording, or a note about a disability. You probably never signed up for any of them, because the school did it for you.
 
 New York gives you more say here than most parents know, and using it takes one email.
 
@@ -39,13 +37,13 @@ New York's student privacy law, [Education Law section 2-d](https://www.nysenate
 
 A federal law adds [a right to see your child's records](https://www.law.cornell.edu/cfr/text/34/99.10), within 45 days of asking.
 
-New York City posts [its company list](https://www.schools.nyc.gov/about-us/policies/data-privacy-and-security-policies/supplemental-information-for-parents-about-doe-agreements-with-outside-entities) and says it isn't a full list of approved vendors. For what your own school uses, it tells you to ask the principal.
+New York City posts [its company list](https://www.schools.nyc.gov/about-us/policies/data-privacy-and-security-policies/supplemental-information-for-parents-about-doe-agreements-with-outside-entities), while saying that it isn't a full list of approved vendors. For what your own school uses, it tells you to ask the principal.
 
 ## Where the promise is thinner
 
-An app a teacher found online is [supposed to go through the same review](https://www.schools.nyc.gov/about-us/policies/guidance-on-artificial-intelligence), even if signing up took one click. Some never do. Neither has the free game your child opened from a link in class.
+An app a teacher found online is [supposed to go through the same review](https://www.schools.nyc.gov/about-us/policies/guidance-on-artificial-intelligence), even if signing up took one click, but some never go through it. Neither has the free game your child opened from a link in class.
 
-For children under 13, federal rules apply to the company itself, if its service is made for children or it knows a child is using it. Since April 22, 2026, an online service [can't keep a child's information indefinitely](https://www.law.cornell.edu/cfr/text/16/312.10). It has to publish how long it keeps it. It also needs [separate permission from a parent](https://www.finnegan.com/en/insights/articles/coppas-amended-rule-is-now-in-full-effect-what-operators-need-to-know.html) to share the information for things like targeted ads or training AI.
+For children under 13, federal rules apply to the company itself, if its service is made for children or it knows a child is using it. Since April 22, 2026, an online service [can't keep a child's information indefinitely](https://www.law.cornell.edu/cfr/text/16/312.10). It has to publish how long it keeps that information, and it needs [separate permission from a parent](https://www.finnegan.com/en/insights/articles/coppas-amended-rule-is-now-in-full-effect-what-operators-need-to-know.html) to share the information for things like targeted ads or training AI.
 
 When the Federal Trade Commission wrote those rules, it proposed more for school apps, then [left that part out](https://www.govinfo.gov/content/pkg/FR-2025-04-22/html/2025-05904.htm) for now. So a lot rests on the school's own care, and schools take more care when parents ask.
 
@@ -59,7 +57,7 @@ When the Federal Trade Commission wrote those rules, it proposed more for school
 >
 > If any of them are optional, please tell me which. Thank you for the work that goes into this.
 
-Send it to the principal, and copy the teacher so nobody is surprised. You may be the first to ask. Expect the first answer to be partial, thank them for it, and ask about the ones that are missing.
+Send it to the principal, and copy the teacher so nobody is surprised. You may well be the first parent to ask, so expect a partial answer at first, thank them for it, and then ask about the apps that are missing.
 
 ## Half an hour at home
 
@@ -69,7 +67,7 @@ Send it to the principal, and copy the teacher so nobody is surprised. You may b
 - [ ] Delete the ones from last year. Write to the company and ask it to erase the account too.
 - [ ] Ask your child which app they'd get rid of, and why. You'll learn something the privacy policy won't tell you.
 
-Bring it up at a parents' meeting as well. One parent asking gets a reply. Ten parents asking gets a list on the school's website, where the next family won't have to ask.
+Bring it up at a parents' meeting as well. One parent asking gets a reply, but ten parents asking can get a list onto the school's website, where the next family won't have to ask.
 
 ## Sources
 

@@ -9,11 +9,11 @@ short:
 type: post
 topic: hiring
 status: adopted
-updated: 2026-12-31
+updated: 2027-01-01
 created: 2026-11-12
 about_on: 2026-12-08
 about: "Small business optimism hit a two-year low"
-edition: "1.1"
+edition: "1.2"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Owners deciding how to hire technical help"
@@ -22,13 +22,11 @@ related: [templates-proposal, examples-proposal-options, blog-questions-before-y
 
 # Ask for three sizes of the same job
 
-Your office computers are slow, so you ask three companies for a price. All three quote a new server. You compare the numbers, pick the middle one, and feel you've done it properly.
-
-Nobody told you that the computers slow down at 8 a.m. because that's when the backup runs.
+Your office computers are slow, so you ask three companies for a price, and all three quote a new server. You compare the numbers, pick the middle one, and feel you've done it properly, never having been told that the computers slow down at 8 a.m. because that's when the backup runs.
 
 That mistake costs more in a careful year. In November 2026, [only 9 percent of small business owners](https://www.nfib.com/news/press-release/new-nfib-survey-small-business-optimism-declines-in-november/) said it was a good time to expand, and overall optimism was at its lowest in two years.
 
-Getting three quotes is still a good habit. It shows you the going rate, and a price far above the others deserves a question. What it can't show you is whether everyone priced the wrong job.
+Getting three quotes is still a good habit, since it shows you the going rate and tells you when one price is far enough above the others to deserve a question. What it can't show you is whether all three priced the wrong job.
 
 ## What a second and third size show you
 
@@ -40,19 +38,19 @@ Ask each vendor for the same job in three sizes: the smallest thing that would h
 | **What it won't fix** | Two computers past their useful life | A server that will need replacing in a year or two | Nothing you know of today |
 | **What you learn** | Whether timing was the whole problem | Whether the rest can wait | Little you couldn't have learned for less |
 
-With one price, you can haggle or walk away. With three, you can see what the extra money buys and decide whether you want it this year.
+With one price, about all you can do is haggle or walk away, whereas three sizes show you what the extra money buys and let you decide whether you want it this year.
 
-The smallest size is worth asking for even when you expect to choose a bigger one. A vendor who can describe it has understood the problem. If they can't, or won't, find out why before you sign.
+The smallest size is worth asking for even when you expect to choose a bigger one. A vendor who can describe it has understood the problem, and if one can't or won't, find out why before you sign.
 
 ## Say what it's worth to you
 
 Software teams have a useful word for this. In *Shape Up*, Ryan Singer writes that [an appetite](https://basecamp.com/shapeup/1.2-chapter-03) is different from an estimate: an estimate starts with a design and ends with a number, and an appetite starts with the number and ends with a design.
 
-So decide how much the problem is worth before you ask. If slow mornings cost your office an hour a day, you already know roughly what fixing them is worth and what isn't. You can tell a vendor that number, or keep it and see which size fits under it.
+So decide how much the problem is worth before you ask. If slow mornings cost your office an hour a day, you already have a rough idea of what fixing them is worth and where spending more stops making sense. You can tell a vendor that number, or keep it to yourself and see which size fits under it.
 
 ## When one answer is enough
 
-Some jobs have one sensible size. A failed drive needs replacing. A legal deadline sets its own scope. A good vendor will say so instead of inventing two more options to fill a page. In that case, ask what else they considered and why they ruled it out.
+Some jobs have only one sensible size, because a failed drive simply needs replacing and a legal deadline sets its own scope. A good vendor will say so instead of inventing two more options to fill a page, and in that case the thing to ask is what else they considered and why they ruled it out.
 
 ## What to send
 

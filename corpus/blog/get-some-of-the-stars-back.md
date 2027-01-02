@@ -9,11 +9,11 @@ short:
 type: post
 topic: earth
 status: adopted
-updated: 2026-12-31
+updated: 2027-01-01
 created: 2026-12-30
 about_on: 2027-04-05
 about: "International Dark Sky Week begins"
-edition: "1.1"
+edition: "1.2"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Homeowners, renters, landlords, and shop owners, and anyone who'd like to show a child the stars"
@@ -26,13 +26,13 @@ A child is born somewhere you can still see 250 stars. If the sky there keeps br
 
 That estimate comes from people like you. Over 12 years, volunteers went outside and reported which stars they could see, more than 50,000 times. Researchers found the night sky getting brighter by about 9.6 percent a year, much faster than satellites had suggested.
 
-Most pollution stays after you stop making it. This kind leaves when you turn the switch.
+Most pollution lingers long after you stop making it, but this kind leaves the moment you flip the switch.
 
 ## Safety comes first
 
 Some places need more light. In 2016, New York City put bright light towers in high-crime public housing developments chosen at random, and researchers estimated [at least a 36 percent drop](https://www.nber.org/digest/jul19/bright-lights-fewer-serious-crimes-new-york-city-projects) in serious crimes outdoors at night. Anyone who walks home through a dark courtyard deserves a working lamp, and should be able to get one with a phone call.
 
-So the question for each light is whether it's landing on the path. Light that goes into the sky or a neighbor's bedroom isn't protecting anyone, and somebody is paying for it.
+So the question to ask of each light is whether it lands where someone needs it, since light that goes into the sky or a neighbor's bedroom isn't protecting anyone, and somebody is paying for it.
 
 ## Walk around your own building
 
@@ -46,7 +46,7 @@ Go out after dark and look at each fixture. DarkSky International, a group that 
 | Is it on only when someone's there? | Add a motion sensor or a timer |
 | Is the color warm? | Choose a bulb marked 2700K or lower |
 
-Stand where a visitor would. If a light makes you squint, it's hiding the step you need to see.
+It also helps to stand where a visitor would, because a light that makes you squint is hiding the very step you need to see.
 
 If you rent, close the curtains, change the bulb you control, and show your landlord the table. A shop can put its sign and window on a timer that ends an hour after closing.
 
@@ -65,9 +65,9 @@ The same project that measured the change, [Globe at Night](https://globeatnight
 3. Find the constellation of the month. A night sky app will point you to it.
 4. Compare what you see with the charts on the site, choose the closest one, and send it.
 
-It takes a quarter of an hour, and a city sky counts as much as a desert one. Three stars from the Bronx is a real measurement.
+It takes a quarter of an hour, and a city sky counts as much as a desert one, so three stars seen from the Bronx is a real measurement.
 
-Do it with a child, and do it again next April. Changing the lights on your own street won't bring back the Milky Way. It may bring back the fourth star, and you'll be the one who knows it's new.
+Try it with a child, and then do it again next April. Changing the lights on your own street won't bring back the Milky Way. It may bring back the fourth star, and you'll be the one who knows it's new.
 
 ## Sources
 

@@ -9,11 +9,11 @@ short:
 type: post
 topic: earth
 status: adopted
-updated: 2026-12-31
+updated: 2027-01-01
 created: 2026-12-29
 about_on: 2026-11-02
 about: "26 years of people living on the space station"
-edition: "1.2"
+edition: "1.3"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "Anyone who looks up, and anyone who teaches someone who does"
@@ -26,19 +26,19 @@ On November 2, 2000, three people floated into the International Space Station a
 
 Nobody under 26 has lived a day when all of us were on the ground.
 
-It's fair to ask what it's been for. Rockets are expensive, and there's plenty to fix down here. Part of the answer is that life on the station is short of everything. There's no hospital, no tap, and no hardware store. People who solve problems under those limits end up solving them for others who live under similar ones.
+It's fair to ask what it's all been for, given that rockets are expensive and there's plenty to fix down here. Part of the answer is that life on the station is short of everything, with no hospital, no tap, and no hardware store, and people who solve problems under those limits end up solving them for others who live under similar ones.
 
 ## A scan with no doctor in the room
 
-An astronaut with a sore shoulder can't go to radiology. So NASA taught crews to use a small ultrasound machine on one another while a specialist on the ground watched and gave directions.
+An astronaut with a sore shoulder can't go to radiology, so NASA taught crews to use a small ultrasound machine on one another while a specialist on the ground watched and gave directions.
 
-Plenty of people on Earth are far from a radiologist too. The project's lead scientist worked with a medical group called WINFOCUS to [turn the method into training](https://www.nasa.gov/missions/station/ultrasound-scans-in-space-transform-medicine-on-earth/) for remote places. It has reached more than 45,000 doctors and other medical workers in over 60 countries. One of them was a doctor in Las Salinas, a rural community in Nicaragua.
+As it happens, plenty of people on Earth are far from a radiologist too. The project's lead scientist worked with a medical group called WINFOCUS to [turn the method into training](https://www.nasa.gov/missions/station/ultrasound-scans-in-space-transform-medicine-on-earth/) for remote places. It has reached more than 45,000 doctors and other medical workers in over 60 countries. One of them was a doctor in Las Salinas, a rural community in Nicaragua.
 
 The method travels because it needs so little: a small machine, a careful beginner, and the right person on the line.
 
 ## Water, on a farm and in a kitchen
 
-On the outside of the station is an instrument called ECOSTRESS that measures the temperature of plants. A thirsty plant runs warm, because it has stopped sweating. The readings have been used to [help farmers water their fields efficiently](https://www.nasa.gov/missions/15-ways-the-international-space-station-benefits-humanity-back-on-earth/).
+On the outside of the station is an instrument called ECOSTRESS that measures the temperature of plants. A thirsty plant runs warm because it has stopped sweating, and those readings have been used to [help farmers water their fields efficiently](https://www.nasa.gov/missions/15-ways-the-international-space-station-benefits-humanity-back-on-earth/).
 
 The same instrument sees heat in cities. Researchers in Los Angeles used it to check whether a gray coating on streets would cool the neighborhood around them. Surfaces in the neighborhood measured about two degrees Fahrenheit cooler.
 
@@ -46,15 +46,15 @@ Inside, the American section can recycle [up to 98 percent of its water](https:/
 
 ## What happens next
 
-The station is wearing out. NASA had planned to retire it in 2030 and hopes to rent room on stations that companies build. [A law signed on December 30, 2026](https://spacepolicyonline.com/news/trump-signs-2026-nasa-authorization-into-law/), keeps it going through September 2032, unless NASA finds it can't be run safely.
+The station is wearing out, and its future has been unsettled. NASA had planned to retire it in 2030 and hopes to rent room on stations that companies build. [A law signed on December 30, 2026](https://spacepolicyonline.com/news/trump-signs-2026-nasa-authorization-into-law/), keeps it going through September 2032, unless NASA finds it can't be run safely.
 
 The extra time matters. In June 2026, before that law, the government's own auditors [warned of a gap](https://www.gao.gov/products/gao-26-107805): the new stations might not be ready in time. NASA [expects to choose companies to build them](https://www.nasa.gov/news-release/nasa-seeks-us-industry-plans-for-commercial-space-stations/) in spring 2027.
 
-Whoever owns the next one, it's worth asking who gets to use it. The ultrasound work and the plant readings came from a public laboratory whose results anyone could take up. If you'd like that to continue, tell your representative while the new stations are still being planned.
+Whoever owns the next one, it's worth asking who gets to use it, since the ultrasound work and the plant readings came from a public laboratory whose results anyone could take up. If you'd like that to continue, tell your representative while the new stations are still being planned.
 
 ## See it from your street
 
-You don't need a telescope, or a dark sky. The station is one of the brightest things up there, and it's easy to see from a city sidewalk.
+Seeing it takes no telescope and no dark sky, because the station is one of the brightest things up there, and it's easy to see from a city sidewalk.
 
 1. **Get the times.** NASA's free [Spot the Station](https://www.nasa.gov/spot-the-station/) app lists when it passes over you, always within a few hours of sunrise or sunset.
 2. **Pick a high pass.** Look for a maximum height of 40 degrees or more, so the buildings don't block it.

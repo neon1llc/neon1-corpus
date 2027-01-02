@@ -9,11 +9,11 @@ short:
 type: post
 topic: community
 status: adopted
-updated: 2026-12-31
+updated: 2027-01-01
 created: 2026-12-08
 about_on: 2025-12-02
 about: "GivingTuesday"
-edition: "1.2"
+edition: "1.3"
 consumers: [chat, blog, ai]
 pdf: false
 audience: "People who want to learn or talk about technology locally, in any line of work"
@@ -22,11 +22,9 @@ related: [case-security-for-non-security-people, product-bright, blog-practice-s
 
 # You don't have to be the expert to start a tech meetup
 
-A shop owner wants to know if online booking is worth the monthly fee. A student wants to use AI without letting it do the work. A grandmother wants to know whether the text from the post office is real.
+A shop owner wants to know if online booking is worth the monthly fee, a student wants to use AI without letting it do the work, and a grandmother wants to know whether that text from the post office is real. None of them would go to a developer conference, but all of them would come to a room at the library where a person at the front says, "Let's find out."
 
-None of them would go to a developer conference. All of them would come to a room at the library with a person at the front who says, "Let's find out."
-
-GivingTuesday asks people to give money, or time, or whatever they have. An hour in a room like that is a good answer, and that person at the front can be you. Choosing a topic and booking a room doesn't take an engineering background, and saying "I don't know, let's look" in front of people is good for the room.
+GivingTuesday asks people to give money, time, or whatever else they have, and an hour in a room like that is a good answer to the request. The person at the front can be you, because choosing a topic and booking a room doesn't take an engineering background. Saying "I don't know, let's look" in front of people is even good for the room, since it shows everyone else that they're allowed not to know.
 
 ## Visit one first
 
@@ -53,7 +51,7 @@ Six people is a good first night.
 
 ## Keep the door open
 
-Ask what stops people from coming. Cost, work hours, language, stairs, hearing, and childcare all decide who ends up in the room, and you can change some of them. Turn on captions. Hold one session in the morning. Let someone else present.
+Once you've held a session or two, ask what stops other people from coming. Cost, work hours, language, stairs, hearing, and childcare all decide who ends up in the room, and some of those are within your power to change, whether by turning on captions, moving one session to the morning, or letting someone else present.
 
 Give new people an easy way to ask something, such as cards on the table for questions they'd rather not say aloud. Tell the experienced ones that "I don't know" is a fine answer.
 
