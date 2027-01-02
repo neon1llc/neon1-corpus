@@ -77,7 +77,7 @@ function picture([, alt, name, caption]) {
 
 
 // Lowercase words joined by hyphens, used for heading ids and section keys
-const slug = (text) =>
+export const slug = (text) =>
   text
     .toLowerCase()
     .replace(/<[^>]+>/g, "")

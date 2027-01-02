@@ -38,11 +38,11 @@ A project in [how neon1 runs itself](neon1-runs-itself.md). neon1 is the client.
 
 ## Execute
 
-neon1 built [1NEON](../products/1neon.md), a web app with [its own API on AWS](../company/architecture.md#inside-1neon), defined in Terraform.
+neon1 built [1NEON](../products/1neon.md), a web app with [its own API on AWS](../company/architecture.md#the-parts), defined in Terraform.
 
-- Sign-in is an [emailed code or a passkey](../company/architecture.md#signing-in-to-1neon).
+- Sign-in is an [emailed code or a passkey](../company/architecture.md#the-parts).
 - Files go to private storage and are scanned for malware.
-- [Invoices are paid](../company/architecture.md#paying-an-invoice) on Stripe's checkout page.
+- [Invoices are paid](../company/architecture.md#the-parts) on Stripe's checkout page.
 - Signatures, invoices, and payments are also copied to write-protected storage.
 
 ## Observe
@@ -51,4 +51,4 @@ neon1 built [1NEON](../products/1neon.md), a web app with [its own API on AWS](.
 
 ## Normalize
 
-A change is [tried on dev](../company/architecture.md#trying-a-change-on-dev-first) before it [ships](../company/architecture.md#how-a-change-ships). Records and files are backed up every day, with a copy in a separate account.
+A change is [tried on dev](../company/architecture.md#how-changes-reach-people) before it ships. Records and files are backed up every day, with a copy in a separate account.

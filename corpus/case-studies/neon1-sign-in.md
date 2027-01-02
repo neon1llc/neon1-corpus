@@ -37,7 +37,7 @@ A project in [how neon1 runs itself](neon1-runs-itself.md). neon1 is the client.
 
 ## Execute
 
-neon1 built [sign-in on Amazon Cognito](../company/architecture.md#signing-in-to-1neon), behind its own API.
+neon1 built [sign-in on Amazon Cognito](../company/architecture.md#the-parts), behind its own API.
 
 - Anyone with an account can sign in with a code sent to their email.
 - A passkey uses the device's face, fingerprint, or PIN instead, and works only on the real site.
@@ -50,4 +50,4 @@ Sign-in is live on [1NEON](https://neon1.tech/1NEON/) and [bright](https://neon1
 
 ## Normalize
 
-A change is [tried on dev](../company/architecture.md#trying-a-change-on-dev-first) before it ships. The steps for people are in [1NEON help](../faq/1neon-help.md).
+A change is [tried on dev](../company/architecture.md#how-changes-reach-people) before it ships. The steps for people are in [1NEON help](../faq/1neon-help.md).

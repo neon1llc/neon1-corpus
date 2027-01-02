@@ -9,7 +9,7 @@ import { createHash } from "node:crypto"
 import { readFileSync, existsSync } from "node:fs"
 import { join, dirname, resolve } from "node:path"
 import { root, load, SECTIONS, shelfProblems } from "./corpus.mjs"
-import { sections, safeHref } from "./markdown.mjs"
+import { sections, safeHref, slug, inline } from "./markdown.mjs"
 import { checkText, checkRequired } from "./facts.mjs"
 import { shape } from "./shape.mjs"
 
@@ -59,6 +59,16 @@ const ids = new Map()
 // key and order must be unique within a type, since consumers use them for anchors and positions
 const seen = new Map()
 const docs = load()
+
+// The #anchor a page gives each of a file's headings
+const anchorCache = new Map()
+function anchors(file) {
+  if (!anchorCache.has(file)) {
+    const heads = readFileSync(file, "utf8").matchAll(/^#{2,6} +(.*?)\s*$/gm)
+    anchorCache.set(file, new Set([...heads].map(([, h]) => slug(inline(h)))))
+  }
+  return anchorCache.get(file)
+}
 
 // Per-document checks: front matter, type rules, ids, links, safety patterns and business facts
 for (const doc of docs) {
@@ -174,9 +184,11 @@ for (const doc of docs) {
   // Relative links must land on a real file
   for (const [, href] of doc.body.matchAll(/\]\(([^)\s]+)\)/g)) {
     if (!safeHref(href)) { err(`unsafe link scheme ${href}`); continue }
-    if (/^[a-z]+:/i.test(href) || href.startsWith("#")) continue
-    const target = resolve(dirname(doc.file), href.split("#")[0])
+    if (/^[a-z]+:/i.test(href)) continue
+    const [path, hash] = href.split("#")
+    const target = path ? resolve(dirname(doc.file), path) : doc.file
     if (!existsSync(target)) err(`broken link ${href}`)
+    else if (hash && target.endsWith(".md") && !anchors(target).has(hash)) err(`broken anchor ${href}`)
   }
 
   // Public-safety patterns, checked line by line so the message points somewhere useful

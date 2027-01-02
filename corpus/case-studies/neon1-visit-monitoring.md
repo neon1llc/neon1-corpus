@@ -38,7 +38,7 @@ A project in [how neon1 runs itself](neon1-runs-itself.md). neon1 is the client.
 
 ## Execute
 
-neon1 wrote [its own monitoring](../company/architecture.md#recording-a-visit) on AWS.
+neon1 wrote [its own monitoring](../company/monitoring.md) on AWS.
 
 - The page checks the visitor's choice, and the server checks it again before keeping anything.
 - It starts on, and anyone can turn it off. Where the law calls for it, it starts off and asks first.
