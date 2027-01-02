@@ -86,7 +86,7 @@ The test serves equally well when you are the customer. Ask a vendor how they pr
 
 [Seven questions to ask before you hire](questions-before-you-hire-a-technology-consultant.md) has more.
 
-neon1's own answer is [public](../policies/security.md#secure-in-the-open): its standards, policies, agreements, and most of its code can be read by anyone, and the keys and clients' information can't.
+As of late 2026, neon1's own answer is [public](../policies/security.md#secure-in-the-open): its standards, policies, agreements, and most of its code can be read by anyone, and the keys and clients' information can't.
 
 ## Sources
 
