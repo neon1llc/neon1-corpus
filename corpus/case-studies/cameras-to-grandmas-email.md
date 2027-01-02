@@ -1,17 +1,18 @@
 ---
 id: case-cameras-to-grandmas-email
 title: Home technology and account security
-summary: "A personal project: home technology and account security for the founder's family."
+summary: "A personal project: home technology and account security for one family."
 type: case-study
 status: adopted
+byline: Pradeep Tathineni
 client: "family & friends"
 area: home tech
 kind: founder
 role: "Personal project, before neon1"
 when: "2025"
-updated: 2026-12-28
+updated: 2027-01-02
 created: 2025-09-22
-edition: "2.2"
+edition: "2.3"
 consumers: [site, knowledge, ai]
 listed: false
 pdf: true
@@ -38,7 +39,7 @@ Everyday technology at home needed to be easier to manage without giving up secu
 
 ## Execute
 
-Before neon1 LLC was formed, its founder helped family improve home technology and account security. The work covered camera monitoring, network-level filtering, password management, and stronger sign-in protection.
+Before neon1 LLC was formed, I helped my family improve home technology and account security. The work covered camera monitoring, network-level filtering, password management, and stronger sign-in protection.
 
 ## Observe
 

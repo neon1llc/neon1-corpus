@@ -4,14 +4,15 @@ title: Free work for neighbors, schools, and small businesses
 summary: "Free technology work for neighbors, schools, nonprofits, clinics, and small businesses, before neon1 was formed."
 type: case-study
 status: adopted
+byline: Pradeep Tathineni
 client: "neighbors, schools, and small businesses"
 area: community
 kind: founder
 role: "Free work, before neon1"
 when: "2024 to 2025"
-updated: 2027-01-01
+updated: 2027-01-02
 created: 2025-10-01
-edition: "1.4"
+edition: "1.5"
 consumers: [site, knowledge, ai]
 listed: false
 pdf: true
@@ -32,7 +33,7 @@ short_after: "The owners run each one."
 
 ## Needs
 
-Before neon1 LLC was formed, its founder helped people whose technology was failing them: a landline alert that no longer worked, records on paper, a lab where machines had died, a register that couldn't keep up.
+Before neon1 LLC was formed, I helped people whose technology was failing them: a landline alert that no longer worked, records on paper, a lab where machines had died, a register that couldn't keep up.
 
 ## Execute
 

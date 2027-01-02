@@ -8,9 +8,10 @@ short:
   - "To practice before it happens, [try the first hour](#try-the-first-hour) on one of four mornings."
 type: guide
 status: adopted
-updated: 2026-12-30
+byline: Pradeep Tathineni
+updated: 2027-01-02
 created: 2026-12-22
-edition: "1.2"
+edition: "1.3"
 consumers: [chat, knowledge, ai]
 pdf: true
 audience: "Owners and office managers, before anything happens"
@@ -19,7 +20,7 @@ related: [guides-security-baseline, guides-payment-fraud, guides-backups-you-can
 
 # The first hour after something goes wrong
 
-Print this page and keep it somewhere you can reach without your computer.
+I would print this page and keep it somewhere you can reach without your computer.
 
 ## The first hour
 

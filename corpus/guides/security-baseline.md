@@ -8,9 +8,10 @@ short:
   - "To see what each step stops, [find out which doors are open](#which-doors-are-open) in your office."
 type: guide
 status: adopted
-updated: 2026-12-29
+byline: Pradeep Tathineni
+updated: 2027-01-02
 created: 2026-12-22
-edition: "1.3"
+edition: "1.4"
 consumers: [chat, knowledge, ai]
 pdf: true
 featured: true
@@ -21,7 +22,7 @@ landing_read: 4
 
 # A security baseline for a small office
 
-Most attacks on small offices are not clever. They use a reused password, an unpatched laptop, or a convincing email about a payment. Ten steps close most of those doors.
+Most attacks on small offices are not clever. They use a reused password, an unpatched laptop, or a convincing email about a payment. These are the ten steps I would take, in this order, to close most of those doors.
 
 ## The ten steps
 

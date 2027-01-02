@@ -7,9 +7,10 @@ short:
   - "Keep one written list of systems, accounts, and who can change them. [What to list](#keep-one-list)."
 type: guide
 status: adopted
-updated: 2027-01-01
+byline: Pradeep Tathineni
+updated: 2027-01-02
 created: 2026-12-22
-edition: "1.1"
+edition: "1.2"
 consumers: [knowledge, ai]
 listed: false
 pdf: true
@@ -39,7 +40,7 @@ Your domain runs your email and website. Lose it, and both stop.
 
 ## Keep one list
 
-One page, kept where two people can find it, and copied offline.
+If I could ask a business to do only one thing here, it would be this list: one page, kept where two people can find it, and copied offline.
 
 | System | What it does | Who's admin | Where to sign in | Renews |
 |---|---|---|---|---|
