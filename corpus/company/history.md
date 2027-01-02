@@ -8,9 +8,9 @@ short:
   - "Since November 2026: 1NEON, the Neo assistant, bright, and public releases."
 type: page
 status: adopted
-updated: 2027-01-01
+updated: 2027-01-02
 created: 2025-09-07
-edition: "1.15"
+edition: "1.16"
 consumers: [knowledge, chat, ai]
 pdf: false
 audience: "Clients, partners, and anyone checking how long neon1 has been working and on what"
@@ -67,7 +67,7 @@ Before neon1 LLC was formed, its founder worked with a local school community, h
 
 ### The work
 
-Alongside work at the school, that meant helping plan and set up educational technology and shared practical online safety guidance with teachers and families.
+Alongside work at the school, that meant helping plan and set up educational technology, and sharing practical online safety guidance with teachers and families.
 
 ### The results
 

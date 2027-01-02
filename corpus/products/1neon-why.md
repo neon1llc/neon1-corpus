@@ -8,9 +8,9 @@ short:
   - "It needs a sign-in because it holds your project, your signatures, and your invoices."
 type: page
 status: adopted
-updated: 2027-01-01
+updated: 2027-01-02
 created: 2026-12-30
-edition: "1.2"
+edition: "1.3"
 consumers: [knowledge, ai, portal]
 listed: false
 pdf: false
@@ -25,7 +25,7 @@ related: [product-1neon, guides-free-accounts, policy-privacy-1neon, product-bri
 
 A client project produces a proposal, options, a signed decision, files, invoices, and results. Spread across email threads and shared folders, they're hard to find and easy to dispute.
 
-neon1 built [1NEON](1neon.md) to keep them together from the first call to handover, and runs every client project in it.
+neon1 built [1NEON](1neon.md) to keep them together from the first call to handover.
 
 ## Who it's for
 

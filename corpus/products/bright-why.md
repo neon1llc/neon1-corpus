@@ -3,14 +3,14 @@ id: product-bright-why
 title: "Why bright exists"
 summary: "Why neon1 built a place to learn, why its courses cost nothing, and why part of it needs an account."
 short:
-  - "bright grew out of neon1's tutoring. The courses are the material it teaches from, opened to anyone."
+  - "bright grew out of teaching and tutoring. Its courses are open to anyone."
   - "Every course and lesson opens without an account. Tutoring is paid."
   - "An account keeps what is yours, and it is how a parent agrees before a child's information is kept."
 type: page
 status: adopted
-updated: 2027-01-01
+updated: 2027-01-02
 created: 2026-12-30
-edition: "1.2"
+edition: "1.3"
 consumers: [knowledge, ai]
 listed: false
 pdf: false
@@ -25,7 +25,7 @@ related: [product-bright, faq-bright-help, policy-privacy-bright, product-1neon-
 
 neon1 began with teaching. Its founder taught hands-on physics and computing to students after school, and helped a school community with its classroom technology ([Saga](../company/history.md#where-neon1-started)).
 
-Tutoring needs a place where the learner, the tutor, and a parent see the same sessions, messages, assignments, and goals. [bright](bright.md) is that place. Its courses are the material neon1 tutors from: math, physics, electricity and magnetism, coding, computer logic, and security.
+Tutoring needs a place where the learner, the tutor, and a parent see the same sessions, messages, assignments, and goals. [bright](bright.md) is that place. neon1 tutors from its courses in math, physics, electricity and magnetism, coding, and computer logic. It has security courses too.
 
 The courses are open to anyone, tutored or not.
 

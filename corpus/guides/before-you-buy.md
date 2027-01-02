@@ -72,4 +72,4 @@ Measure one thing before you start, such as time, errors, or missed requests, an
 
 ## A simple decision
 
-My rule is short. If something you already pay for does the job (1), use that. If you can't get your data out (5) or own the account (6), wait. Otherwise, once 2 and 3 are clear, try it on one small piece of work first. The [tool decision form](../templates/decision-review.md#tool-and-architecture-decision) is the longer version neon1 uses.
+My rule is short. If something you already pay for does the job (1), use that. If you can't get your data out (5) or own the account (6), wait. Otherwise, once 2 and 3 are clear, try it on one small piece of work first. The [tool decision form](../templates/decision-review.md#tool-and-architecture-decision) is the longer version.

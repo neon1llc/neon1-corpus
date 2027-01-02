@@ -4,14 +4,15 @@ title: Security awareness sessions
 summary: "People knew they were exposed online, but not where to start."
 type: case-study
 status: adopted
+byline: Pradeep Tathineni
 client: "community education"
 area: security
 kind: community
 role: "Community education"
 when: "2025"
-updated: 2027-01-01
+updated: 2027-01-02
 created: 2025-09-22
-edition: "2.4"
+edition: "2.5"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 key: security
@@ -37,7 +38,7 @@ People knew their accounts, homes, and businesses were exposed, but the advice t
 
 ## Execute
 
-neon1 leads practical online safety sessions for people with different levels of technical experience. It has given seminars at a couple of retirement homes and at a grade school, where a session for teachers, parents, and staff led to one for the children after school.
+I lead practical online safety sessions for people with different levels of technical experience. I've given seminars at a couple of retirement homes and at a grade school, where a session for teachers, parents, and staff led to one for the children after school.
 
 The sessions cover account security, fraud, home and business networks, privacy, and connected devices. The focus is on steps participants can understand and apply themselves.
 
