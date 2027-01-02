@@ -13,6 +13,7 @@ updated: 2027-01-01
 created: 2026-12-30
 about_on: 2027-04-05
 about: "International Dark Sky Week begins"
+byline: "Pradeep Tathineni"
 edition: "1.2"
 consumers: [chat, blog, ai]
 pdf: false
@@ -26,11 +27,12 @@ A child is born somewhere you can still see 250 stars. If the sky there keeps br
 
 That estimate comes from people like you. Over 12 years, volunteers went outside and reported which stars they could see, more than 50,000 times. Researchers found the night sky getting brighter by about 9.6 percent a year, much faster than satellites had suggested.
 
-Most pollution lingers long after you stop making it, but this kind leaves the moment you flip the switch.
+> [!note] Why I find this hopeful
+> Most pollution lingers long after you stop making it, but this kind leaves the moment you flip the switch.
 
 ## Safety comes first
 
-Some places need more light. In 2016, New York City put bright light towers in high-crime public housing developments chosen at random, and researchers estimated [at least a 36 percent drop](https://www.nber.org/digest/jul19/bright-lights-fewer-serious-crimes-new-york-city-projects) in serious crimes outdoors at night. Anyone who walks home through a dark courtyard deserves a working lamp, and should be able to get one with a phone call.
+Some places need more light. In 2016, New York City put bright light towers in high-crime public housing developments chosen at random, and researchers estimated [at least a 36 percent drop](https://www.nber.org/digest/jul19/bright-lights-fewer-serious-crimes-new-york-city-projects) in serious crimes outdoors at night. I believe anyone who walks home through a dark courtyard deserves a working lamp, and should be able to get one with a phone call.
 
 So the question to ask of each light is whether it lands where someone needs it, since light that goes into the sky or a neighbor's bedroom isn't protecting anyone, and somebody is paying for it.
 

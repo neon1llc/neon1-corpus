@@ -13,6 +13,7 @@ updated: 2027-01-01
 created: 2026-12-30
 about_on: 2027-03-16
 about: "National Agriculture Day"
+byline: "Pradeep Tathineni"
 edition: "1.3"
 consumers: [chat, blog, ai]
 pdf: false
@@ -26,7 +27,7 @@ A big farm's tractor can steer itself by satellite. In 2023, [70 percent of larg
 
 The gap makes sense, since a self-steering tractor pays for itself across a thousand acres, and a tomato bed on East 141st Street has no use for one.
 
-What a small plot can borrow from a big farm is information: when the frost is coming, how wet the week will be, and what's in the soil. You can get most of that without buying anything.
+In my view, what a small plot can usefully borrow from a big farm is information: when the frost is coming, how wet the week will be, and what's in the soil. You can get most of that without buying anything.
 
 ## Start with what's in the ground
 
@@ -39,6 +40,9 @@ The Environmental Protection Agency gives [plain advice by the number](https://w
 | Getting close to 200 parts per million | Garden with care. Wear gloves, wash hands and vegetables, and put deep-rooted plants in raised beds. If you're pregnant or nursing, limit gardening |
 | 200 to 400 | Grow food in raised beds of clean soil, and cover bare ground. Grow deep-rooted plants in containers |
 | Over 400 | Don't plant in it. Use containers, or for shallow-rooted plants a raised bed with at least 16 inches of clean soil over garden fabric. Grow root vegetables and deep-rooted plants in containers only |
+
+> [!warning] Before the first seed
+> I would not grow food in city soil that has not been tested.
 
 If you haven't tested yet, start with a raised bed or containers and clean soil. The EPA calls that one of the best ways to protect yourself.
 

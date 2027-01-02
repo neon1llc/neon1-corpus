@@ -13,6 +13,7 @@ updated: 2027-01-01
 created: 2026-12-29
 about_on: 2026-03-22
 about: "World Water Day"
+byline: "Pradeep Tathineni"
 edition: "1.2"
 consumers: [chat, blog, ai]
 pdf: false
@@ -22,7 +23,7 @@ related: [blog-ai-will-change-how-we-live, guides-ai-at-work, blog-what-to-do-wi
 
 # How much water and power does AI use?
 
-You may have heard that every question you ask AI pours out a bottle of water, and you may also have heard that it costs only a few drops. Both figures were published by people who did the math, even though one is about two thousand times the other. Neither tells you where the water comes from, which turns out to matter most.
+You may have heard that every question you ask AI pours out a bottle of water, and you may also have heard that it costs only a few drops. Both figures were published by people who did the math, even though one is about two thousand times the other. Neither tells you where the water comes from, which I think matters most.
 
 ## One question
 
@@ -46,11 +47,14 @@ In the United States it was about 4.7 percent in 2024, and in a June 2026 report
 
 National averages hide where the burden actually lands. Nearly half of the country's data center capacity sits in [five regional clusters](https://www.iea.org/reports/energy-and-ai/executive-summary). A large one can take [1 to 5 million gallons of water a day](https://www.datacenterknowledge.com/sustainability/a-new-front-in-the-water-wars-your-internet-use), as much as a town of 10,000 to 50,000 people.
 
-In a place with plenty of water and a strong grid, that may be a fair trade for the taxes the data center pays. In a dry county, it may be drawing on the same river that supplies the farms and the kitchens. The people who live there should get to weigh it, with real numbers in front of them, before the permits are signed.
+> [!important] My view
+> The people who live beside a data center should be able to weigh it, with real numbers in front of them, before the permits are signed.
+
+In a place with plenty of water and a strong grid, that may be a fair trade for the taxes the data center pays. In a dry county, it may be drawing on the same river that supplies the farms and the kitchens.
 
 ## What you can do from your desk
 
-Skipping a single question saves almost nothing, so the effort is better spent on a few habits:
+Since a typical question uses so little, I would not ask anyone to ration their questions. The effort is better spent on a few habits:
 
 - **Use the smaller model** when the job is small. Most services offer one, and it's faster.
 - **Ask once, clearly.** Five vague tries cost more than one good question.

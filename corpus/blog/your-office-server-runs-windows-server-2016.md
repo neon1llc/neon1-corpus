@@ -14,6 +14,7 @@ created: 2026-12-29
 about_on: 2027-01-05
 about: "A week before Windows Server 2016 support ends"
 covers: "October to November 2025"
+byline: "Pradeep Tathineni"
 edition: "1.2"
 consumers: [chat, blog, ai]
 pdf: false
@@ -48,11 +49,11 @@ A server bought in 2016 may have started out with five jobs, and some of them ha
 
 Check the conditions on that last one before you count on it, because they rule out more offices than you might expect. It covers the Standard and Datacenter editions, so an Essentials server can't get it. A server in your office also needs an active Software Assurance plan or a subscription license, and so do the access licenses for the people who use it. And while moving to Microsoft's cloud made the extra updates free for older versions, for 2016 [you pay there too](https://learn.microsoft.com/en-us/lifecycle/faq/extended-security-updates).
 
-For most small offices, the best first move is to shrink the job: put files and email on a service that someone else keeps updated, then decide what to do with the one program that's left.
+For most small offices, I recommend shrinking the job first: put files and email on a service that someone else keeps updated, then decide what to do with the one program that's left.
 
 ## What a careful move looks like
 
-In October and November 2025, neon1 worked with an automotive business whose [two offices shared two local servers](../case-studies/two-offices-off-local-servers.md). The application, the database, and the files all moved to AWS, and the application didn't need rewriting. The order of the work suits an office of any size:
+In October and November 2025, I worked with an automotive business whose [two offices shared two local servers](../case-studies/two-offices-off-local-servers.md). The application, the database, and the files all moved to AWS, and the application didn't need rewriting. The order of the work suits an office of any size:
 
 1. **List everything first.** Their technical lead knew the servers best, so he led the inventory of what ran where and what depended on it.
 2. **Measure before you buy.** The new machines were sized from what the old ones really used.
@@ -78,7 +79,7 @@ A server that has to stay past January 12 needs less contact with the outside wo
 3. When did we last restore something from its backup?
 4. If the move goes badly on the day, how do we get back?
 
-If nobody can answer the first one, that inventory is the place to start. neon1 does this inventory, and the move, for small offices. The first [30-minute call](https://calendly.com/book-neon1/initial) is free.
+If nobody can answer the first one, that inventory is the place to start. I do this inventory, and the move, for small offices. The first [30-minute call](https://calendly.com/book-neon1/initial) is free.
 
 ## Sources
 

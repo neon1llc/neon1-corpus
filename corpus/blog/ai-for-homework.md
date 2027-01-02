@@ -13,6 +13,7 @@ updated: 2027-01-01
 created: 2026-12-29
 about_on: 2026-09-10
 about: "First day of school under New York City's new AI rules"
+byline: "Pradeep Tathineni"
 edition: "1.3"
 consumers: [chat, blog, ai]
 pdf: false
@@ -26,7 +27,7 @@ The worksheet is finished in ten minutes and every answer is right, but when you
 
 On September 10, 2026, New York City's public schools opened under [new AI rules](https://www.schools.nyc.gov/about-us/policies/guidance-on-artificial-intelligence). With a few exceptions, students through eighth grade don't use generative AI in class during the 2026-27 school year, and high schools are piloting five approved tools, in a limited number of classes. The rules say little about home, except that [handing in AI's work as your own is treated like plagiarism](https://gothamist.com/news/nyc-students-face-ai-ban-in-new-school-year-implementing-it-will-be-a-challenge). At home, the kitchen table has its own policy, whether or not anyone has said it aloud.
 
-Whatever yours currently says, there's good evidence for what it ought to say.
+Every family may reasonably set its own, although there is good evidence for what it ought to say.
 
 ## Help that hurts, and help that doesn't
 
@@ -40,7 +41,7 @@ Researchers gave [nearly 1,000 high school math students](https://knowledge.whar
 
 The ordinary chatbot made students look as if they were learning while they learned less. They didn't notice, either. The researchers found that students using AI were too optimistic about how much they'd picked up.
 
-Look at the last row again, because even the good tutor didn't raise test scores; it made practice go better and did no damage. This was one subject in one school in Turkey, so don't expect the same numbers at your table. What you can reasonably expect is the pattern, which is that whoever does the thinking gets the learning.
+Look at the last row again, because even the good tutor didn't raise test scores; it made practice go better and did no damage. This was one subject in one school in Turkey, so don't expect the same numbers at your table. What I think you can reasonably expect is the pattern, which is that whoever does the thinking gets the learning.
 
 ## Four house rules
 
@@ -48,6 +49,9 @@ Look at the last row again, because even the good tutor didn't raise test scores
 2. **Ask for a hint, never the answer.** The prompt below does this.
 3. **Close it and do one alone.** Pick a similar problem. If you can't do it without help, you're not finished.
 4. **Explain it to somebody.** One minute, out loud, to a parent, a sister, or the dog.
+
+> [!important] Where I stand
+> I am in favor of children using AI that makes them think, and against using it to think for them. The table above is my reason.
 
 For essays, do the thinking and the first draft yourself. AI can ask what you mean, find the weak paragraph, and argue the other side. If it writes the sentence, it's the AI's sentence, and most teachers want to know. When a teacher's rule is stricter than yours, theirs wins.
 

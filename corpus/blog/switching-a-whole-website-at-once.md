@@ -14,6 +14,7 @@ created: 2026-11-12
 about_on: 2026-11-25
 about: "The week of Black Friday"
 covers: "November 2026"
+byline: "Pradeep Tathineni"
 edition: "1.2"
 consumers: [chat, blog, ai]
 pdf: false
@@ -28,6 +29,9 @@ A website can open as a blank page for a few seconds while a new version is goin
 A few seconds is easy to shrug off in a quiet week, but in the week of Black Friday a shop could lose a sale to it.
 
 If your site is a folder of files that you copy to a server or a bucket, its pages can go blank the same way.
+
+> [!note] In short
+> I would never overwrite a live site file by file. Upload each release beside the old one, then switch with a single write.
 
 ## Why a page goes blank
 
@@ -55,13 +59,13 @@ Some details that matter in practice:
 - **If the key can't be read,** the function serves the top of the bucket instead of failing.
 - **The last five releases are kept,** and older folders are deleted.
 
-The method isn't perfect, because a changed key takes a moment to reach every location. Two visitors may briefly see different releases, and two requests from one page can still cross the change in that moment, though the gap is far smaller than the one a file-by-file copy leaves.
+The method I prefer isn't perfect, because a changed key takes a moment to reach every location. Two visitors may briefly see different releases, and two requests from one page can still cross the change in that moment, though the gap is far smaller than the one a file-by-file copy leaves.
 
 ## Going back
 
 The same switch works in reverse. A rollback writes the previous folder's name into the key, and since that folder is still there, nothing has to be rebuilt or uploaded.
 
-Test it on a quiet day. Release something small, roll it back, and time it. Make sure whatever publishes your site automatically won't put the bad release straight back.
+I would not trust a rollback that has never been run. Test it on a quiet day. Release something small, roll it back, and time it. Make sure whatever publishes your site automatically won't put the bad release straight back.
 
 ## The idea is older than the tools
 

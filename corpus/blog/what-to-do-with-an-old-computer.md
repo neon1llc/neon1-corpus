@@ -13,6 +13,7 @@ updated: 2027-01-01
 created: 2026-12-29
 about_on: 2025-10-14
 about: "Windows 10 support ended"
+byline: "Pradeep Tathineni"
 edition: "1.3"
 consumers: [chat, blog, ai]
 pdf: false
@@ -26,7 +27,7 @@ On October 14, 2025, Microsoft stopped supporting Windows 10. As of December 202
 
 [More than 40 percent](https://pirg.org/iowa/articles/what-to-do-if-you-cant-upgrade-from-windows-10/) of the computers still running Windows 10 couldn't move to Windows 11, according to PIRG, a consumer group. PIRG estimated that throwing them out could make 1.6 billion pounds of waste.
 
-If one of them is yours, it's worth remembering that the computer didn't get any worse that Tuesday. One company is winding down its repairs, and there are other ways to keep getting them.
+If one of them is yours, I would ask you to remember that the computer did not get any worse that Tuesday. One company is winding down its repairs, and there are other ways to keep receiving them.
 
 ## Check what you have
 
@@ -53,7 +54,8 @@ Installing it usually erases the drive, so copy your files somewhere else first 
 
 Deleting files isn't enough to clear a computer. In Windows, use [Reset this PC](https://support.microsoft.com/en-us/windows/reset-your-pc-0ef73740-b927-549b-b7c9-e6f2b48d275e), choose **Remove everything**, and turn on **Clean data**.
 
-Microsoft says that option isn't meant to meet government or industry standards. If the computer held patients' or clients' records, take the drive out and have it destroyed, and keep the receipt.
+> [!warning] For patients' or clients' records
+> Microsoft says that option isn't meant to meet government or industry standards. If the computer held such records, take the drive out, have it destroyed, and keep the receipt.
 
 Then sign the computer out of your accounts, from another device if you've already reset it.
 
@@ -67,7 +69,7 @@ Send it ready to use: charger attached, new system installed, and a page with yo
 
 In New York, putting a computer in the trash or the recycling bin [is illegal](https://www.nyc.gov/site/dsny/collection/get-rid-of/electronics.page), because of what's inside it. City residents can use a drop-off site or a SAFE Disposal event when one is scheduled, and larger apartment buildings can ask for a collection bin. A business with fewer than 50 full-time employees can recycle through the manufacturers for free.
 
-Before you buy the next one, look at refurbished computers, and check that the model can be opened and repaired. The most useful spec on a new laptop is how long you'll be able to keep it.
+Before you buy the next one, consider a refurbished computer, and check that the model can be opened and repaired. PIRG's waste estimate shows what is at stake when working machines are discarded, which is why I regard the length of time you can keep a laptop as its most useful specification.
 
 ## Sources
 

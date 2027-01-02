@@ -13,6 +13,7 @@ updated: 2027-01-01
 created: 2026-12-29
 about_on: 2026-07-26
 about: "Anniversary of the Americans with Disabilities Act"
+byline: "Pradeep Tathineni"
 edition: "1.2"
 consumers: [chat, blog, ai]
 pdf: false
@@ -39,6 +40,9 @@ This takes ten minutes, and you don't need any tools.
 
 Whatever stopped you can stop a patient, whether that patient is someone who can't see the screen, can't hold a mouse, has a broken wrist, or is 80 years old with the text turned up.
 
+> [!important] My view
+> A booking page is the front door of a practice. The ten minutes above are the most direct way I know to learn whether it opens for everyone.
+
 ## What usually breaks
 
 In February 2026, [WebAIM checked a million home pages](https://webaim.org/projects/million/). It found detectable problems on 95.9 percent of them, more than the year before. Three of the common ones, and one that Taylor describes, look like this in a booking form:
@@ -56,7 +60,7 @@ The Americans with Disabilities Act was signed on July 26, 1990, before most off
 
 If your practice takes Medicare, Medicaid, or other federal health funding, [the new dates](https://www.federalregister.gov/documents/2026/05/11/2026-09266/extension-of-compliance-dates-for-nondiscrimination-on-the-basis-of-disability-accessibility-of-web) are May 11, 2027, with 15 or more employees, and May 10, 2028, with fewer. Those dates are for your website and your app. The older duty to serve patients with disabilities still applies today. So does [the rule on front-desk kiosks](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-A/part-84/subpart-I): if yours doesn't work for a patient, check them in at the desk, just as quickly and privately.
 
-It's tempting to buy a product that adds a floating accessibility button and call the matter settled, but a button can't be counted on to repair the form underneath. The Federal Trade Commission has ordered one such company, accessiBe, to stop making unproven claims that its tool makes websites meet the accessibility standard.
+I understand the temptation to buy a product that adds a floating accessibility button and call the matter settled. I would advise against relying on it, because a button can't be counted on to repair the form underneath. The Federal Trade Commission has ordered one such company, accessiBe, to stop making unproven claims that its tool makes websites meet the accessibility standard.
 
 ## What to send your web person
 
@@ -73,7 +77,7 @@ It's tempting to buy a product that adds a floating accessibility button and cal
 
 If you rent your booking tool, send the same list to its maker and ask for their accessibility report, ideally before you renew, while your question still carries some weight.
 
-Then ask a patient who uses a screen reader or large text how booking goes for them, and pay them for the hour.
+Then ask a patient who uses a screen reader or large text how booking goes for them. I would pay them for the hour, because their experience is expertise that an automated check does not have.
 
 ## Sources
 

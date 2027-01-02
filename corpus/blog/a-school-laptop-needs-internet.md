@@ -13,6 +13,7 @@ updated: 2027-01-01
 created: 2026-12-29
 about_on: 2026-08-27
 about: "New York City ended its student internet deal"
+byline: "Pradeep Tathineni"
 edition: "1.2"
 consumers: [chat, blog, ai]
 pdf: false
@@ -26,9 +27,12 @@ On August 27, 2026, two weeks before school began, New York City [canceled the i
 
 The city had a reason, since it was paying about $3.5 million a month whether anyone went online or not, and one Brooklyn principal had dozens of the laptops sitting in a storage room. At a Manhattan high school, though, about one student in five used theirs to get online at home.
 
-No single blanket plan could suit both of those schools. In its place, the city asked principals to list the students who need internet access and buy service for them through an existing Verizon program. That works only if the school knows who needs it, and the steps below show how to make sure it does.
+In my reading, no single blanket plan could suit both of those schools. In its place, the city asked principals to list the students who need internet access and buy service for them through an existing Verizon program. That works only if the school knows who needs it, and the steps below show how to make sure it does.
 
 ## Ask the school first
+
+> [!tip] Start here
+> Of all the steps on this page, this is the one I would take first, because the device is already in your child's hands and the request is a short note.
 
 The Education Department says [any student with a school-issued device](https://www.schools.nyc.gov/internet) can get a data plan on it through the school. It can only do that for students it knows about, so write to the parent coordinator and the main office. Your message can be short:
 
@@ -54,7 +58,7 @@ A phone can also share its connection as a hotspot in a pinch, though you'll wan
 
 ## If you're the one who can help
 
-Homework is only part of what a home connection is for, and many families go without one because of the price. The city's preliminary plan, released in November 2026, says home internet in the Bronx averages [about $76 a month](https://www.nyc.gov/main/internet-affordability-and-adoption-plan), and that by a federal yardstick it's out of reach for nearly half the borough's households.
+I do not think of home internet as a homework expense alone. It is also how a household looks for work and sees a doctor, and many families go without it because of the price. The city's preliminary plan, released in November 2026, says home internet in the Bronx averages [about $76 a month](https://www.nyc.gov/main/internet-affordability-and-adoption-plan), and that by a federal yardstick it's out of reach for nearly half the borough's households.
 
 If you run a shop, a clinic waiting room, or a community space, put up your guest Wi-Fi password where people can see it, and let kids sit. If you work in a school, ask every family about home internet on the September form, and ask again in January. If you're good with bills, spend an hour at a library or senior center helping people call their provider.
 

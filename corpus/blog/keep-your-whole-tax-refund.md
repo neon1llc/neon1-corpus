@@ -13,6 +13,7 @@ updated: 2027-01-01
 created: 2026-12-30
 about_on: 2027-02-16
 about: "Refunds with the Earned Income Tax Credit can start"
+byline: "Pradeep Tathineni"
 edition: "1.2"
 consumers: [chat, blog, ai]
 pdf: false
@@ -22,7 +23,7 @@ related: [blog-tax-preparers-are-financial-institutions, blog-how-clients-should
 
 # Keep your whole tax refund
 
-A storefront sign says you could leave with money today. When you've worked all year, the rent is due, and the refund is the biggest payment you'll see until next winter, that's a hard sign to walk past. Before you go in, it helps to know what's behind it.
+A storefront sign says you could leave with money today. When you've worked all year, the rent is due, and the refund is the biggest payment you'll see until next winter, that's a hard sign to walk past. Before you go in, I think it helps to know what is behind it.
 
 ## Why the wait
 
@@ -54,6 +55,9 @@ The city puts the average cost of having a return prepared in New York at [about
 **On your own,** [IRS Free File](https://www.irs.gov/file-your-taxes-for-free) offers guided software up to an income limit. The IRS lists $89,000 in adjusted gross income, and the number can change each year. Start from the IRS page. A search result with a similar name may charge you at the end.
 
 The volunteers pass an IRS test, and a second volunteer checks every return. They handle most ordinary returns, with limits: a rental property or a business with inventory usually needs a paid professional, and a good one is worth paying.
+
+> [!tip] My recommendation
+> If your return is an ordinary one, look at the free options first. The choice remains yours, and a paid professional is the right one for some returns.
 
 ## If you do pay someone
 

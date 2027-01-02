@@ -13,6 +13,7 @@ updated: 2027-01-01
 created: 2026-11-12
 about_on: 2026-12-08
 about: "Small business optimism hit a two-year low"
+byline: "Pradeep Tathineni"
 edition: "1.2"
 consumers: [chat, blog, ai]
 pdf: false
@@ -26,7 +27,7 @@ Your office computers are slow, so you ask three companies for a price, and all 
 
 That mistake costs more in a careful year. In November 2026, [only 9 percent of small business owners](https://www.nfib.com/news/press-release/new-nfib-survey-small-business-optimism-declines-in-november/) said it was a good time to expand, and overall optimism was at its lowest in two years.
 
-Getting three quotes is still a good habit, since it shows you the going rate and tells you when one price is far enough above the others to deserve a question. What it can't show you is whether all three priced the wrong job.
+In my view, getting three quotes is still a good habit, since it shows you the going rate and tells you when one price is far enough above the others to deserve a question. What it can't show you is whether all three priced the wrong job.
 
 ## What a second and third size show you
 
@@ -39,6 +40,9 @@ Ask each vendor for the same job in three sizes: the smallest thing that would h
 | **What you learn** | Whether timing was the whole problem | Whether the rest can wait | Little you couldn't have learned for less |
 
 With one price, about all you can do is haggle or walk away, whereas three sizes show you what the extra money buys and let you decide whether you want it this year.
+
+> [!tip] My recommendation
+> Ask for the smallest size, even when you expect to choose a bigger one.
 
 The smallest size is worth asking for even when you expect to choose a bigger one. A vendor who can describe it has understood the problem, and if one can't or won't, find out why before you sign.
 

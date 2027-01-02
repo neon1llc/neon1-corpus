@@ -13,6 +13,7 @@ updated: 2027-01-01
 created: 2026-12-08
 about_on: 2026-10-20
 about: "A survey counted AI agents' mistakes"
+byline: "Pradeep Tathineni"
 edition: "1.3"
 consumers: [chat, blog, ai]
 pdf: false
@@ -24,13 +25,13 @@ related: [guides-ai-at-work, guides-before-you-buy, policy-ai-use]
 
 An email arrives at a busy front desk: "Can I come in sometime Thursday afternoon? Same as last time." Someone reads it, opens the calendar, looks up what last time was, types it all into a second system, writes back, and then does the same thing forty more times.
 
-Nobody took that job to copy text between windows. Handing it to a machine gives a person their afternoon back, and the tools to do it are better than they have ever been.
+Nobody took that job to copy text between windows. I am firmly in favor of handing such work to a machine, which returns a person's afternoon to them, and the tools to do it are better than they have ever been.
 
 Two kinds of tool can share that work. Ordinary software is best where the rules are clear, since a calendar knows for certain whether 2 p.m. is open, while AI is best where the input is messy, like "sometime Thursday afternoon." Many good automations use both and give AI the smaller part.
 
 The ones already in use still make mistakes. In [a survey of 1,030 US professionals](https://www.nylas.com/agentic-ai-report-h2-2026) who build, buy, or influence AI systems, published October 20, 2026, 54 percent said an AI agent had made a mistake in the past 90 days. Most often it had set off work the team had to undo.
 
-Before you build one or buy one, settle four things.
+That is no reason to hold back, in my view, but it is a reason to settle four things before you build or buy one.
 
 ## 1. Where the odd cases go
 
@@ -57,6 +58,9 @@ If it answers questions from your documents, ask it to show the passage it used,
 Run the same thirty again whenever the tool or your documents change.
 
 ## 4. What stays with a person
+
+> [!important] Where I draw the line
+> Software may sort the mail and draft the reply. A person should decide anything that changes someone's life.
 
 Software can sort the mail and draft the reply, but it shouldn't be the one deciding who gets a job, a home, a loan, or medical care.
 

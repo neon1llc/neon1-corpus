@@ -13,6 +13,7 @@ updated: 2027-01-01
 created: 2026-12-29
 about_on: 2026-10-02
 about: "Cybersecurity Awareness Month"
+byline: "Pradeep Tathineni"
 edition: "1.2"
 consumers: [chat, blog, ai]
 pdf: false
@@ -26,7 +27,7 @@ It's 9:10 on a Monday, and the client folder is empty. Somebody says, "It's fine
 
 In a 2026 survey of 1,000 small and midsize business leaders, [88 percent had backups](https://www.secureworld.io/industry-news/cybersecurity-awareness-month-2026) and 61 percent had tested them. Almost as many, 59 percent, said they were highly confident they could recover quickly from a day or more offline.
 
-You can find out which group you're in before lunch.
+The first two figures are why I would not take a backup on faith. You can find out which group you're in before lunch.
 
 ## Before you start
 
@@ -67,6 +68,9 @@ The usual rule covers most of this: [three copies, on two kinds of storage, with
 > Next test:
 
 Print it, since on the day you need it the computer it's saved on may be the one that's down.
+
+> [!tip] My recommendation
+> Repeat the drill every three months, with a different person each time.
 
 Put the next test on the calendar for three months from now and give it to a different person. Within a year, four people in your office will know how to get your work back.
 

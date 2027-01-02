@@ -14,6 +14,7 @@ created: 2026-11-12
 about_on: 2026-12-01
 about: "InfoQ reported on the Optimizely attack"
 covers: "November 2026"
+byline: "Pradeep Tathineni"
 edition: "1.2"
 consumers: [chat, blog, ai]
 pdf: false
@@ -26,6 +27,9 @@ related: [standards-security-and-data, company-architecture, blog-switching-a-wh
 On September 14, 2026, attackers used a stolen key to change the scripts that Brevo, an email marketing company, serves for its sign-up forms and chat widget. For [more than four hours](https://www.bleepingcomputer.com/news/security/brevo-supply-chain-attack-injected-clickfix-scripts-on-customer-sites/), websites that loaded those scripts could show visitors a fake "verify you are human" page that told them to run a command on their computer. One security firm, Sansec, [put the number of affected sites](https://sansec.io/research/brevo-supply-chain-attack) at more than 100,000.
 
 All the owners of those sites had done was paste in one line from a company they trusted, which is how most small sites get a newsletter box.
+
+> [!note] My view
+> A line of script from another company is a decision to trust that company with your visitors. I think it deserves to be made on purpose.
 
 Large sites turned out to be just as exposed two months later. On November 16, attackers changed scripts that Optimizely serves for testing web pages, and [at least 178 organizations](https://www.infoq.com/news/2026/12/optimizely-malware-attack/), including CNN, the BBC, and IKEA, passed malware to their own visitors.
 
@@ -45,7 +49,7 @@ The policy does have a limit worth understanding. If it names a vendor's address
 
 ## What it costs
 
-You give up inline `<script>` blocks, `style="..."` attributes, `onclick` handlers, and any widget you don't name. Analytics, chat bubbles, embedded maps, and newsletter boxes each have to earn a line in the policy or go. Going without is often easier than it sounds, since a plain HTML form that posts to your own address can replace many of them.
+You give up inline `<script>` blocks, `style="..."` attributes, `onclick` handlers, and any widget you don't name. Analytics, chat bubbles, embedded maps, and newsletter boxes each have to earn a line in the policy or go. In my view, going without is often easier than it sounds, since a plain HTML form that posts to your own address can replace many of them.
 
 neon1.tech's main site sends a policy like the one above, set once at the content delivery network so that every page there gets it, including pages added later. The client portal and bright have their own.
 

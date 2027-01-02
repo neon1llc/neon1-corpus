@@ -13,6 +13,7 @@ updated: 2027-01-01
 created: 2026-12-08
 about_on: 2025-12-30
 about: "New York City audited its MyCity website"
+byline: "Pradeep Tathineni"
 edition: "1.2"
 consumers: [chat, blog, ai]
 pdf: false
@@ -24,7 +25,7 @@ related: [templates-proposal, examples-proposal-options, guides-own-your-account
 
 The person who wins your trust in the sales meeting may not be the person who does the work, and you often don't find out until week three, when someone new asks you to explain the problem all over again.
 
-That kind of surprise is avoidable, because a good consultant can answer the seven questions below in writing before you sign. You don't need a technical background to ask them, and you don't need one to notice when an answer goes around the question.
+In my view that surprise is avoidable, because a good consultant can answer the seven questions below in writing before you sign. You don't need a technical background to ask them, and you don't need one to notice when an answer goes around the question.
 
 ## About the work
 
@@ -62,9 +63,9 @@ That kind of surprise is avoidable, because a good consultant can answer the sev
 
 ## Large firm or small
 
-A large firm is the right choice when you need several specialties at once, round-the-clock coverage, or contract terms only a large company can carry. That capacity costs money to keep ready, and it's a fair thing to pay for when you'll use it.
+I would choose a large firm when you need several specialties at once, round-the-clock coverage, or contract terms only a large company can carry. That capacity costs money to keep ready, and it's a fair thing to pay for when you'll use it.
 
-A small firm or a single consultant suits a problem where you want to deal directly with the person solving it. Ask who covers when they're away.
+A small firm or a single consultant, which is what I am, suits a problem where you want to deal directly with the person solving it. Weigh that interest of mine as you read, and ask any of us who covers when we are away.
 
 If nobody can explain the problem yet, buy a small piece of discovery first from either one. Ask for the findings in writing, clear enough that a different company could continue from them.
 
@@ -83,7 +84,7 @@ If nobody can explain the problem yet, buy a small piece of discovery first from
 
 A vague first answer isn't always a warning, so ask once more, plainly. How someone takes that second question tells you something about how they'll bring you bad news later.
 
-neon1's [proposal template](../templates/proposal.md) covers the options, their hours, and how you'd leave, and you can hand it to anyone you're considering. Ask for the rest beside it. The [filled-in example](../examples/proposal-options.md) shows hours listed task by task. neon1 should be asked all seven, too.
+neon1's [proposal template](../templates/proposal.md) covers the options, their hours, and how you'd leave, and you can hand it to anyone you're considering. Ask for the rest beside it. The [filled-in example](../examples/proposal-options.md) shows hours listed task by task. Please ask me all seven, too.
 
 ## Sources
 

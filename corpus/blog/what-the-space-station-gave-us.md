@@ -13,6 +13,7 @@ updated: 2027-01-01
 created: 2026-12-29
 about_on: 2026-11-02
 about: "26 years of people living on the space station"
+byline: "Pradeep Tathineni"
 edition: "1.3"
 consumers: [chat, blog, ai]
 pdf: false
@@ -26,7 +27,7 @@ On November 2, 2000, three people floated into the International Space Station a
 
 Nobody under 26 has lived a day when all of us were on the ground.
 
-It's fair to ask what it's all been for, given that rockets are expensive and there's plenty to fix down here. Part of the answer is that life on the station is short of everything, with no hospital, no tap, and no hardware store, and people who solve problems under those limits end up solving them for others who live under similar ones.
+It's fair to ask what it's all been for, given that rockets are expensive and there's plenty to fix down here. I think part of the answer is that life on the station is short of everything, with no hospital, no tap, and no hardware store, and people who solve problems under those limits end up solving them for others who live under similar ones.
 
 ## A scan with no doctor in the room
 
@@ -50,7 +51,7 @@ The station is wearing out, and its future has been unsettled. NASA had planned 
 
 The extra time matters. In June 2026, before that law, the government's own auditors [warned of a gap](https://www.gao.gov/products/gao-26-107805): the new stations might not be ready in time. NASA [expects to choose companies to build them](https://www.nasa.gov/news-release/nasa-seeks-us-industry-plans-for-commercial-space-stations/) in spring 2027.
 
-Whoever owns the next one, it's worth asking who gets to use it, since the ultrasound work and the plant readings came from a public laboratory whose results anyone could take up. If you'd like that to continue, tell your representative while the new stations are still being planned.
+Whoever owns the next one, I believe it is worth asking who gets to use it, since the ultrasound work and the plant readings came from a public laboratory whose results anyone could take up. If you'd like that to continue, tell your representative while the new stations are still being planned.
 
 ## See it from your street
 

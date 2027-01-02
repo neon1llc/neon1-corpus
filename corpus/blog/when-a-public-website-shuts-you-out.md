@@ -13,6 +13,7 @@ updated: 2027-01-01
 created: 2026-12-30
 about_on: 2027-04-26
 about: "The federal web accessibility rule reaches large cities, counties, and states"
+byline: "Pradeep Tathineni"
 edition: "1.2"
 consumers: [chat, blog, ai]
 pdf: false
@@ -47,6 +48,9 @@ The delay didn't pause the older duty. The same notice says governments have "an
 - **Forms still in use.** A PDF posted before the deadline can usually stay as it is. One that people still use to apply for something, or to take part, can't.
 - **Not every page.** Some archived records and other people's posts are left out. You can still ask for any of it in a form you can use.
 
+> [!important] My view
+> Writing is worth the effort even when someone at home can fill in the form for you, because the office cannot fix what it has not been told about.
+
 ## A message to send
 
 > Hello,
@@ -75,7 +79,7 @@ You may be the person who gets that message, in a school office or a small town 
 
 Start with the five pages people can't avoid, such as enrollment, payments, the calendar, the contact page, and emergency notices. Put the mouse in a drawer and try each one. Turn scanned forms into pages with real fields. Ask every vendor, in writing, for their accessibility report before you renew.
 
-And thank whoever wrote. Many people who hit that wall give up quietly, and this one took the trouble to tell you where it is.
+And I would thank whoever wrote. Many people who hit that wall give up quietly, and this one took the trouble to tell you where it is.
 
 ## Sources
 

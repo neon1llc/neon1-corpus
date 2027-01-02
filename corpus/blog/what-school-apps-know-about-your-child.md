@@ -13,6 +13,7 @@ updated: 2027-01-01
 created: 2026-12-29
 about_on: 2027-02-09
 about: "Safer Internet Day"
+byline: "Pradeep Tathineni"
 edition: "1.3"
 consumers: [chat, blog, ai]
 pdf: false
@@ -24,7 +25,7 @@ related: [product-bright, blog-ai-for-homework, blog-what-should-stay-secret]
 
 Count the apps your child signs in to for school, and you may find one for grades, one for reading, one for math, one for messages, one for lunch money, and one the gym teacher likes. Each one has your child's name, and some also hold a birthday, a photo, a reading level, a voice recording, or a note about a disability. You probably never signed up for any of them, because the school did it for you.
 
-New York gives you more say here than most parents know, and using it takes one email.
+I think New York gives you more say here than most parents know, and using it takes one email.
 
 ## What the law already promises
 
@@ -46,6 +47,9 @@ An app a teacher found online is [supposed to go through the same review](https:
 For children under 13, federal rules apply to the company itself, if its service is made for children or it knows a child is using it. Since April 22, 2026, an online service [can't keep a child's information indefinitely](https://www.law.cornell.edu/cfr/text/16/312.10). It has to publish how long it keeps that information, and it needs [separate permission from a parent](https://www.finnegan.com/en/insights/articles/coppas-amended-rule-is-now-in-full-effect-what-operators-need-to-know.html) to share the information for things like targeted ads or training AI.
 
 When the Federal Trade Commission wrote those rules, it proposed more for school apps, then [left that part out](https://www.govinfo.gov/content/pkg/FR-2025-04-22/html/2025-05904.htm) for now. So a lot rests on the school's own care, and schools take more care when parents ask.
+
+> [!important] My view
+> Asking is reasonable and it is not an accusation. A school that is handling this well should be glad to show it.
 
 ## One email to send
 

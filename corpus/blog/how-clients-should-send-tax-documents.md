@@ -13,6 +13,7 @@ updated: 2027-01-01
 created: 2026-12-29
 about_on: 2027-01-26
 about: "Tax filing season"
+byline: "Pradeep Tathineni"
 edition: "1.2"
 consumers: [chat, blog, ai]
 pdf: false
@@ -29,6 +30,9 @@ The IRS doesn't want that email either. It tells taxpayers [not to email it](htt
 Your office has a legal reason as well. The FTC's Safeguards Rule, which [covers tax preparers](tax-preparers-are-financial-institutions.md), requires you to [encrypt client information](https://www.ecfr.gov/current/title-16/section-314.4) when it travels outside your network and wherever you keep it.
 
 ## Pick one way
+
+> [!note] My recommendation
+> Choose one method your office can actually keep up, and tell every client the same thing.
 
 Clients follow one instruction far better than four, so go down this list and stop at the first option that works for you.
 
@@ -68,7 +72,7 @@ Criminals pose as new clients to get tax offices to [open attachments and links]
 
 ## When someone emails it anyway
 
-Some will, no matter how clear your message was, and scolding them won't help. Save the file where client documents belong, then delete the email from your inbox and your trash. Reply in a fresh message, so their attachment doesn't travel again, and include the instructions.
+Some will, no matter how clear your message was, and in my view scolding them won't help. Save the file where client documents belong, then delete the email from your inbox and your trash. Reply in a fresh message, so their attachment doesn't travel again, and include the instructions.
 
 If a client truly can't use anything else, they can lock the file with a password and tell you the password by phone. The IRS asks for the same when it accepts documents by email: [encrypt the file, and never email the password](https://www.irs.gov/help/sending-and-receiving-emails-securely).
 
