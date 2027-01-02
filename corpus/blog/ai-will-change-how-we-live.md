@@ -39,7 +39,7 @@ Some of what follows is frightening, and I think you are better off knowing it. 
 
 **It does new science.** The journal *Science* named AI's work in mathematics its [2026 Breakthrough of the Year](https://www.eurekalert.org/news-releases/1155717), including a [proof, checked by computer](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/), of a problem open for 167 years. People still have to understand that one, and check many of the others.
 
-A second opinion for four cents and a tutor for a child whose school can't hire one are, to my mind, the kinds of things that should reach everyone.
+A second opinion for about four cents and an after-school tutor with measurable gains are, to my mind, precisely the kinds of benefit that ought to reach everyone, and they are why I remain hopeful despite what follows.
 
 ## What should keep you up at night
 
@@ -49,7 +49,7 @@ A second opinion for four cents and a tutor for a child whose school can't hire 
 
 **It could help someone build a weapon.** In 2025, several AI companies added safeguards to new models because their tests [couldn't rule out](https://arxiv.org/pdf/2602.21012) that the models could meaningfully help a beginner develop a biological weapon. That's from the International AI Safety Report, which said in February 2026 that most of what companies do to manage AI's risks was voluntary.
 
-**It's speeding up.** One research group measures AI on software and research tasks by how long each would take a skilled person. In March 2025, the best models succeeded about half the time on tasks that took a skilled person an hour. By November 2026, on a newer set of tasks that can be scored automatically, the figure was [up to 27 hours](https://metr.substack.com/p/2026-11-20-q4-2026-capability-update). Across a wider set of tasks, the figure has been doubling about every three and a half months. No school, employer, or law moves that fast.
+**It's speeding up.** One research group measures AI on software and research tasks by how long each would take a skilled person. In March 2025, the best models succeeded about half the time on tasks that took a skilled person an hour. By November 2026, on a newer set of tasks that can be scored automatically, the figure was [up to 27 hours](https://metr.substack.com/p/2026-11-20-q4-2026-capability-update). Across a wider set of tasks, the figure has been doubling about every three and a half months, a pace that I doubt most schools, employers, or lawmakers are prepared to match, and which argues for beginning to prepare now.
 
 ## The little guy
 
@@ -57,9 +57,13 @@ We already live in a contest where everyone has to sell something and attention 
 
 Look at where things stand while AI is only getting started:
 
-- In the United States, the richest 1% hold [29% of all household wealth](https://fred.stlouisfed.org/series/WFRBST01134), up from 23% in 1989. The bottom half holds [2.5%](https://fred.stlouisfed.org/series/WFRBSB50215).
-- In the year to September 2026, that 1%'s wealth [grew by about $5.5 trillion](https://fred.stlouisfed.org/series/WFRBLT01026). Everything the bottom half of the country owns, minus what it owes, comes to [$4.7 trillion](https://fred.stlouisfed.org/series/WFRBLB50107).
-- Worldwide, fewer than 60,000 people own [three times as much as half of humanity](https://wir2026.wid.world/?p=183).
+| Measure | Figure |
+|---|---|
+| Share of US household wealth held by the richest 1% | [29%](https://fred.stlouisfed.org/series/WFRBST01134), up from 23% in 1989 |
+| Share held by the bottom half | [2.5%](https://fred.stlouisfed.org/series/WFRBSB50215) |
+| Growth in that 1%'s wealth in the year to September 2026 | [About $5.5 trillion](https://fred.stlouisfed.org/series/WFRBLT01026) |
+| Everything the bottom half of the country owns, minus what it owes | [$4.7 trillion](https://fred.stlouisfed.org/series/WFRBLB50107) |
+| Worldwide | Fewer than 60,000 people own [three times as much as half of humanity](https://wir2026.wid.world/?p=183) |
 
 Now look at work. Stanford researchers found that employment for Americans aged 22 to 25 in the jobs most exposed to AI is [19% below where it would be](https://digitaleconomy.stanford.edu/news/canariesaug26/) had it kept pace with less exposed jobs. Mostly, employers are hiring fewer of them. The same study found no wide loss of jobs across the economy, and it doesn't claim to prove AI is the cause.
 
@@ -67,20 +71,24 @@ US employers have been less shy about drawing the connection. They named AI in [
 
 This has happened before. Between 1780 and 1840, the output of the average British worker rose 46%, and [wages, after prices, rose 12%](https://www.nuffield.ox.ac.uk/Users/Allen/engelspause.pdf). The country was getting rich, and for sixty years the average worker's pay barely showed it.
 
-> [!important] Where I stand
-> Nobody should have to wait sixty years this time.
+I do not believe anyone should have to wait sixty years this time, and although people will differ on how the gains ought to be shared, the record suggests that it is a question to settle deliberately rather than leave to chance.
 
 ## There is no AI bubble
 
-That is my opinion, and you may weigh it differently. A market bubble is about money and prices, and what the technology can do is a separate matter. None of that means share prices can't fall. The Bank of England calls the way AI is being paid for ["increasingly complex, circular and opaque"](https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026), and some investors could lose a great deal.
+I hold this opinion with respect for those who weigh it differently, and it rests on a distinction between a market bubble, which concerns money and prices, and what the technology can do, which is a separate matter. Share prices can certainly still fall. The Bank of England calls the way AI is being paid for ["increasingly complex, circular and opaque"](https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026), and some investors could lose a great deal.
 
-The change itself, though, will stay. Railway investors overbuilt, and [the tracks were still useful](https://www.bankofengland.co.uk/bank-insights/2026/technological-change-and-asset-valuation-is-ai-different). Internet stocks crashed in 2000, and you're reading this on the internet all the same. If you are waiting for AI to blow over, I would respectfully suggest that you stop.
+The change itself, though, will stay. Railway investors overbuilt, and [the tracks were still useful](https://www.bankofengland.co.uk/bank-insights/2026/technological-change-and-asset-valuation-is-ai-different). Internet stocks crashed in 2000, and you're reading this on the internet all the same. With those two examples in mind, I would respectfully advise against waiting for AI to blow over, and would suggest spending that time learning what it can and cannot do.
 
 ## Help will come late
 
 Britain had been running factories full of children for decades when the law sent [its first inspectors](https://cdn.nationalarchives.gov.uk/documents/education/factory-actdoc.pdf) in 1833. There were four of them, for the whole country.
 
-As of December 2026, the United States has [no comprehensive federal law on AI](https://artificialintelligenceregulations.com/jurisdictions/united-states-federal.html). Europe wrote one, then [pushed its main rules for high-risk systems](https://www.consilium.europa.eu/en/press/press-releases/2026/06/29/artificial-intelligence-council-gives-final-green-light-to-simplify-and-streamline-rules/) from August 2026 to December 2027. For systems built into other products, they moved from August 2027 to August 2028.
+As of December 2026, the United States has [no comprehensive federal law on AI](https://artificialintelligenceregulations.com/jurisdictions/united-states-federal.html). Europe did write one, and then [pushed back its main rules for high-risk systems](https://www.consilium.europa.eu/en/press/press-releases/2026/06/29/artificial-intelligence-council-gives-final-green-light-to-simplify-and-streamline-rules/):
+
+| Europe's main high-risk rules | Was due | Now due |
+|---|---|---|
+| High-risk systems | August 2026 | December 2027 |
+| Systems built into other products | August 2027 | August 2028 |
 
 Work, taxes, schools, and safety rules are all likely to change. The people who show up early will have the most say in how.
 
@@ -94,7 +102,7 @@ A far more automated world could be a wonderful place to live. Here is what to h
 - **Ethical.** A named person answers for any decision about someone's job, loan, health, or freedom.
 - **Equitable.** The gains reach the people whose work taught it and whose jobs it changes, as pay, time, training, and cheaper care.
 
-I regard the last one as the hardest, because nobody gets rich by insisting on it.
+Of the five, I regard the last as the hardest to achieve, because few people stand to grow rich by insisting on it, and for that reason I think it most needs voices like yours.
 
 ## What you can do this week
 

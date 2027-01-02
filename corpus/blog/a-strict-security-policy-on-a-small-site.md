@@ -28,8 +28,7 @@ On September 14, 2026, attackers used a stolen key to change the scripts that Br
 
 All the owners of those sites had done was paste in one line from a company they trusted, which is how most small sites get a newsletter box.
 
-> [!note] My view
-> A line of script from another company is a decision to trust that company with your visitors. I think it deserves to be made on purpose.
+Because that one line lets another company's code run on your pages, I regard adding it as a decision to trust that company with your visitors, and one that deserves to be made deliberately, however convenient the widget may be.
 
 Large sites turned out to be just as exposed two months later. On November 16, attackers changed scripts that Optimizely serves for testing web pages, and [at least 178 organizations](https://www.infoq.com/news/2026/12/optimizely-malware-attack/), including CNN, the BBC, and IKEA, passed malware to their own visitors.
 
@@ -45,11 +44,20 @@ form-action 'self'; frame-ancestors 'none'
 
 `'self'` means your own address. With this policy, a script from anywhere else won't load, and neither will one written directly into the page. If someone finds a way to slip code into your HTML, the browser refuses to run it, which is why [OWASP recommends a CSP](https://cheatsheetseries.owasp.org/cheatsheets/Content_Security_Policy_Cheat_Sheet.html) as a second layer against cross-site scripting.
 
-The policy does have a limit worth understanding. If it names a vendor's address so that their widget works, then whatever that address serves will run. A policy that allowed Brevo's or Optimizely's address would have let the changed script load. In both attacks that script then fetched the rest from somewhere else, and a short enough list could have blocked that part. In other words, the protection is only as good as the list is short.
+In practice, the policy above sorts code like this:
+
+| What tries to run | What the browser does |
+|---|---|
+| A script file served from your own address | Runs it |
+| A script from an address the policy does not name | Refuses it |
+| Code written directly into the page, such as an injected `<script>` | Refuses it |
+| Whatever a vendor you have named serves, changed or not | Runs it |
+
+The policy does have a limit worth understanding. If it names a vendor's address so that their widget works, then whatever that address serves will run. A policy that allowed Brevo's or Optimizely's address would have let the changed script load. In both attacks that script then fetched the rest from somewhere else, and a short enough list could have blocked that part. In other words, the protection is only as good as the list is short, which is why I would ask every vendor to justify its place on it.
 
 ## What it costs
 
-You give up inline `<script>` blocks, `style="..."` attributes, `onclick` handlers, and any widget you don't name. Analytics, chat bubbles, embedded maps, and newsletter boxes each have to earn a line in the policy or go. In my view, going without is often easier than it sounds, since a plain HTML form that posts to your own address can replace many of them.
+You give up inline `<script>` blocks, `style="..."` attributes, `onclick` handlers, and any widget you don't name. Analytics, chat bubbles, embedded maps, and newsletter boxes each have to earn a line in the policy or go. You may well decide that a particular widget is worth its place, although I would first consider going without, since a plain HTML form that posts to your own address can replace many of them.
 
 neon1.tech's main site sends a policy like the one above, set once at the content delivery network so that every page there gets it, including pages added later. The client portal and bright have their own.
 

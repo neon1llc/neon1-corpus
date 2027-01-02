@@ -31,10 +31,7 @@ Your office has a legal reason as well. The FTC's Safeguards Rule, which [covers
 
 ## Pick one way
 
-> [!note] My recommendation
-> Choose one method your office can actually keep up, and tell every client the same thing.
-
-Clients follow one instruction far better than four, so go down this list and stop at the first option that works for you.
+Because clients are likelier to follow one instruction than four, I recommend choosing a single method that your office can realistically keep up and telling every client the same thing. The list below is in my order of preference, and you may stop at the first option that suits your practice.
 
 1. **The portal in your tax software.** Many programs include one. The client signs in, uploads, and later finds the finished return in the same place.
 2. **An upload link from the storage service you already pay for.** Several business file services can make a link that lets a client add files without seeing anyone else's. Make one per client and close it after the season.
@@ -72,9 +69,14 @@ Criminals pose as new clients to get tax offices to [open attachments and links]
 
 ## When someone emails it anyway
 
-Some will, no matter how clear your message was, and in my view scolding them won't help. Save the file where client documents belong, then delete the email from your inbox and your trash. Reply in a fresh message, so their attachment doesn't travel again, and include the instructions.
+Some will, however clear your message was, and I would respond with help rather than reproach, since the aim is a client who uses the safe way next time.
 
-If a client truly can't use anything else, they can lock the file with a password and tell you the password by phone. The IRS asks for the same when it accepts documents by email: [encrypt the file, and never email the password](https://www.irs.gov/help/sending-and-receiving-emails-securely).
+1. Save the file where client documents belong.
+2. Delete the email from your inbox and your trash.
+3. Reply in a fresh message, so their attachment doesn't travel again, and include the instructions.
+
+> [!warning] If email is the only option
+> A client who truly can't use anything else can lock the file with a password and tell you the password by phone. The IRS asks for the same when it accepts documents by email: [encrypt the file, and never email the password](https://www.irs.gov/help/sending-and-receiving-emails-securely).
 
 ## Clear out last year
 

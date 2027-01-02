@@ -29,13 +29,14 @@ A storefront sign says you could leave with money today. When you've worked all 
 
 If your return claims the Earned Income Tax Credit or the Additional Child Tax Credit, the law [holds the whole refund until mid-February](https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/when-to-expect-your-refund-if-you-claimed-the-earned-income-tax-credit-or-additional-child-tax-credit). It's meant to stop fraud, and it lands on the families who can least afford to wait.
 
-Nobody can get around that hold, and a preparer who charges you more is standing in the same line.
+> [!important] No preparer can lift the hold
+> Nobody can get around it, and a preparer who charges you more is standing in the same line.
 
 Last year the IRS expected most of these refunds [in the bank by March 2](https://www.irs.gov/newsroom/irs-opens-2026-filing-season). For everyone else, a return filed online usually takes [about three weeks](https://www.irs.gov/refunds) from the day it was sent. The IRS refund tracker tells you where yours is, and it's the same information a preparer would see.
 
 ## What "today" costs
 
-There are two common offers, although the names change from shop to shop.
+Before paying for speed, I would ask for the total cost in writing and set it against how long the wait really is. There are two common offers, although the names change from shop to shop.
 
 | What it's called | What it is | What to ask |
 |---|---|---|
@@ -56,8 +57,7 @@ The city puts the average cost of having a return prepared in New York at [about
 
 The volunteers pass an IRS test, and a second volunteer checks every return. They handle most ordinary returns, with limits: a rental property or a business with inventory usually needs a paid professional, and a good one is worth paying.
 
-> [!tip] My recommendation
-> If your return is an ordinary one, look at the free options first. The choice remains yours, and a paid professional is the right one for some returns.
+With an average fee of about $377 in mind, I would encourage anyone with an ordinary return to look at the free options first, while recognizing that the choice remains yours and that some returns call for a paid professional.
 
 ## If you do pay someone
 
@@ -79,7 +79,7 @@ The IRS is [ending most paper checks](https://www.nyc.gov/site/dca/talk-money/fi
 
 ## Pass it on
 
-You probably know someone who paid for this last year: a cousin with two jobs, a neighbor who drives for an app, a grandparent who's gone to the same storefront since 1998. Offer to make the appointment and sit with them. Sites fill up in February, which is a good reason to call now.
+You may well know someone who paid for this last year, such as a cousin with two jobs, a neighbor who drives for an app, or a grandparent who has gone to the same storefront since 1998. If so, consider offering to make the appointment and sit with them. Sites fill up in February, which is a good reason to call now.
 
 You could also become the volunteer next year. The city [trains people from November to January](https://www.nyc.gov/assets/dca/downloads/pdf/talk-money/TP26-Volunteer-flyer-English.pdf) and asks for one shift a week through April.
 

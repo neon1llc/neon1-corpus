@@ -27,7 +27,7 @@ On November 2, 2000, three people floated into the International Space Station a
 
 Nobody under 26 has lived a day when all of us were on the ground.
 
-It's fair to ask what it's all been for, given that rockets are expensive and there's plenty to fix down here. I think part of the answer is that life on the station is short of everything, with no hospital, no tap, and no hardware store, and people who solve problems under those limits end up solving them for others who live under similar ones.
+It's fair to ask what it's all been for, given that rockets are expensive and there's plenty to fix down here. It is a fair question, and my own view is that part of the answer lies in how life on the station is short of everything, with no hospital, no tap, and no hardware store, and people who solve problems under those limits end up solving them for others who live under similar ones.
 
 ## A scan with no doctor in the room
 
@@ -43,15 +43,18 @@ On the outside of the station is an instrument called ECOSTRESS that measures th
 
 The same instrument sees heat in cities. Researchers in Los Angeles used it to check whether a gray coating on streets would cool the neighborhood around them. Surfaces in the neighborhood measured about two degrees Fahrenheit cooler.
 
-Inside, the American section can recycle [up to 98 percent of its water](https://www.nasa.gov/missions/station/iss-research/25-year-of-scientific-discovery-aboard-international-space-station). Yesterday's coffee is tomorrow's coffee.
+Inside, the American section can recycle [up to 98 percent of its water](https://www.nasa.gov/missions/station/iss-research/25-year-of-scientific-discovery-aboard-international-space-station). In plain terms, the water in yesterday's coffee can be in tomorrow's.
 
 ## What happens next
 
-The station is wearing out, and its future has been unsettled. NASA had planned to retire it in 2030 and hopes to rent room on stations that companies build. [A law signed on December 30, 2026](https://spacepolicyonline.com/news/trump-signs-2026-nasa-authorization-into-law/), keeps it going through September 2032, unless NASA finds it can't be run safely.
+The station is wearing out, and its future has been unsettled. NASA had planned to retire it in 2030 and hopes to rent room on stations that companies build.
+
+> [!note] The current end date
+> [A law signed on December 30, 2026](https://spacepolicyonline.com/news/trump-signs-2026-nasa-authorization-into-law/), keeps it going through September 2032, unless NASA finds it can't be run safely.
 
 The extra time matters. In June 2026, before that law, the government's own auditors [warned of a gap](https://www.gao.gov/products/gao-26-107805): the new stations might not be ready in time. NASA [expects to choose companies to build them](https://www.nasa.gov/news-release/nasa-seeks-us-industry-plans-for-commercial-space-stations/) in spring 2027.
 
-Whoever owns the next one, I believe it is worth asking who gets to use it, since the ultrasound work and the plant readings came from a public laboratory whose results anyone could take up. If you'd like that to continue, tell your representative while the new stations are still being planned.
+Whoever owns the next one, I believe it is well worth asking who will get to use it, since the ultrasound work and the plant readings came from a public laboratory whose results anyone could take up. If you would like that to continue, consider telling your representative while the new stations are still being planned.
 
 ## See it from your street
 

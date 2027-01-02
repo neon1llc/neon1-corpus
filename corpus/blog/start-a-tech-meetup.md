@@ -25,7 +25,7 @@ related: [case-security-for-non-security-people, product-bright, blog-practice-s
 
 A shop owner wants to know if online booking is worth the monthly fee, a student wants to use AI without letting it do the work, and a grandmother wants to know whether that text from the post office is real. None of them would go to a developer conference, but all of them would come to a room at the library where a person at the front says, "Let's find out."
 
-The person at the front can be you, because choosing a topic and booking a room doesn't take an engineering background. Saying "I don't know, let's look" in front of people is even good for the room, since it shows everyone else that they're allowed not to know. And if you are looking for something to give on GivingTuesday, I would count an hour spent this way, since patient explanation is something many neighbors cannot easily buy.
+I would gently suggest that the person at the front can be you, because choosing a topic and booking a room doesn't take an engineering background. Saying "I don't know, let's look" in front of people is even good for the room, since it shows everyone else that they're allowed not to know. And if you are looking for something to give on GivingTuesday, I would count an hour spent this way, since patient explanation is something many neighbors cannot easily buy.
 
 ## Visit one first
 
@@ -48,16 +48,19 @@ Somewhere else? Start with your public library's calendar.
 4. **Leave half the time for questions.** Expect price, privacy, and how to undo a mistake. A question you can't answer is next month's topic.
 5. **Send a page of notes.** List what you showed, what it costs, and the steps to repeat it. People who couldn't come will use it too.
 
-> [!tip] A measure of a good first night
-> I would be content with six people. A group that small lets everyone ask a question, which is the reason they came.
+As a measure of a good first night, I would be entirely content with six people, since a group that small lets everyone ask a question, which is the reason they came.
 
 ## Keep the door open
 
-Once you've held a session or two, ask what stops other people from coming. Cost, work hours, language, stairs, hearing, and childcare all decide who ends up in the room, and some of those are within your power to change, whether by turning on captions, moving one session to the morning, or letting someone else present.
+Once you've held a session or two, ask what stops other people from coming. Cost, work hours, language, stairs, hearing, and childcare all decide who ends up in the room, and some of those are within your power to change:
+
+- Turn on captions.
+- Move one session to the morning.
+- Let someone else present.
 
 Give new people an easy way to ask something, such as cards on the table for questions they'd rather not say aloud. Tell the experienced ones that "I don't know" is a fine answer.
 
-In my view, the evening has worked if someone leaves understanding a tool well enough to decide against it, because an informed "no" is as useful to that person as an informed "yes."
+To my mind, the evening has succeeded if someone leaves understanding a tool well enough to decide against it, because an informed "no" is as useful to that person as an informed "yes."
 
 ## Sources
 

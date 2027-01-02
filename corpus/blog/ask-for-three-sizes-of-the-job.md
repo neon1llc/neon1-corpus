@@ -27,7 +27,7 @@ Your office computers are slow, so you ask three companies for a price, and all 
 
 That mistake costs more in a careful year. In November 2026, [only 9 percent of small business owners](https://www.nfib.com/news/press-release/new-nfib-survey-small-business-optimism-declines-in-november/) said it was a good time to expand, and overall optimism was at its lowest in two years.
 
-In my view, getting three quotes is still a good habit, since it shows you the going rate and tells you when one price is far enough above the others to deserve a question. What it can't show you is whether all three priced the wrong job.
+I would still encourage getting three quotes, since it shows you the going rate and tells you when one price is far enough above the others to deserve a question. What it can't show you is whether all three priced the wrong job.
 
 ## What a second and third size show you
 
@@ -41,20 +41,17 @@ Ask each vendor for the same job in three sizes: the smallest thing that would h
 
 With one price, about all you can do is haggle or walk away, whereas three sizes show you what the extra money buys and let you decide whether you want it this year.
 
-> [!tip] My recommendation
-> Ask for the smallest size, even when you expect to choose a bigger one.
-
-The smallest size is worth asking for even when you expect to choose a bigger one. A vendor who can describe it has understood the problem, and if one can't or won't, find out why before you sign.
+I recommend asking for the smallest size even when you expect to choose a bigger one, because a vendor who can describe it has usually understood the problem. If a vendor can't or won't, there may be a sound reason, although I would want to hear it before signing.
 
 ## Say what it's worth to you
 
 Software teams have a useful word for this. In *Shape Up*, Ryan Singer writes that [an appetite](https://basecamp.com/shapeup/1.2-chapter-03) is different from an estimate: an estimate starts with a design and ends with a number, and an appetite starts with the number and ends with a design.
 
-So decide how much the problem is worth before you ask. If slow mornings cost your office an hour a day, you already have a rough idea of what fixing them is worth and where spending more stops making sense. You can tell a vendor that number, or keep it to yourself and see which size fits under it.
+Borrowing that idea, I suggest deciding how much the problem is worth before you ask. If slow mornings cost your office an hour a day, you already have a rough idea of what fixing them is worth and where spending more stops making sense. You can tell a vendor that number, or keep it to yourself and see which size fits under it.
 
 ## When one answer is enough
 
-Some jobs have only one sensible size, because a failed drive simply needs replacing and a legal deadline sets its own scope. A good vendor will say so instead of inventing two more options to fill a page, and in that case the thing to ask is what else they considered and why they ruled it out.
+Some jobs have only one sensible size, because a failed drive simply needs replacing and a legal deadline sets its own scope. I would think well of a vendor who says so plainly instead of inventing two more options to fill a page, and in that case the question worth asking is what else they considered and why they ruled it out.
 
 ## What to send
 

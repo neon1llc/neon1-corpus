@@ -40,17 +40,18 @@ This takes ten minutes, and you don't need any tools.
 
 Whatever stopped you can stop a patient, whether that patient is someone who can't see the screen, can't hold a mouse, has a broken wrist, or is 80 years old with the text turned up.
 
-> [!important] My view
-> A booking page is the front door of a practice. The ten minutes above are the most direct way I know to learn whether it opens for everyone.
+Since a booking page is, in effect, the front door of a practice, I would encourage every office to spend those ten minutes learning whether it opens for everyone, ideally with the owner at the keyboard.
 
 ## What usually breaks
 
 In February 2026, [WebAIM checked a million home pages](https://webaim.org/projects/million/). It found detectable problems on 95.9 percent of them, more than the year before. Three of the common ones, and one that Taylor describes, look like this in a booking form:
 
-- **Fields with no label.** Half the pages had at least one. Gray text inside the box that vanishes when you type doesn't count.
-- **Buttons with no name.** The arrow that changes the month is often a picture with nothing for a screen reader to say.
-- **Times shown only by color.** If full slots are just gray, Taylor writes, he has to pick one and see whether it goes through. Listing only the open times fixes it for everyone.
-- **Pale text.** It was on 84 percent of pages.
+| What breaks | What it looks like on a booking form | Worth knowing |
+|---|---|---|
+| **Fields with no label** | A box that a screen reader cannot name | Half the pages had at least one, and gray text that vanishes when you type doesn't count |
+| **Buttons with no name** | The arrow that changes the month is a picture | A screen reader has nothing to say for it |
+| **Times shown only by color** | Full slots are just gray, so Taylor writes that he has to pick one and see whether it goes through | Listing only the open times fixes it for everyone |
+| **Pale text** | Words that fade into the background | It was on 84 percent of pages |
 
 While those are being fixed, a phone number near the top of the page helps too, as long as someone answers it.
 
@@ -58,7 +59,14 @@ While those are being fixed, a phone number near the top of the page helps too, 
 
 The Americans with Disabilities Act was signed on July 26, 1990, before most offices had a website. In 2024, federal agencies finally set out what an accessible website means for government offices and health care. In spring 2026, as the first deadlines arrived, [they pushed them back a year](https://nfb.org/images/nfb/publications/bm/bm26/bm2607/bm260703.htm). The National Federation of the Blind sued in May 2026 to bring the old dates back, and [the court hasn't ruled](https://www.pacermonitor.com/public/case/64778075/National_Federation_of_the_Blind_v_Department_of_Justice_et_al), so these dates could move.
 
-If your practice takes Medicare, Medicaid, or other federal health funding, [the new dates](https://www.federalregister.gov/documents/2026/05/11/2026-09266/extension-of-compliance-dates-for-nondiscrimination-on-the-basis-of-disability-accessibility-of-web) are May 11, 2027, with 15 or more employees, and May 10, 2028, with fewer. Those dates are for your website and your app. The older duty to serve patients with disabilities still applies today. So does [the rule on front-desk kiosks](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-A/part-84/subpart-I): if yours doesn't work for a patient, check them in at the desk, just as quickly and privately.
+If your practice takes Medicare, Medicaid, or other federal health funding, these are [the new dates](https://www.federalregister.gov/documents/2026/05/11/2026-09266/extension-of-compliance-dates-for-nondiscrimination-on-the-basis-of-disability-accessibility-of-web) for your website and your app:
+
+| Your practice has | Date |
+|---|---|
+| 15 or more employees | May 11, 2027 |
+| Fewer than 15 employees | May 10, 2028 |
+
+ The older duty to serve patients with disabilities still applies today. So does [the rule on front-desk kiosks](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-A/part-84/subpart-I): if yours doesn't work for a patient, check them in at the desk, just as quickly and privately.
 
 I understand the temptation to buy a product that adds a floating accessibility button and call the matter settled. I would advise against relying on it, because a button can't be counted on to repair the form underneath. The Federal Trade Commission has ordered one such company, accessiBe, to stop making unproven claims that its tool makes websites meet the accessibility standard.
 
@@ -77,7 +85,7 @@ I understand the temptation to buy a product that adds a floating accessibility 
 
 If you rent your booking tool, send the same list to its maker and ask for their accessibility report, ideally before you renew, while your question still carries some weight.
 
-Then ask a patient who uses a screen reader or large text how booking goes for them. I would pay them for the hour, because their experience is expertise that an automated check does not have.
+Then ask a patient who uses a screen reader or large text how booking goes for them. I would also offer to pay them for the hour, because their experience is a form of expertise that an automated check does not have.
 
 ## Sources
 

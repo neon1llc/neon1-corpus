@@ -27,11 +27,18 @@ An email arrives at a busy front desk: "Can I come in sometime Thursday afternoo
 
 Nobody took that job to copy text between windows. I am firmly in favor of handing such work to a machine, which returns a person's afternoon to them, and the tools to do it are better than they have ever been.
 
-Two kinds of tool can share that work. Ordinary software is best where the rules are clear, since a calendar knows for certain whether 2 p.m. is open, while AI is best where the input is messy, like "sometime Thursday afternoon." Many good automations use both and give AI the smaller part.
+Two kinds of tool can share that work:
+
+| Tool | Where it is strongest | At the front desk |
+|---|---|---|
+| Ordinary software | Where the rules are clear | A calendar knows for certain whether 2 p.m. is open |
+| AI | Where the input is messy language or images | Making sense of "sometime Thursday afternoon" |
+
+Many good automations use both, and I would generally give AI the smaller part, because clear rules are easier to check.
 
 The ones already in use still make mistakes. In [a survey of 1,030 US professionals](https://www.nylas.com/agentic-ai-report-h2-2026) who build, buy, or influence AI systems, published October 20, 2026, 54 percent said an AI agent had made a mistake in the past 90 days. Most often it had set off work the team had to undo.
 
-That is no reason to hold back, in my view, but it is a reason to settle four things before you build or buy one.
+I do not read that figure as a reason to hold back, although I do regard it as a strong reason to settle four things before you build or buy one.
 
 ## 1. Where the odd cases go
 
@@ -45,7 +52,9 @@ Treat the automation like a new hire on the first day. It gets its own account, 
 
 AI needs one more limit. Whoever writes an email to your office is also writing to the AI that reads it, and they can slip in instructions of their own. Security people call that prompt injection, and it's first again on the 2026 [OWASP list](https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/) of risks in AI applications.
 
-The list's authors have [plain advice](https://www.helpnetsecurity.com/2026/08/06/owasp-2026-llm-top-10-released/): "Stop trying to build a model that cannot be fooled. Build the system around it, so that when the model is fooled, and it will be, nothing important breaks."
+The list's authors have [plain advice](https://www.helpnetsecurity.com/2026/08/06/owasp-2026-llm-top-10-released/):
+
+> "Stop trying to build a model that cannot be fooled. Build the system around it, so that when the model is fooled, and it will be, nothing important breaks."
 
 In practice, that means having a person approve anything that spends, sends, or deletes until you've seen the automation get the job right many times, and keeping the switch that turns it off somewhere everyone can find.
 
@@ -59,10 +68,12 @@ Run the same thirty again whenever the tool or your documents change.
 
 ## 4. What stays with a person
 
-> [!important] Where I draw the line
-> Software may sort the mail and draft the reply. A person should decide anything that changes someone's life.
+| Software may reasonably | A person should decide |
+|---|---|
+| Sort the mail | Who gets a job or a home |
+| Draft the reply | Who gets a loan or medical care |
 
-Software can sort the mail and draft the reply, but it shouldn't be the one deciding who gets a job, a home, a loan, or medical care.
+Where a decision changes someone's life, I believe a person should make it and answer for it. Software can usefully prepare the ground, and you may choose to let it do much of that preparation, but the judgment itself is not something I would hand over.
 
 The [OECD's AI principles](https://oecd.ai/en/dashboards/ai-principles/P7) call for giving people who are harmed by an AI decision enough information to challenge it. For that to mean anything, someone has to hear the challenge, with the time to look into it and the authority to change the outcome.
 

@@ -30,8 +30,7 @@ A few seconds is easy to shrug off in a quiet week, but in the week of Black Fri
 
 If your site is a folder of files that you copy to a server or a bucket, its pages can go blank the same way.
 
-> [!note] In short
-> I would never overwrite a live site file by file. Upload each release beside the old one, then switch with a single write.
+My strong preference, for the reasons set out below, is never to overwrite a live site file by file, but to upload each release beside the old one and then switch with a single write.
 
 ## Why a page goes blank
 
@@ -39,7 +38,13 @@ neon1.tech is a static site: HTML, scripts, styles, and images in an Amazon S3 b
 
 Copying takes time, so for a few seconds the bucket can hold a new page that expects a new script beside an old script that hasn't been replaced yet, and a phone that arrives in that gap gets one of each. Caches can stretch the gap, since a browser may hold on to one half longer than the other.
 
-Neither of the two quick fixes really closes the gap. A "back soon" page trades a rare fault for an interruption that every visitor sees at each release, and clearing the whole cache after a deploy still leaves the seconds while the files copy.
+Neither of the two quick fixes really closes the gap:
+
+| Approach | What it costs |
+|---|---|
+| Copy new files over the old ones | A few seconds when a page can get some of each |
+| Show a "back soon" page | A rare fault becomes an interruption every visitor sees at each release |
+| Clear the whole cache after a deploy | The seconds while the files copy are still there |
 
 ## Upload beside, then switch
 
@@ -59,13 +64,17 @@ Some details that matter in practice:
 - **If the key can't be read,** the function serves the top of the bucket instead of failing.
 - **The last five releases are kept,** and older folders are deleted.
 
-The method I prefer isn't perfect, because a changed key takes a moment to reach every location. Two visitors may briefly see different releases, and two requests from one page can still cross the change in that moment, though the gap is far smaller than the one a file-by-file copy leaves.
+I should be candid that the method I prefer isn't perfect, because a changed key takes a moment to reach every location. Two visitors may briefly see different releases, and two requests from one page can still cross the change in that moment, though the gap is far smaller than the one a file-by-file copy leaves.
 
 ## Going back
 
 The same switch works in reverse. A rollback writes the previous folder's name into the key, and since that folder is still there, nothing has to be rebuilt or uploaded.
 
-I would not trust a rollback that has never been run. Test it on a quiet day. Release something small, roll it back, and time it. Make sure whatever publishes your site automatically won't put the bad release straight back.
+Because an untested rollback is only a plan, I recommend rehearsing it on a quiet day:
+
+1. Release something small.
+2. Roll it back, and time it.
+3. Confirm that whatever publishes your site automatically won't put the bad release straight back.
 
 ## The idea is older than the tools
 

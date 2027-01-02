@@ -26,7 +26,19 @@ related: [case-two-offices-off-local-servers, guides-backups-you-can-trust, guid
 
 On January 12, 2027, Microsoft [ends regular support](https://techcommunity.microsoft.com/t5/windows-it-pro-blog/plan-for-windows-server-2016-and-windows-10-2016-ltsb-end-of/ba-p/4496136) for Windows Server 2016. Your server will start up the next morning and open the same files, which makes it easy to miss that anything has changed. What has changed is that it won't get any more security fixes, so a hole discovered in February is still there in June, and anyone can read about it.
 
-To check whether this is you, sign in on the server, press the Windows key and R together, type `winver`, and press Enter. If you only see a command window, type `systeminfo` instead. If you'd rather not touch it, ask whoever looks after it for the version and the edition.
+To check whether this is you, sign in on the server, press the Windows key and R together, type this, and press Enter:
+
+```text
+winver
+```
+
+If you only see a command window, type this instead:
+
+```text
+systeminfo
+```
+
+If you'd rather not touch it, ask whoever looks after it for the version and the edition.
 
 ## Ask what it still does
 
@@ -49,7 +61,7 @@ A server bought in 2016 may have started out with five jobs, and some of them ha
 
 Check the conditions on that last one before you count on it, because they rule out more offices than you might expect. It covers the Standard and Datacenter editions, so an Essentials server can't get it. A server in your office also needs an active Software Assurance plan or a subscription license, and so do the access licenses for the people who use it. And while moving to Microsoft's cloud made the extra updates free for older versions, for 2016 [you pay there too](https://learn.microsoft.com/en-us/lifecycle/faq/extended-security-updates).
 
-For most small offices, I recommend shrinking the job first: put files and email on a service that someone else keeps updated, then decide what to do with the one program that's left.
+Considering how much of a 2016 server's work may already have moved elsewhere, my recommendation for most small offices is to shrink the job first, by putting files and email on a service that someone else keeps updated, and then to decide what to do with whatever program remains. Your own program or internet connection may reasonably point you to another row of the table.
 
 ## What a careful move looks like
 
@@ -63,7 +75,7 @@ In October and November 2025, I worked with an automotive business whose [two of
 
 ## If you need more time
 
-A server that has to stay past January 12 needs less contact with the outside world. The UK's National Cyber Security Centre has [a guide for this](https://www.ncsc.gov.uk/collection/device-security-guidance/managing-deployed-devices/obsolete-products), and it says plainly that the only complete fix is to stop using the old product. Until then:
+If a server has to stay past January 12, I would treat that as a temporary arrangement and reduce its contact with the outside world. The UK's National Cyber Security Centre has [a guide for this](https://www.ncsc.gov.uk/collection/device-security-guidance/managing-deployed-devices/obsolete-products), and it says plainly that the only complete fix is to stop using the old product. Until then:
 
 - [ ] Install January's update.
 - [ ] Turn off any way to reach the server from outside the office.
@@ -79,7 +91,7 @@ A server that has to stay past January 12 needs less contact with the outside wo
 3. When did we last restore something from its backup?
 4. If the move goes badly on the day, how do we get back?
 
-If nobody can answer the first one, that inventory is the place to start. I do this inventory, and the move, for small offices. The first [30-minute call](https://calendly.com/book-neon1/initial) is free.
+If nobody can answer the first one, I would suggest starting with that inventory. It is work I do for small offices, along with the move itself, although anyone who knows your setup well can begin it. The first [30-minute call](https://calendly.com/book-neon1/initial) is free.
 
 ## Sources
 

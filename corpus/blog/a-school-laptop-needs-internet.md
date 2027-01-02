@@ -27,12 +27,12 @@ On August 27, 2026, two weeks before school began, New York City [canceled the i
 
 The city had a reason, since it was paying about $3.5 million a month whether anyone went online or not, and one Brooklyn principal had dozens of the laptops sitting in a storage room. At a Manhattan high school, though, about one student in five used theirs to get online at home.
 
-In my reading, no single blanket plan could suit both of those schools. In its place, the city asked principals to list the students who need internet access and buy service for them through an existing Verizon program. That works only if the school knows who needs it, and the steps below show how to make sure it does.
+With one school storing dozens of unused laptops and another relying on them every evening, I do not believe a single blanket plan could have served both well, although reasonable people may weigh the cost differently. In place of that plan, the city asked principals to list the students who need internet access and buy service for them through an existing Verizon program. That works only if the school knows who needs it, and the steps below show how to make sure it does.
 
 ## Ask the school first
 
 > [!tip] Start here
-> Of all the steps on this page, this is the one I would take first, because the device is already in your child's hands and the request is a short note.
+> Of all the steps on this page, I would respectfully suggest taking this one first, because the device is already in your child's hands and the request is only a short note.
 
 The Education Department says [any student with a school-issued device](https://www.schools.nyc.gov/internet) can get a data plan on it through the school. It can only do that for students it knows about, so write to the parent coordinator and the main office. Your message can be short:
 
@@ -44,9 +44,15 @@ Send it in the language you're most comfortable in. If a week goes by, call and 
 
 A plan on the laptop covers one child, while the rest of the household still needs to look for work, see a doctor, and call family.
 
-- **You live in NYCHA housing.** [Big Apple Connect](https://access.nyc.gov/programs/big-apple-connect/?print=1) brings home internet and basic cable down to as little as $0 in many developments. If you already pay Optimum or Spectrum there, call and ask why.
-- **Someone at home gets SNAP, Medicaid, school lunch benefits, or a senior or disability rent freeze.** New York's [Affordable Broadband Act](https://access.nyc.gov/programs/affordable-broadband-act/) makes large internet companies offer you a plan at $15 a month or less, or a faster one at $20 or less, with taxes and equipment included. Ask for it by the law's name, because the regular sales page may not mention it.
-- **Your child qualifies for school lunch, SNAP, or EBT.** The Education Department also lists [T-Mobile's Project 10Million](https://www.schools.nyc.gov/internet), a [free hotspot with 200 GB of data a year for five years](https://www.t-mobile.com/brand/project-10-million). Check that it's still taking applications.
+| If this describes your home | What to ask for | What it offers |
+|---|---|---|
+| You live in NYCHA housing | [Big Apple Connect](https://access.nyc.gov/programs/big-apple-connect/?print=1) | Home internet and basic cable for as little as $0 in many developments |
+| Someone gets SNAP, Medicaid, school lunch benefits, or a senior or disability rent freeze | New York's [Affordable Broadband Act](https://access.nyc.gov/programs/affordable-broadband-act/) | A plan at $15 a month or less, or a faster one at $20 or less, from large internet companies, with taxes and equipment included |
+| Your child qualifies for school lunch, SNAP, or EBT | [T-Mobile's Project 10Million](https://www.schools.nyc.gov/internet), also listed by the Education Department | A [free hotspot with 200 GB of data a year for five years](https://www.t-mobile.com/brand/project-10-million) |
+
+- **Already paying Optimum or Spectrum in NYCHA housing?** Call and ask why.
+- **Asking for the broadband law's plan?** Use the law's name, because the regular sales page may not mention it.
+- **Considering the hotspot?** Check first that the program is still taking applications.
 
 If you can't tell which one fits, call 311 and say "low-cost internet."
 
@@ -58,7 +64,7 @@ A phone can also share its connection as a hotspot in a pinch, though you'll wan
 
 ## If you're the one who can help
 
-I do not think of home internet as a homework expense alone. It is also how a household looks for work and sees a doctor, and many families go without it because of the price. The city's preliminary plan, released in November 2026, says home internet in the Bronx averages [about $76 a month](https://www.nyc.gov/main/internet-affordability-and-adoption-plan), and that by a federal yardstick it's out of reach for nearly half the borough's households.
+I would encourage anyone in a position to help to treat home internet as more than a homework expense, since it is also how a household looks for work and sees a doctor, and price keeps many families from having it. The city's preliminary plan, released in November 2026, says home internet in the Bronx averages [about $76 a month](https://www.nyc.gov/main/internet-affordability-and-adoption-plan), and that by a federal yardstick it's out of reach for nearly half the borough's households.
 
 If you run a shop, a clinic waiting room, or a community space, put up your guest Wi-Fi password where people can see it, and let kids sit. If you work in a school, ask every family about home internet on the September form, and ask again in January. If you're good with bills, spend an hour at a library or senior center helping people call their provider.
 

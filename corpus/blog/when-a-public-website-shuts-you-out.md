@@ -48,8 +48,7 @@ The delay didn't pause the older duty. The same notice says governments have "an
 - **Forms still in use.** A PDF posted before the deadline can usually stay as it is. One that people still use to apply for something, or to take part, can't.
 - **Not every page.** Some archived records and other people's posts are left out. You can still ask for any of it in a form you can use.
 
-> [!important] My view
-> Writing is worth the effort even when someone at home can fill in the form for you, because the office cannot fix what it has not been told about.
+Even when someone at home can fill in the form for you, I believe writing is well worth the effort, because an office cannot fix a problem it has never been told about, and the next person may have nobody at home to help.
 
 ## A message to send
 
@@ -69,7 +68,14 @@ Before you send it, save a screenshot and note the date. The people who write th
 
 ## If nothing happens
 
-Give it two weeks and then write again, to the same person and to their supervisor. If that doesn't work, use the office's grievance procedure. Any public body with 50 or more employees [has to publish one](https://www.ecfr.gov/current/title-28/section-35.107). New York City's consumer agency, for one, [asks for a grievance within 60 days](https://www.nyc.gov/site/dca/about/dcwp-accessibility-statement.page) of the problem, so note the date early.
+> [!warning] Keep the 180 days in view
+> A complaint to the Justice Department is generally due within 180 days of the problem, and waiting on the office does not have to come first.
+
+1. **After two weeks,** write again, to the same person and to their supervisor.
+2. **If that doesn't work,** use the office's grievance procedure.
+3. **At any point within the time limit,** file a complaint, as described below.
+
+ Any public body with 50 or more employees [has to publish one](https://www.ecfr.gov/current/title-28/section-35.107). New York City's consumer agency, for one, [asks for a grievance within 60 days](https://www.nyc.gov/site/dca/about/dcwp-accessibility-statement.page) of the problem, so note the date early.
 
 You can also [file a complaint with the Justice Department](https://www.ada.gov/file-a-complaint/), online or by mail. You generally have [180 days from the problem](https://www.law.cornell.edu/cfr/text/28/35.170), so don't wait for the office's process to finish. The department's review can take up to three months, and it can't investigate every one, though it says each one helps it see where the problems are. Specialists on the [ADA Information Line](https://www.ada.gov/infoline/), 800-514-0301 (TTY 1-833-610-1264), answer questions Monday to Friday.
 
@@ -79,7 +85,7 @@ You may be the person who gets that message, in a school office or a small town 
 
 Start with the five pages people can't avoid, such as enrollment, payments, the calendar, the contact page, and emergency notices. Put the mouse in a drawer and try each one. Turn scanned forms into pages with real fields. Ask every vendor, in writing, for their accessibility report before you renew.
 
-And I would thank whoever wrote. Many people who hit that wall give up quietly, and this one took the trouble to tell you where it is.
+Finally, I would encourage you to thank whoever wrote, since it is easy to hit that wall and give up quietly, and this person took the trouble to show you where it is.
 
 ## Sources
 

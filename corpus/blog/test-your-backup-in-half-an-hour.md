@@ -27,7 +27,7 @@ It's 9:10 on a Monday, and the client folder is empty. Somebody says, "It's fine
 
 In a 2026 survey of 1,000 small and midsize business leaders, [88 percent had backups](https://www.secureworld.io/industry-news/cybersecurity-awareness-month-2026) and 61 percent had tested them. Almost as many, 59 percent, said they were highly confident they could recover quickly from a day or more offline.
 
-The first two figures are why I would not take a backup on faith. You can find out which group you're in before lunch.
+With the gap between those first two figures in mind, I would not take any backup on faith, and happily you can find out which group you're in before lunch.
 
 ## Before you start
 
@@ -57,22 +57,21 @@ The usual rule covers most of this: [three copies, on two kinds of storage, with
 
 ## The page to keep
 
-> **Restore test, [date]**
->
-> Run by:
-> Where the backup is, and who has the password:
-> Date of the last good backup:
-> File: back in ___ minutes. Folder: ___ minutes. Email: ___ minutes, or not included.
-> What confused us:
-> What we'll fix, who, and by when:
-> Next test:
+```text
+Restore test, [date]
+
+Run by:
+Where the backup is, and who has the password:
+Date of the last good backup:
+File: back in ___ minutes. Folder: ___ minutes. Email: ___ minutes, or not included.
+What confused us:
+What we'll fix, who, and by when:
+Next test:
+```
 
 Print it, since on the day you need it the computer it's saved on may be the one that's down.
 
-> [!tip] My recommendation
-> Repeat the drill every three months, with a different person each time.
-
-Put the next test on the calendar for three months from now and give it to a different person. Within a year, four people in your office will know how to get your work back.
+I recommend putting the next test on the calendar for three months from now and giving it to a different person, so that within a year four people in your office can know how to get your work back. A busier or smaller office may choose another rhythm, provided the date is written down.
 
 [Backups you can trust](../guides/backups-you-can-trust.md) helps you decide what to back up in the first place, and the [incident and restore form](../forms/incident-and-restore.md) is a fuller version of the page above.
 

@@ -27,7 +27,7 @@ A big farm's tractor can steer itself by satellite. In 2023, [70 percent of larg
 
 The gap makes sense, since a self-steering tractor pays for itself across a thousand acres, and a tomato bed on East 141st Street has no use for one.
 
-In my view, what a small plot can usefully borrow from a big farm is information: when the frost is coming, how wet the week will be, and what's in the soil. You can get most of that without buying anything.
+For that reason, I believe the most useful thing a small plot can borrow from a big farm is not machinery but information: when the frost is coming, how wet the week will be, and what's in the soil. You can get most of that without buying anything.
 
 ## Start with what's in the ground
 
@@ -42,7 +42,7 @@ The Environmental Protection Agency gives [plain advice by the number](https://w
 | Over 400 | Don't plant in it. Use containers, or for shallow-rooted plants a raised bed with at least 16 inches of clean soil over garden fabric. Grow root vegetables and deep-rooted plants in containers only |
 
 > [!warning] Before the first seed
-> I would not grow food in city soil that has not been tested.
+> Lead cannot be seen or smelled, and children are the most sensitive to it, so I strongly advise against growing food directly in city soil that has not been tested.
 
 If you haven't tested yet, start with a raised bed or containers and clean soil. The EPA calls that one of the best ways to protect yourself.
 
@@ -60,11 +60,11 @@ In another state, call the extension office at your state university. Most of th
 
 A moisture sensor or a watering timer earns its place when the problem is people's time: the garden dries out in August because everyone is away, or two volunteers carry all the water. Ask what happens when its battery dies, who gets the alert, and whether it works without a subscription. Try one bed for a month before you buy six.
 
-For everything else, your finger will do. Push it two inches into the soil, and if it's dry down there, water.
+For most other watering questions, I would trust a finger before a gadget: push it two inches into the soil, and if it is dry down there, water.
 
 ## Bring somebody
 
-The city's GreenThumb program supports [more than 550 community gardens](https://www.nycgovparks.org/greenthumb), and its map shows the ones near you. Ask the people there what has worked for them. Go on a Saturday, and bring a child who thinks carrots come from a bag.
+The city's GreenThumb program supports [more than 550 community gardens](https://www.nycgovparks.org/greenthumb), and its map shows the ones near you. Ask the people there what has worked for them. Go on a Saturday, if you can, and bring a child who has only ever met a carrot in a bag.
 
 If you teach, the soil test is a full unit of science with a real answer at the end. Let the students take the sample, guess the number, and decide what to plant.
 

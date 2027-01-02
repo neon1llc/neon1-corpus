@@ -25,9 +25,7 @@ related: [product-bright, blog-a-school-laptop-needs-internet, guides-ai-at-work
 
 The worksheet is finished in ten minutes and every answer is right, but when you ask how number four works, you get a shrug.
 
-On September 10, 2026, New York City's public schools opened under [new AI rules](https://www.schools.nyc.gov/about-us/policies/guidance-on-artificial-intelligence). With a few exceptions, students through eighth grade don't use generative AI in class during the 2026-27 school year, and high schools are piloting five approved tools, in a limited number of classes. The rules say little about home, except that [handing in AI's work as your own is treated like plagiarism](https://gothamist.com/news/nyc-students-face-ai-ban-in-new-school-year-implementing-it-will-be-a-challenge). At home, the kitchen table has its own policy, whether or not anyone has said it aloud.
-
-Every family may reasonably set its own, although there is good evidence for what it ought to say.
+On September 10, 2026, New York City's public schools opened under [new AI rules](https://www.schools.nyc.gov/about-us/policies/guidance-on-artificial-intelligence). With a few exceptions, students through eighth grade don't use generative AI in class during the 2026-27 school year, and high schools are piloting five approved tools, in a limited number of classes. The rules say little about home, except that [handing in AI's work as your own is treated like plagiarism](https://gothamist.com/news/nyc-students-face-ai-ban-in-new-school-year-implementing-it-will-be-a-challenge). Every household therefore has a policy of its own at the kitchen table, whether or not anyone has said it aloud, and although each family may reasonably set its own, there is good evidence for what it ought to say.
 
 ## Help that hurts, and help that doesn't
 
@@ -48,26 +46,31 @@ Look at the last row again, because even the good tutor didn't raise test scores
 1. **Try it first.** Ten honest minutes with a pencil, before any screen. A wrong attempt is the best thing you can show a tutor of any kind.
 2. **Ask for a hint, never the answer.** The prompt below does this.
 3. **Close it and do one alone.** Pick a similar problem. If you can't do it without help, you're not finished.
-4. **Explain it to somebody.** One minute, out loud, to a parent, a sister, or the dog.
+4. **Explain it to somebody.** Spend one minute saying it out loud to a parent, a sister, or anyone willing to listen.
 
-> [!important] Where I stand
-> I am in favor of children using AI that makes them think, and against using it to think for them. The table above is my reason.
+Given the results in the table above, I favor children using AI that makes them think and would discourage using it to think for them, while recognizing that you know your own child and may draw the line somewhat differently.
 
 For essays, do the thinking and the first draft yourself. AI can ask what you mean, find the weak paragraph, and argue the other side. If it writes the sentence, it's the AI's sentence, and most teachers want to know. When a teacher's rule is stricter than yours, theirs wins.
 
 ## A prompt that makes it teach
 
-> I'm in [grade] and I'm working on [topic]. Be my tutor. Don't give me the answer, even if I ask for it.
->
-> Here's the problem, and here's what I tried: [paste both].
->
-> Tell me the first place my thinking went wrong, and ask me one question that would help me fix it. Wait for my answer before you go on. When I get it right, give me a similar problem with no hints.
+Copy this, and fill in the three blanks:
+
+```text
+I'm in [grade] and I'm working on [topic]. Be my tutor. Don't give me the answer, even if I ask for it.
+
+Here's the problem, and here's what I tried: [paste both].
+
+Tell me the first place my thinking went wrong, and ask me one question that would help me fix it.
+Wait for my answer before you go on.
+When I get it right, give me a similar problem with no hints.
+```
 
 Even with that prompt, it will sometimes slip and give the answer anyway, or be wrong with great confidence, so check it against the textbook. Catching the AI's mistake is excellent practice in itself.
 
 ## For younger children
 
-A chatbot will talk to a seven-year-old for as long as the seven-year-old likes, and it has no idea when to stop. It's better to sit beside them, hold the device yourself, and use it together for questions you're both curious about, after checking the age limit on whatever you use. For reading, handwriting, and times tables, a person and a page still work.
+A chatbot will talk to a seven-year-old for as long as the seven-year-old likes, and it has no idea when to stop. For that reason, I would suggest sitting beside them, holding the device yourself, and using it together for questions you're both curious about, after checking the age limit on whatever you use. For reading, handwriting, and times tables, a person and a page still work.
 
 If you've got 15 minutes and no idea how the math is taught now, say so: "Show me how your teacher does it." A child who explains the lesson to you has just studied.
 

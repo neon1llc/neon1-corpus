@@ -23,9 +23,15 @@ related: [blog-ai-will-change-how-we-live, guides-ai-at-work, blog-what-to-do-wi
 
 # How much water and power does AI use?
 
-You may have heard that every question you ask AI pours out a bottle of water, and you may also have heard that it costs only a few drops. Both figures were published by people who did the math, even though one is about two thousand times the other. Neither tells you where the water comes from, which I think matters most.
+You may have heard that every question you ask AI pours out a bottle of water, and you may also have heard that it costs only a few drops. Both figures were published by people who did the math, even though one is about two thousand times the other. Neither tells you where the water comes from, which I consider the more consequential question for the people who share that supply.
 
 ## One question
+
+| Estimate | What it measured | Electricity | Water |
+|---|---|---|---|
+| Google, measured May 2025 | A typical Gemini apps text question | 0.24 watt-hours | 0.26 milliliters, at the data center |
+| The Washington Post and UC Riverside, 2024 | GPT-4 writing one 100-word email | Not given here | 519 milliliters |
+| OpenAI, December 2026 | Its typical query | 0.33 watt-hours | Almost none at the data center, and about 0.9 milliliters to make the electricity |
 
 In August 2025, Google [published measurements of its own service from that May](https://cloud.google.com/blog/products/infrastructure/measuring-the-environmental-impact-of-ai-inference). A typical text question to its Gemini apps used 0.24 watt-hours of electricity and 0.26 milliliters of water, or about five drops. MIT Technology Review compared the electricity to [one second of a microwave](https://www.technologyreview.com/2025/08/21/1122288/google.gemini.ai.energy/).
 
@@ -47,14 +53,13 @@ In the United States it was about 4.7 percent in 2024, and in a June 2026 report
 
 National averages hide where the burden actually lands. Nearly half of the country's data center capacity sits in [five regional clusters](https://www.iea.org/reports/energy-and-ai/executive-summary). A large one can take [1 to 5 million gallons of water a day](https://www.datacenterknowledge.com/sustainability/a-new-front-in-the-water-wars-your-internet-use), as much as a town of 10,000 to 50,000 people.
 
-> [!important] My view
-> The people who live beside a data center should be able to weigh it, with real numbers in front of them, before the permits are signed.
+Given demand on that scale, I believe the people who live beside a proposed data center should be able to weigh it, with real numbers in front of them, before the permits are signed, whatever they ultimately decide.
 
 In a place with plenty of water and a strong grid, that may be a fair trade for the taxes the data center pays. In a dry county, it may be drawing on the same river that supplies the farms and the kitchens.
 
 ## What you can do from your desk
 
-Since a typical question uses so little, I would not ask anyone to ration their questions. The effort is better spent on a few habits:
+Since a typical question uses so little, I would not ask anyone to ration their questions, and I would suggest that the effort is better spent on a few habits:
 
 - **Use the smaller model** when the job is small. Most services offer one, and it's faster.
 - **Ask once, clearly.** Five vague tries cost more than one good question.

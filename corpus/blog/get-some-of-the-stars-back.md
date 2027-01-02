@@ -27,12 +27,11 @@ A child is born somewhere you can still see 250 stars. If the sky there keeps br
 
 That estimate comes from people like you. Over 12 years, volunteers went outside and reported which stars they could see, more than 50,000 times. Researchers found the night sky getting brighter by about 9.6 percent a year, much faster than satellites had suggested.
 
-> [!note] Why I find this hopeful
-> Most pollution lingers long after you stop making it, but this kind leaves the moment you flip the switch.
+I find that estimate sobering and also hopeful, because unlike pollution that lingers long after its source stops, stray light is gone the moment the switch is flipped, which puts part of the remedy within your own reach.
 
 ## Safety comes first
 
-Some places need more light. In 2016, New York City put bright light towers in high-crime public housing developments chosen at random, and researchers estimated [at least a 36 percent drop](https://www.nber.org/digest/jul19/bright-lights-fewer-serious-crimes-new-york-city-projects) in serious crimes outdoors at night. I believe anyone who walks home through a dark courtyard deserves a working lamp, and should be able to get one with a phone call.
+Some places need more light. In 2016, New York City put bright light towers in high-crime public housing developments chosen at random, and researchers estimated [at least a 36 percent drop](https://www.nber.org/digest/jul19/bright-lights-fewer-serious-crimes-new-york-city-projects) in serious crimes outdoors at night. With that finding in mind, I believe anyone who walks home through a dark courtyard deserves a working lamp, and that darker skies should never be bought at the expense of that person's safety.
 
 So the question to ask of each light is whether it lands where someone needs it, since light that goes into the sky or a neighbor's bedroom isn't protecting anyone, and somebody is paying for it.
 
@@ -50,13 +49,17 @@ Go out after dark and look at each fixture. DarkSky International, a group that 
 
 It also helps to stand where a visitor would, because a light that makes you squint is hiding the very step you need to see.
 
-If you rent, close the curtains, change the bulb you control, and show your landlord the table. A shop can put its sign and window on a timer that ends an hour after closing.
+What you can do depends on what you control:
+
+- **If you rent,** close the curtains, change the bulb you control, and show your landlord the table.
+- **If you run a shop,** consider putting its sign and window on a timer that ends an hour after closing.
 
 ## Birds are watching too
 
 Millions of birds cross New York every spring and fall, mostly at night, steering partly by natural light. Bright buildings pull them off course and in among the glass. NYC Bird Alliance estimates that [about a quarter of a million die](https://nycbirdalliance.org/lightsout) from hitting windows in the city each year.
 
-If you work on a high floor, turn off your lights when you leave in spring and fall, or pull the shades. Ask the building to do the lobby.
+> [!tip] During spring and fall migration
+> If you work on a high floor, turn off your lights when you leave or pull the shades, and consider asking the building to do the same in the lobby.
 
 ## Count the stars for science
 
@@ -69,7 +72,7 @@ The same project that measured the change, [Globe at Night](https://globeatnight
 
 It takes a quarter of an hour, and a city sky counts as much as a desert one, so three stars seen from the Bronx is a real measurement.
 
-Try it with a child, and then do it again next April. Changing the lights on your own street won't bring back the Milky Way. It may bring back the fourth star, and you'll be the one who knows it's new.
+If you can, try it with a child and repeat it next April. Changing the lights on your own street won't bring back the Milky Way, although it may bring back a fourth star, and you'll be the one who knows it's new.
 
 ## Sources
 
