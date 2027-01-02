@@ -54,7 +54,7 @@ A phone can also share its connection as a hotspot in a pinch, though you'll wan
 
 ## If you're the one who can help
 
-Homework is only part of what a home connection is for, and many families go without one because of the price. The city's own plan says home internet in the Bronx averages [about $76 a month](https://www.nyc.gov/main/internet-affordability-and-adoption-plan), and that by a federal yardstick it's out of reach for nearly half the borough's households.
+Homework is only part of what a home connection is for, and many families go without one because of the price. The city's preliminary plan, released in November 2026, says home internet in the Bronx averages [about $76 a month](https://www.nyc.gov/main/internet-affordability-and-adoption-plan), and that by a federal yardstick it's out of reach for nearly half the borough's households.
 
 If you run a shop, a clinic waiting room, or a community space, put up your guest Wi-Fi password where people can see it, and let kids sit. If you work in a school, ask every family about home internet on the September form, and ask again in January. If you're good with bills, spend an hour at a library or senior center helping people call their provider.
 

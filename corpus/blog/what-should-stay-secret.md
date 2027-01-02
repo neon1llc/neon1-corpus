@@ -56,7 +56,7 @@ Openness still doesn't make anything safe by itself. [Heartbleed](https://heartb
 
 The test works just as well on the people you hire. When you're choosing a vendor, ask how they protect your information and listen for what the answer depends on, because "every account has a second sign-in step, and we remove access the day someone leaves" is a claim you can check. "We can't tell you" may have a good reason behind it, so ask what they can show you instead. [Seven questions to ask before you hire](questions-before-you-hire-a-technology-consultant.md) has more.
 
-neon1's own answer is [public](../policies/security.md#secure-in-the-open): its standards, policies, agreements, and most of its code can be read by anyone, and the keys and clients' information can't.
+As of late 2026, neon1's own answer is [public](../policies/security.md#secure-in-the-open): its standards, policies, agreements, and most of its code can be read by anyone, and the keys and clients' information can't.
 
 ## Sources
 

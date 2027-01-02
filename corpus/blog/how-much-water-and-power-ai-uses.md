@@ -34,13 +34,13 @@ The bottle comes from a 2024 estimate by The Washington Post and researchers at 
 
 In December 2026, [OpenAI put its typical query](https://openai.com/index/how-much-water-and-electricity-does-ai-use/) at 0.33 watt-hours, with almost no water at the data center and about 0.9 milliliters to make the electricity.
 
-Google's figure has limits too, since it's the company's own measurement of a middle-of-the-range text question. Long documents and models that reason step by step use more, and so do [pictures and video](https://www.technologyreview.com/2025/08/21/1122288/google.gemini.ai.energy/). Those heavy jobs matter, because OpenAI's average query used 2.9 watt-hours, nearly nine times its typical one.
+Google's figure has limits too, since it's the company's own measurement of a middle-of-the-range text question. Long documents and models that reason step by step use more, and so do [pictures and video](https://www.technologyreview.com/2025/08/21/1122288/google.gemini.ai.energy/). Those heavy jobs matter, because in OpenAI's December 2026 figures the average query used 2.9 watt-hours, nearly nine times its typical one.
 
 ## All the questions together
 
-Small numbers still add up across billions of questions, and questions are only part of what these buildings do. In 2025, data centers of all kinds used about [1.7 percent of the world's electricity](https://www.iea.org/files/89d1ee44-1629-4c32-bf8f-1fa02fed074c/WorldEnergyOutlook2026.pdf). The International Energy Agency expects that amount to double by 2030, with AI as the biggest reason.
+Small numbers still add up across billions of questions, and questions are only part of what these buildings do. In 2025, data centers of all kinds used about [1.7 percent of the world's electricity](https://www.iea.org/files/89d1ee44-1629-4c32-bf8f-1fa02fed074c/WorldEnergyOutlook2026.pdf). In its World Energy Outlook 2026, the International Energy Agency expects that amount to double by 2030, with AI as the biggest reason.
 
-In the United States it was about 4.7 percent in 2024, and Berkeley Lab [projects between 9.5 and 15.3 percent](https://eta-publications.lbl.gov/publications/united-states-data-center-energy-2025) by 2030. A range that wide means nobody knows yet, including the companies building them.
+In the United States it was about 4.7 percent in 2024, and in a June 2026 report, Berkeley Lab [projected between 9.5 and 15.3 percent](https://eta-publications.lbl.gov/publications/united-states-data-center-energy-2025) by 2030. A range that wide means nobody knows yet, including the companies building them.
 
 ## The town next door
 

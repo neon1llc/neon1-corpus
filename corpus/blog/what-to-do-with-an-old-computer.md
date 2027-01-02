@@ -22,7 +22,7 @@ related: [guides-before-you-buy, guides-backups-you-can-trust, blog-your-office-
 
 # Your old computer probably has years left
 
-On October 14, 2025, Microsoft stopped supporting Windows 10. A home computer can still get [security updates until October 12, 2027](https://www.microsoft.com/en-us/windows/extended-security-updates), but only if you sign it up. It's free if you sync your PC settings to a Microsoft account, or $30 once. That buys time to plan.
+On October 14, 2025, Microsoft stopped supporting Windows 10. As of December 2026, a home computer can still get [security updates until October 12, 2027](https://www.microsoft.com/en-us/windows/extended-security-updates), but only if you sign it up. It's free if you sync your PC settings to a Microsoft account, or $30 once. That buys time to plan.
 
 [More than 40 percent](https://pirg.org/iowa/articles/what-to-do-if-you-cant-upgrade-from-windows-10/) of the computers still running Windows 10 couldn't move to Windows 11, according to PIRG, a consumer group. PIRG estimated that throwing them out could make 1.6 billion pounds of waste.
 
@@ -38,7 +38,7 @@ If it says no, ask what the computer is for:
 |---|---|
 | Email, video, homework, and anything else in a browser | ChromeOS Flex, from Google |
 | The same, plus files, photos, and documents kept on the machine | Linux Mint or Ubuntu |
-| One Windows program you can't replace, at work | Microsoft's [paid updates](https://learn.microsoft.com/en-us/windows/whats-new/extended-security-updates), which run until October 10, 2028. Starting now costs a business $183 a computer through October 12, 2027, then $244 for the last year |
+| One Windows program you can't replace, at work | Microsoft's [paid updates](https://learn.microsoft.com/en-us/windows/whats-new/extended-security-updates), which run until October 10, 2028. As of December 2026, starting costs a business $183 a computer through October 12, 2027, then $244 for the last year |
 | Nothing, for months | Someone else could use it |
 
 ## Try it before you change it
