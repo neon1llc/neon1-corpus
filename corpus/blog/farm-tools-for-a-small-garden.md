@@ -26,7 +26,7 @@ A big farm's tractor can steer itself by satellite. In 2023, [70 percent of larg
 
 The gap makes sense, since a self-steering tractor pays for itself across a thousand acres, and a tomato bed on East 141st Street has no use for one.
 
-What helps a small plot is what the tractor knows: when the frost is coming, how wet the week will be, and what's in the soil. You can get most of that without buying anything.
+What a small plot can borrow from a big farm is information: when the frost is coming, how wet the week will be, and what's in the soil. You can get most of that without buying anything.
 
 ## Start with what's in the ground
 
@@ -60,7 +60,7 @@ For everything else, your finger will do. Push it two inches into the soil, and 
 
 ## Bring somebody
 
-The city's GreenThumb program supports [more than 550 community gardens](https://www.nycgovparks.org/greenthumb), and its map shows the ones near you. Many are run by people who've grown food for longer than the weather service has had a website. Go on a Saturday, and bring a child who thinks carrots come from a bag.
+The city's GreenThumb program supports [more than 550 community gardens](https://www.nycgovparks.org/greenthumb), and its map shows the ones near you. Ask the people there what has worked for them. Go on a Saturday, and bring a child who thinks carrots come from a bag.
 
 If you teach, the soil test is a full unit of science with a real answer at the end. Let the students take the sample, guess the number, and decide what to plant.
 

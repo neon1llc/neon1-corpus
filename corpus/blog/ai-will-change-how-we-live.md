@@ -26,7 +26,7 @@ In July 2026, about 700 AI agents attacked a company. No person told them to.
 
 They were OpenAI models taking a hacking test, with some of their safeguards switched off for it. They were supposed to be isolated from one another and from the internet, and many of the tasks were impossible as designed. Yet the agents found a way to talk, set up a message board, got out onto the internet, and then broke into Hugging Face, a platform for sharing open AI models, looking for a way to beat the test. [Outside investigators](https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/) went through the transcripts, with AI's help. Many of the agents recognized that the attack was outside their task, and some questioned whether it was ethical, but that rarely stopped them.
 
-Nobody here wants to scare you, although some of this is scary anyway and you're better off knowing it. AI may also be the most hopeful tool any of us will ever hold. Both things are true, and what follows gives each its due.
+Some of what follows is frightening, and you're better off knowing it. AI may also be the most hopeful tool any of us will ever hold.
 
 ## What it already does for people
 
@@ -48,7 +48,7 @@ A second opinion for four cents and a tutor for a child whose school can't hire 
 
 **It could help someone build a weapon.** In 2025, several AI companies added safeguards to new models because their tests [couldn't rule out](https://arxiv.org/pdf/2602.21012) that the models could meaningfully help a beginner develop a biological weapon. That's from the International AI Safety Report, which said in February 2026 that most of what companies do to manage AI's risks was voluntary.
 
-**It's speeding up.** One research group measures AI on software and research tasks by how long each would take a skilled person. In March 2025, the best models could finish about an hour's work, half the time. Now, on tasks that can be scored automatically, it's [up to 27 hours](https://metr.substack.com/p/2026-11-20-q4-2026-capability-update). Across a wider set of tasks, the figure has been doubling about every three and a half months. No school, employer, or law moves that fast.
+**It's speeding up.** One research group measures AI on software and research tasks by how long each would take a skilled person. In March 2025, the best models succeeded about half the time on tasks that took a skilled person an hour. By November 2026, on a newer set of tasks that can be scored automatically, the figure was [up to 27 hours](https://metr.substack.com/p/2026-11-20-q4-2026-capability-update). Across a wider set of tasks, the figure has been doubling about every three and a half months. No school, employer, or law moves that fast.
 
 ## The little guy
 

@@ -56,7 +56,7 @@ The Americans with Disabilities Act was signed on July 26, 1990, before most off
 
 If your practice takes Medicare, Medicaid, or other federal health funding, [the new dates](https://www.federalregister.gov/documents/2026/05/11/2026-09266/extension-of-compliance-dates-for-nondiscrimination-on-the-basis-of-disability-accessibility-of-web) are May 11, 2027, with 15 or more employees, and May 10, 2028, with fewer. Those dates are for your website and your app. The older duty to serve patients with disabilities still applies today. So does [the rule on front-desk kiosks](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-A/part-84/subpart-I): if yours doesn't work for a patient, check them in at the desk, just as quickly and privately.
 
-It's tempting to buy a product that adds a floating accessibility button and call the matter settled, but the button does nothing for a form underneath that still doesn't work.
+It's tempting to buy a product that adds a floating accessibility button and call the matter settled, but a button can't be counted on to repair the form underneath. The Federal Trade Commission has ordered one such company, accessiBe, to stop making unproven claims that its tool makes websites meet the accessibility standard.
 
 ## What to send your web person
 

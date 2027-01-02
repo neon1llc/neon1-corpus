@@ -22,11 +22,11 @@ related: [product-bright, product-home-is-where-the-smart-is, blog-ai-for-homewo
 
 # A school laptop needs internet to be useful
 
-On August 27, 2026, two weeks before school began, New York City [canceled the internet service](https://www.chalkbeat.org/newyork/2026/08/27/mamdani-cancels-adams-laptop-internet-plan-citing-waste/) on 350,000 student Chromebooks. The service would end that Monday.
+On August 27, 2026, two weeks before school began, New York City [canceled the internet service](https://www.chalkbeat.org/newyork/2026/08/27/mamdani-cancels-adams-laptop-internet-plan-citing-waste/) on 350,000 student Chromebooks. The service would end on August 31, four days later.
 
 The city had a reason, since it was paying about $3.5 million a month whether anyone went online or not, and one Brooklyn principal had dozens of the laptops sitting in a storage room. At a Manhattan high school, though, about one student in five used theirs to get online at home.
 
-No single blanket plan could suit both of those schools. The new arrangement might, provided that families who need the connection know to ask for it, and the steps below show how.
+No single blanket plan could suit both of those schools. In its place, the city asked principals to list the students who need internet access and buy service for them through an existing Verizon program. That works only if the school knows who needs it, and the steps below show how to make sure it does.
 
 ## Ask the school first
 

@@ -32,7 +32,7 @@ That kind of surprise is avoidable, because a good consultant can answer the sev
 
 *A good answer* names people and says what happens if one of them leaves.
 
-**2. What will work at the end of each stage, and how do I test it?** Judge progress by [seeing the thing work](https://guides.18f.org/derisking-government-tech/vendor-management/), rather than by reading reports about it. On December 30, 2025, New York City's comptroller [published an audit of MyCity](https://comptroller.nyc.gov/reports/audit-report-on-the-new-york-city-office-of-technology-and-innovations-mycity-system/), a website meant to put every city benefit in one place. After four years and $100 million, people still couldn't apply for them through a single form.
+**2. What will work at the end of each stage, and how do I test it?** Judge progress by [seeing the thing work](https://guides.18f.org/derisking-government-tech/vendor-management/), rather than by reading reports about it. On December 30, 2025, New York City's comptroller [published an audit of MyCity](https://comptroller.nyc.gov/reports/audit-report-on-the-new-york-city-office-of-technology-and-innovations-mycity-system/), a website meant to put every city benefit in one place. After four years and $100 million, people still couldn't apply for them through a single form. A test you can run yourself at the end of each stage shows a gap like that while there's still money left to change course.
 
 *A good answer* is something you can try yourself: "By the end of the month, a customer can book online and it appears on your calendar."
 
@@ -62,7 +62,7 @@ That kind of surprise is avoidable, because a good consultant can answer the sev
 
 ## Large firm or small
 
-A large firm is the right choice when you need several specialties at once, cover around the clock, or contract terms only a large company can carry. That capacity costs money to keep ready, and it's a fair thing to pay for when you'll use it.
+A large firm is the right choice when you need several specialties at once, round-the-clock coverage, or contract terms only a large company can carry. That capacity costs money to keep ready, and it's a fair thing to pay for when you'll use it.
 
 A small firm or a single consultant suits a problem where you want to deal directly with the person solving it. Ask who covers when they're away.
 

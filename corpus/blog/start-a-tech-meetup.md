@@ -24,7 +24,7 @@ related: [case-security-for-non-security-people, product-bright, blog-practice-s
 
 A shop owner wants to know if online booking is worth the monthly fee, a student wants to use AI without letting it do the work, and a grandmother wants to know whether that text from the post office is real. None of them would go to a developer conference, but all of them would come to a room at the library where a person at the front says, "Let's find out."
 
-GivingTuesday asks people to give money, time, or whatever else they have, and an hour in a room like that is a good answer to the request. The person at the front can be you, because choosing a topic and booking a room doesn't take an engineering background. Saying "I don't know, let's look" in front of people is even good for the room, since it shows everyone else that they're allowed not to know.
+The person at the front can be you, because choosing a topic and booking a room doesn't take an engineering background. Saying "I don't know, let's look" in front of people is even good for the room, since it shows everyone else that they're allowed not to know. And if you're looking for something to give on GivingTuesday, an hour spent this way counts.
 
 ## Visit one first
 

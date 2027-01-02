@@ -34,11 +34,11 @@ The bottle comes from a 2024 estimate by The Washington Post and researchers at 
 
 In December 2026, [OpenAI put its typical query](https://openai.com/index/how-much-water-and-electricity-does-ai-use/) at 0.33 watt-hours, with almost no water at the data center and about 0.9 milliliters to make the electricity.
 
-Google's figure has limits too, since it's the company's own measurement of a middle-of-the-range text question. Long documents and models that reason step by step use more, and so do [pictures and video](https://www.technologyreview.com/2025/08/21/1122288/google.gemini.ai.energy/).
+Google's figure has limits too, since it's the company's own measurement of a middle-of-the-range text question. Long documents and models that reason step by step use more, and so do [pictures and video](https://www.technologyreview.com/2025/08/21/1122288/google.gemini.ai.energy/). Those heavy jobs matter, because OpenAI's average query used 2.9 watt-hours, nearly nine times its typical one.
 
 ## All the questions together
 
-Small numbers still add up across billions of questions and everything else these buildings do. Data centers used about [1.7 percent of the world's electricity](https://www.iea.org/files/89d1ee44-1629-4c32-bf8f-1fa02fed074c/WorldEnergyOutlook2026.pdf) in 2025, for everything they do. The International Energy Agency expects that amount to double by 2030, with AI as the biggest reason.
+Small numbers still add up across billions of questions, and questions are only part of what these buildings do. In 2025, data centers of all kinds used about [1.7 percent of the world's electricity](https://www.iea.org/files/89d1ee44-1629-4c32-bf8f-1fa02fed074c/WorldEnergyOutlook2026.pdf). The International Energy Agency expects that amount to double by 2030, with AI as the biggest reason.
 
 In the United States it was about 4.7 percent in 2024, and Berkeley Lab [projects between 9.5 and 15.3 percent](https://eta-publications.lbl.gov/publications/united-states-data-center-energy-2025) by 2030. A range that wide means nobody knows yet, including the companies building them.
 
@@ -46,7 +46,7 @@ In the United States it was about 4.7 percent in 2024, and Berkeley Lab [project
 
 National averages hide where the burden actually lands. Nearly half of the country's data center capacity sits in [five regional clusters](https://www.iea.org/reports/energy-and-ai/executive-summary). A large one can take [1 to 5 million gallons of water a day](https://www.datacenterknowledge.com/sustainability/a-new-front-in-the-water-wars-your-internet-use), as much as a town of 10,000 to 50,000 people.
 
-In a place with plenty of water and a strong grid, that may be a fair trade for the taxes it pays. In a dry county it's the same river the farms and the kitchens use. The people who live there should get to weigh it, with real numbers in front of them, before the permits are signed.
+In a place with plenty of water and a strong grid, that may be a fair trade for the taxes the data center pays. In a dry county, it may be drawing on the same river that supplies the farms and the kitchens. The people who live there should get to weigh it, with real numbers in front of them, before the permits are signed.
 
 ## What you can do from your desk
 

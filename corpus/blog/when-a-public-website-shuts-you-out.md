@@ -24,7 +24,7 @@ related: [blog-can-a-blind-patient-book-with-you, blog-what-school-apps-know-abo
 
 The school's enrollment form is a scanned page. A parent who can see it simply prints it and fills it in, while a parent who's blind hears one word from the screen reader, "image," and then nothing.
 
-The usual ending is that a sister fills it in for her. The school never finds out, and the next parent hears "image" too.
+If a sister fills it in for her, the school never finds out, and the next parent hears "image" too.
 
 ## What you're owed now
 
@@ -65,7 +65,7 @@ Before you send it, save a screenshot and note the date. The people who write th
 
 ## If nothing happens
 
-Give it two weeks and then write again, to the same person and to their supervisor. If that doesn't work, use the office's grievance procedure. Any with 50 or more employees [has to publish one](https://www.ecfr.gov/current/title-28/section-35.107). New York City's consumer agency, for one, [asks for a grievance within 60 days](https://www.nyc.gov/site/dca/about/dcwp-accessibility-statement.page) of the problem, so note the date early.
+Give it two weeks and then write again, to the same person and to their supervisor. If that doesn't work, use the office's grievance procedure. Any public body with 50 or more employees [has to publish one](https://www.ecfr.gov/current/title-28/section-35.107). New York City's consumer agency, for one, [asks for a grievance within 60 days](https://www.nyc.gov/site/dca/about/dcwp-accessibility-statement.page) of the problem, so note the date early.
 
 You can also [file a complaint with the Justice Department](https://www.ada.gov/file-a-complaint/), online or by mail. You generally have [180 days from the problem](https://www.law.cornell.edu/cfr/text/28/35.170), so don't wait for the office's process to finish. The department's review can take up to three months, and it can't investigate every one, though it says each one helps it see where the problems are. Specialists on the [ADA Information Line](https://www.ada.gov/infoline/), 800-514-0301 (TTY 1-833-610-1264), answer questions Monday to Friday.
 

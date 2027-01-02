@@ -53,7 +53,7 @@ The city puts the average cost of having a return prepared in New York at [about
 
 **On your own,** [IRS Free File](https://www.irs.gov/file-your-taxes-for-free) offers guided software up to an income limit. The IRS lists $89,000 in adjusted gross income, and the number can change each year. Start from the IRS page. A search result with a similar name may charge you at the end.
 
-The volunteers pass an IRS test, and a second one checks every return. They handle most ordinary returns, with limits: a rental property or a business with inventory usually needs a paid professional, and a good one is worth paying.
+The volunteers pass an IRS test, and a second volunteer checks every return. They handle most ordinary returns, with limits: a rental property or a business with inventory usually needs a paid professional, and a good one is worth paying.
 
 ## If you do pay someone
 

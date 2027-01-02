@@ -27,7 +27,7 @@ A website can open as a blank page for a few seconds while a new version is goin
 
 A few seconds is easy to shrug off in a quiet week, but in the week of Black Friday a shop could lose a sale to it.
 
-If your site is a folder of files that you copy to a server or a bucket, yours can do the same.
+If your site is a folder of files that you copy to a server or a bucket, its pages can go blank the same way.
 
 ## Why a page goes blank
 
@@ -53,7 +53,7 @@ Some details that matter in practice:
 - **New folders mean new cache addresses,** so there's nothing to clear.
 - **Fonts, photos, and screenshots stay outside the folders,** because they never change at a given address. A page left open from an older release can still load them.
 - **If the key can't be read,** the function serves the top of the bucket instead of failing.
-- **Old folders are deleted,** after the last five.
+- **The last five releases are kept,** and older folders are deleted.
 
 The method isn't perfect, because a changed key takes a moment to reach every location. Two visitors may briefly see different releases, and two requests from one page can still cross the change in that moment, though the gap is far smaller than the one a file-by-file copy leaves.
 

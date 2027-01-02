@@ -28,7 +28,7 @@ Nobody took that job to copy text between windows. Handing it to a machine gives
 
 Two kinds of tool can share that work. Ordinary software is best where the rules are clear, since a calendar knows for certain whether 2 p.m. is open, while AI is best where the input is messy, like "sometime Thursday afternoon." Many good automations use both and give AI the smaller part.
 
-Plenty of automations are also in use before they're ready. In [a survey of 1,030 US professionals](https://www.nylas.com/agentic-ai-report-h2-2026) who build, buy, or influence AI systems, published October 20, 2026, 54 percent said an AI agent had made a mistake in the past 90 days. Most often it had set off work the team had to undo.
+The ones already in use still make mistakes. In [a survey of 1,030 US professionals](https://www.nylas.com/agentic-ai-report-h2-2026) who build, buy, or influence AI systems, published October 20, 2026, 54 percent said an AI agent had made a mistake in the past 90 days. Most often it had set off work the team had to undo.
 
 Before you build one or buy one, settle four things.
 
@@ -60,7 +60,7 @@ Run the same thirty again whenever the tool or your documents change.
 
 Software can sort the mail and draft the reply, but it shouldn't be the one deciding who gets a job, a home, a loan, or medical care.
 
-The [OECD's AI principles](https://oecd.ai/en/dashboards/ai-principles/P7) call for giving the people an AI decision hurts enough information to challenge it. For that to mean anything, someone has to hear the challenge, with the time to look into it and the authority to change the outcome.
+The [OECD's AI principles](https://oecd.ai/en/dashboards/ai-principles/P7) call for giving people who are harmed by an AI decision enough information to challenge it. For that to mean anything, someone has to hear the challenge, with the time to look into it and the authority to change the outcome.
 
 Name that person before you turn the system on.
 

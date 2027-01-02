@@ -41,7 +41,7 @@ New York City posts [its company list](https://www.schools.nyc.gov/about-us/poli
 
 ## Where the promise is thinner
 
-An app a teacher found online is [supposed to go through the same review](https://www.schools.nyc.gov/about-us/policies/guidance-on-artificial-intelligence), even if signing up took one click, but some never go through it. Neither has the free game your child opened from a link in class.
+An app a teacher found online is [supposed to go through the same review](https://www.schools.nyc.gov/about-us/policies/guidance-on-artificial-intelligence), even if signing up took one click, but some never go through it. The free game your child opened from a link in class may not have been reviewed either.
 
 For children under 13, federal rules apply to the company itself, if its service is made for children or it knows a child is using it. Since April 22, 2026, an online service [can't keep a child's information indefinitely](https://www.law.cornell.edu/cfr/text/16/312.10). It has to publish how long it keeps that information, and it needs [separate permission from a parent](https://www.finnegan.com/en/insights/articles/coppas-amended-rule-is-now-in-full-effect-what-operators-need-to-know.html) to share the information for things like targeted ads or training AI.
 
