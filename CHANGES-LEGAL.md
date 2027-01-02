@@ -2,6 +2,13 @@
 
 Every substantive change to the legal pages, newest first, so a lawyer can review it. The terms of use and privacy policy mirror `apps/web/src/legal/` in the 1NEON repo, and the service agreement mirrors `packages/domain/src/agreement.ts`, so a change here is made there too.
 
+## Privacy 7.43 and Cookie notice 4.27, January 2, 2027: chats kept in the browser
+
+- **policies/privacy.md 7.43.** Adds **chats** to the essential items: on neon1.tech the browser keeps a visitor's chats with Neo for 30 days after they last use one, or until they delete it, or only until the tab closes with the item switched off. neon1 still doesn't store questions or answers.
+- **policies/cookies.md 4.27.** Adds `neon1.chats` and `neon1.chats.keep`.
+- Publish with the site version that keeps chats. 1NEON keeps none yet.
+- For a lawyer: none.
+
 ## Privacy 7.42, January 2, 2027: typing rhythm, and rougher figures
 
 - **policies/privacy.md 7.42.** Adds how typing went in a field: five rough answers, added to monthly totals with no visit ID, kept 13 months, and not counted with Global Privacy Control, which until now changed nothing. A field's seconds, copied text, and search matches are kept as rough steps, and the size of text copied from a form field isn't kept.

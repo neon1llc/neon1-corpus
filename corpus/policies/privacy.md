@@ -10,7 +10,7 @@ type: policy
 status: adopted
 updated: 2027-01-02
 created: 2026-11-06
-edition: "7.42"
+edition: "7.43"
 consumers: [site, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/knowledge/policies/privacy/"
@@ -28,7 +28,7 @@ This policy has three parts: this page (the website, and what applies to everyon
 
 There are no accounts on neon1.tech. neon1 monitors its public pages, and the shape of 1NEON's screens, to protect users, keep its systems secure, improve your experience, and see who visits and what they do. These are the items in your [privacy choices](https://neon1.tech/#privacy-settings), also under **preferences** at the foot of a page (**cookies: manage** on a few pages).
 
-**Essential** (security and privacy are always on. You can switch off sessions and preferences)
+**Essential** (security and privacy are always on. You can switch off sessions, preferences, and chats)
 
 | Item | What it covers | Kept |
 |---|---|---|
@@ -36,6 +36,7 @@ There are no accounts on neon1.tech. neon1 monitors its public pages, and the sh
 | **privacy** | Your privacy choices. A cookie copy lasts 400 days after your last visit | Until you clear them |
 | **sessions** | Staying signed in to 1NEON. Switched off, you stay signed in only until you close the browser, a remembered browser or passed check doesn't outlast it, and a saved email is cleared | Up to 30 days |
 | **preferences** | Your display settings. Switched off, saved ones are cleared and your picks last only in that tab | Until you clear them |
+| **chats** | Your chats with Neo on neon1.tech, kept in your browser and not by neon1, so they're there when you come back. Switched off, they go when you close the tab. Some browsers clear them sooner | 30 days after you last use one, or until you delete it |
 
 **Optional** (you can turn each off)
 
@@ -134,7 +135,7 @@ bright (neon1.tech/bright) is neon1's place to learn and be tutored. [Privacy in
 Neo, the website's assistant, answers from neon1's public pages with a model (Qwen3 Next 80B) in Amazon Bedrock, US East (N. Virginia). Don't type anything sensitive.
 
 - Neo uses the same check as [the forms](#logs-abuse-and-forms), and reads the two cookies that say this browser has passed it. Inside 1NEON it doesn't ask.
-- Questions and answers aren't stored. Logs hold timing, length, and errors for 14 days, and Bedrock's logs hold none of your words.
+- neon1 doesn't store questions and answers. On neon1.tech your own browser keeps your chats, as **chats** in your [privacy choices](#visiting-neon1-tech) says. Logs hold timing, length, and errors for 14 days, and Bedrock's logs hold none of your words.
 - Question limits use a one-way code, not your IP address.
 - Amazon says Bedrock doesn't train on them, and may keep them for abuse detection depending on model and settings ([Amazon's documentation](https://docs.aws.amazon.com/bedrock/latest/userguide/data-retention.html)).
 

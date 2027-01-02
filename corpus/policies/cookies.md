@@ -4,9 +4,9 @@ title: Cookie and browser storage notice
 summary: "The only cookies and browser storage neon1.tech and 1NEON use, and why."
 type: policy
 status: adopted
-updated: 2027-01-01
+updated: 2027-01-02
 created: 2026-11-06
-edition: "4.26"
+edition: "4.27"
 consumers: [site, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/1NEON/cookies"
@@ -50,6 +50,8 @@ Your browser keeps preferences on your device only. The shared appearance choice
 | `neon1.prefs.` and a product's name (local storage) | Your own choice for that one product, when you turn on **Use here only** | Until you turn it off, or clear it |
 | `neon1.pill.last` (local storage) | The theme you had before switching to Matrix with the pill, so the pill takes you back to it | Until you clear it |
 | `neon1.theme.shared` (local storage) | That you picked a look in this browser, so older pages follow it | Until you clear it |
+| `neon1.chats` (local storage, or session storage with **chats** off) | Your chats with Neo on neon1.tech: the questions, the answers, and each chat's name. They never leave this browser, except that a follow-up question is sent with the chat it belongs to | 30 days after you last use a chat, or until you delete it. With **chats** off, until the tab closes |
+| `neon1.chats.keep` (local storage) | That you switched **chats** off | Until you switch it on, or clear it |
 | `neon1.fill.` and a document's id (local storage) | What you write or tick in a Knowledge Center form, template, guide, or the service agreement page, so it's there when you come back. It never leaves this browser | Until you press **Start over** on that page, or clear it |
 | `neon1.fill.view` (local storage) | That you chose one column for forms and templates on a phone | Until you switch back, or clear it |
 | `neon1.reload:` and a page's path (session storage) | That a page whose styles failed to load was already reloaded once, so it can't loop | Until the page loads cleanly or the tab closes |
