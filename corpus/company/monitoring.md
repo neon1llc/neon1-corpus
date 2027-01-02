@@ -33,7 +33,7 @@ neon1 monitors and records activity across its website and related services to p
 
 | Category | What it includes | Kept for |
 |---|---|---|
-| Visits | Pages viewed, clicks, scrolling, time on a page, load speed, how quickly a page answers a press, how much it shifts while open, errors, pointer movement, repeated or unanswered clicks, time away from the tab, idle time, that something was copied or pasted and roughly how much was copied, which form fields were used, for roughly how long, whether they were filled in, that a form was sent, that you searched and whether none, a few, or many pages matched, and that you opened Neo, asked it, or got an answer | 90 days |
+| Visits | Pages viewed, clicks, scrolling, time on a page, load speed, how quickly a page answers a press, how much it shifts while open, errors, pointer movement, repeated or unanswered clicks, time away from the tab, idle time, that something was copied or pasted and roughly how much was copied, which form fields were used, for how long, whether they were filled in, that a form was sent, that you searched and whether none, a few, or many pages matched, and that you opened Neo, asked it, or got an answer | 90 days |
 | Typing rhythm | For a form field: rough steps for the wait before typing, longer pauses, pace, corrections, and whether paste or autofill helped. Added to monthly totals with no visit ID. Not counted with Global Privacy Control | 13 months |
 | Activity (session recordings) | A replay of the pages as you use them, to find what's confusing, improve the site, and spot abuse | 30 days |
 | Device | Browser, operating system, language, time zone, screen and window size, the site or campaign that brought you, and similar details | 90 days |

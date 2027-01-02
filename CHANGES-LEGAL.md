@@ -4,7 +4,7 @@ Every substantive change to the legal pages, newest first, so a lawyer can revie
 
 ## Privacy 7.42, January 2, 2027: typing rhythm, and rougher figures
 
-- **policies/privacy.md 7.42.** Adds how typing went in a field: five rough answers, added to monthly totals with no visit ID, kept 13 months, and not counted with Global Privacy Control, which until now changed nothing. Time in a field, copied text, and search matches are kept as rough steps, and the size of text copied from a form field isn't kept.
+- **policies/privacy.md 7.42.** Adds how typing went in a field: five rough answers, added to monthly totals with no visit ID, kept 13 months, and not counted with Global Privacy Control, which until now changed nothing. A field's seconds, copied text, and search matches are kept as rough steps, and the size of text copied from a form field isn't kept.
 - **company/monitoring.md 2.16.** The same, in the table of what is recorded.
 - Publish with the site and Amplify versions that do it, then switch the part on.
 
