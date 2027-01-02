@@ -66,7 +66,7 @@ For most other watering questions, I would trust a finger before a gadget: push 
 
 The city's GreenThumb program supports [more than 550 community gardens](https://www.nycgovparks.org/greenthumb), and its map shows the ones near you. Ask the people there what has worked for them. Go on a Saturday, if you can, and bring a child who has only ever met a carrot in a bag.
 
-If you teach, the soil test is a full unit of science with a real answer at the end. Let the students take the sample, guess the number, and decide what to plant.
+If you teach, the soil test is a full unit of science with a real answer at the end. Take the sample yourself, since the EPA says to keep children out of a garden while its lead level is unknown, and then let the students guess the number and decide what to plant.
 
 ## Sources
 

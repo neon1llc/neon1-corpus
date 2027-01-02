@@ -1,7 +1,7 @@
 ---
 id: blog-test-your-backup-in-half-an-hour
 title: "Test your backup in half an hour"
-summary: "A drill for one quiet morning: lose a file on purpose, get it back, and write down what was hard."
+summary: "A drill for one quiet morning: get a file back from your backup, and write down what was hard."
 short:
   - "Most small businesses have backups. Far fewer have tested one."
   - "Ask someone other than the IT person to get back one file, one folder, and one email."
@@ -33,7 +33,7 @@ With the gap between those first two figures in mind, I would not take any backu
 
 Pick a morning when nobody has a deadline, and give the drill to someone who didn't set up the backup. If your IT person turns out to be the only one who can do it, you've already found the first problem.
 
-There's no risk to your real files, because you're only copying things out into a new folder called `restore test`, and nothing gets deleted.
+Your real files are not at risk, because you're only copying things out into a new folder called `restore test`, and the only thing you delete is one test email.
 
 ## The drill
 
@@ -42,7 +42,7 @@ Start a timer.
 1. **Find the way in, five minutes.** Where is the backup, and who has the password? Check the date of the last one that worked. If it's from March, stop here and make a phone call.
 2. **One file, five minutes.** Choose a document someone changed last week. Restore last Tuesday's version into the test folder and open it.
 3. **One folder, ten minutes.** Choose something that matters, such as a client's whole file. Count what came back, and open three things at random.
-4. **One email, five minutes.** Have someone delete a test message, empty the trash, and try to get it back. Plenty of offices learn here that their backup never included email.
+4. **One email, five minutes.** Have someone send themselves a test message, delete it, delete that one message from the trash, and try to get it back. Plenty of offices learn here that their backup never included email.
 5. **Write it down, five minutes.** Use the page below while it's still annoying.
 
 ## What the drill finds

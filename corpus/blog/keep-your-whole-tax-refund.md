@@ -53,7 +53,7 @@ The city puts the average cost of having a return prepared in New York at [about
 
 **Anywhere else,** call the IRS at 800-906-9887 to find [a volunteer site near you](https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers). Many sites serve people who make about $70,000 or less. Some specialize in pensions and retirement questions for people 60 and older.
 
-**On your own,** [IRS Free File](https://www.irs.gov/file-your-taxes-for-free) offers guided software up to an income limit. The IRS lists $89,000 in adjusted gross income, and the number can change each year. Start from the IRS page. A search result with a similar name may charge you at the end.
+**On your own,** [IRS Free File](https://www.irs.gov/e-file-do-your-taxes-for-free) offers guided software up to an income limit. As of January 2, 2027, it had not yet reopened for this season, and the IRS [listed the limit](https://www.irs.gov/filing/individuals/how-to-file) for 2026 returns as $95,000 in adjusted gross income, although one of its older pages still said $89,000. Start from the IRS site. A search result with a similar name may charge you at the end.
 
 The volunteers pass an IRS test, and a second volunteer checks every return. They handle most ordinary returns, with limits: a rental property or a business with inventory usually needs a paid professional, and a good one is worth paying.
 
@@ -91,4 +91,5 @@ You could also become the volunteer next year. The city [trains people from Nove
 - [FAQ about NYC Free Tax Prep](https://www.nyc.gov/site/dca/talk-money/file-your-taxes-faqs.page), New York City Department of Consumer and Worker Protection: income limits for the 2027 season, the average fee, and what volunteers can't prepare.
 - [Become a volunteer preparer](https://www.nyc.gov/assets/dca/downloads/pdf/talk-money/TP26-Volunteer-flyer-English.pdf), New York City Department of Consumer and Worker Protection: the training months and the weekly shift.
 - [IRS opens 2026 filing season](https://www.irs.gov/newsroom/irs-opens-2026-filing-season), IRS, January 2026: when refunds with the two credits arrived.
-- [Free tax return preparation](https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers) and [File your taxes for free](https://www.irs.gov/file-your-taxes-for-free), IRS: volunteer sites, the phone number, and the Free File limit.
+- [Free tax return preparation](https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers), IRS: volunteer sites and the phone number.
+- [Do your taxes for free](https://www.irs.gov/e-file-do-your-taxes-for-free) and [How to file](https://www.irs.gov/filing/individuals/how-to-file), IRS: Free File and its income limit.
