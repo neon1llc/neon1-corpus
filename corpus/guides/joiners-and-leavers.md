@@ -7,9 +7,10 @@ short:
   - "On the last day, turn off accounts, collect devices, and change any shared passwords they knew. [See the checklists](#when-someone-leaves)."
 type: guide
 status: adopted
-updated: 2027-01-01
+byline: Pradeep Tathineni
+updated: 2027-01-02
 created: 2026-12-22
-edition: "1.1"
+edition: "1.2"
 consumers: [knowledge, ai]
 listed: false
 pdf: true
@@ -19,7 +20,7 @@ related: [guides-security-baseline, guides-own-your-accounts, guides-password-ma
 
 # When someone joins or leaves
 
-Old accounts are a common way in, and nobody watches them. Keep a written list of accounts per person, and use it both ways.
+Old accounts are a common way in, and nobody watches them. I would keep a written list of accounts per person and use it both ways.
 
 ## When someone joins
 

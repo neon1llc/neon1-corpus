@@ -8,9 +8,10 @@ short:
   - "Sync isn't backup. Do a test restore every few months."
 type: guide
 status: adopted
-updated: 2027-01-01
+byline: Pradeep Tathineni
+updated: 2027-01-02
 created: 2025-09-10
-edition: "1.9"
+edition: "1.10"
 consumers: [chat, knowledge, ai]
 pdf: true
 featured: true
@@ -20,7 +21,7 @@ related: [guides-security-baseline, guides-first-hour, standards-reliability-and
 
 # Backups you can trust
 
-Find out whether your backups work before you need them.
+I don't count a backup as working until something has been restored from it, so find out about yours before you need them.
 
 ## Know what you'd lose
 

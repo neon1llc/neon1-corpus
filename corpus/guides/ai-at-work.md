@@ -8,9 +8,10 @@ short:
   - "A person checks anything before it leaves the business. [Copy the one-page rules](#one-page-rules)."
 type: guide
 status: adopted
-updated: 2027-01-01
+byline: Pradeep Tathineni
+updated: 2027-01-02
 created: 2026-12-22
-edition: "1.3"
+edition: "1.4"
 consumers: [chat, knowledge, ai]
 pdf: true
 audience: "Owners and teams starting to use AI assistants"
@@ -20,7 +21,7 @@ landing_read: 7
 
 # Using AI tools at work
 
-AI assistants save real time on drafting, summarizing, and research. They also invent facts with confidence, and what you paste in may be kept. A short written rule set lets a team use them without guessing.
+AI assistants save real time on drafting, summarizing, and research. They also invent facts with confidence, and what you paste in may be kept. I would write a short rule set before anyone starts, so a team can use them without guessing.
 
 ## Pick the right account
 
@@ -47,7 +48,7 @@ AI assistants save real time on drafting, summarizing, and research. They also i
 
 ## One-page rules
 
-Fill in the blanks for your business:
+These are the seven rules I would start with. Fill in the blanks for your business:
 
 > [!example]
 > 1. Use only the AI tools and accounts on our approved list: ____.

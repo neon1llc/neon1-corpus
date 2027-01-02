@@ -7,9 +7,10 @@ short:
   - "Start DMARC in report-only mode, fix every service that sends as you, then move to quarantine and reject. [See the steps](#turn-it-on-safely)."
 type: guide
 status: adopted
-updated: 2026-12-30
+byline: Pradeep Tathineni
+updated: 2027-01-02
 created: 2026-12-22
-edition: "1.1"
+edition: "1.2"
 consumers: [knowledge, ai]
 listed: false
 pdf: true
@@ -41,7 +42,7 @@ Gmail and Yahoo require SPF or DKIM from every sender, and all three from anyone
 6. **Tighten the policy.** Move to `p=quarantine`, then `p=reject` once the reports are clean.
 
 > [!warning]
-> Jumping straight to `p=reject` can silently drop your own invoices or payroll mail. Move one step at a time.
+> Jumping straight to `p=reject` can silently drop your own invoices or payroll mail, so I would move one step at a time.
 
 ## Domains that don't send mail
 

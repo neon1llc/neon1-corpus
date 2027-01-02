@@ -8,9 +8,10 @@ short:
   - "Move email, banking, and the phone carrier first, and the rest over the following weeks. [Recovery by product](#recovery-by-product)."
 type: guide
 status: adopted
-updated: 2026-12-30
+byline: Pradeep Tathineni
+updated: 2027-01-02
 created: 2025-09-10
-edition: "1.10"
+edition: "1.11"
 consumers: [chat, knowledge, ai]
 pdf: true
 audience: "Families and households"
@@ -24,7 +25,7 @@ A password manager remembers a different strong password for every account. Reus
 
 ## Before you start
 
-Choose a well-known manager with family sharing and apps for all your devices, including the ones built into Apple and Google. Recovery differs in each, and in most it only works if set up beforehand, so read [recovery by product](#recovery-by-product) for yours first.
+I would choose a well-known manager with family sharing and apps for all your devices, including the ones built into Apple and Google. Recovery differs in each, and in most it only works if set up beforehand, so read [recovery by product](#recovery-by-product) for yours first.
 
 - [ ] Decide who the family organizer is
 - [ ] Pick a time when everyone has their phone and computer nearby

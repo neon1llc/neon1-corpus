@@ -106,9 +106,12 @@ function dataOf(d) {
 // The Summary box, when a document has one, as a labeled list under the summary
 const shortOf = (d) => (d.short?.length ? `**Summary**\n\n${d.short.map((s) => `- ${s}`).join("\n")}\n\n` : "")
 
+// A reader of the text alone, such as Neo, needs to know that "I" is the author and never itself. A post names its own
+const bylineOf = (d) => (d.byline && d.type !== "post" ? `*By ${d.byline}. "I" in this document is ${d.byline}.*\n\n` : "")
+
 // Each exported file starts with its title, summary, and Summary box so it reads on its own
 function render(doc) {
-  return `# ${doc.data.title}\n\n${doc.data.summary}\n\n${shortOf(doc.data)}${lead(doc.data)}${withNotes(doc)}\n`
+  return `# ${doc.data.title}\n\n${doc.data.summary}\n\n${bylineOf(doc.data)}${shortOf(doc.data)}${lead(doc.data)}${withNotes(doc)}\n`
 }
 
 // section_notes: "Heading | note" lines written into the Markdown under that H2, or first when the heading is "top"

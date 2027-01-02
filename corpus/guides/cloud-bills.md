@@ -7,9 +7,10 @@ short:
   - "Tag what each thing is for, and look at the bill monthly for anything nobody owns. [See the checklist](#check-it-monthly)."
 type: guide
 status: adopted
-updated: 2026-12-30
+byline: Pradeep Tathineni
+updated: 2027-01-02
 created: 2026-12-22
-edition: "1.1"
+edition: "1.2"
 consumers: [knowledge, ai]
 listed: false
 pdf: true
@@ -19,7 +20,7 @@ related: [guides-use-case-cloud, guides-before-you-buy, guides-ai-at-work]
 
 # Keep cloud bills from surprising you
 
-Cloud and AI services bill by use, so a forgotten test server or a looping script costs money every hour until someone notices.
+Cloud and AI services bill by use, so a forgotten test server or a looping script costs money every hour until someone notices. I would set up the alerts below on the day the account is opened.
 
 ## Set up once
 

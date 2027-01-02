@@ -122,7 +122,7 @@
     },
     "byline": {
       "type": "string",
-      "description": "Post: the person whose opinion it is, shown in place of neon1. Only a post with a byline may say I."
+      "description": "Post, guide, comparison, or case study: the person whose views or experience it gives, shown as its author. Only a document with a byline may say I."
     },
     "consumers": {
       "type": "array",

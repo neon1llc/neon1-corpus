@@ -8,9 +8,10 @@ short:
   - "Try it on one small piece of work, and measure whether it helped."
 type: guide
 status: adopted
-updated: 2026-12-30
+byline: Pradeep Tathineni
+updated: 2027-01-02
 created: 2025-09-10
-edition: "1.5"
+edition: "1.6"
 consumers: [chat, knowledge, ai]
 pdf: true
 featured: true
@@ -21,7 +22,7 @@ landing_read: 3
 
 # Before you buy a new tool
 
-Ten questions, about ten minutes.
+These are the ten questions I would ask before adding software, and they take about ten minutes.
 
 ## Purpose and fit
 
@@ -71,4 +72,4 @@ Measure one thing before you start, such as time, errors, or missed requests, an
 
 ## A simple decision
 
-If something you already pay for does the job (1), use that. If you can't get your data out (5) or own the account (6), wait. Otherwise, once 2 and 3 are clear, try it on one small piece of work first. The [tool decision form](../templates/decision-review.md#tool-and-architecture-decision) is the longer version neon1 uses.
+My rule is short. If something you already pay for does the job (1), use that. If you can't get your data out (5) or own the account (6), wait. Otherwise, once 2 and 3 are clear, try it on one small piece of work first. The [tool decision form](../templates/decision-review.md#tool-and-architecture-decision) is the longer version neon1 uses.

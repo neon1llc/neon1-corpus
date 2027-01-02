@@ -7,9 +7,10 @@ short:
   - "If money went out, call your bank at once and report it at ic3.gov. [What to do](#if-money-was-sent)."
 type: guide
 status: adopted
-updated: 2026-12-30
+byline: Pradeep Tathineni
+updated: 2027-01-02
 created: 2026-12-22
-edition: "1.1"
+edition: "1.2"
 consumers: [chat, knowledge, ai]
 pdf: true
 audience: "Owners, office managers, and anyone who pays bills"
@@ -33,7 +34,7 @@ A message that looks like it's from a supplier, a client, or your own boss asks 
 > [!tip]
 > Before any change to bank details or any unusual payment, call the person back on a number you already had, never one in the message. Write down who you spoke to and when.
 
-Add a second rule for larger amounts: two people approve, and one of them makes the call.
+For larger amounts, I would add a second rule: two people approve, and one of them makes the call.
 
 ## Make it harder to start
 

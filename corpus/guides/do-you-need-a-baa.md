@@ -8,9 +8,10 @@ short:
   - "First ask whether patient information is needed at all. Often made-up data will do."
 type: guide
 status: adopted
-updated: 2026-12-29
+byline: Pradeep Tathineni
+updated: 2027-01-02
 created: 2025-09-10
-edition: "1.8"
+edition: "1.9"
 consumers: [knowledge, ai]
 listed: false
 pdf: true
@@ -44,7 +45,7 @@ Common examples:
 
 ## Before you sign
 
-- **Is patient information needed at all?** Often made-up or de-identified data will do.
+- **Is patient information needed at all?** I would settle this first, because often made-up or de-identified data will do.
 - **What's the smallest amount needed?** Ask the vendor to name it.
 - **How fast will they report a problem?** Look for a number of days.
 - **How fast will they send records a patient asks for?** From July 19, 2027, you have [15 calendar days](https://www.federalregister.gov/documents/2026/11/19/2026-23429/hipaa-privacy-rule-changes-to-support-coordinated-care-and-individual-engagement-and-reduce) to answer, down from 30, and waiting on a vendor counts.

@@ -8,9 +8,10 @@ short:
   - "neon1 fits a bounded result that needs judgment across several systems."
 type: comparison
 status: adopted
-updated: 2026-12-29
+byline: Pradeep Tathineni
+updated: 2027-01-02
 created: 2026-11-09
-edition: "2.7"
+edition: "2.8"
 reviewed: 2026-11-18
 consumers: [knowledge, ai]
 listed: false
@@ -21,7 +22,7 @@ related: [guides-changing-it-providers, company-charter, services]
 
 # Ways to get technology work done
 
-Prices and terms change, so check each provider's quote before deciding.
+I would rather you use the least expensive option that does the job than hire anyone you don't need, neon1 included. Prices and terms change, so check each provider's quote before deciding.
 
 ## Do it yourself
 

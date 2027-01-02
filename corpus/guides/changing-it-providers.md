@@ -8,9 +8,10 @@ short:
   - "If the old provider won't cooperate, [start with the domain](#if-they-refuse)."
 type: guide
 status: adopted
-updated: 2026-12-30
+byline: Pradeep Tathineni
+updated: 2027-01-02
 created: 2026-12-29
-edition: "1.1"
+edition: "1.2"
 consumers: [chat, knowledge, ai]
 pdf: true
 audience: "Owners and office managers"
@@ -19,7 +20,7 @@ related: [guides-own-your-accounts, landscape-where-else-to-get-help, guides-bac
 
 # How to change IT providers
 
-The risk is in what only the old provider can reach. Find that out while you're still on good terms.
+To my mind the real risk is whatever only the old provider can reach, so find that out while you're still on good terms.
 
 ## Before you give notice
 
@@ -76,7 +77,7 @@ Keep their records and old backups until you know how long you need them. A mont
 - **If the provider is listed as the owner,** the registrar answers to them. Gather proof that the domain is yours, such as invoices and old emails, and ask your lawyer about it early.
 - **For email and cloud accounts,** use Microsoft's or Google's account recovery for business owners.
 
-Don't lock the provider out in anger. They may be the only one who can fix what breaks that night.
+However it ends, I would not lock the provider out in anger. They may be the only one who can fix what breaks that night.
 
 ## What to ask the next one
 
