@@ -101,3 +101,13 @@ test("lint refuses new words in a printed form under its old edition", () => {
     rmSync(fixture, { recursive: true, force: true });
   }
 });
+
+test("diagram workflow only treats missing drawings as a successful check", async () => {
+  const { missingDrawingsOnly } = await import("./diagram-check.mjs");
+  const missing = "corpus/example.md: diagram abc isn't drawn; run node tools/diagrams.mjs draw";
+  const unused = "diagrams/abc.svg: no diagram uses it; run node tools/diagrams.mjs draw";
+  assert.equal(missingDrawingsOnly(1, `${missing}\n${unused}`), true);
+  assert.equal(missingDrawingsOnly(1, `${missing}\ndiagrams/abc.svg: holds script`), false);
+  assert.equal(missingDrawingsOnly(1, "diagram parser failed"), false);
+  assert.equal(missingDrawingsOnly(0, "diagrams: 1 drawn"), false);
+});

@@ -33,7 +33,7 @@ jobs:
       # Most pushes change words, not diagrams, and stop here. "missing" is a diagram without its drawing, or the reverse
       - id: look
         run: |
-          if node tools/diagrams.mjs check 2>&1 | tee /dev/stderr | grep -qE "isn't drawn|no diagram uses it"; then echo "missing=true" >> "$GITHUB_OUTPUT"; fi
+          node tools/diagram-check.mjs
       - if: steps.look.outputs.missing == 'true'
         run: |
           npm install --prefix tools/.diagram-deps --ignore-scripts --no-audit --no-fund mermaid@11.17.2 playwright@1.66.1
