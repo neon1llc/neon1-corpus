@@ -28,12 +28,15 @@ export function changed(list, current) {
 
 
 /** Every path on a repository's main branch with its id, in one request */
-async function tree(repo) {
+export async function tree(repo) {
   const headers = { "user-agent": "neon1-corpus", ...(process.env.GITHUB_TOKEN && { authorization: `Bearer ${process.env.GITHUB_TOKEN}` }) }
   const answer = await fetch(`https://api.github.com/repos/neon1llc/${repo}/git/trees/main?recursive=1`, { headers, signal: AbortSignal.timeout(10_000) })
   if (!answer.ok) throw new Error(`${repo} answered ${answer.status}`)
   const body = await answer.json()
   if (body.truncated) throw new Error(`${repo} is too large to read at once`)
+  if (!Array.isArray(body.tree) || body.tree.some((entry) => !entry || typeof entry.path !== "string" || typeof entry.sha !== "string")) {
+    throw new Error(`${repo} returned an invalid tree`)
+  }
   return body.tree.map(({ path, sha }) => [`${repo}/${path}`, sha])
 }
 
