@@ -9,9 +9,10 @@
 // tools/.diagram-deps (npm i --prefix tools/.diagram-deps mermaid@11 playwright). A key is the source's hash
 // (markdown.mjs diagramKey), so an edited diagram gets a new drawing and the old one is removed.
 
-import { readFileSync, writeFileSync, readdirSync, mkdirSync, unlinkSync, existsSync } from "node:fs"
+import { readFileSync, writeFileSync, readdirSync, mkdirSync, unlinkSync, existsSync, realpathSync } from "node:fs"
 import { join } from "node:path"
 import { createRequire } from "node:module"
+import { fileURLToPath } from "node:url"
 import { root, load } from "./corpus.mjs"
 import { diagramKey, diagramAlt } from "./markdown.mjs"
 
@@ -218,7 +219,7 @@ function check() {
 }
 
 
-if (process.argv[1] && import.meta.url.endsWith(process.argv[1].split("/").pop())) {
+if (process.argv[1] && realpathSync(process.argv[1]) === realpathSync(fileURLToPath(import.meta.url))) {
   const mode = process.argv[2]
   if (process.argv.length !== 3) { console.error("usage: node tools/diagrams.mjs draw|check"); process.exit(2) }
   else if (mode === "draw") await draw()

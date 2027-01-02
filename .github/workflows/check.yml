@@ -40,9 +40,8 @@ jobs:
       # Every mermaid diagram is drawn, has alt text, and no drawing is left over
       - name: Check diagrams
         run: node tools/diagrams.mjs check
-      # A warning on pages about how neon1 is built when the files behind them change; it never fails the check
-      - name: Look behind the architecture pages
-        continue-on-error: true
+      # Check pages about how neon1 is built against the files behind them
+      - name: Check the architecture pages
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: node tools/sources.mjs

@@ -1,16 +1,16 @@
 #!/usr/bin/env node
 
 // tools/sources.mjs - Says when the files behind a page about how neon1 is built have changed since the page was
-// last checked against them. It only warns: a check always exits 0, so it never holds up a push or a release.
-// Usage: node tools/sources.mjs                  (warn about pages whose files changed)
+// last checked against them. It reports changed pages and fails if it can't check them.
+// Usage: node tools/sources.mjs                  (check pages whose files changed)
 //        node tools/sources.mjs accept <page>    (the page has been checked: record its files as they are now)
 //
 // sources.json lists each page's files as repository/path, with git's id for each as last checked. Git gives a
 // folder one id too, so a listed folder covers everything in it. Files are read from main, which is what's live.
 // Only public repositories belong in the list.
 
-import { existsSync, readFileSync, writeFileSync } from "node:fs"
-import { join, resolve } from "node:path"
+import { existsSync, readFileSync, realpathSync, writeFileSync } from "node:fs"
+import { join } from "node:path"
 import { fileURLToPath } from "node:url"
 import { root } from "./corpus.mjs"
 
@@ -61,14 +61,15 @@ async function main([command, page]) {
   const flag = process.env.GITHUB_ACTIONS ? "::warning title=Check this page::" : ""
   const stale = changed(list, current)
   for (const { page, files } of stale) console.log(`${flag}${page}: ${files.join(", ")} changed since it was last checked`)
-  for (const page of Object.keys(list)) if (!existsSync(join(root, page))) console.log(`${flag}${page} is listed in tools/sources.json but doesn't exist`)
+  const missing = Object.keys(list).filter((page) => !existsSync(join(root, page)))
+  if (missing.length) throw new Error(`${missing.join(", ")} is listed in tools/sources.json but doesn't exist`)
   if (!stale.length) console.log(`${Object.keys(list).length} pages checked: nothing behind them has changed`)
 }
 
-if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
-  // A check that can't be made says so and passes; a page that couldn't be recorded fails
+if (process.argv[1] && realpathSync(process.argv[1]) === realpathSync(fileURLToPath(import.meta.url))) {
+  // A check that can't be made must not look complete
   await main(process.argv.slice(2)).catch((error) => {
     console.log(`Pages not checked: ${error.message}`)
-    if (process.argv[2]) process.exitCode = 1
+    process.exitCode = 1
   })
 }
