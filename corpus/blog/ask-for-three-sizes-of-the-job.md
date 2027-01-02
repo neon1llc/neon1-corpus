@@ -61,7 +61,7 @@ Some jobs have only one sensible size, because a failed drive simply needs repla
 >
 > If there's really only one sensible way to do it, say so and tell us what you ruled out.
 
-neon1's [proposal template](../templates/proposal.md) has room for this, and a [filled-in example](../examples/proposal-options.md) shows a made-up shop choosing between three. Use either with any vendor you like.
+neon1's [proposal template](../templates/proposal.md) has room for most of this, although you'd ask for what an option won't fix and what it costs to run beside it, and a [filled-in example](../examples/proposal-options.md) shows a made-up shop choosing between three. Use either as a model with any vendor you like.
 
 ## Sources
 

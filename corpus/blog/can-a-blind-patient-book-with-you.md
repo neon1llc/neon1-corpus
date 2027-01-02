@@ -4,7 +4,7 @@ title: "Can a blind patient book an appointment with you?"
 summary: "A ten-minute test of your own booking page, what usually breaks, and what to send your web person."
 short:
   - "Put the mouse away and try to book with your own form. If you get stuck, so do some of your patients."
-  - "Labels, buttons, and the calendar cause most of the trouble, and most of it is quick to fix."
+  - "Missing labels, unnamed buttons, pale text, and the calendar are common trouble spots."
   - "[Send this list](#what-to-send-your-web-person) to whoever runs your site."
 type: post
 topic: office
@@ -57,7 +57,7 @@ While those are being fixed, a phone number near the top of the page helps too, 
 
 ## What the law says, and when
 
-The Americans with Disabilities Act was signed on July 26, 1990, before most offices had a website. In 2024, federal agencies finally set out what an accessible website means for government offices and health care. In spring 2026, as the first deadlines arrived, [they pushed them back a year](https://nfb.org/images/nfb/publications/bm/bm26/bm2607/bm260703.htm). The National Federation of the Blind sued in May 2026 to bring the old dates back, and [the court hasn't ruled](https://www.pacermonitor.com/public/case/64778075/National_Federation_of_the_Blind_v_Department_of_Justice_et_al), so these dates could move.
+The Americans with Disabilities Act was signed on July 26, 1990, before most offices had a website. In 2024, federal agencies finally set out what an accessible website means for government offices and health care. In spring 2026, as the first deadlines arrived, [they pushed them back a year](https://nfb.org/images/nfb/publications/bm/bm26/bm2607/bm260703.htm). The National Federation of the Blind sued in May 2026 to bring the old dates back, and as of January 1, 2027, [the court hadn't ruled](https://www.pacermonitor.com/public/case/64778075/National_Federation_of_the_Blind_v_Department_of_Justice_et_al), so these dates could move.
 
 If your practice takes Medicare, Medicaid, or other federal health funding, these are [the new dates](https://www.federalregister.gov/documents/2026/05/11/2026-09266/extension-of-compliance-dates-for-nondiscrimination-on-the-basis-of-disability-accessibility-of-web) for your website and your app:
 
@@ -66,7 +66,9 @@ If your practice takes Medicare, Medicaid, or other federal health funding, thes
 | 15 or more employees | May 11, 2027 |
 | Fewer than 15 employees | May 10, 2028 |
 
- The older duty to serve patients with disabilities still applies today. So does [the rule on front-desk kiosks](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-A/part-84/subpart-I): if yours doesn't work for a patient, check them in at the desk, just as quickly and privately.
+The older duty to serve patients with disabilities still applies today. So does [the rule on front-desk kiosks](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-A/part-84/subpart-I): if yours doesn't work for a patient, check them in at the desk, just as quickly and privately.
+
+An office that takes no federal money is still covered by the Americans with Disabilities Act, which [the Justice Department says includes what you offer online](https://www.ada.gov/resources/web-guidance/), although it has set no detailed technical standard for private offices.
 
 I understand the temptation to buy a product that adds a floating accessibility button and call the matter settled. I would advise against relying on it, because a button can't be counted on to repair the form underneath. The Federal Trade Commission has ordered one such company, accessiBe, to stop making unproven claims that its tool makes websites meet the accessibility standard.
 
@@ -93,6 +95,8 @@ Then ask a patient who uses a screen reader or large text how booking goes for t
 - [The WebAIM Million, 2026](https://webaim.org/projects/million/), WebAIM, March 2026: how many home pages had problems, and which.
 - [Federation sues government agencies over delayed web accessibility rules](https://nfb.org/images/nfb/publications/bm/bm26/bm2607/bm260703.htm), National Federation of the Blind, July 2026: the 2024 rules, the delay, and the lawsuit.
 - [Extension of compliance dates](https://www.federalregister.gov/documents/2026/05/11/2026-09266/extension-of-compliance-dates-for-nondiscrimination-on-the-basis-of-disability-accessibility-of-web), Federal Register, May 11, 2026: the new dates, and the duty that applies now.
+- [Guidance on web accessibility and the ADA](https://www.ada.gov/resources/web-guidance/), US Department of Justice: how the law applies to businesses open to the public.
+- [The 2024 rule on disability in health programs](https://www.federalregister.gov/documents/2024/05/09/2024-09237/nondiscrimination-on-the-basis-of-disability-in-programs-or-activities-receiving-federal-financial), Federal Register, May 9, 2024: kiosks and checking patients in at the desk.
 - [45 CFR 84.83 and 84.84](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-A/part-84/subpart-I), Electronic Code of Federal Regulations: websites, apps, and kiosks.
 - [Court docket, case 1:26-cv-02007](https://www.pacermonitor.com/public/case/64778075/National_Federation_of_the_Blind_v_Department_of_Justice_et_al), a public copy: the lawsuit over the delay.
 - [Consent order against accessiBe](https://search.ftc.gov/system/files/ftc_gov/pdf/d-o.222_3156_-_accessibe_final_consent_package_without_signatures-2.pdf), Federal Trade Commission: no unproven claims that a tool makes any website meet the standard.

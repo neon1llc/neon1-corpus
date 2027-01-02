@@ -38,8 +38,8 @@ The Environmental Protection Agency gives [plain advice by the number](https://w
 | Lead in the soil | What to do |
 |---|---|
 | Getting close to 200 parts per million | Garden with care. Wear gloves, wash hands and vegetables, and put deep-rooted plants in raised beds. If you're pregnant or nursing, limit gardening |
-| 200 to 400 | Grow food in raised beds of clean soil, and cover bare ground. Grow deep-rooted plants in containers |
-| Over 400 | Don't plant in it. Use containers, or for shallow-rooted plants a raised bed with at least 16 inches of clean soil over garden fabric. Grow root vegetables and deep-rooted plants in containers only |
+| 200 to 400 | Everything above, and: grow food in raised beds of clean soil, cover bare ground, and peel root vegetables. Grow deep-rooted plants in containers |
+| Over 400 | Everything above, and: don't plant in it, and cover bare ground or keep it damp. Use containers, or for shallow-rooted plants a raised bed with at least 16 inches of clean soil over garden fabric. Grow root vegetables and deep-rooted plants in containers only |
 
 > [!warning] Before the first seed
 > Lead cannot be seen or smelled, and children are the most sensitive to it, so I strongly advise against growing food directly in city soil that has not been tested.

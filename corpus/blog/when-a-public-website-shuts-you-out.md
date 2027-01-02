@@ -38,7 +38,7 @@ A newer federal rule says what "works" means. It names a published standard, WCA
 | States, cities, counties, and school systems with 50,000 people or more | April 26, 2027 |
 | Smaller ones, and special districts | April 26, 2028 |
 
-For a school system, the number that counts is residents, not students. These dates could move again: the National Federation of the Blind [has sued to undo the delay](https://www.pacermonitor.com/public/case/64778075/National_Federation_of_the_Blind_v_Department_of_Justice_et_al), and the court hasn't ruled.
+For a school system, the number that counts is residents, not students. These dates could move again: the National Federation of the Blind [has sued to undo the delay](https://www.pacermonitor.com/public/case/64778075/National_Federation_of_the_Blind_v_Department_of_Justice_et_al), and as of January 1, 2027, the court hadn't ruled.
 
 The delay didn't pause the older duty. The same notice says governments have "an ongoing obligation" to be accessible, whatever the date.
 
@@ -75,7 +75,7 @@ Before you send it, save a screenshot and note the date. The people who write th
 2. **If that doesn't work,** use the office's grievance procedure.
 3. **At any point within the time limit,** file a complaint, as described below.
 
- Any public body with 50 or more employees [has to publish one](https://www.ecfr.gov/current/title-28/section-35.107). New York City's consumer agency, for one, [asks for a grievance within 60 days](https://www.nyc.gov/site/dca/about/dcwp-accessibility-statement.page) of the problem, so note the date early.
+Any public body with 50 or more employees [has to publish a grievance procedure](https://www.ecfr.gov/current/title-28/section-35.107). New York City's consumer agency, for one, [asks for a grievance within 60 days](https://www.nyc.gov/site/dca/about/dcwp-accessibility-statement.page) of the problem, so note the date early.
 
 You can also [file a complaint with the Justice Department](https://www.ada.gov/file-a-complaint/), online or by mail. You generally have [180 days from the problem](https://www.law.cornell.edu/cfr/text/28/35.170), so don't wait for the office's process to finish. The department's review can take up to three months, and it can't investigate every one, though it says each one helps it see where the problems are. Specialists on the [ADA Information Line](https://www.ada.gov/infoline/), 800-514-0301 (TTY 1-833-610-1264), answer questions Monday to Friday.
 

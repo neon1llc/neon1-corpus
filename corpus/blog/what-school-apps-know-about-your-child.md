@@ -42,13 +42,15 @@ New York City posts [its company list](https://www.schools.nyc.gov/about-us/poli
 
 ## Where the promise is thinner
 
-An app a teacher found online is [supposed to go through the same review](https://www.schools.nyc.gov/about-us/policies/guidance-on-artificial-intelligence), even if signing up took one click, but some never go through it. The free game your child opened from a link in class may not have been reviewed either.
+An app a teacher found online is [supposed to go through the same review](https://www.schools.nyc.gov/about-us/policies/guidance-on-artificial-intelligence), even if signing up took one click. A [state audit in April 2026](https://www.osc.ny.gov/files/state-agencies/audits/pdf/sga-2026-23n6.pdf) found, though, that the city's public schools don't keep a full list of the applications each school uses. The free game your child opened from a link in class may not have been reviewed either.
 
 For children under 13, federal rules apply to the company itself, if its service is made for children or it knows a child is using it. Since April 22, 2026, such an online service:
 
 - [can't keep a child's information indefinitely](https://www.law.cornell.edu/cfr/text/16/312.10),
 - has to publish how long it keeps that information, and
 - needs [separate permission from a parent](https://www.finnegan.com/en/insights/articles/coppas-amended-rule-is-now-in-full-effect-what-operators-need-to-know.html) to share the information for things like targeted ads or training AI.
+
+New York also protects teenagers: under its [Child Data Protection Act](https://ag.ny.gov/child-data-protection-act-guidance), in effect since June 20, 2025, a service that knows a user is 13 to 17, or is aimed at them, generally needs the teen's consent to use their data beyond what is strictly necessary.
 
 When the Federal Trade Commission wrote those rules, it proposed more for school apps, then [left that part out](https://www.govinfo.gov/content/pkg/FR-2025-04-22/html/2025-05904.htm) for now. A great deal therefore rests on the school's own care, and in my view a courteous question from a parent is a helpful encouragement to it.
 
@@ -71,7 +73,7 @@ Send it to the principal, and copy the teacher so nobody is surprised. You may w
 - [ ] Open each app together and look at the profile. Take out the photo, the birthday, and the full name if it lets you.
 - [ ] Give each school account its own password, and keep them in a password manager you control.
 - [ ] Turn off the microphone, camera, and location for any app that doesn't need them for the lesson.
-- [ ] Delete the ones from last year. Write to the company and ask it to erase the account too.
+- [ ] Delete the ones from last year. Ask the school to have the company erase the account too, and if you made the account yourself, write to the company.
 - [ ] Ask your child which app they'd get rid of, and why. You'll learn something the privacy policy won't tell you.
 
 Bring it up at a parents' meeting as well. One parent asking gets a reply, but ten parents asking can get a list onto the school's website, where the next family won't have to ask.
@@ -81,6 +83,8 @@ Bring it up at a parents' meeting as well. One parent asking gets a reply, but t
 - [Education Law section 2-d](https://www.nysenate.gov/legislation/laws/EDN/2-D), New York State Senate: the parents' bill of rights and what schools must publish.
 - [Data privacy and security quick reference](https://www.nysed.gov/sites/default/files/programs/data-privacy-security/2026-data-privacy-and-security-quick-reference.pdf), New York State Education Department, 2026: what districts owe families.
 - [Agreements with outside entities](https://www.schools.nyc.gov/about-us/policies/data-privacy-and-security-policies/supplemental-information-for-parents-about-doe-agreements-with-outside-entities), New York City Public Schools: the list, its limits, and who to ask.
+- [Privacy and security of student data](https://www.osc.ny.gov/files/state-agencies/audits/pdf/sga-2026-23n6.pdf), New York State Comptroller, April 2026: the schools' application inventory.
+- [Child Data Protection Act guidance](https://ag.ny.gov/child-data-protection-act-guidance), New York State Attorney General: what covers ages 13 to 17.
 - [34 CFR 99.10](https://www.law.cornell.edu/cfr/text/34/99.10), Cornell Legal Information Institute: the right to see a child's records within 45 days.
 - [16 CFR 312.10](https://www.law.cornell.edu/cfr/text/16/312.10), Cornell Legal Information Institute: no indefinite keeping of children's information.
 - [COPPA's amended rule is now in full effect](https://www.finnegan.com/en/insights/articles/coppas-amended-rule-is-now-in-full-effect-what-operators-need-to-know.html), Finnegan, May 2026: the April 22 deadline, and separate consent for ads and AI training.

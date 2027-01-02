@@ -61,7 +61,7 @@ With an average fee of about $377 in mind, I would encourage anyone with an ordi
 
 ## If you do pay someone
 
-In New York City, tax preparers have to follow [these rules](https://www.nyc.gov/site/dca/talk-money/file-your-taxes-rights.page), and most are easy to check at the counter:
+In New York City, tax preparers have to follow [these rules](https://www.nyc.gov/site/dca/talk-money/file-your-taxes-rights.page) (some don't apply to lawyers, certified public accountants, and IRS enrolled agents), and most are easy to check at the counter:
 
 - [ ] They give you a written list of every charge before they start, in the language you speak with them.
 - [ ] The fee doesn't depend on the size of your refund.
@@ -71,7 +71,7 @@ In New York City, tax preparers have to follow [these rules](https://www.nyc.gov
 
 Look at the bank account number on line 35d of your Form 1040 before you sign. The refund goes wherever that number says.
 
-If something's wrong, call 311 and file a complaint. Outside the city, your state's tax department or attorney general takes them.
+If something's wrong, call 311 and file a complaint. Anywhere, you can [report a preparer to the IRS](https://www.irs.gov/help/report-fraud/make-a-complaint-about-a-tax-return-preparer), and many states take complaints too.
 
 ## Get the refund by direct deposit
 
@@ -90,6 +90,6 @@ You could also become the volunteer next year. The city [trains people from Nove
 - [Consumer Bill of Rights Regarding Tax Preparers](https://www.nyc.gov/site/dca/talk-money/file-your-taxes-rights.page), New York City Department of Consumer and Worker Protection: loans, transfers, written charges, and paper checks.
 - [FAQ about NYC Free Tax Prep](https://www.nyc.gov/site/dca/talk-money/file-your-taxes-faqs.page), New York City Department of Consumer and Worker Protection: income limits for the 2027 season, the average fee, and what volunteers can't prepare.
 - [Become a volunteer preparer](https://www.nyc.gov/assets/dca/downloads/pdf/talk-money/TP26-Volunteer-flyer-English.pdf), New York City Department of Consumer and Worker Protection: the training months and the weekly shift.
-- [IRS opens 2026 filing season](https://www.irs.gov/newsroom/irs-opens-2026-filing-season), IRS, January 2026: when refunds with the two credits arrived.
+- [IRS opens 2026 filing season](https://www.irs.gov/newsroom/irs-opens-2026-filing-season), IRS, January 2026: when the IRS expected refunds with the two credits to arrive.
 - [Free tax return preparation](https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers), IRS: volunteer sites and the phone number.
 - [Do your taxes for free](https://www.irs.gov/e-file-do-your-taxes-for-free) and [How to file](https://www.irs.gov/filing/individuals/how-to-file), IRS: Free File and its income limit.

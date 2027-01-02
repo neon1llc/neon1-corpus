@@ -56,11 +56,11 @@ The list's authors have [plain advice](https://www.helpnetsecurity.com/2026/08/0
 
 > "Stop trying to build a model that cannot be fooled. Build the system around it, so that when the model is fooled, and it will be, nothing important breaks."
 
-In practice, that means having a person approve anything that spends, sends, or deletes until you've seen the automation get the job right many times, and keeping the switch that turns it off somewhere everyone can find.
+In practice, that means having a person approve anything that spends, sends, or deletes, or that can't be undone, and keeping the switch that turns it off somewhere everyone can find.
 
 ## 3. How you'll check its answers
 
-Take thirty real examples from last month, including the strange ones, and remove the names if the tool belongs to another company. Write down the right answer for each one before the automation sees them, so that you're comparing its work with your judgment and not talking yourself into its answers.
+Take thirty real examples from last month, including the strange ones, and if the tool belongs to another company, first remove anything that could identify a person, such as names, dates, phone numbers, and account numbers. A medical office should use made-up examples unless that company has signed a business associate agreement with it. Write down the right answer for each one before the automation sees them, so that you're comparing its work with your judgment and not talking yourself into its answers.
 
 If it answers questions from your documents, ask it to show the passage it used, and then read the passage, because a real document can be cited for something it doesn't say. Try a question your documents can't answer as well, and expect it to tell you it doesn't know.
 

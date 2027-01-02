@@ -12,7 +12,7 @@ status: adopted
 updated: 2027-01-01
 created: 2026-12-29
 about_on: 2027-01-26
-about: "Tax filing season"
+about: "Around the start of tax filing season"
 byline: "Pradeep Tathineni"
 edition: "1.2"
 consumers: [chat, blog, ai]
@@ -34,7 +34,7 @@ Your office has a legal reason as well. The FTC's Safeguards Rule, which [covers
 Because clients are likelier to follow one instruction than four, I recommend choosing a single method that your office can realistically keep up and telling every client the same thing. The list below is in my order of preference, and you may stop at the first option that suits your practice.
 
 1. **The portal in your tax software.** Many programs include one. The client signs in, uploads, and later finds the finished return in the same place.
-2. **An upload link from the storage service you already pay for.** Several business file services can make a link that lets a client add files without seeing anyone else's. Make one per client and close it after the season.
+2. **An upload link from the storage service you already pay for.** Several business file services can make a link that lets a client add files without seeing anyone else's. Make one per client, give it to them on paper, in person or by mail, not by email, and close it after the season.
 3. **Paper, in person.** Scan it, hand it back, and nothing crosses the internet. For some clients this will always be the easiest way.
 
 Whichever you choose, check five things before the first client uses it:
@@ -76,7 +76,7 @@ Some will, however clear your message was, and I would respond with help rather 
 3. Reply in a fresh message, so their attachment doesn't travel again, and include the instructions.
 
 > [!warning] If email is the only option
-> A client who truly can't use anything else can lock the file with a password and tell you the password by phone. The IRS asks for the same when it accepts documents by email: [encrypt the file, and never email the password](https://www.irs.gov/help/sending-and-receiving-emails-securely).
+> A client who truly can't use anything else can lock the file with a password and tell you the password by phone. The IRS asks for the same when someone emails documents to the employee handling their case: [encrypt the file, and never email the password](https://www.irs.gov/help/sending-and-receiving-emails-securely).
 
 ## Clear out last year
 
@@ -88,4 +88,5 @@ Search your mailbox for "W-2," "1099," and "SSN," and move or delete what turns 
 - [16 CFR 314.4](https://www.ecfr.gov/current/title-16/section-314.4), eCFR: encryption in transit and at rest, multi-factor sign-in, and disposal. Where encryption isn't feasible, the rule allows another safeguard that your Qualified Individual approves.
 - [Security Summit warns tax pros to watch out for phishing emails and other attacks](https://www.irs.gov/newsroom/security-summit-warns-tax-pros-to-watch-out-for-phishing-emails-and-other-attacks), IRS (IR-2026-85, August 4, 2026): the new client scam.
 - [Sending and receiving emails securely](https://www.irs.gov/help/sending-and-receiving-emails-securely), IRS: encrypting attachments, and giving the password by phone.
+- [Interim guidance on encrypted email](https://www.irs.gov/pub/foia/ig/spder/pvcy-10-0926-0009.pdf), IRS, September 2026: the email option for open cases, through September 30, 2028.
 - [Publication 4557, Safeguarding Taxpayer Data](https://www.irs.gov/pub/irs-pdf/p4557.pdf), IRS: encrypting files and emails that hold client information.

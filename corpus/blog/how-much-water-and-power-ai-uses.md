@@ -4,7 +4,7 @@ title: "How much water and power does AI use?"
 summary: "Very little for one question, and a great deal for the town beside the data center."
 short:
   - "One typical text question uses about five drops of water at the data center, by Google's own count."
-  - "The strain falls on particular places. A large data center can use as much water as a town."
+  - "The strain falls on particular places. The largest data centers can use as much water as a town."
   - "If one is planned near you, [ask these six questions](#what-to-ask-when-one-is-planned-near-you) at the meeting."
 type: post
 topic: earth
@@ -30,14 +30,14 @@ You may have heard that every question you ask AI pours out a bottle of water, a
 | Estimate | What it measured | Electricity | Water |
 |---|---|---|---|
 | Google, measured May 2025 | A typical Gemini apps text question | 0.24 watt-hours | 0.26 milliliters, at the data center |
-| The Washington Post and UC Riverside, 2024 | GPT-4 writing one 100-word email | Not given here | 519 milliliters |
+| The Washington Post and UC Riverside, 2024 | GPT-4 writing one 100-word email | 140 watt-hours | 519 milliliters |
 | OpenAI, December 2026 | Its typical query | 0.33 watt-hours | Almost none at the data center, and about 0.9 milliliters to make the electricity |
 
 In August 2025, Google [published measurements of its own service from that May](https://cloud.google.com/blog/products/infrastructure/measuring-the-environmental-impact-of-ai-inference). A typical text question to its Gemini apps used 0.24 watt-hours of electricity and 0.26 milliliters of water, or about five drops. MIT Technology Review compared the electricity to [one second of a microwave](https://www.technologyreview.com/2025/08/21/1122288/google.gemini.ai.energy/).
 
 Even if you asked 50 of those a day, the water would come to less than a tablespoon.
 
-The bottle comes from a 2024 estimate by The Washington Post and researchers at the University of California, Riverside: [519 milliliters for GPT-4 to write one 100-word email](https://www.techrepublic.com/article/generative-ai-data-center-water-use/). The gap is less mysterious than it looks, because a figure like this depends on which model you study, how old it is, where it runs, and whether you count the water used at the power plant as well as at the data center. The bottle counted more than the cooling water at the data center, while Google counted only the data center.
+The bottle comes from a 2024 estimate by The Washington Post and researchers at the University of California, Riverside: [519 milliliters for GPT-4 to write one 100-word email](https://www.techrepublic.com/article/generative-ai-data-center-water-use/). The gap is less mysterious than it looks, because a figure like this depends on which model you study, how old it is, where it runs, and whether you count the water used at the power plant as well as at the data center. The bottle [also counted water used to make the electricity](https://arxiv.org/pdf/2304.03271v5), while Google counted only the data center.
 
 In December 2026, [OpenAI put its typical query](https://openai.com/index/how-much-water-and-electricity-does-ai-use/) at 0.33 watt-hours, with almost no water at the data center and about 0.9 milliliters to make the electricity.
 
@@ -51,7 +51,7 @@ In the United States it was about 4.7 percent in 2024, and in a June 2026 report
 
 ## The town next door
 
-National averages hide where the burden actually lands. Nearly half of the country's data center capacity sits in [five regional clusters](https://www.iea.org/reports/energy-and-ai/executive-summary). A large one can take [1 to 5 million gallons of water a day](https://www.datacenterknowledge.com/sustainability/a-new-front-in-the-water-wars-your-internet-use), as much as a town of 10,000 to 50,000 people.
+National averages hide where the burden actually lands. Nearly half of the country's data center capacity sits in [five regional clusters](https://www.iea.org/reports/energy-and-ai/executive-summary). In a [2026 study of 65 large data centers](https://pacinst.org/wp-content/uploads/2026/09/Issue-Brief_AI-Data-Centers-2026_Final.pdf), a typical one drew about 121,000 gallons of water a day and the largest 3.9 million. Those are yearly averages, and hot days run much higher. An often-cited [2023 figure of 1 to 5 million gallons a day](https://www.datacenterknowledge.com/sustainability/a-new-front-in-the-water-wars-your-internet-use), as much as a town of 10,000 to 50,000 people, describes the extreme end.
 
 Given demand on that scale, I believe the people who live beside a proposed data center should be able to weigh it, with real numbers in front of them, before the permits are signed, whatever they ultimately decide.
 
@@ -88,6 +88,8 @@ A company with good answers will be glad you asked in public, and it shouldn't o
 - [Sending one email with ChatGPT is the equivalent of consuming one bottle of water](https://www.techrepublic.com/article/generative-ai-data-center-water-use/), TechRepublic, September 2024: the 519-milliliter estimate.
 - [How much water and electricity does AI use?](https://openai.com/index/how-much-water-and-electricity-does-ai-use/), OpenAI, December 2026: its own median query.
 - [A new front in the water wars](https://www.datacenterknowledge.com/sustainability/a-new-front-in-the-water-wars-your-internet-use), The Washington Post, April 2023, republished: what a large data center can use.
+- [AI data centers, issue brief](https://pacinst.org/wp-content/uploads/2026/09/Issue-Brief_AI-Data-Centers-2026_Final.pdf), Pacific Institute, September 2026: water drawn by 65 facilities.
+- [Making AI less "thirsty"](https://arxiv.org/pdf/2304.03271v5), UC Riverside and UT Arlington researchers: water at the data center and at the power plant.
 - [Energy and AI: executive summary](https://www.iea.org/reports/energy-and-ai/executive-summary), International Energy Agency, 2025: the five clusters.
 - [World Energy Outlook 2026](https://www.iea.org/files/89d1ee44-1629-4c32-bf8f-1fa02fed074c/WorldEnergyOutlook2026.pdf), International Energy Agency: the world's share in 2025 and the 2030 projection.
 - [United States data center energy usage report, 2025 update](https://eta-publications.lbl.gov/publications/united-states-data-center-energy-2025), Lawrence Berkeley National Laboratory, June 2026: the share of US electricity in 2030.
