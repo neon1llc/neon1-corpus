@@ -2,6 +2,12 @@
 
 Every substantive change to the legal pages, newest first, so a lawyer can review it. The terms of use and privacy policy mirror `apps/web/src/legal/` in the 1NEON repo, and the service agreement mirrors `packages/domain/src/agreement.ts`, so a change here is made there too.
 
+## Privacy 7.42, January 2, 2027: typing rhythm, and rougher figures
+
+- **policies/privacy.md 7.42.** Adds how typing went in a field: five rough answers, added to monthly totals with no visit ID, kept 13 months, and not counted with Global Privacy Control, which until now changed nothing. A field's seconds, copied text, and search matches are kept as rough steps, and the size of text copied from a form field isn't kept.
+- **company/monitoring.md 2.16.** The same, in the table of what is recorded.
+- Publish with the site and Amplify versions that do it, then switch the part on.
+
 ## Cookie notice 4.26, January 1, 2027: bright's reading voice and speed
 
 - **policies/cookies.md 4.26.** `bright.read` now keeps the reading voice and speed in place of the pace. Reading is done by the device's own voice or played from a recording bright made from its own lesson text, and nothing read is sent to another company. Publish with the bright version that adds the voice and speed choices.
