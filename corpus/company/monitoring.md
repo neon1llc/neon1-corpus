@@ -6,9 +6,9 @@ short:
   - "neon1.tech monitors and records visits to its public pages, and the shape of 1NEON's screens, with its own code. You can turn it off in your privacy choices, linked from the foot of a page."
 type: page
 status: adopted
-updated: 2027-01-01
+updated: 2027-01-02
 created: 2026-12-26
-edition: "2.15"
+edition: "2.16"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 origin: "neon1-site, neon1-amplify, and neon1-aws-core source code"
@@ -33,7 +33,8 @@ neon1 monitors and records activity across its website and related services to p
 
 | Category | What it includes | Kept for |
 |---|---|---|
-| Visits | Pages viewed, clicks, scrolling, time on a page, load speed, how quickly a page answers a press, how much it shifts while open, errors, pointer movement, repeated or unanswered clicks, time away from the tab, idle time, that something was copied or pasted and how much was copied, which form fields were used, for how long, whether they were filled in, that a form was sent, that you searched and how many pages matched, and that you opened Neo, asked it, or got an answer | 90 days |
+| Visits | Pages viewed, clicks, scrolling, time on a page, load speed, how quickly a page answers a press, how much it shifts while open, errors, pointer movement, repeated or unanswered clicks, time away from the tab, idle time, that something was copied or pasted and roughly how much was copied, which form fields were used, for roughly how long, whether they were filled in, that a form was sent, that you searched and whether none, a few, or many pages matched, and that you opened Neo, asked it, or got an answer | 90 days |
+| Typing rhythm | For a form field: rough steps for the wait before typing, longer pauses, pace, corrections, and whether paste or autofill helped. Added to monthly totals with no visit ID. Not counted with Global Privacy Control | 13 months |
 | Activity (session recordings) | A replay of the pages as you use them, to find what's confusing, improve the site, and spot abuse | 30 days |
 | Device | Browser, operating system, language, time zone, screen and window size, the site or campaign that brought you, and similar details | 90 days |
 | Network and location | IP address, network, connection details including a technical signature of your browser's connection, and country, region, and city | 90 days |

@@ -2,6 +2,12 @@
 
 Every substantive change to the legal pages, newest first, so a lawyer can review it. The terms of use and privacy policy mirror `apps/web/src/legal/` in the 1NEON repo, and the service agreement mirrors `packages/domain/src/agreement.ts`, so a change here is made there too.
 
+## Privacy 7.42, January 2, 2027: typing rhythm, and rougher figures
+
+- **policies/privacy.md 7.42.** Adds how typing went in a field: five rough answers, added to monthly totals with no visit ID, kept 13 months, and not counted with Global Privacy Control, which until now changed nothing. Time in a field, copied text, and search matches are kept as rough steps, and the size of text copied from a form field isn't kept.
+- **company/monitoring.md 2.16.** The same, in the table of what is recorded.
+- Publish with the site and Amplify versions that do it, then switch the part on.
+
 ## Terms 1.23, How neon1 uses AI 2.20, Privacy in 1NEON 1.14, and Privacy in bright 1.8, January 1, 2027: AI credit is gone
 
 - **policies/terms.md 1.23.** Section 2 no longer has AI credit: no free allowance, no adding credit, no prices, and no refund terms for it. Neo's Project tab is free, with 40 questions a day for each person, one monthly limit for everyone together, and a smaller one for free accounts. neon1 may change the limits. Section 8 drops "bright uses no AI credit".
