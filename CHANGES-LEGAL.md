@@ -2,6 +2,13 @@
 
 Every substantive change to the legal pages, newest first, so a lawyer can review it. The terms of use and privacy policy mirror `apps/web/src/legal/` in the 1NEON repo, and the service agreement mirrors `packages/domain/src/agreement.ts`, so a change here is made there too.
 
+## Terms 1.24 and Privacy in bright 1.9, January 2, 2027: a learner's own account at 18
+
+- **policies/privacy-bright.md 1.9.** At 18 every sign-in a parent opened ends. Before, the page said only that a learner "can too" have their own account from 18, and in practice had to write to neon1. Now it says how: to the email the learner saved and proved from 13 on, or, without one, by asking with an email and a birth month, which neon1 checks first. It adds that the learner's data is held until then, what a parent sees of it before and after 18, and how long the saved email and a request are kept.
+- **policies/terms.md 1.24.** Section 8 says the same in one sentence.
+- Publish with the bright version that has the page, and change the date to that day.
+- For a lawyer: none. neon1's own check (it knows the learner, a call, or in person) is recorded with each yes.
+
 ## Terms 1.23, How neon1 uses AI 2.20, Privacy in 1NEON 1.14, and Privacy in bright 1.8, January 1, 2027: AI credit is gone
 
 - **policies/terms.md 1.23.** Section 2 no longer has AI credit: no free allowance, no adding credit, no prices, and no refund terms for it. Neo's Project tab is free, with 40 questions a day for each person, one monthly limit for everyone together, and a smaller one for free accounts. neon1 may change the limits. Section 8 drops "bright uses no AI credit".

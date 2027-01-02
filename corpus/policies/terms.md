@@ -8,9 +8,9 @@ short:
   - "For the portal, neon1's liability is capped at the fees your organization paid in the 12 months before a claim."
 type: policy
 status: adopted
-updated: 2027-01-01
+updated: 2027-01-02
 created: 2026-11-06
-edition: "1.23"
+edition: "1.24"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/1NEON/terms"
@@ -102,7 +102,7 @@ bright, at neon1.tech/bright, is neon1's place to learn and be tutored. It uses 
 - That parent can invite the other parent, or approve one who uses a parent code, and that parent then has the same choices.
 - A sign-in card or PIN opens the child's account, so keep it as you would a key.
 - A parent can't remove another parent. [Privacy in bright](https://neon1.tech/knowledge/policies/privacy-bright/#who-can-use-it) says when a parent can leave.
-- From 13, a parent can move the child to their own account.
+- From 13, a parent can move the child to their own account. At 18, sign-ins from a parent end, and the learner gets their own account with their work once the email they saved, or neon1, confirms it's them.
 - A parent or guardian who links a learner under 18 accepts these terms for that learner and is responsible for how the learner uses bright.
 
 - **Teens.** A linked guardian sees a teen's tutoring and practice, and what a teen shares with the tutor. A teen's notebook and pages stay private unless the teen shares them. A teen with their own account decides whether to delete their data. A guardian's access ends when the learner turns 18. [Privacy in bright](https://neon1.tech/knowledge/policies/privacy-bright/#who-sees-what) lists who sees what.

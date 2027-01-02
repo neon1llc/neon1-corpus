@@ -2,6 +2,10 @@
 
 neon1-corpus releases use `v0.MINOR.PATCH`: a new document is a minor release, and a correction or clarification is a patch (see the [versioning standard](corpus/standards/versioning.md)). Releases up to v0.23.1 are listed with their bundles on GitHub's releases page. From v0.24.1, the deploy workflow tags each version in this file and publishes its bundles.
 
+## Unreleased
+
+- Privacy in bright (1.9), Terms (1.24), bright (1.22), and its help answers (1.9): how a learner gets their own account at 18, and that their work is held until they do.
+
 ## v0.62.0 - 2027-01-01
 
 ### Added

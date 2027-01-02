@@ -4,9 +4,9 @@ title: Privacy in bright
 summary: "What bright holds about learners, who sees it, how long it stays, and the choices parents, teens, and adults have."
 type: policy
 status: adopted
-updated: 2027-01-01
+updated: 2027-01-02
 created: 2026-12-26
-edition: "1.8"
+edition: "1.9"
 consumers: [knowledge, ai]
 published: "https://neon1.tech/knowledge/policies/privacy-bright/"
 pdf: true
@@ -31,7 +31,8 @@ bright (neon1.tech/bright) is neon1's place to learn and be tutored. It uses you
 
 - A single-use code (that device, up to 30 days), a printed card (works up to a year), or a sign-in name and PIN (until changed). Card and PIN sign in for a day. Each opens only that child's account.
 - A parent can replace, turn off, or sign out any time. Card and PIN are kept scrambled, irreversibly, with last use. Scanning uses the camera; no picture leaves the device.
-- From 13, a parent can give the child their own account with the child's email; the record moves unchanged and codes, card, and PIN stop. From 18 the learner can too. The parent is emailed at 13 and the month before 18.
+- From 13, a parent can give the child their own account with the child's email; the record moves unchanged and codes, card, and PIN stop. The parent is emailed at 13 and the month before 18.
+- At 18, sign-ins from a parent end. If the learner saved their own email from 13 on, and proved it with a code, their account goes there with everything in it. Otherwise their card, PIN, old device, or a link from a parent opens a page where they ask with an email and their birth month, and neon1 checks that it's them first. Until they have their own account, their data is held, and neither inactivity nor a parent deletes it.
 
 **Linking a second parent**
 
@@ -55,7 +56,7 @@ neon1 LLC runs bright and is the only company that collects information in it: 4
 | Who | Sees |
 |---|---|
 | **You** | Everything in your notebook starts private; only what you show is shared, and you can take it back. Under 18, what you show your tutor, your parent sees too |
-| **Guardians** (learner under 18) | Sessions, assignments, messages, recaps, skill levels, practice time and results, what the learner shares with the tutor, and an optional weekly email. They can't change a teen's work or read what the teen keeps private. Access ends at 18 |
+| **Guardians** (learner under 18) | Sessions, assignments, messages, recaps, skill levels, practice time and results, what the learner shares with the tutor, and an optional weekly email. They can't change a teen's work or read what the teen keeps private. Access ends at 18. For a learner without their own account, a parent sees the email saved for it, and can remove it, until 18; after that, only the name, and that someone asked for the account |
 | **Tutor** (neon1) | Sessions, assignments, messages, and levels of those taught; for a teen, also their own practice (progress, self-checks, levels, history), which a teen can't hide. Never notes or a page a teen keeps private, or an adult's solo study. To run bright, also the name, age group, and linked parents of everyone who has a learning profile |
 | **A tutor's colleague** (learner 13 to 17) | Nothing until the guardian approves; then only given subjects, no messages or notes, and pages only if the tutor opens them. Never a child under 13 |
 | **Supporters** an adult chooses | Only what's granted, by subject; revocable |
@@ -83,7 +84,7 @@ An adult can take these courses alone or lead one live for a team. Joining a liv
 ## Inactive learners
 
 - Nudges after 7, 21, and 45 days without study, switchable per person and kind. A minor's guardians get copies, and their choices apply to the teen's.
-- After 12 months without study, learner data is deleted, with a warning at 11 months to learner and guardians and a copy offered. Studying, or choosing to keep the data, cancels it. Tutored accounts are kept while tutoring continues. The shared neon1 account is never deleted by this.
+- After 12 months without study, learner data is deleted, with a warning at 11 months to learner and guardians and a copy offered. Studying, or choosing to keep the data, cancels it. A learner of 18 who doesn't have their own account yet is not counted as inactive. Tutored accounts are kept while tutoring continues. The shared neon1 account is never deleted by this.
 
 ## How long bright keeps it
 
@@ -93,6 +94,7 @@ An adult can take these courses alone or lead one live for a team. Joining a liv
 | A child's details without a parent's consent | To ask for consent | 30 days, or up to 14 more if the email before it can't be sent |
 | Live team sessions (first names and answers) | To run the session | 30 days after it opens |
 | Sign-in codes, cards, and PINs | To let a child in | Until used, replaced, turned off, or expired |
+| The email a learner saves for their own account, and a request for it at 18 (email, whether the birth month matched, and any note) | To give the learner their work | Until they have the account, the email is removed, or the request is answered |
 | The record of consent and of an erasure, and the security log | To show what was agreed and who did what | Consent while the learner uses bright and three years after erasure; the rest three years. No lessons, messages, or notes |
 | Server logs (times and errors) | To fix faults | 30 days |
 | Signs that a program sent a request: its browser and network details, and how often the same sender asked, repeated a request, or was refused in the last minute | To see how much use is automated; nothing is refused because of this check | Not saved by this check; only hourly totals that name no one, about 13 months |

@@ -7,9 +7,9 @@ consumers: [site, chat, knowledge, ai]
 pdf: false
 origin: "neon1-bright apps/web/src and docs, v0.1.0"
 status: adopted
-updated: 2027-01-01
+updated: 2027-01-02
 created: 2026-12-28
-edition: "1.8"
+edition: "1.9"
 ---
 
 # FAQs
@@ -93,6 +93,10 @@ With a code, a card to scan, or a PIN that you make. They need no email or passw
 ### What can a parent see?
 
 Sessions, messages, assignments, skill levels, and practice time and results until the learner turns 18. [Watch it](https://neon1.tech/bright/live?play=report).
+
+### What happens when a learner turns 18?
+
+Their work becomes private to them, and codes, cards, and PINs from a parent stop signing them in. From 13 they can save their own email in **Account**, and their account goes there at 18 with all their work. With no email saved, they use their card, PIN, or old device once more to ask for their account, and neon1 checks that it's them. Nothing is deleted while they wait.
 
 ### Can the other parent join?
 
