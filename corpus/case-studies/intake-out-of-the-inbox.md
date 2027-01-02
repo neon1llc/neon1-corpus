@@ -7,11 +7,11 @@ status: adopted
 client: dermatology practice
 area: workflows
 kind: partner
-role: "As neon1, as a subcontractor"
+role: "Lead engineer, as a subcontractor"
 when: "2026"
-updated: 2026-12-28
+updated: 2027-01-02
 created: 2026-11-06
-edition: "2.5"
+edition: "2.6"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 key: dermatology

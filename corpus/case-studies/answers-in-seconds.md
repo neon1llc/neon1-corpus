@@ -7,11 +7,11 @@ status: adopted
 client: accounting firm
 area: "cloud & AI"
 kind: partner
-role: "As neon1, as a subcontractor"
+role: "Lead engineer, as a subcontractor"
 when: "2026"
-updated: 2027-01-01
+updated: 2027-01-02
 created: 2026-11-06
-edition: "2.7"
+edition: "2.8"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 key: accounting

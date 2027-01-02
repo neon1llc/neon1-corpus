@@ -10,7 +10,7 @@ type: page
 status: adopted
 updated: 2027-01-02
 created: 2025-09-07
-edition: "1.16"
+edition: "1.17"
 consumers: [knowledge, chat, ai]
 pdf: false
 audience: "Clients, partners, and anyone checking how long neon1 has been working and on what"
@@ -26,7 +26,7 @@ The records are the [state registration](registration.md), case studies, release
 | When | What happened | Record |
 |---|---|---|
 | December 28, 2026 | bright opened to everyone | [bright](../products/bright.md) |
-| December 21, 2026 | bright, free courses and tutoring for any age, started | [bright](../products/bright.md) |
+| December 21, 2026 | bright, free courses, and tutoring, for any age, started | [bright](../products/bright.md) |
 | November 12, 2026 | First blog post | [Tax preparers are financial institutions](https://neon1.tech/blog/tax-preparers-are-financial-institutions/) |
 | November 10, 2026 | Neo, the site's assistant, first released | [Neo release notes](https://github.com/neon1llc/neon1-chat/blob/main/CHANGELOG.md), v0.1.0 |
 | November 10, 2026 | 1NEON, the client portal, first released | [1NEON release notes](https://github.com/neon1llc/neon1-1NEON/blob/main/CHANGELOG.md), v0.1.0 |

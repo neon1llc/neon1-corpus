@@ -8,9 +8,9 @@ short:
   - "For a system that needs looking after, choose ongoing care."
 type: page
 status: adopted
-updated: 2026-12-30
+updated: 2027-01-02
 created: 2026-12-09
-edition: "1.6"
+edition: "1.7"
 consumers: [site, chat, knowledge, ai]
 pdf: true
 audience: "Owners, managers, and technical leads deciding how to start"
@@ -85,7 +85,7 @@ Updates, checks, and set response times within neon1's working hours, under a mo
 
 Choose it when:
 
-- A system is in use and nobody on your side has time to look after it.
+- A system is in use, and whoever runs it day to day wants updates and checks handled.
 - You want a named person to call who already knows the setup.
 
 ## How each is priced

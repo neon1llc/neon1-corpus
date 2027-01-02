@@ -1,16 +1,16 @@
 ---
 id: company-pricing
 title: How neon1 prices its work
-summary: "What a project costs, what the price includes, when it can change, and how you pay."
+summary: "How a price is worked out, what it includes, when it can change, and how you pay."
 short:
   - "You get a written estimate, with the hours behind it, and approve it before work starts."
   - "If the work takes fewer hours, you pay for fewer. It never passes the high end without your approval."
   - "A small fix gets one quote, with nothing paid up front."
 type: page
 status: adopted
-updated: 2026-12-30
+updated: 2027-01-02
 created: 2026-11-13
-edition: "1.23"
+edition: "1.24"
 consumers: [knowledge, chat, ai]
 pdf: true
 featured: true
