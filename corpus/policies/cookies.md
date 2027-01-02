@@ -6,7 +6,7 @@ type: policy
 status: adopted
 updated: 2027-01-01
 created: 2026-11-06
-edition: "4.25"
+edition: "4.26"
 consumers: [site, knowledge, ai]
 pdf: true
 published: "https://neon1.tech/1NEON/cookies"
@@ -155,7 +155,7 @@ These cookies are strictly necessary. All but `__Secure-bright_in` can only be r
 | `bright.who` (local storage) | The initial shown at the top of the page, so the bar doesn't shift while your account loads | Until you sign out |
 | `bright.menu` and `bright.hold` (local storage) | The menu's rows and the height of page sections, so the page doesn't shift while it loads | Until you clear them |
 | `bright.roster.view` (local storage) | How a tutor's list of learners is shown | Until you clear it |
-| `bright.read` (local storage) | Your choices for reading aloud: on or off, the pace, and whether each step starts by itself. The reading itself is done by your device's own voice, and no words are sent anywhere | Until you clear it, or set them back to how they came |
+| `bright.read` (local storage) | Your choices for reading aloud: on or off, the voice, the speed, and whether each step starts by itself. Reading is done by your device's own voice or played from a recording bright made, and nothing you read is sent to another company | Until you clear it, or set them back to how they came |
 | `bright.lamp` (local storage) | Whether you turned the lamp backdrop's light on or off | Until you clear it |
 | `bright.liveSpeed` (local storage) | The speed you chose for bright's walkthroughs | Until you clear it |
 | `bright.live` and `bright.liveFrom` (session storage) | Which walkthrough you're watching and how far in, so a refresh returns to it, and the page its Exit button goes back to | Until the tab closes |
