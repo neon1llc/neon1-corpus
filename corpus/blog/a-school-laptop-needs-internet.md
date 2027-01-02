@@ -27,7 +27,7 @@ On August 27, 2026, two weeks before school began, New York City [canceled the i
 
 The city had a reason, since it was paying about $3.5 million a month whether anyone went online or not, and one Brooklyn principal had dozens of the laptops sitting in a storage room. At a Manhattan high school, though, about one student in five used theirs to get online at home.
 
-With one school storing dozens of unused laptops and another relying on them every evening, I do not believe a single blanket plan could have served both well, although reasonable people may weigh the cost differently. In place of that plan, the city asked principals to list the students who need internet access and buy service for them through an existing Verizon program. That works only if the school knows who needs it, and the steps below show how to make sure it does.
+With one school storing dozens of them unused and another counting on them for some of its students, I do not believe a single blanket plan could have served both well, although reasonable people may weigh the cost differently. In place of that plan, the city asked principals to list the students who need internet access and buy service for them through an existing Verizon program. That works only if the school knows who needs it, and the steps below show how to make sure it does.
 
 ## Ask the school first
 
@@ -47,8 +47,8 @@ A plan on the laptop covers one child, while the rest of the household still nee
 | If this describes your home | What to ask for | What it offers |
 |---|---|---|
 | You live in NYCHA housing | [Big Apple Connect](https://access.nyc.gov/programs/big-apple-connect/?print=1) | Home internet and basic cable for as little as $0 in many developments |
-| Someone gets SNAP, Medicaid, school lunch benefits, or a senior or disability rent freeze | New York's [Affordable Broadband Act](https://access.nyc.gov/programs/affordable-broadband-act/) | A plan at $15 a month or less, or a faster one at $20 or less, from large internet companies, with taxes and equipment included |
-| Your child qualifies for school lunch, SNAP, or EBT | [T-Mobile's Project 10Million](https://www.schools.nyc.gov/internet), also listed by the Education Department | A [free hotspot with 200 GB of data a year for five years](https://www.t-mobile.com/brand/project-10-million) |
+| Someone gets SNAP, Medicaid, school lunch benefits, or a senior or disability rent freeze | New York's [Affordable Broadband Act](https://access.nyc.gov/programs/affordable-broadband-act/) | A plan at $15 a month or less, or a faster one at $20 or less, from large internet companies, with taxes and equipment included (the law allows small increases over time) |
+| Your child qualifies for school lunch, SNAP, EBT, or Medicaid | [T-Mobile's Project 10Million](https://www.schools.nyc.gov/internet), also listed by the Education Department | A [free hotspot with 200 GB of data a year for five years](https://www.t-mobile.com/brand/project-10-million) |
 
 - **Already paying Optimum or Spectrum in NYCHA housing?** Call and ask why.
 - **Asking for the broadband law's plan?** Use the law's name, because the regular sales page may not mention it.

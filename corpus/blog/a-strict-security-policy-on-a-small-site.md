@@ -53,7 +53,7 @@ In practice, the policy above sorts code like this:
 | Code written directly into the page, such as an injected `<script>` | Refuses it |
 | Whatever a vendor you have named serves, changed or not | Runs it |
 
-The policy does have a limit worth understanding. If it names a vendor's address so that their widget works, then whatever that address serves will run. A policy that allowed Brevo's or Optimizely's address would have let the changed script load. In both attacks that script then fetched the rest from somewhere else, and a short enough list could have blocked that part. In other words, the protection is only as good as the list is short, which is why I would ask every vendor to justify its place on it.
+The policy does have a limit worth understanding. If it names a vendor's address so that their widget works, then whatever that address serves will run. A policy that allowed Brevo's or Optimizely's address would have let the changed script load. In both attacks that script usually fetched the rest from somewhere else, and a short enough list could have blocked that part. Some of the changed Optimizely scripts [also carried a spare copy](https://blog.report-uri.com/worlds-largest-brands-infected-with-malware-via-optimizely/), which ran where a policy allowed `'unsafe-eval'` or `'unsafe-inline'`. In other words, the protection is only as good as the list is short, which is why I would ask every vendor to justify its place on it.
 
 ## What it costs
 
@@ -75,6 +75,7 @@ The policies neon1 uses are in [neon1-aws-core](https://github.com/neon1llc/neon
 
 - [Brevo supply-chain attack injected ClickFix scripts on customer sites](https://www.bleepingcomputer.com/news/security/brevo-supply-chain-attack-injected-clickfix-scripts-on-customer-sites/), BleepingComputer, September 17, 2026: the stolen key, the hours, and the estimate.
 - [Optimizely supply-chain attack](https://www.infoq.com/news/2026/12/optimizely-malware-attack/), InfoQ, December 1, 2026: the sites affected, and what a policy could have stopped.
+- [World's largest brands infected with malware via Optimizely](https://blog.report-uri.com/worlds-largest-brands-infected-with-malware-via-optimizely/), Report URI, November 16, 2026: the spare copy, and which policies stopped it.
 - [Content Security Policy](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CSP), MDN: what each directive does, and report-only mode.
 - [Content Security Policy cheat sheet](https://cheatsheetseries.owasp.org/cheatsheets/Content_Security_Policy_Cheat_Sheet.html), OWASP: CSP as defense in depth.
 - [Brevo supply chain attack](https://sansec.io/research/brevo-supply-chain-attack), Sansec, September 16, 2026: the number of sites, and what the changed scripts loaded.

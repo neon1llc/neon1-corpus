@@ -88,7 +88,7 @@ If nobody can explain the problem yet, buy a small piece of discovery first from
 
 A vague first answer isn't always a warning, and I would give anyone the chance to answer again by asking once more, plainly. In my view, how someone takes that second question tells you something about how they will bring you bad news later.
 
-neon1's [proposal template](../templates/proposal.md) covers the options, their hours, and how you'd leave, and you can hand it to anyone you're considering. Ask for the rest beside it. The [filled-in example](../examples/proposal-options.md) shows hours listed task by task. I would welcome all seven being put to me as well.
+neon1's [proposal template](../templates/proposal.md) covers the options, their hours, and how you'd leave, and you can show it as a model to anyone you're considering. Ask for the rest beside it. The [filled-in example](../examples/proposal-options.md) shows hours listed task by task. I would welcome all seven being put to me as well.
 
 ## Sources
 

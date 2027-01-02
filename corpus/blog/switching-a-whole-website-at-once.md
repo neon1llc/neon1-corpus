@@ -38,7 +38,7 @@ neon1.tech is a static site: HTML, scripts, styles, and images in an Amazon S3 b
 
 Copying takes time, so for a few seconds the bucket can hold a new page that expects a new script beside an old script that hasn't been replaced yet, and a phone that arrives in that gap gets one of each. Caches can stretch the gap, since a browser may hold on to one half longer than the other.
 
-Neither of the two quick fixes really closes the gap:
+Here is what each approach costs, and neither of the two quick fixes really closes the gap:
 
 | Approach | What it costs |
 |---|---|
@@ -61,10 +61,10 @@ Some details that matter in practice:
 
 - **New folders mean new cache addresses,** so there's nothing to clear.
 - **Fonts, photos, and screenshots stay outside the folders,** because they never change at a given address. A page left open from an older release can still load them.
-- **If the key can't be read,** the function serves the top of the bucket instead of failing.
-- **The last five releases are kept,** and older folders are deleted.
+- **If the key can't be read,** the function falls back to the top of the bucket, so keep a working copy of the site there.
+- **At least the last five releases are kept,** and older folders are deleted.
 
-I should be candid that the method I prefer isn't perfect, because a changed key takes a moment to reach every location. Two visitors may briefly see different releases, and two requests from one page can still cross the change in that moment, though the gap is far smaller than the one a file-by-file copy leaves.
+I should be candid that the method I prefer isn't perfect, because a changed key can take from a few seconds to a minute to reach every location. Two visitors may briefly see different releases, and two requests from one page can still cross the change in that moment, though the gap is far smaller than the one a file-by-file copy leaves.
 
 ## Going back
 

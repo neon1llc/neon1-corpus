@@ -31,7 +31,7 @@ I find that estimate sobering and also hopeful, because unlike pollution that li
 
 ## Safety comes first
 
-Some places need more light. In 2016, New York City put bright light towers in high-crime public housing developments chosen at random, and researchers estimated [at least a 36 percent drop](https://www.nber.org/digest/jul19/bright-lights-fewer-serious-crimes-new-york-city-projects) in serious crimes outdoors at night. With that finding in mind, I believe anyone who walks home through a dark courtyard deserves a working lamp, and that darker skies should never be bought at the expense of that person's safety.
+Some places need more light. In 2016, New York City put bright light towers in high-crime public housing developments chosen at random, and researchers estimated [about a 35 percent drop](https://achalfin.weebly.com/uploads/8/5/4/8/8548116/_paper.pdf) in serious crimes outdoors at night. With that finding in mind, I believe anyone who walks home through a dark courtyard deserves a working lamp, and that darker skies should never be bought at the expense of that person's safety.
 
 So the question to ask of each light is whether it lands where someone needs it, since light that goes into the sky or a neighbor's bedroom isn't protecting anyone, and somebody is paying for it.
 
@@ -46,6 +46,9 @@ Go out after dark and look at each fixture. DarkSky International, a group that 
 | Is it as dim as it can be? | Try [300 lumens or less for a path](https://darksky.org/get-involved/home-lighting-assessment/), and stay under 1,000 for anything at home |
 | Is it on only when someone's there? | Add a motion sensor or a timer |
 | Is the color warm? | Choose a bulb marked 2700K or lower |
+
+> [!important] Required lights in New York City
+> In a building with three or more homes, the law [requires the front entrance, yard, and court lights](https://www.nyc.gov/assets/buildings/pdf/HousingMaintenanceCode.pdf) to stay on from sunset to sunrise at a set brightness, so aim and shield those instead of dimming them or putting them on a sensor.
 
 It also helps to stand where a visitor would, because a light that makes you squint is hiding the very step you need to see.
 
@@ -78,7 +81,8 @@ If you can, try it with a child and repeat it next April. Changing the lights on
 
 - [New study on light pollution](https://darksky.org/news/new-study-highlights-the-need-for-urgent-action-to-reverse-runaway-light-pollution/), DarkSky International, January 2023: a summary of the study in *Science*, with the yearly rate, the number of reports, and the child's sky.
 - [Five principles for responsible outdoor lighting](https://darksky.org/resources/guides-and-how-tos/lighting-principles/) and [the home assessment](https://darksky.org/get-involved/home-lighting-assessment/), DarkSky International: what to check, and how bright and how warm.
-- [Bright lights, fewer serious crimes](https://www.nber.org/digest/jul19/bright-lights-fewer-serious-crimes-new-york-city-projects), National Bureau of Economic Research, July 2019: the New York City experiment and its limits. The towers were brighter than ordinary lamps.
+- [Reducing crime through environmental design](https://achalfin.weebly.com/uploads/8/5/4/8/8548116/_paper.pdf), Chalfin, Hansen, Lerner, and Parker, October 2020: the New York City experiment, and the range around the estimate (8 to 55 percent). The towers were brighter than ordinary lamps.
+- [Housing Maintenance Code, section 27-2040](https://www.nyc.gov/assets/buildings/pdf/HousingMaintenanceCode.pdf), City of New York: lights an owner must keep on.
 - [Artificial light at night](https://nycbirdalliance.org/lightsout), NYC Bird Alliance: migration and window collisions.
 - [Globe at Night](https://globeatnight.org/): how to count and report.
 - [International Dark Sky Week](https://darksky.org/what-we-do/events/dark-sky-week/), DarkSky International: the dates and why they follow the new moon.

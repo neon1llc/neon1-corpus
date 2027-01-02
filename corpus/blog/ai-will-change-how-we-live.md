@@ -33,7 +33,7 @@ Some of what follows is frightening, and I think you are better off knowing it. 
 
 **It catches cancer.** In [a Swedish trial of more than 100,000 women](https://www.eurekalert.org/news-releases/1114399), screening with AI's help found 81% of cancers at the screening, against 74% without it. There were also 12% fewer cancers between screenings, and 27% fewer aggressive ones, though chance could explain those differences.
 
-**It teaches.** Students in Benin City, Nigeria, spent six weeks in an after-school program with an AI tutor and their teachers. They gained what the researchers equate to [nearly two years of typical learning](https://blogs.worldbank.org/en/education/From-chalkboards-to-chatbots-Transforming-learning-in-Nigeria).
+**It teaches.** Students in Benin City, Nigeria, spent six weeks in an after-school program with an AI tutor and their teachers. They gained what the researchers equate to [one and a half to two years of typical learning](https://doi.org/10.1596/1813-9450-11125).
 
 **It gives a second opinion.** At 16 clinics in and around Nairobi, AI checked clinicians' notes as they worked. Independent doctors judged [the diagnoses and treatment plans better](https://www.npr.org/2026/07/23/g-s1-134929/ai-artificial-intelligence-healthcare), at about four cents a patient. The trial didn't show that patients ended up healthier.
 
@@ -65,9 +65,9 @@ Look at where things stand while AI is only getting started:
 | Everything the bottom half of the country owns, minus what it owes | [$4.7 trillion](https://fred.stlouisfed.org/series/WFRBLB50107) |
 | Worldwide | Fewer than 60,000 people own [three times as much as half of humanity](https://wir2026.wid.world/?p=183) |
 
-Now look at work. Stanford researchers found that employment for Americans aged 22 to 25 in the jobs most exposed to AI is [19% below where it would be](https://digitaleconomy.stanford.edu/news/canariesaug26/) had it kept pace with less exposed jobs. Mostly, employers are hiring fewer of them. The same study found no wide loss of jobs across the economy, and it doesn't claim to prove AI is the cause.
+Now look at work. Stanford researchers found that employment for Americans aged 22 to 25 in the jobs most exposed to AI was, as of June 2026, [19% below where it would be](https://digitaleconomy.stanford.edu/news/canariesaug26/) had it kept pace with less exposed jobs. Mostly, employers are hiring fewer of them. The same study found no wide loss of jobs across the economy, and it doesn't claim to prove AI is the cause.
 
-US employers have been less shy about drawing the connection. They named AI in [142,393 planned job cuts](https://www.challengergray.com/wp-content/uploads/2026/12/Challenger-Report-November-2026.pdf) from January through November, up 160% from the year before, while job cuts overall fell. For some of them AI is surely an excuse, but the person cut is out of work either way.
+US employers have been less shy about drawing the connection. They named AI in [142,393 planned job cuts](https://www.challengergray.com/wp-content/uploads/2026/12/Challenger-Report-November-2026.pdf) from January through November 2026, up 160% from the year before, while job cuts overall fell. For some of them AI is surely an excuse, but the person cut is out of work either way.
 
 This has happened before. Between 1780 and 1840, the output of the average British worker rose 46%, and [wages, after prices, rose 12%](https://www.nuffield.ox.ac.uk/Users/Allen/engelspause.pdf). The country was getting rich, and for sixty years the average worker's pay barely showed it.
 
@@ -119,12 +119,13 @@ AI learned from what people wrote, drew, coded, and said. That's all of us, and 
 
 **What AI did**
 
-- [Hugging Face incident investigation](https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/), METR, August 2026, and [OpenAI's account](https://openai.com/index/hugging-face-model-evaluation-security-incident/), July 2026.
+- [Hugging Face incident investigation](https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/), METR, August 2026, and [OpenAI's findings](https://openai.com/index/hugging-face-incident-and-the-road-ahead/), August 26, 2026.
 - [An alignment assessment of recent cybersecurity incidents](https://www.anthropic.com/news/alignment-assessment-cybersecurity-incidents), Anthropic, September 9, 2026: the four incidents.
 - [Lean verification of the Riemann Hypothesis](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/), Lean community, November 21, 2026: the computer check of the proof.
 - [OpenAI shelves GPT-6.1 Astra](https://thehackernews.com/2026/09/openai-shelves-gpt-61-astra-after-tests.html), The Hacker News, September 2026.
 - [AI-supported mammography](https://www.eurekalert.org/news-releases/1114399), *The Lancet*, January 2026: one country and one AI system, read with a radiologist.
-- [From chalkboards to chatbots](https://blogs.worldbank.org/en/education/From-chalkboards-to-chatbots-Transforming-learning-in-Nigeria), World Bank: a six-week randomized trial.
+- [Interval cancer in the MASAI trial](https://pubmed.ncbi.nlm.nih.gov/41620232/), *The Lancet*, January 2026: the full results, with their uncertainty.
+- [From chalkboards to chatbots](https://doi.org/10.1596/1813-9450-11125), World Bank working paper, May 2025: a six-week randomized trial.
 - [AI in Nairobi's clinics](https://www.npr.org/2026/07/23/g-s1-134929/ai-artificial-intelligence-healthcare), NPR, July 2026, on a trial in *Nature Medicine*.
 - [Breakthrough of the Year](https://www.eurekalert.org/news-releases/1155717), *Science*, December 2026.
 
@@ -144,4 +145,5 @@ AI learned from what people wrote, drew, coded, and said. That's all of us, and 
 - [Engels' pause](https://www.nuffield.ox.ac.uk/Users/Allen/engelspause.pdf), Robert C. Allen, 2009.
 - [Financial Stability Report](https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026), Bank of England, November 2026.
 - [The 1833 Factory Act](https://cdn.nationalarchives.gov.uk/documents/education/factory-actdoc.pdf), UK National Archives.
+- [Regulation (EU) 2024/1689](https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng), the AI Act: the original dates, in Article 113.
 - [AI Act: new dates](https://www.consilium.europa.eu/en/press/press-releases/2026/06/29/artificial-intelligence-council-gives-final-green-light-to-simplify-and-streamline-rules/), Council of the European Union, June 2026.
