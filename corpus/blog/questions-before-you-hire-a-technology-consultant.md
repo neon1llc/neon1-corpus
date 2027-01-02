@@ -69,7 +69,7 @@ I believe that surprise is largely avoidable, because a good consultant should b
 | Round-the-clock coverage | |
 | Contract terms only a large company can carry | |
 
-A large firm's capacity costs money to keep ready, and in my judgment it is a fair thing to pay for when you will use it. I am a single consultant myself, so please weigh that interest of mine as you read, and ask any of us who covers when we are away.
+A large firm's capacity costs money to keep ready, and in my judgment it is a fair thing to pay for when you will use it. I am a solo consultant who can bring in outside help when a job calls for it, so please weigh my interest as you read, and ask any of us who covers when we are away.
 
 If nobody can explain the problem yet, buy a small piece of discovery first from either one. Ask for the findings in writing, clear enough that a different company could continue from them.
 
