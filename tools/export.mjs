@@ -23,7 +23,12 @@ import { loadDiagrams } from "./diagrams.mjs"
 const args = process.argv.slice(2)
 const option = (name, fallback) => {
   const i = args.indexOf(name)
-  return i >= 0 && args[i + 1] ? args[i + 1] : fallback
+  if (i < 0) return fallback
+  if (!args[i + 1] || args[i + 1].startsWith("--")) {
+    console.error(`Missing value for ${name}`)
+    process.exit(2)
+  }
+  return args[i + 1]
 }
 
 const TARGETS = ["chat", "site", "knowledge", "ai", "portal", "blog"]

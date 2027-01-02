@@ -220,7 +220,8 @@ function check() {
 
 if (process.argv[1] && import.meta.url.endsWith(process.argv[1].split("/").pop())) {
   const mode = process.argv[2]
-  if (mode === "draw") await draw()
+  if (process.argv.length !== 3) { console.error("usage: node tools/diagrams.mjs draw|check"); process.exit(2) }
+  else if (mode === "draw") await draw()
   else if (mode === "check") check()
   else { console.error("usage: node tools/diagrams.mjs draw|check"); process.exit(2) }
 }
